@@ -1,0 +1,164 @@
+# Ghi chú game Probably Stolen
+
+Tổng hợp từ các lần tra cứu 19–22/12/2026. Mặc định là theo wiki hoặc guide, chưa kiểm chứng trong game. Đơn vị tiền: credits (cr).
+
+Ký hiệu: `[game]` thấy trong game · `[tự tính]` tính từ công thức wiki · `[đoán]` suy luận, chưa có nguồn.
+
+## Tên Việt – Anh
+
+Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.
+
+| Tiếng Việt | Tiếng Anh |
+|---|---|
+| Phễu nạp / phễu xả hàng | Intake Hopper / Outlet Hopper `[đoán]` |
+| Máy Thủy Canh | Hydroponic System |
+| Máy Lọc Nước | Water Purifier |
+| Máy Nạp Đạn, Máy ép đạn | Ammo Reloading Press |
+| Máy in 3D | 3D Printer |
+| Lò Luyện Kim, Lò Nung | Furnace |
+| Máy Chỉnh Sửa ADN | DNA Manipulator |
+| Máy Quét Gen | Gene Scanner |
+| Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai) | DNA Data Disk (Resilient Vitality) |
+| Bộ chuyển đổi điện | Current Converter |
+| Đèn khử UV | UV Lamp |
+| Bồn Nước | Water Tank |
+| Sậy Nước | Hydroreed |
+| Bào Tử Nấm Mộng Ảo | Dream Cap Spores |
+| Nấm ảo mộng cực độc | Nightmare Cap `[đoán]` |
+| Men Nhân tạo | Synthetic Yeast `[đoán]` |
+| Sắt Vụn / Thỏi Kim Loại | Scrap Metal / Metal Ingot |
+| Hộp đồ nghề | Toolbox |
+| Chỉ Thị Giao Dịch Ngầm | Underground Exchange Directive |
+| Dịch vụ Vệ sinh | Janitorial Service |
+| Bãi phế liệu | Dumping Ground |
+| Nước hoa SYNC | SYNC Self-Refilling Neuroactive Perfume |
+
+## Quy tắc chung của máy
+
+- Máy chạy **qua đêm**. Trong ngày khay ra trống là bình thường.
+- Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi "(Chưa sở hữu)" bị bỏ qua.
+- **Current Converter** gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện "Current Converter" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện "Sẵn sàng" dù chưa trả điện.
+- **Module 2×2 ô** `[game]`. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit `[tự tính]`.
+- **Refinement Module:** +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.
+- **Module Programmer** (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).
+- **Phễu:** 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.
+
+## Nước
+
+Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).
+
+| | Máy Lọc Nước | Sậy Nước |
+|---|---|---|
+| Tốc độ | Lượng cố định mỗi đêm, tính tối đa 10 L | 28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) `[game]` |
+| Giới hạn | 99,01%; đủ 100 Quality thì 99,91% (Pure) | 98,85% với hạt của người dùng `[game]`, chuẩn wiki 99% |
+| Khoáng chất | Lọc được | Không lọc |
+| Hợp với | Bình nhỏ, bước cuối | Bồn lớn, nước cống |
+
+- **Cách tốt nhất:** Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.
+- Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.
+- Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ `[tự tính]`.
+- **Moisture Farm:** không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml `[tự tính]`. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.
+- **Đèn UV:** dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.
+- **Bồn Nước:** 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.
+- AquaScan dùng để đo nước.
+
+## Rượu
+
+- **Wine Bottle** là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.
+- **Glass Cullet:** mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.
+- **BloomBerry Wine:** 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr `[tự tính]`.
+- **Thời gian ủ:** không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).
+- **Lên Master Vintage (6 điểm):** từ 2 quả chất lượng tốt, có men, nước từ 99%. Nước 98,85% được 0 điểm, nước cống trừ 3.
+- **Men Nhân tạo** chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.
+- BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.
+
+## Trồng nấm và chỉnh gen
+
+- **Dream Cap Spores** (28 cr) cho 8 nấm, uống 100 ml mỗi ngày `[game]`. Module quyết định sản phẩm:
+  - Không gắn: Dream Cap (23 cr).
+  - Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.
+  - Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.
+- **Nightmare Dust** (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).
+- **DNA Manipulator:** bỏ **hạt giống** vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc `[đoán]`. Có thể thất bại, gen càng phức tạp càng khó.
+- **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Chưa rõ có truyền sang hạt thu hoạch không.
+- Gene Scanner dùng cho động vật.
+
+## Lò Luyện Kim
+
+Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:
+
+| Nguyên liệu | Bậc gốc | Quality cần |
+|---|---|---|
+| 2 Metal Ore | High | **+200%** (rẻ nhất) |
+| 1 Ore + 1 Scrap | Fair | +300% |
+| 2 Scrap Metal | Low | +400% |
+| 3 Ore + module Blast (2 thỏi) | Fair | +300% |
+
+Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.
+
+## Đạn
+
+**Máy Nạp Đạn** (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.
+
+| Đạn | Công | Thuốc súng |
+|---|---|---|
+| .22 SR không sát thương | 14 | 2 |
+| 10mm (AP) | 36 | 3 |
+
+Chip in 3D dùng mãi không mất:
+
+| Chip | Giá | Nguyên liệu → ra |
+|---|---|---|
+| .22 SR Brass Casings (x15) | 150 | 3 Sắt Vụn → 15 lần |
+| .22 SR Non-Lethal Projectiles (x80) | | 1 Nhựa In 3D → 80 lần |
+| 10mm Brass Casings (x14) | 200 | 4 Sắt Vụn → 14 lần |
+| 10mm AP Projectiles | 300 | 1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module |
+
+- Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.
+- **Cleaning Input** nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.
+- **Chưa rõ:** hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.
+
+## Súng
+
+Giá gốc; người bán có thể bán đắt hơn.
+
+| Súng | Đạn | Giá | Sát thương | Mua ở |
+|---|---|---|---|---|
+| Liberator 3D Printed Pistol | .22 SR | 40 | 15 | Không bán, chỉ có khi chọn nghề Gunsmith |
+| Double Barrel Shotgun | 12 gauge | 100 | 28 | Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II) |
+| Nestfire Compact | .22 SR | 120 | 20 | Lower Level Gunsmith, Lower Level Citizen |
+| Ironcraft 10 | 10mm | 160 | 30 | Old Scav, Lower Level Gunsmith, Mercenary |
+| Stinger SMG | .22 SR | 170 | 30 | Lower Level Gunsmith, Mercenary |
+| Sentinel Mk. III | 10mm | 200 | 30 | Security Requisition Officer, Officer Lun, Citizen |
+| **Decker Heavy SMG** (đáng tiền nhất) | 10mm | 200 | 60 | Lower Level Gunsmith, Upper Level Citizen |
+| Lancewell Revolver (không gắn mod) | .45 AFP | 240 | 36 | Lower Level Gunsmith, Mercenary |
+| Peacemaker Heavy SMG | 10mm | 280 | 65 | Security Requisition Officer, Revolution Raider, Upper Level Citizen |
+| Rampart Dual-Action Shotgun (mạnh nhất) | 12 gauge | 310 | 85 | Security Requisition Officer |
+
+Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.
+
+## Nhân vật và quest
+
+**Lou** (lời nhất: 2.250 cr và 1 quà)
+1. Bán đồ cho Lou, rồi Call Security khi cô ấy còn ở quầy: 1.500 cr, Security +5.
+2. Cất Republic Transmitter, đừng để trên quầy khi Lou ghé.
+3. Bom đầu tiên là bom giả, bán hoặc vứt được `[đoán]`.
+4. Giữ nguyên mọi món trong Box of Toys. Thiếu món là bom thật nổ, thua game.
+5. Bỏ Transmitter **vào trong hộp** trước khi Lou quay lại. Chọn 1 quà: Advanced Turbo Booster, Smuggler's Bay, Backpack (Small) hoặc 2 Module Bay Expansion Kit. Hôm sau nhận 750 cr.
+
+Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào hộp. Khoảng 1 tuần sau Lou giả thanh tra đòi đồ (500–1.500 cr tùy độ khó); đưa ít nhất một nửa, 2 ngày sau có kit, nhưng mất 750 cr. Đưa dưới một nửa thì bom nổ.
+
+**Eleanor:** [Nộp lại ổ cứng để cứu mẹ cô ấy] là kết tốt, +300 cr. Tuồn tin cho báo thì mẹ cô ấy chết, đổi lại hạt Nutrifruit hết vô sinh. Cách nào cũng được Nước hoa SYNC.
+
+**Cadet Serpico:** đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất `[đoán]`. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.
+
+**John Smith:** mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.
+
+## Khác
+
+- **Giao Dịch Ngầm:** bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.
+  - Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.
+- **Hidden Stash:** hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.
+- **Smuggler's Bay:** 5×5, Loan Shark không tịch thu được, Security không thấy.
+- **Storage Bay Expansion Kit:** +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.
+- **Hộp đồ nghề:** phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.

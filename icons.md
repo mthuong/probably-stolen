@@ -1,0 +1,280 @@
+# Hình đã có trên máy
+
+Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (nhân vật). Tên file là tên tiếng Anh viết thường, nối bằng dấu gạch ngang, đuôi `.webp`.
+
+Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
+
+Hiện có 113 hình vật phẩm và 144 chân dung.
+
+## Còn thiếu
+
+- Recycler: https://media.wikily.gg/f477a390-9dcf-45fe-8797-39de55a4db4e/2026-12-11/4b8af106-0f3e-46a0-b3a0-2c59dfefa9e7-icon-items_tool2-recycler.webp
+
+## Vật phẩm, máy, module
+
+| File | Tên | Ghi chú |
+|---|---|---|
+| 10mm-ammunition | 10mm Ammunition |  |
+| 10mm-ammunition-ap | 10mm Ammunition (AP) |  |
+| 10mm-projectiles-ap | 10mm Projectiles (AP) |  |
+| 12-gauge-ammunition | 12 Gauge Ammunition |  |
+| 22-sr-ammunition | .22 SR Ammunition |  |
+| 22-sr-ammunition-ap | .22 SR Ammunition (AP) |  |
+| 22-sr-ammunition-non-lethal | .22 SR Ammunition (Non-Lethal) |  |
+| 22-sr-projectiles-non-lethal | .22 SR Projectiles (Non-Lethal) |  |
+| 3d-printer | 3D Printer | Máy in 3D |
+| 3d-printer-chip-ammo | 3D Printer Chip (Ammo) | chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings |
+| 3d-printer-chip-x3-wine-bottle | 3D Printer Chip (x3 Wine Bottle) |  |
+| 3d-printing-filament | 3D Printing Filament | Nhựa In 3D |
+| advanced-turbo-booster | Advanced Turbo Booster |  |
+| agewell | AgeWell |  |
+| ammo-reloading-press | Ammo Reloading Press | Máy Nạp Đạn |
+| aquascan | AquaScan |  |
+| armed-plastic-explosive | Armed Plastic Explosive | bom của Lou |
+| backpack-small | Backpack (Small) |  |
+| blender | Blender |  |
+| bloomberry | BloomBerry |  |
+| bloomberry-seed | Bloomberry Seed |  |
+| blue-labeler | Blue Labeler | Máy dán nhãn xanh |
+| bottle-of-water-large | Bottle of Water (Large) |  |
+| bottle-printer | Bottle Printer |  |
+| brass-casings | Brass Casings | hộp vỏ đạn, chung hình cho .22 SR và 10mm |
+| chem-finisher | Chem Finisher |  |
+| crowbar | Crowbar | Xà beng |
+| current-converter | Current Converter | Bộ chuyển đổi điện |
+| decker-heavy-smg | Decker Heavy SMG |  |
+| disposable-turbo-booster | Disposable Turbo Booster |  |
+| double-barrel-shotgun | Double Barrel Shotgun |  |
+| dream-cap | Dream Cap |  |
+| dream-cap-neutralizer-hydroponic-module | Dream Cap Neutralizer Hydroponic Module |  |
+| dream-cap-nightmare-hydroponic-module | Dream Cap Nightmare Hydroponic Module |  |
+| dream-cap-spores | Dream Cap Spores | Bào Tử Nấm Mộng Ảo |
+| energy-cell | Energy Cell | Pin |
+| energy-cell-mk-ii | Energy Cell (Mk. II) |  |
+| evaporator | Evaporator |  |
+| evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
+| flashlight | Flashlight | Đèn pin |
+| flux-smelting-agent-advanced | Flux Smelting Agent (Advanced) |  |
+| flux-smelting-agent-basic | Flux Smelting Agent (Basic) |  |
+| furnace | Furnace | Lò Luyện Kim |
+| furnace-module-junk-processing | Furnace Module (Junk Processing) |  |
+| glass-cullet | Glass Cullet |  |
+| glass-shard | Glass Shard |  |
+| gunpowder | Gunpowder | Thuốc súng |
+| gutterflow-pellet | Gutterflow Pellet |  |
+| gutterflow-press | Gutterflow Press |  |
+| hatchet | Hatchet | Rìu |
+| heating-plate | Heating Plate |  |
+| hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
+| hydroponic-system | Hydroponic System | Máy Thủy Canh |
+| hydroreed-filter | Hydroreed Filter |  |
+| hydroreed-seed | Hydroreed Seed | Hạt Sậy Nước |
+| hypertech-turbo-booster | Hypertech Turbo Booster |  |
+| incident-slip | Incident Slip |  |
+| ironcraft-10 | Ironcraft 10 |  |
+| jug-of-water | Jug of Water |  |
+| junk | Junk |  |
+| labeler | Labeler | Máy dán nhãn |
+| lancewell-revolver | Lancewell Revolver |  |
+| liberator-3d-printed-pistol | Liberator 3D Printed Pistol |  |
+| magnifying-glass | Magnifying Glass | Kính lúp |
+| meal-cap | Meal Cap |  |
+| metal-ingot | Metal Ingot | Thỏi Kim Loại, mọi độ tinh khiết chung hình |
+| metal-ore | Metal Ore | Quặng Kim loại |
+| metallurgy-manual | Metallurgy Manual |  |
+| mind-reprogrammer | Mind Reprogrammer |  |
+| module-bay-expansion-kit | Module Bay Expansion Kit |  |
+| module-programmer | Module Programmer | wiki chỉ có một phần hình |
+| moisture-farm | Moisture Farm |  |
+| nestfire-compact | Nestfire Compact |  |
+| neural-core-module-capped | Neural Core Module (Capped) |  |
+| neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
+| nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
+| node-medium | Node (Medium) |  |
+| nutrifruit-seed | Nutrifruit Seed |  |
+| peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
+| performance-module | Performance Module |  |
+| plasma-cutter | Plasma Cutter | Máy cắt Plasma |
+| primers | Primers | Hạt nổ |
+| quality-module | Quality Module |  |
+| rampart-dual-action-shotgun | Rampart Dual-Action Shotgun |  |
+| refinement-module | Refinement Module |  |
+| scrap-metal | Scrap Metal | Sắt Vụn |
+| screwdriver | Screwdriver | Tua vít |
+| sealed-water-ration-small | Sealed Water Ration (Small) |  |
+| sealed-water-ration-standard | Sealed Water Ration (Standard) |  |
+| security-wanted-list | Security Wanted List |  |
+| sentinel-mk-iii | Sentinel Mk. III |  |
+| smugglers-bay | Smuggler's Bay |  |
+| stinger-smg | Stinger SMG |  |
+| storage-bay-expansion-kit | Storage Bay Expansion Kit |  |
+| storage-bay-extended | Storage Bay (Extended) |  |
+| super-yeast | Super Yeast | Siêu Men |
+| sync-self-refilling-neuroactive-perfume | SYNC Self-Refilling Neuroactive Perfume | Nước hoa SYNC |
+| synthetic-yeast | Synthetic Yeast | Men Nhân tạo |
+| toolbox | Toolbox | Hộp đồ nghề |
+| underground-exchange-directive | Underground Exchange Directive | Chỉ Thị Giao Dịch Ngầm |
+| used-10mm-casings | Used 10mm Casings |  |
+| used-22-sr-casings | Used .22 SR Casings |  |
+| uv-lamp | UV Lamp | Đèn khử UV |
+| vial-of-nightmare-dust | Vial of Nightmare Dust |  |
+| water-drain | Water Drain |  |
+| water-faucet | Water Faucet |  |
+| water-purification-tablet | Water Purification Tablet |  |
+| water-purifier | Water Purifier | Máy Lọc Nước |
+| water-tank | Water Tank | Bồn Nước |
+| wine-bottle | Wine Bottle | chung hình cho BloomBerry Wine |
+| wire-cutter | Wire Cutter | Kìm cắt dây |
+| yeast | Yeast | Men |
+| yeast-bioreactor | Yeast Bioreactor | Máy nuôi Men |
+
+## Nhân vật
+
+Game dùng chung một chân dung cho nhiều người, nên đừng nhận ra nhân vật chỉ qua mặt.
+
+| File | Tên | Chung hình với |
+|---|---|---|
+| angry-citizen | Angry Citizen | Mob Leader, Young Spacer |
+| annoyed-engineer | Annoyed Engineer |  |
+| appraiser-board-member | Appraiser Board Member | Lottery Representative |
+| arthur-lafleur | Arthur Lafleur |  |
+| ashish | Ashish |  |
+| black-market-thug | Black Market Thug | Eleanor's Uncle |
+| blackmailer | Blackmailer |  |
+| cadet-serpico | Cadet Serpico |  |
+| cartel-handler | Cartel Handler |  |
+| cartel-hitman | Cartel Hitman | Cartel Soldier, Courier, Thief |
+| cartel-soldier | Cartel Soldier | Cartel Hitman, Courier, Thief |
+| case-enjoyer | Case Enjoyer |  |
+| citizen | Citizen |  |
+| clinic-volunteer | Clinic Volunteer |  |
+| conspiracy-theorist | Conspiracy Theorist | Miner |
+| corporate-representative | Corporate Representative |  |
+| corporate-waste-manager | Corporate Waste Manager |  |
+| courier | Courier | Cartel Hitman, Cartel Soldier, Thief |
+| dealer | Dealer | Wounded Man |
+| desperate-addict | Desperate Addict |  |
+| desperate-lover | Desperate Lover |  |
+| dr-jackson | Dr. Jackson |  |
+| eleanor | Eleanor |  |
+| eleanor-s-uncle | Eleanor's Uncle | Black Market Thug |
+| expedition-supplier | Expedition Supplier |  |
+| farmer | Farmer |  |
+| food-bank-supplier | Food Bank Supplier |  |
+| food-buyer | Food Buyer |  |
+| food-thief | Food Thief | Mercenary |
+| foodie-tourist | Foodie Tourist |  |
+| foreman | Foreman |  |
+| georgio | Georgio |  |
+| gp-mining-courier | GP Mining Courier | Red Imp Courier |
+| hungry-spacer | Hungry Spacer |  |
+| hydroponic-farmer | Hydroponic Farmer |  |
+| hypertech-smuggler | Hypertech Smuggler |  |
+| ice-miner | Ice Miner |  |
+| injured-spacer | Injured Spacer |  |
+| james-bailey | James Bailey |  |
+| joe-wild | Joe Wild |  |
+| john-smith | John Smith |  |
+| juan | Juan |  |
+| junker | Junker |  |
+| lazy-security-inspector | Lazy Security Inspector |  |
+| leroy | Leroy |  |
+| li-bei-wen | Li Bei Wen |  |
+| loan-shark | Loan Shark | Scalper, Shady Merchant |
+| lottery-representative | Lottery Representative | Appraiser Board Member |
+| lou | Lou |  |
+| lower-level-chemist | Lower Level Chemist | Upper Level Hospital Supplier, Upper Level Pharmacist |
+| lower-level-citizen | Lower Level Citizen |  |
+| lower-level-doctor | Lower Level Doctor | Mid-Level Nurse |
+| lower-level-elder | Lower Level Elder |  |
+| lower-level-gunsmith | Lower Level Gunsmith |  |
+| lower-level-inventor | Lower Level Inventor |  |
+| lower-level-laborer | Lower Level Laborer |  |
+| lower-level-nurse | Lower Level Nurse | Pharmacist |
+| lower-level-parent | Lower Level Parent |  |
+| lower-level-repairman | Lower Level Repairman |  |
+| lower-level-trader | Lower Level Trader |  |
+| lower-level-vendor | Lower Level Vendor |  |
+| lower-level-weapon-trader | Lower Level Weapon Trader |  |
+| maintenance-worker | Maintenance Worker |  |
+| mercenary | Mercenary | Food Thief |
+| merchant | Merchant | Supplier, Supply Runner, Water Trader |
+| mid-level-nurse | Mid-Level Nurse | Lower Level Doctor |
+| miner | Miner | Conspiracy Theorist |
+| mob-leader | Mob Leader | Angry Citizen, Young Spacer |
+| odin-haraldsson | Odin Haraldsson |  |
+| off-duty-officer | Off Duty Officer |  |
+| officer-lun | Officer Lun |  |
+| old-scav | Old Scav |  |
+| pale-scav | Pale Scav | Retired Junker |
+| panicked-shopkeeper | Panicked Shopkeeper |  |
+| petty-thief | Petty Thief |  |
+| pharmacist | Pharmacist | Lower Level Nurse |
+| poor-scav | Poor Scav |  |
+| private-security-contractor | Private Security Contractor |  |
+| rare-merchant | Rare Merchant |  |
+| red-imp-courier | Red Imp Courier | GP Mining Courier |
+| retired-aquafarmer | Retired Aquafarmer |  |
+| retired-chemist | Retired Chemist |  |
+| retired-farmer | Retired Farmer |  |
+| retired-gunsmith | Retired Gunsmith |  |
+| retired-junker | Retired Junker | Pale Scav |
+| retired-rat-rancher | Retired Rat Rancher |  |
+| retired-water-merchant | Retired Water Merchant |  |
+| retired-winemaker | Retired Winemaker |  |
+| revolution-quartermaster | Revolution Quartermaster | Revolution Raider |
+| revolution-raider | Revolution Raider | Revolution Quartermaster |
+| revolutionary-fighter | Revolutionary Fighter |  |
+| salvage-ship-pilot | Salvage Ship Pilot |  |
+| sawyer | Sawyer |  |
+| scalper | Scalper | Loan Shark, Shady Merchant |
+| scav | Scav |  |
+| scav-addict | Scav Addict |  |
+| scavenger | Scavenger |  |
+| scrap-buyer | Scrap Buyer |  |
+| scrap-dealer | Scrap Dealer |  |
+| scrapper | Scrapper |  |
+| security-inspector | Security Inspector |  |
+| security-officer | Security Officer |  |
+| security-requisition-officer | Security Requisition Officer |  |
+| self-defense-enthusiast | Self-Defense Enthusiast |  |
+| shady-addict | Shady Addict |  |
+| shady-customer | Shady Customer |  |
+| shady-farmer | Shady Farmer |  |
+| shady-merchant | Shady Merchant | Loan Shark, Scalper |
+| shady-security-inspector | Shady Security Inspector |  |
+| shifty-dealer | Shifty Dealer |  |
+| shopping-mercenary | Shopping Mercenary |  |
+| shopping-thief | Shopping Thief |  |
+| sick-child-caretaker | Sick Child Caretaker |  |
+| sick-lower-level-citizen | Sick Lower Level Citizen |  |
+| sick-scav | Sick Scav |  |
+| spacer | Spacer |  |
+| spacer-cook | Spacer Cook |  |
+| station-engineer | Station Engineer |  |
+| station-tourist | Station Tourist |  |
+| supplier | Supplier | Merchant, Supply Runner, Water Trader |
+| supply-runner | Supply Runner | Merchant, Supplier, Water Trader |
+| tense-local | Tense Local |  |
+| the-butcher | The Butcher |  |
+| the-landlord | The Landlord |  |
+| the-mentor | The Mentor |  |
+| thief | Thief | Cartel Hitman, Cartel Soldier, Courier |
+| thirsty-spacer | Thirsty Spacer |  |
+| tourist | Tourist |  |
+| trade-board-official | Trade Board Official |  |
+| upper-level-citizen | Upper Level Citizen |  |
+| upper-level-hospital-supplier | Upper Level Hospital Supplier | Lower Level Chemist, Upper Level Pharmacist |
+| upper-level-pharmacist | Upper Level Pharmacist | Lower Level Chemist, Upper Level Hospital Supplier |
+| upper-level-private-chef | Upper Level Private Chef |  |
+| upper-level-resident | Upper Level Resident |  |
+| upper-level-servant | Upper Level Servant |  |
+| upper-level-visitor | Upper Level Visitor |  |
+| upper-level-volunteer | Upper Level Volunteer |  |
+| upper-levels-hedonist | Upper Levels Hedonist |  |
+| water-stockpiler | Water Stockpiler |  |
+| water-trader | Water Trader | Merchant, Supplier, Supply Runner |
+| worn-out-spacer | Worn-Out Spacer |  |
+| worried-resident | Worried Resident |  |
+| wounded-man | Wounded Man | Dealer |
+| young-spacer | Young Spacer | Angry Citizen, Mob Leader |
