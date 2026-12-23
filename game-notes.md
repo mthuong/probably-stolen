@@ -32,6 +32,8 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Dịch vụ Vệ sinh | Janitorial Service |
 | Bãi phế liệu | Dumping Ground |
 | Nước hoa SYNC | SYNC Self-Refilling Neuroactive Perfume |
+| Y tế (nhãn loại vật phẩm) | Medical `[game]` |
+| Dụng cụ (nhãn loại vật phẩm) | Tool |
 
 ## Quy tắc chung của máy
 
@@ -61,6 +63,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Đèn UV:** dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.
 - **Bồn Nước:** 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.
 - AquaScan dùng để đo nước.
+- **Gutterflow Press** (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái `[game]`. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải `[tự tính]`. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.
 
 ## Rượu
 

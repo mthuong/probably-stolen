@@ -4,7 +4,7 @@ nhom: Nước
 ngay: 2026-12-19
 hinh: water-purifier, refinement-module, energy-cell, water-tank, moisture-farm, water-faucet, sealed-water-ration-standard, npc/retired-water-merchant, npc/dr-jackson
 sodo: water-purify
-ghichu_sodo: Sơ đồ ghi lưới module 3×4 cho Máy Lọc Nước. Trang Modules của wiki ghi máy chuẩn là 7×5, lúc đầu dùng được 26 ô.
+ghichu_sodo: Sơ đồ ghi "lưới module 3×4" là sai. 3×4 là kích thước của máy, còn lưới module là 7×5, lúc đầu dùng được 26 ô.
 src: w:water-grades-and-purification, w:machines/water-purifier, w:machines/water-purifier/quality, w:energy-cells, w:modules
 ---
 **Cho bình nước vào Máy Lọc Nước có gắn 4 Refinement Module** (tổng 100 Quality). Nước lên 99,91%, bán 80 cr mỗi lít.

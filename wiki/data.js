@@ -456,6 +456,40 @@ window.WIKI = {
    "html": "<p><strong>Mua của Scavenger ở Lower Levels, 15 cr một cái.</strong> Nhanh và rẻ nhất.</p>\n<p><strong>Tái chế bằng Recycler</strong> (225 cr, của Retired Junker hoặc Dr. Jackson) thì kém hơn nhiều: mỗi Junk chỉ khoảng 8% ra Glass Cullet. Trung bình cần 12–13 Junk, khoảng 37 cr và 3 đêm <span class=\"tag tag-1\">tự tính</span>. Tỉ lệ từ Glass Shard thì wiki không ghi.</p>\n<p><strong>Dùng để làm gì:</strong> nguyên liệu thủy tinh cho Máy in 3D, để in chai bia, chai rượu, ống ngắm và kính ngắm.</p>\n<p>Chưa có hình Recycler.</p>"
   },
   {
+   "id": "gutterflow-press",
+   "q": "Gutterflow Press dùng làm gì?",
+   "group": "Nước",
+   "date": "2026-12-23",
+   "icons": [
+    "gutterflow-press",
+    "water-purifier",
+    "gutterflow-pellet",
+    "npc/retired-aquafarmer",
+    "npc/retired-water-merchant",
+    "npc/dr-jackson",
+    "npc/merchant"
+   ],
+   "dia": [
+    "gutterflow-press"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gutterflow-press",
+     "label": "wikily.gg: gutterflow press"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gutterflow-pellet",
+     "label": "wikily.gg: gutterflow pellet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
+     "label": "wikily.gg: water purifier"
+    }
+   ],
+   "html": "<p><strong>Lắp vào Máy Lọc Nước để biến chất thải hữu cơ lọc ra thành thức ăn cho cá.</strong> Nó không làm nước sạch hơn. <span class=\"tag tag-0\">thấy trong game</span></p>\n<ul><li><strong>Cách lắp:</strong> cầm máy ép dùng thẳng lên Máy Lọc Nước. Mỗi máy lắp 1 cái, có thêm khay ra 6×4.</li><li><strong>Sản phẩm:</strong> Gutterflow Pellet, 40 cr mỗi bao đầy (4.000 kcal). Mỗi ml chất thải ra 20 kcal, tức 200 ml được 1 bao.</li><li><strong>Hoàn vốn:</strong> 300 cr bằng 7,5 bao, tức lọc ra 1,5 lít chất thải hữu cơ <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Có nên mua không</strong> <span class=\"tag tag-2\">đoán</span></p>\n<ul><li><strong>Nên:</strong> thường xuyên lọc nhiều nước rất bẩn, hoặc có nuôi cá.</li><li><strong>Không nên:</strong> nước đã gần sạch, hoặc đã lọc trước bằng Sậy Nước. Khi đó còn rất ít chất thải để ép.</li></ul>\n<p><strong>Cẩn thận khi cho cá ăn:</strong> quá 25% khẩu phần là viên này thì thịt cá thành Trash Grade, mất 75% giá và không còn là đồ ăn.</p>\n<p><strong>Mua ở đâu:</strong> Retired Aquafarmer và Retired Water Merchant lần nào ghé cũng mang. Dr. Jackson bán khi có nâng cấp Water Trading. Viên ép thì wiki chỉ ghi Merchant mua lại.</p>\n<p><strong>Chưa rõ:</strong> lắp rồi có tháo ra được không, có tốn thêm điện không, và nguồn nước nào nhiều chất thải hữu cơ nhất.</p>"
+  },
+  {
    "id": "hidden-stash",
    "q": "Hidden Stash ở bãi phế liệu có mất khi quay về không?",
    "group": "Kho và trao đổi",
@@ -922,7 +956,7 @@ window.WIKI = {
    "dia": [
     "water-purify"
    ],
-   "diaNote": "Sơ đồ ghi lưới module 3×4 cho Máy Lọc Nước. Trang Modules của wiki ghi máy chuẩn là 7×5, lúc đầu dùng được 26 ô.",
+   "diaNote": "Sơ đồ ghi \"lưới module 3×4\" là sai. 3×4 là kích thước của máy, còn lưới module là 7×5, lúc đầu dùng được 26 ô.",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
@@ -1101,7 +1135,7 @@ window.WIKI = {
  "notes": [
   {
    "title": "Tên Việt – Anh",
-   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr></tbody></table></div>"
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
   },
   {
    "title": "Quy tắc chung của máy",
@@ -1109,7 +1143,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",
