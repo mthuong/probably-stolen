@@ -1,0 +1,2175 @@
+window.WIKI = {
+ "groups": [
+  "Nước",
+  "Rượu",
+  "Trồng trọt và gen",
+  "Máy và module",
+  "Đạn và súng",
+  "Nhân vật và quest",
+  "Kho và trao đổi"
+ ],
+ "qa": [
+  {
+   "id": "bao-tu-nam",
+   "q": "Bào Tử Nấm Mộng Ảo trồng ra gì?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-19",
+   "icons": [
+    "dream-cap-spores",
+    "hydroponic-system",
+    "dream-cap",
+    "nightmare-cap",
+    "meal-cap",
+    "dream-cap-nightmare-hydroponic-module",
+    "dream-cap-neutralizer-hydroponic-module",
+    "npc/retired-farmer"
+   ],
+   "dia": [
+    "dreamcap-chain"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/dream-cap-spores",
+     "label": "wikily.gg: dream cap spores"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/dream-cap",
+     "label": "wikily.gg: dream cap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system",
+     "label": "wikily.gg: hydroponic system"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/blender",
+     "label": "wikily.gg: blender"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/dream-cap-neutralizer-hydroponic-module",
+     "label": "wikily.gg: dream cap neutralizer hydroponic module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/dream-cap-nightmare-hydroponic-module",
+     "label": "wikily.gg: dream cap nightmare hydroponic module"
+    }
+   ],
+   "html": "<p><strong>Mỗi bào tử cho 8 cây nấm. Ra loại nào là tùy module gắn trên Máy Thủy Canh.</strong></p>\n<div class=\"table\"><table><thead><tr><th>Module</th><th>Thu hoạch ra</th><th>Giá trị 8 cây</th></tr></thead><tbody><tr><td>Không gắn</td><td>Dream Cap, 23 cr</td><td>khoảng 184 cr</td></tr><tr><td>Nightmare</td><td>Nightmare Cap, 26 cr, hàng cấm nặng</td><td>khoảng 208 cr</td></tr><tr><td>Neutralizer</td><td>Meal Cap, 19 cr, đồ ăn hợp pháp</td><td>khoảng 152 cr</td></tr></tbody></table></div>\n<ul><li><strong>Gắn cả hai</strong> thì Neutralizer thắng, chỉ ra Meal Cap.</li><li><strong>Module Nightmare:</strong> máy chậm 33%, tốn điện thêm 50%.</li><li><strong>Module Neutralizer:</strong> mỗi cái thêm 2 nấm mỗi lần thu, nhanh hơn 15%, bớt 15% điện.</li><li>Bào tử giá mua 28 cr, uống 100 ml nước mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Retired Farmer mang 3 bào tử mỗi lần ghé.</li><li><strong>Blender</strong> không cần điện. Không module thì hao 35%, từ 4 module trở lên thì không hao.</li></ul>"
+  },
+  {
+   "id": "bloomberry",
+   "q": "BloomBerry ngoài làm rượu và bán thì còn dùng làm gì?",
+   "group": "Rượu",
+   "date": "2026-12-21",
+   "icons": [
+    "bloomberry",
+    "bloomberry-seed",
+    "wine-bottle",
+    "hydroponic-system",
+    "npc/hydroponic-farmer",
+    "npc/retired-winemaker",
+    "npc/retired-farmer"
+   ],
+   "dia": [
+    "bloomberry"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bloomberry",
+     "label": "wikily.gg: bloomberry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/wine",
+     "label": "wikily.gg: wine"
+    }
+   ],
+   "html": "<p><strong>Không còn gì khác.</strong> Theo wiki chỉ có 3 công dụng:</p>\n<ol><li><strong>Ủ BloomBerry Wine</strong>, lời nhất: bán khoảng 100 cr, để lâu thêm 3 cr mỗi đêm.</li><li><strong>Bán làm đồ ăn</strong>, 14 cr.</li><li><strong>Tự ăn</strong>, 150 kcal, không có buff.</li></ol>\n<p><strong>Muốn có nhiều:</strong> trồng trong Máy Thủy Canh (300 cr). Một hạt 40 cr ra 6 quả sau 3 đêm, sau đó cứ 2 đêm lại ra. Khoảng một nửa số lần thu hoạch trả lại hạt. Nước càng sạch thì quả càng tốt, và chất lượng quả tính vào điểm rượu.</p>"
+  },
+  {
+   "id": "bon-nuoc-50l",
+   "q": "Mua bồn nước 50 L ở đâu?",
+   "group": "Nước",
+   "date": "2026-12-22",
+   "icons": [
+    "water-tank",
+    "scrap-metal",
+    "metal-ingot",
+    "npc/dr-jackson",
+    "npc/retired-water-merchant"
+   ],
+   "dia": [
+    "tank"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/water-tank",
+     "label": "wikily.gg: water tank"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/containers",
+     "label": "wikily.gg: containers"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/scrap-metal",
+     "label": "wikily.gg: scrap metal"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/metal-ingot",
+     "label": "wikily.gg: metal ingot"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system/what-goes-in",
+     "label": "wikily.gg: what goes in"
+    }
+   ],
+   "html": "<p><strong>Không có bồn 50 L bán sẵn.</strong> Mua Bồn Nước 20 L (350 cr) rồi nâng lên bằng 15 Sắt Vụn. Tổng khoảng <strong>500 cr</strong>.</p>\n<ul><li><strong>Mua bồn:</strong> Dr. Jackson (50% cơ hội mỗi lần ghé) hoặc Retired Water Merchant. Bồn chiếm 4×4 ô.</li><li><strong>Nâng cấp:</strong> cầm vật liệu dùng thẳng lên bồn, tối đa 50 L.<ul><li>Sắt Vụn: +2 L mỗi miếng, 10 cr. Rẻ và dễ nhất.</li><li>Thỏi Kim Loại: +3–14 L tùy độ tinh khiết, 50 cr.</li></ul></li></ul>\n<p><strong>Không cần vội.</strong> Sậy Nước lọc 28% mỗi đêm dù bồn to hay nhỏ. Bồn lớn chỉ cho nhiều nước hơn mỗi mẻ.</p>\n<p><strong>Nguồn mâu thuẫn:</strong> Noobfeed ghi +8 L mỗi lần nâng. Ở đây theo wiki vì mới hơn.</p>"
+  },
+  {
+   "id": "chai-u-ruou",
+   "q": "Muốn làm chai ủ rượu thì cần gì?",
+   "group": "Rượu",
+   "date": "2026-12-21",
+   "icons": [
+    "wine-bottle",
+    "glass-cullet",
+    "3d-printer",
+    "3d-printer-chip-x3-wine-bottle",
+    "bloomberry",
+    "yeast",
+    "super-yeast",
+    "yeast-bioreactor",
+    "agewell",
+    "npc/retired-winemaker"
+   ],
+   "dia": [
+    "wine-bottle"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/wine-bottle",
+     "label": "wikily.gg: wine bottle"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/wine",
+     "label": "wikily.gg: wine"
+    }
+   ],
+   "html": "<p><strong>Wine Bottle chính là bình ủ luôn</strong>, không cần máy ủ riêng.</p>\n<p><strong>Bước 1: có chai rỗng</strong></p>\n<ul><li><strong>Mua:</strong> khoảng 12 cr, của Scavenger, Junker, Retired Winemaker, Supplier hoặc Supply Runner.</li><li><strong>Tự in:</strong> Máy in 3D (350 cr) và chip x3 Wine Bottle (60 cr). 1 Glass Cullet ra 3 chai, khoảng 5 cr mỗi chai. Đã có máy thì hoàn vốn chip sau khoảng 9 chai, phải mua cả máy thì khoảng 60 chai <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Bước 2: ủ.</strong> 1 BloomBerry + 750 ml nước ra BloomBerry Wine.</p>\n<div class=\"table\"><table><thead><tr><th>Men</th><th>Số đêm</th></tr></thead><tbody><tr><td>Không men</td><td>4</td></tr><tr><td>Yeast</td><td>2</td></tr><tr><td>Super Yeast</td><td>1</td></tr><tr><td>Yeast Bioreactor, dùng mãi</td><td>2</td></tr></tbody></table></div>\n<p><strong>Bước 3 (tùy chọn): để lâu.</strong> +3 cr mỗi đêm. AgeWell (350 cr) giúp già nhanh hơn. Nâng cấp Retired Winemaker (200 cr) thì mỗi thứ Sáu có người mang chai, men và BloomBerry tới.</p>"
+  },
+  {
+   "id": "chip-dau-dan-22",
+   "q": "Chip x80 .22 SR Non-Lethal Projectiles in ra gì?",
+   "group": "Đạn và súng",
+   "date": "2026-12-21",
+   "icons": [
+    "3d-printer-chip-ammo",
+    "3d-printing-filament",
+    "3d-printer",
+    "22-sr-projectiles-non-lethal",
+    "22-sr-ammunition-non-lethal",
+    "brass-casings"
+   ],
+   "dia": [
+    "chip2-answer"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/ammo-reloading-press",
+     "label": "wikily.gg: ammo reloading press"
+    }
+   ],
+   "html": "<p><strong>Đầu đạn .22 SR không sát thương</strong>, một lần in đủ cho 80 viên.</p>\n<ul><li><strong>Cách in:</strong> cắm chip vào Máy in 3D, cho <strong>1 Nhựa In 3D</strong> (khoảng 12 cr), chờ 1 đêm. Không cần module.</li><li><strong>Mỗi viên đạn cần:</strong> 1 đầu đạn, 1 vỏ đạn .22 SR, 2 lần dùng thuốc súng và 1 hạt nổ.</li></ul>\n<p>Chip này đi cặp với chip vỏ đạn .22 SR. Muốn tự làm đạn .22 không sát thương thì cần cả hai.</p>"
+  },
+  {
+   "id": "chip-vo-dan-22",
+   "q": "Chip x15 .22 SR Brass Casings in ra gì?",
+   "group": "Đạn và súng",
+   "date": "2026-12-21",
+   "icons": [
+    "3d-printer-chip-ammo",
+    "scrap-metal",
+    "3d-printer",
+    "brass-casings"
+   ],
+   "dia": [
+    "chip-answer"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    }
+   ],
+   "html": "<p><strong>Vỏ đạn bằng đồng cỡ .22 SR.</strong> Một lần in ra 1 hộp dùng 15 lần, đủ cho 15 viên.</p>\n<ul><li><strong>Cách in:</strong> cắm chip vào Máy in 3D, cho <strong>3 Sắt Vụn</strong>, chờ 1 đêm. Không cần module.</li><li><strong>Dùng để:</strong> nạp đạn .22 SR thường, xuyên giáp (AP) hoặc không sát thương.</li><li><strong>Có đáng không:</strong> 3 Sắt Vụn khoảng 30 cr, hộp vỏ khoảng 80 cr. Chip 150 cr, mua một lần in mãi.</li></ul>"
+  },
+  {
+   "id": "dan-10mm-ap",
+   "q": "Đạn 10mm AP dùng chip nào để chế?",
+   "group": "Đạn và súng",
+   "date": "2026-12-22",
+   "icons": [
+    "3d-printer-chip-ammo",
+    "metal-ingot",
+    "3d-printer",
+    "10mm-projectiles-ap",
+    "brass-casings",
+    "gunpowder",
+    "primers",
+    "ammo-reloading-press",
+    "10mm-ammunition-ap",
+    "npc/retired-gunsmith",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "ammo"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/10mm-ammunition-ap",
+     "label": "wikily.gg: 10mm ammunition ap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/3d-printer-chip-10mm-ap-projectiles",
+     "label": "wikily.gg: 3d printer chip 10mm ap projectiles"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/10mm-projectiles-ap",
+     "label": "wikily.gg: 10mm projectiles ap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/ammo-reloading-press",
+     "label": "wikily.gg: ammo reloading press"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    }
+   ],
+   "html": "<p><strong>Chip \"3D Printer Chip (10mm AP Projectiles)\", 300 cr.</strong> Chip dùng mãi, nhưng chỉ in ra đầu đạn, chưa phải viên đạn.</p>\n<ol><li><strong>In đầu đạn:</strong> chip và 1 Thỏi Kim Loại trong Máy in 3D có gắn <strong>Metal Printer Module</strong> và <strong>CNC Module</strong>. Thỏi Fair ra 14 lần ép, từ 10 đến 32 tùy độ tinh khiết.</li><li><strong>Ép đạn:</strong> 1 đầu đạn, 1 vỏ đạn 10mm, 3 thuốc súng và 1 hạt nổ. Tốn 36 công, vừa một đêm.</li></ol>\n<p><strong>Mua:</strong> Retired Gunsmith hoặc Dr. Jackson. Cần nâng cấp <strong>Ammo Reloading</strong> và <strong>Giấy phép vũ khí II</strong>. Khách đặt súng đôi khi trả công bằng chip này.</p>\n<p><strong>Chưa rõ:</strong> giá và nơi mua hai module cho máy in. Chưa có hình hai module đó.</p>"
+  },
+  {
+   "id": "danh-sach-sung",
+   "q": "Danh sách các loại súng, có hình và giá",
+   "group": "Đạn và súng",
+   "date": "2026-12-22",
+   "icons": [
+    "liberator-3d-printed-pistol",
+    "double-barrel-shotgun",
+    "nestfire-compact",
+    "ironcraft-10",
+    "stinger-smg",
+    "sentinel-mk-iii",
+    "decker-heavy-smg",
+    "lancewell-revolver",
+    "peacemaker-heavy-smg",
+    "rampart-dual-action-shotgun"
+   ],
+   "dia": [
+    "guns"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/gun-mods",
+     "label": "wikily.gg: gun mods"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/decker-heavy-smg",
+     "label": "wikily.gg: decker heavy smg"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/rampart-dual-action-shotgun",
+     "label": "wikily.gg: rampart dual action shotgun"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/10mm-ammunition",
+     "label": "wikily.gg: 10mm ammunition"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/12-gauge-ammunition",
+     "label": "wikily.gg: 12 gauge ammunition"
+    }
+   ],
+   "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu có trong sơ đồ.</li><li><strong>Liberator</strong> không bán ở đâu, chỉ có khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
+  },
+  {
+   "id": "den-uv",
+   "q": "Đèn khử UV chiếu vào máy lọc nước hay máy thủy canh được không?",
+   "group": "Nước",
+   "date": "2026-12-21",
+   "icons": [
+    "uv-lamp",
+    "water-purifier",
+    "hydroponic-system"
+   ],
+   "dia": [
+    "uv-answer"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/uv-lamp",
+     "label": "wikily.gg: uv lamp"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
+     "label": "wikily.gg: water purifier"
+    }
+   ],
+   "html": "<p><strong>Không chiếu vào máy nào cả.</strong> Đèn dùng thẳng lên <strong>bình chứa nước</strong> <span class=\"tag tag-0\">thấy trong game</span>.</p>\n<ul><li>Diệt hết vi sinh vật trong bình. Đèn không hao mòn, mua một cái dùng mãi.</li><li>Chỉ xử lý vi sinh. Chất bẩn khác vẫn cần Máy Lọc Nước.</li><li>Dùng đèn lên bình trước, rồi mới bỏ bình vào máy.</li><li>Không vừa ô lọc của Bình Rót Nước (Water Pitcher).</li></ul>"
+  },
+  {
+   "id": "dia-adn",
+   "q": "Có Đĩa Dữ Liệu ADN rồi thì làm gì? Bỏ gì vào ô Mục Tiêu?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-20",
+   "icons": [
+    "dream-cap-spores",
+    "npc/retired-farmer"
+   ],
+   "dia": [
+    "dna-flow"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items",
+     "label": "wikily.gg: items"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/crafting-recipes",
+     "label": "wikily.gg: crafting recipes"
+    }
+   ],
+   "html": "<p><strong>Dùng Máy Chỉnh Sửa ADN để cài đặc tính trên đĩa vào hạt giống. Ô Mục Tiêu là chỗ bỏ hạt giống.</strong></p>\n<p>Chưa có máy thì mở khóa Plant Genetics (cần Retired Farmer, 1.250 cr). Mở xong được máy, một Gene Scanner và vài đĩa trắng.</p>\n<p><strong>Các ô của máy</strong> (đọc theo tên ô <span class=\"tag tag-2\">đoán</span>)</p>\n<ul><li><strong>Pin:</strong> nguồn điện. <strong>Mô-đun:</strong> module gắn thêm.</li><li><strong>Đĩa Đặc Tính:</strong> đĩa đã chứa đặc tính, ví dụ Sức Sống Dẻo Dai.</li><li><strong>Mục Tiêu:</strong> hạt giống cần chỉnh.</li><li><strong>Đĩa Trắng:</strong> dùng khi muốn trích gen từ hạt ra. Khi cài thì lấy đĩa trắng ra cho chắc.</li><li><strong>Đầu Ra:</strong> nhận hạt hoặc đĩa đã xong.</li></ul>\n<p><strong>Đĩa Sức Sống Dẻo Dai</strong> <span class=\"tag tag-0\">thấy trong game</span>: nhạy cảm ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ. Bán khoảng 140 cr.</p>\n<p><strong>Sau khi cài</strong></p>\n<ol><li>Rê chuột lên hạt xem đã có đặc tính chưa, vì cài <strong>có thể thất bại</strong>.</li><li>Hạt càng phức tạp thì lần sau càng khó cài. Cài đặc tính quan trọng nhất trước.</li><li>Chưa rõ đặc tính có truyền sang hạt thu hoạch không. Xem hạt mới để biết.</li></ol>\n<p>Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
+  },
+  {
+   "id": "eleanor",
+   "q": "Eleanor: chọn cái nào để có kết tốt?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-20",
+   "icons": [
+    "npc/eleanor",
+    "sync-self-refilling-neuroactive-perfume",
+    "nutrifruit-seed"
+   ],
+   "dia": [
+    "eleanor"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/eleanor",
+     "label": "wikily.gg: eleanor"
+    },
+    {
+     "url": "https://www.destructoid.com/probably-stolen-eleanor-quest-guide-all-choices-and-endings/",
+     "label": "destructoid.com: probably stolen eleanor quest guide all choices and endings"
+    },
+    {
+     "url": "https://dotgg.gg/probably-stolen/eleanor-quest-guide/",
+     "label": "dotgg.gg: eleanor quest guide"
+    },
+    {
+     "url": "https://powerupgaming.co.uk/2026/11/03/probably-stolen-eleanor-guide-care-package-best-choices/",
+     "label": "powerupgaming.co.uk: probably stolen eleanor guide care package best choices"
+    }
+   ],
+   "html": "<p><strong>Chọn [Nộp lại ổ cứng để cứu mẹ cô ấy].</strong> Đây là lựa chọn duy nhất mà mẹ Eleanor còn sống.</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Nộp lại ổ cứng</th><th>Tuồn tin cho báo Khu Dưới</th></tr></thead><tbody><tr><td>Mẹ Eleanor</td><td>Được thả, còn sống</td><td>Chết</td></tr><tr><td>Phần thưởng</td><td>+300 cr</td><td>Hạt Nutrifruit hết vô sinh</td></tr><tr><td>Eleanor</td><td>Chào tạm biệt rồi đi hẳn</td><td>Vào Kháng chiến, sau quay lại mua vũ khí</td></tr></tbody></table></div>\n<p>Cách nào cũng được <strong>Nước hoa SYNC</strong>. Tuồn tin chỉ có lợi nếu bạn đang trồng Nutrifruit.</p>\n<p>Các nguồn lệch nhau về số credits thưởng, nhưng đều ghi giống nhau về chuyện mẹ Eleanor sống hay chết.</p>"
+  },
+  {
+   "id": "giao-dich-ngam",
+   "q": "Giao Dịch Ngầm: bỏ nhiều loại đồ vào thùng rác cùng một đêm được không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-22",
+   "icons": [
+    "underground-exchange-directive",
+    "performance-module",
+    "22-sr-ammunition-non-lethal",
+    "hydroreed-seed",
+    "energy-cell"
+   ],
+   "dia": [
+    "exch-answer",
+    "trade"
+   ],
+   "diaNote": "Hai sơ đồ thuộc hai tuần khác nhau, ưu đãi tuần đổi vào thứ Hai. \"Hạt giống loại nào cũng được\" là đoán.",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/underground-exchange-directive",
+     "label": "wikily.gg: underground exchange directive"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/nightly-services/janitorial",
+     "label": "wikily.gg: janitorial"
+    },
+    {
+     "url": "https://allthings.how/probably-stolen-underground-exchange/",
+     "label": "allthings.how: probably stolen underground exchange"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/immunivax-injector",
+     "label": "gamewith.ai: immunivax injector"
+    }
+   ],
+   "html": "<p><strong>Được.</strong> Mỗi dòng đổi được 1 lần mỗi đêm và tính riêng, nên nhiều dòng chạy cùng lúc.</p>\n<p><strong>Luôn có</strong></p>\n<ul><li>2 module bất kỳ đổi 1 module ngẫu nhiên, không trùng loại đã bỏ vào.</li><li>2 nắm đạn đổi ít nhất 2 món ăn. Đạn cấm thì được thêm.</li></ul>\n<p><strong>Ưu đãi tuần từng thấy</strong> <span class=\"tag tag-0\">thấy trong game</span></p>\n<ul><li>5 hạt giống đổi 1 pin đầy điện.</li><li>2 Ống Tiêm Oxymore đổi 1 Ống Tiêm Immunivax.</li></ul>\n<p><strong>Để đổi thành công</strong></p>\n<ol><li>Bỏ đồ vào Thùng Rác <strong>trước khi ngủ</strong>.</li><li><strong>Trả Dịch vụ Vệ sinh</strong> đêm đó. Không trả thì không đổi gì.</li><li><strong>Chừa chỗ trống</strong> trong thùng, thưởng không vừa sẽ mất.</li><li>Lấy đồ muốn giữ ra. Đồ thừa bị dọn như rác.</li><li>Hai dòng cần cùng một loại hàng thì có thể tranh nhau.</li></ol>"
+  },
+  {
+   "id": "glass-cullet",
+   "q": "Glass Cullet lấy ở đâu?",
+   "group": "Rượu",
+   "date": "2026-12-21",
+   "icons": [
+    "glass-cullet",
+    "npc/scavenger",
+    "junk",
+    "glass-shard",
+    "3d-printer",
+    "3d-printer-chip-x3-wine-bottle",
+    "npc/retired-junker",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "glass-cullet"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/glass-cullet",
+     "label": "wikily.gg: glass cullet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/recycler",
+     "label": "wikily.gg: recycler"
+    }
+   ],
+   "html": "<p><strong>Mua của Scavenger ở Lower Levels, 15 cr một cái.</strong> Nhanh và rẻ nhất.</p>\n<p><strong>Tái chế bằng Recycler</strong> (225 cr, của Retired Junker hoặc Dr. Jackson) thì kém hơn nhiều: mỗi Junk chỉ khoảng 8% ra Glass Cullet. Trung bình cần 12–13 Junk, khoảng 37 cr và 3 đêm <span class=\"tag tag-1\">tự tính</span>. Tỉ lệ từ Glass Shard thì wiki không ghi.</p>\n<p><strong>Dùng để làm gì:</strong> nguyên liệu thủy tinh cho Máy in 3D, để in chai bia, chai rượu, ống ngắm và kính ngắm.</p>\n<p>Chưa có hình Recycler.</p>"
+  },
+  {
+   "id": "hidden-stash",
+   "q": "Hidden Stash ở bãi phế liệu có mất khi quay về không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-19",
+   "icons": [
+    "scrap-metal",
+    "smugglers-bay",
+    "energy-cell",
+    "module-programmer",
+    "sealed-water-ration-small"
+   ],
+   "dia": [],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hidden-stash",
+     "label": "wikily.gg: hidden stash"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/dumping-ground",
+     "label": "wikily.gg: dumping ground"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/storage-bays",
+     "label": "wikily.gg: storage bays"
+    }
+   ],
+   "html": "<p><strong>Không mất.</strong> Đây là hòm cố định 8×8, nằm lại bãi phế liệu cùng đồ bên trong.</p>\n<ul><li>Loan Shark không tịch thu được, An ninh kiểm tra không thấy.</li><li>Mỗi lần chơi chỉ tìm được một lần, xác suất 0,5%.</li><li>Hòm bị kẹt, cần <strong>4 Sắt Vụn</strong> để sửa. Lần đầu mở được Energy Cell, Module Programmer, Peat và 1 Sealed Water Ration (Small).</li></ul>\n<p><strong>Trước khi bấm Quay về:</strong> mọi món khác nằm trên đất sẽ <strong>mất hết</strong>. Chỉ đồ trong ba lô và 2 túi áo được mang về.</p>\n<p><strong>Chưa rõ:</strong> hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash và Peat.</p>"
+  },
+  {
+   "id": "hop-do-nghe",
+   "q": "Hộp đồ nghề có 9 ô, nên để những món nào?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-22",
+   "icons": [
+    "toolbox",
+    "hatchet",
+    "plasma-cutter",
+    "screwdriver",
+    "wire-cutter",
+    "crowbar",
+    "aquascan",
+    "magnifying-glass",
+    "advanced-turbo-booster",
+    "flashlight",
+    "labeler",
+    "blue-labeler",
+    "disposable-turbo-booster"
+   ],
+   "dia": [
+    "tools"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/toolbox",
+     "label": "wikily.gg: toolbox"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hatchet",
+     "label": "wikily.gg: hatchet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/plasma-cutter",
+     "label": "wikily.gg: plasma cutter"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/perks/handy",
+     "label": "gamewith.ai: handy"
+    }
+   ],
+   "html": "<p><strong>Để những món phải cầm lên tay thường xuyên</strong>, vì phím 1–9 cầm nhanh món trong hộp. Đây là gợi ý riêng, không phải xếp hạng của wiki.</p>\n<div class=\"table\"><table><thead><tr><th>Ô</th><th>Món</th><th>Để làm gì</th></tr></thead><tbody><tr><td>1</td><td>Rìu</td><td>Dọn cây, mổ thịt, làm vũ khí</td></tr><tr><td>2</td><td>Máy cắt Plasma</td><td>Phá máy hỏng lấy 4 Sắt Vụn</td></tr><tr><td>3</td><td>Tua vít</td><td>Lấy ốc, tháo súng, rã module</td></tr><tr><td>4</td><td>Kìm cắt dây</td><td>Cắt dây máy hỏng, dọn đống rác</td></tr><tr><td>5</td><td>Xà beng</td><td>Cạy đống rác lấy 3 linh kiện</td></tr><tr><td>6</td><td>AquaScan</td><td>Đo nước</td></tr><tr><td>7</td><td>Kính lúp</td><td>Xem chất lượng quả BloomBerry</td></tr><tr><td>8</td><td>Advanced Turbo Booster</td><td>Làm xong ngay một chu kỳ máy</td></tr><tr><td>9</td><td>Đèn pin</td><td>Giảm nửa nguy cơ bị thương khi bới rác</td></tr></tbody></table></div>\n<p><strong>Không nên chiếm ô:</strong> Máy dán nhãn (cất vào Hồ sơ được) và Turbo Booster dùng 1 lần.</p>\n<p><strong>Chưa rõ</strong></p>\n<ul><li>AquaScan là đồ gia dụng, có thể không bỏ vào được.</li><li>Đồ trong hộp có tính là \"mang theo\" khi bới rác không. Nếu không thì cầm Đèn pin ra ngoài.</li></ul>"
+  },
+  {
+   "id": "john-smith",
+   "q": "John Smith: đã báo an ninh 1 lần, có nên báo nữa không?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-22",
+   "icons": [
+    "npc/john-smith",
+    "security-wanted-list",
+    "incident-slip"
+   ],
+   "dia": [
+    "john"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/john-smith",
+     "label": "wikily.gg: john smith"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/john-smith",
+     "label": "wikily.gg: john smith"
+    }
+   ],
+   "html": "<p><strong>Nên báo tiếp</strong>, được thêm khoảng 250 cr và điểm An ninh. Báo John Smith không bao giờ bị tính là báo sai.</p>\n<ol><li><strong>Lần 1:</strong> +125 cr. Bị giữ 2 ngày, sau đó quay lại mua đồ ăn ít hơn.</li><li><strong>Lần 2:</strong> +125 cr. Đêm đó cửa hàng bị xịt sơn chữ \"JOHN SMITH\".</li><li><strong>Sáng hôm sau:</strong> John Smith đứng đầu hàng khoe. Báo tội phá hoại, thêm 125 cr.</li></ol>\n<p>Mỗi lần báo đúng được Security +5.</p>\n<p><strong>Nên dừng ở 1 lần</strong> nếu bạn cần uy tín Lower Levels hoặc muốn giữ một khách mua đồ ăn. Luật chung là báo cáo trừ uy tín phe từ 8, nặng dần tới 20, nhưng wiki không nói rõ có áp dụng cho John Smith không.</p>\n<p><strong>Chưa rõ:</strong> báo lần 3 thì John Smith có biến mất hẳn không.</p>"
+  },
+  {
+   "id": "lo-luyen-kim",
+   "q": "Lò Luyện Kim cần bao nhiêu Quality để đạt độ tinh khiết cao nhất?",
+   "group": "Máy và module",
+   "date": "2026-12-20",
+   "icons": [
+    "furnace",
+    "metal-ore",
+    "scrap-metal",
+    "metal-ingot",
+    "flux-smelting-agent-basic",
+    "flux-smelting-agent-advanced"
+   ],
+   "dia": [
+    "furnace-purity"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-furnace-ingot-purity",
+     "label": "noobfeed.com: probably stolen furnace ingot purity"
+    },
+    {
+     "url": "https://www.whisperofthehouse.com/probably-stolen/furnace",
+     "label": "whisperofthehouse.com: furnace"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/metallurgy-manual",
+     "label": "wikily.gg: metallurgy manual"
+    }
+   ],
+   "html": "<p><strong>+200% Quality, nếu bỏ vào 2 Quặng Kim loại.</strong> Đây là cách rẻ nhất để ra thỏi Perfect.</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Quặng</td><td>High</td><td><strong>+200%</strong></td></tr><tr><td>1 Quặng + 1 Sắt Vụn</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Sắt Vụn</td><td>Low</td><td>+400%</td></tr><tr><td>3 Quặng + module Blast, ra 2 thỏi</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<ul><li>Mỗi +100% Quality nâng 1 bậc. Quá mức cần thì phí.</li><li><strong>Flux</strong> chỉ nâng thêm 1 bậc, không thay được Quality để lên Perfect.</li><li>Module Efficiency chỉ giảm điện, không ảnh hưởng độ tinh khiết.</li></ul>\n<p>Số liệu từ hướng dẫn của người chơi, hai nguồn khớp nhau.</p>"
+  },
+  {
+   "id": "lou-bom-gia",
+   "q": "Thuốc nổ dẻo hàng giả của Lou: nên bán hay bỏ thùng rác?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-20",
+   "icons": [
+    "npc/lou",
+    "armed-plastic-explosive"
+   ],
+   "dia": [
+    "lou"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/lou",
+     "label": "wikily.gg: lou"
+    },
+    {
+     "url": "https://gamerblurb.com/guides/probably-stolen-lou-bomb-guide",
+     "label": "gamerblurb.com: probably stolen lou bomb guide"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-decide-report-lou",
+     "label": "noobfeed.com: probably stolen decide report lou"
+    }
+   ],
+   "html": "<p><strong>Bán hoặc vứt đều được, nên bán.</strong> Nó không giúp gì cho quest mà chiếm 3×3 ô.</p>\n<ul><li>Đây là quả bom đầu tiên Lou đặt. Nó rỗng, không nổ, qua đêm tự thành \"hàng giả\".</li><li>Không trang nào nói phải giữ nó. Nhưng cũng chưa nguồn nào xác nhận bỏ đi là an toàn <span class=\"tag tag-2\">đoán</span>.</li><li>Món này có nhãn \"Giảm giá xả hàng tồn\" nên game cho rao bán <span class=\"tag tag-0\">thấy trong game</span>.</li></ul>\n<p><strong>Đừng nhầm với Box of Toys.</strong> Hộp đó phải giữ nguyên mọi món cho tới khi Lou quay lại.</p>"
+  },
+  {
+   "id": "lou-loi-nhat",
+   "q": "Lou: làm sao để lời nhất?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-19",
+   "icons": [
+    "npc/lou",
+    "advanced-turbo-booster",
+    "smugglers-bay",
+    "backpack-small",
+    "module-bay-expansion-kit"
+   ],
+   "dia": [
+    "lou-gifts"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/lou",
+     "label": "wikily.gg: lou"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-decide-report-lou",
+     "label": "noobfeed.com: probably stolen decide report lou"
+    },
+    {
+     "url": "https://gameshorizon.com/guides/probably-stolen-should-you-report-lou-answered/",
+     "label": "gameshorizon.com: probably stolen should you report lou answered"
+    },
+    {
+     "url": "https://tposegaming.com/probably-stolen-lou/",
+     "label": "tposegaming.com: probably stolen lou"
+    }
+   ],
+   "html": "<p><strong>Báo An ninh, rồi giấu Republic Transmitter (máy phát) vào hộp đồ chơi của Lou.</strong> Được <strong>2.250 cr và 1 món quà</strong>, không phải trả gì.</p>\n<p><strong>Khi nào Lou tới:</strong> sau khi mua Business Permit, vào sáng đầu tiên bạn còn dưới 75 cr hoặc không trả nổi tiền thuê, muộn nhất khoảng 15 ngày sau khi có Permit. Chọn perk Known Snitch thì Lou không bao giờ đến.</p>\n<ol><li><strong>Lần đầu:</strong> bán đồ cho Lou, rồi bấm <strong>Call Security</strong> khi Lou còn ở quầy. Được 1.500 cr và Security +5. Perk Model Citizen thành 2.250 cr, Convict còn 1.125 cr.</li><li><strong>Hôm sau:</strong> một Republic Operative đưa máy phát. <strong>Cất đi, đừng để trên quầy khi Lou ghé.</strong></li><li><strong>Vài ngày sau:</strong> Lou lén để bom giả trong thùng đồ. Gỡ hay kệ đều được.</li><li><strong>Lou gửi Box of Toys:</strong> giữ nguyên <strong>mọi món ban đầu</strong>. Không bán, vứt hay đổi món cùng loại. Thiếu món là bom thật nổ, thua game.</li><li><strong>Bỏ máy phát vào trong hộp</strong> trước khi Lou quay lại. Để cạnh hộp là không được.</li><li><strong>Lou lấy hộp:</strong> chọn 1 quà, rồi Lou bị bắt.</li><li><strong>Hôm sau:</strong> Operative trả 750 cr.</li></ol>\n<p><strong>Chọn quà nào</strong> (ý kiến riêng, nguồn không xếp hạng)</p>\n<ul><li>Đã chạy nhiều máy: <strong>Advanced Turbo Booster</strong>. Làm máy xong ngay một mẻ, 3 chu kỳ dùng được một lần, không mất.</li><li>Hay thiếu tiền: <strong>Smuggler's Bay</strong>. 5×5 ô, Loan Shark không tịch thu được.</li><li><strong>Backpack (Small)</strong> 6×6 ô, Dr. Jackson thỉnh thoảng cũng bán.</li><li><strong>2 × Module Bay Expansion Kit</strong>, mỗi cái mở rộng khe module của một máy thường.</li></ul>\n<p><strong>Đường kém lời hơn:</strong> từ chối Lou khi máy phát lộ trên quầy thì vẫn có 750 cr nhưng Security −12. Bắn Lou thì mất 1.500 cr và có thể bị đánh bom.</p>"
+  },
+  {
+   "id": "lou-storage-kit",
+   "q": "Lou: làm sao được tặng hộp mở rộng rương (Storage Bay Expansion Kit)?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-19",
+   "icons": [
+    "npc/lou",
+    "storage-bay-expansion-kit",
+    "storage-bay-extended"
+   ],
+   "dia": [
+    "storage-kit"
+   ],
+   "diaNote": "Trong sơ đồ, \"Lou trả hộp\" phải hiểu là \"Lou quay lại lấy hộp\".",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/lou",
+     "label": "wikily.gg: lou"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/storage-bay-expansion-kit",
+     "label": "wikily.gg: storage bay expansion kit"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-decide-report-lou",
+     "label": "noobfeed.com: probably stolen decide report lou"
+    }
+   ],
+   "html": "<p><strong>Đừng để Lou bị bắt.</strong> Đổi lại bạn mất khoản 750 cr của Operative. Kit thêm 2 tab cho Storage Bay thường, 1 tab cho bản Extended, tối đa 5 tab.</p>\n<p><strong>Cách A: không bỏ máy phát vào hộp</strong></p>\n<ol><li>Báo An ninh lần đầu, vẫn được 1.500 cr và Security +5.</li><li>Cất máy phát đi, không dùng tới.</li><li>Lou gửi Box of Toys, rồi quay lại lấy. Bạn vẫn chọn được 1 quà.</li><li><strong>Khoảng 1 tuần sau</strong> Lou giả làm thanh tra, đòi vũ khí, đạn, thuốc trị giá 500, 750, 1.000 hoặc 1.500 cr tùy độ khó. Đưa đủ, hoặc ít nhất một nửa rồi bấm \"That's All I Have\".</li><li><strong>2 ngày sau</strong> có thư cảm ơn kèm kit. Đưa dưới một nửa thì bom nổ, thua game.</li></ol>\n<p><strong>Cách B:</strong> để máy phát lộ trên quầy khi Lou ghé, rồi đưa đồ trị giá 500 cr.</p>\n<p><strong>Có bị trừ Security không?</strong> Cách A không, theo các nguồn đã đọc. Mức −12 chỉ xảy ra ở cách B khi bạn từ chối đưa đồ. Wikily có ghi Operative có thể đến hỏi chuyện sau đó, nhưng không nói hậu quả.</p>\n<p><strong>Có đáng không:</strong> kit có giá gốc 1.063 cr, Dr. Jackson chỉ có 15% cơ hội bán. Độ khó thấp và đang thiếu chỗ chứa thì đáng. Chỉ tính tiền mặt thì cho bắt Lou lời hơn.</p>"
+  },
+  {
+   "id": "may-nap-dan-khong-chay",
+   "q": "Máy Nạp Đạn lắp đủ đồ rồi sao không chạy? Cleaning Input để gì vào?",
+   "group": "Đạn và súng",
+   "date": "2026-12-21",
+   "icons": [
+    "ammo-reloading-press",
+    "22-sr-projectiles-non-lethal",
+    "brass-casings",
+    "gunpowder",
+    "primers",
+    "current-converter",
+    "energy-cell",
+    "used-22-sr-casings"
+   ],
+   "dia": [
+    "press-answer",
+    "conv-answer"
+   ],
+   "diaNote": "Món ở ô nguồn trong sơ đồ đầu ghi \"pin\", thật ra là bộ chuyển đổi điện.",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/ammo-reloading-press",
+     "label": "wikily.gg: ammo reloading press"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/current-converter",
+     "label": "wikily.gg: current converter"
+    }
+   ],
+   "html": "<p><strong>Máy chỉ chạy qua đêm.</strong> Trong ngày khay ra trống là bình thường. Ngủ một đêm rồi kiểm tra lại.</p>\n<p><strong>Sáng ra vẫn không có đạn thì xem lần lượt</strong></p>\n<ol><li><strong>Có món nào ghi \"(Chưa sở hữu)\" không.</strong> Máy bỏ qua món đó.</li><li><strong>Cỡ đạn có khớp không.</strong> Đầu đạn và vỏ đạn phải cùng cỡ.</li><li><strong>Còn đủ lần dùng không.</strong> Mỗi viên .22 SR không sát thương cần 1 đầu đạn, 1 vỏ, 2 thuốc súng, 1 hạt nổ.</li><li><strong>Có điện không.</strong> Mỗi đêm cần 6 kJ.</li><li><strong>Khay Đầu Ra</strong> còn chỗ trống không.</li></ol>\n<p><strong>Nếu dùng bộ chuyển đổi điện (Current Converter)</strong>, khoảng 9 cr mỗi đêm, thì phải đủ các điều kiện:</p>\n<ul><li>Đã trả dịch vụ ban đêm \"Current Converter\". Máy vẫn hiện \"Sẵn sàng\" dù chưa trả.</li><li>Bộ chuyển đổi đang bật.</li><li>Đêm đó không mất điện.</li><li>Bộ chuyển đổi không còn nằm trong thùng hàng đang khóa.</li></ul>\n<p>Muốn thử nhanh thì thay bằng một viên pin còn điện.</p>\n<p><strong>Mỗi đêm làm được:</strong> 40 công. Viên .22 không sát thương tốn 14 công, nên khoảng 2–3 viên, công dư cộng sang đêm sau.</p>\n<p><strong>Cleaning Input:</strong> bỏ <strong>vỏ đạn đã bắn</strong> vào để rửa. 10 vỏ .22 SR tốn 50 công, khoảng 2 đêm.</p>\n<p><strong>Chưa rõ:</strong> rửa vỏ và ép đạn có chạy cùng một đêm được không. Hai lần tra trước đây cho kết quả trái nhau.</p>"
+  },
+  {
+   "id": "men-nhan-tao",
+   "q": "Men Nhân tạo dùng làm gì, sao rượu làm ra rẻ vậy?",
+   "group": "Rượu",
+   "date": "2026-12-22",
+   "icons": [
+    "synthetic-yeast",
+    "wine-bottle",
+    "yeast",
+    "super-yeast",
+    "yeast-bioreactor",
+    "bloomberry",
+    "agewell",
+    "water-purifier"
+   ],
+   "dia": [
+    "wine"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/synthetic-yeast",
+     "label": "wikily.gg: synthetic yeast"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/wine",
+     "label": "wikily.gg: wine"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/wine-bottle",
+     "label": "wikily.gg: wine bottle"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/yeast",
+     "label": "wikily.gg: yeast"
+    }
+   ],
+   "html": "<p><strong>Nó chỉ làm được rượu GloomBerry, loại rượu giả có giá cố định 44 cr.</strong> Ủ bao lâu cũng không tăng giá, và là hàng cấm mức vừa. Mỗi chai lời khoảng 24 cr.</p>\n<p><strong>Muốn rượu có giá thì làm BloomBerry.</strong> Giá gốc 100 cr, +3 cr mỗi đêm, rồi nhân theo hạng. Master Vintage ủ 10 đêm được khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Điểm</th><th>Hạng</th><th>Giá</th></tr></thead><tbody><tr><td>6 trở lên</td><td>Master Vintage</td><td>+75%</td></tr><tr><td>5</td><td>Reserve</td><td>+50%</td></tr><tr><td>3–4</td><td>Production Wine</td><td>+25%</td></tr><tr><td>2</td><td>Homebrew</td><td>±0</td></tr><tr><td>1</td><td>Bucket Brew</td><td>−15%</td></tr><tr><td>0 trở xuống</td><td>Undrinkable</td><td>−100%</td></tr></tbody></table></div>\n<p><strong>Cách lấy điểm</strong></p>\n<ul><li>Mỗi quả: từ −1 tới +2 theo chất lượng.</li><li>Từ 2 quả trở lên: +1.</li><li>Có men, loại nào cũng được: +1.</li><li>Nước từ 99%: +1. Basewater (98–99%): 0. Ghostwater, Rustwater, Gutterflow: −1, −2, −3.</li></ul>\n<p>Nước Sậy Nước chỉ 98,85% nên được 0 điểm. Cho qua Máy Lọc Nước là được +1.</p>\n<p>Tên \"Synthetic Yeast\" ứng với Men Nhân tạo là <span class=\"tag tag-2\">đoán</span>, vì giá và công dụng khớp nhau.</p>"
+  },
+  {
+   "id": "module-programmer",
+   "q": "Module Programmer dùng làm gì?",
+   "group": "Máy và module",
+   "date": "2026-12-19",
+   "icons": [
+    "module-programmer",
+    "energy-cell",
+    "performance-module",
+    "quality-module",
+    "refinement-module",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "module-programmer"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/module-programmer",
+     "label": "wikily.gg: module programmer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules/random-effects",
+     "label": "wikily.gg: random effects"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/energy-cells",
+     "label": "wikily.gg: energy cells"
+    }
+   ],
+   "html": "<p><strong>Đổi trait (hiệu ứng phụ) của module sang trait khác, ngẫu nhiên.</strong> Không chọn được trait mình muốn.</p>\n<ol><li><strong>Ô trái <code>[+]</code>:</strong> bỏ Energy Cell. Mỗi đêm lấy 24 kJ để nạp 1 charge, tối đa 6. Phải để pin qua đêm.</li><li><strong>Ô giữa:</strong> bỏ module cần đổi. Nhận Performance, Efficiency, Quality, Overclock, Eco, Refinement và Streamlining.</li><li><strong>Bấm Rewrite Module Trait 1 hoặc 2:</strong> tốn 1 charge. Slot NONE thì được thêm một trait mới.</li></ol>\n<p><strong>Nên dùng khi</strong> module dính trait Inferior (×0,8), còn slot NONE, hoặc muốn thử ra Premium (×1,2). Có 10 trait nên thường phải bấm vài lần.</p>\n<p><strong>Mua:</strong> 500 cr, 3×3 ô. Rare Merchant, Dr. Jackson hoặc Thief. Bản Hypertech nạp thêm 1 charge mỗi đêm.</p>\n<p><strong>Chưa rõ:</strong> các loại pin khác ngoài Energy Cell có dùng được không. Hình máy trên wiki chỉ là một phần nên trông hơi lạ.</p>"
+  },
+  {
+   "id": "moisture-farm-refinement",
+   "q": "Moisture Farm cần mấy Refinement Module để ra thẳng Pure Water?",
+   "group": "Nước",
+   "date": "2026-12-19",
+   "icons": [
+    "moisture-farm",
+    "refinement-module",
+    "module-bay-expansion-kit",
+    "neural-core-module-capped",
+    "neural-core-module-uncapped"
+   ],
+   "dia": [
+    "moisture-grid",
+    "moisture-pure"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/moisture-farm",
+     "label": "wikily.gg: moisture farm"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/refinement-module",
+     "label": "wikily.gg: refinement module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/module-bay-expansion-kit",
+     "label": "wikily.gg: module bay expansion kit"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/neural-core-module-capped",
+     "label": "wikily.gg: neural core module capped"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/neural-core-module-uncapped",
+     "label": "wikily.gg: neural core module uncapped"
+    }
+   ],
+   "html": "<p><strong>6 cái</strong> (6 × 25 = 150 Quality), và phải có ít nhất <strong>1 Module Bay Expansion Kit</strong> mới xếp vừa. Mỗi module chiếm 2×2 ô <span class=\"tag tag-0\">thấy trong game</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Lưới</th><th>Xếp được tối đa</th><th>Kết quả</th></tr></thead><tbody><tr><td>Mới mua, 26 ô</td><td>4 Refinement, 100 Quality</td><td>Chưa ra Pure</td></tr><tr><td>Sau 1 kit, 31 ô</td><td>6 Refinement, 150 Quality</td><td>Pure</td></tr><tr><td>Sau 2 kit, 35 ô</td><td>6, xếp thoải mái</td><td>Pure</td></tr></tbody></table></div>\n<p>Vị trí ô bị chặn ở mức 26 ô là <span class=\"tag tag-2\">đoán</span>.</p>\n<p><strong>Nhưng không đáng làm</strong> <span class=\"tag tag-1\">tự tính</span>: nước còn 442 ml mỗi đêm thay vì 850 ml, điện tăng từ 6 lên 11,4 kJ, thu khoảng 35 cr mỗi đêm. Neural Core thì ra khoảng 3,4 lít Pure mỗi đêm nhưng tốn 18–24 kJ, là hàng cấm và khó kiếm.</p>"
+  },
+  {
+   "id": "nam-cuc-doc",
+   "q": "Nấm ảo mộng cực độc dùng làm gì?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-19",
+   "icons": [
+    "nightmare-cap",
+    "dream-cap",
+    "blender",
+    "chem-finisher",
+    "vial-of-nightmare-dust",
+    "smugglers-bay"
+   ],
+   "dia": [
+    "nightmare-cap"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/nightmare-cap",
+     "label": "wikily.gg: nightmare cap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/dream-cap",
+     "label": "wikily.gg: dream cap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    }
+   ],
+   "html": "<p><strong>Để bán, hoặc chế thành chất độc \"Nightmare Dust\".</strong> Nhiều khả năng đây là <strong>Nightmare Cap</strong> <span class=\"tag tag-2\">đoán</span>, bản cực độc của Dream Cap.</p>\n<ul><li><strong>Bán thẳng:</strong> giá gốc 26 cr. Người mua: Lower Level Chemist, Pharmacist, Ashish, Shady Merchant, Odin Haraldsson.</li><li><strong>Chế độc:</strong> xay bằng Blender, ngâm với 5 Alcohol từ 40 °C, rồi qua Chem Finisher. Mỗi 4 ml Extract ra một lọ 36 cr.</li><li>Đây là <strong>hàng cấm cấp cao</strong>. Cất trong Smuggler's Bay hoặc Hidden Stash.</li></ul>\n<p><strong>Có thêm:</strong> mua của Shady Farmer, hoặc trồng Dream Cap với module Nightmare và <strong>không</strong> gắn Neutralizer.</p>\n<p><strong>Chưa rõ:</strong> một cây nấm ra bao nhiêu ml Extract, nên chưa biết chế có lời hơn bán thô không.</p>"
+  },
+  {
+   "id": "nuoc-cong-say-nuoc",
+   "q": "Có dùng nước cống trồng Sậy Nước được không?",
+   "group": "Nước",
+   "date": "2026-12-22",
+   "icons": [
+    "hydroreed-seed",
+    "hydroponic-system",
+    "water-purifier"
+   ],
+   "dia": [
+    "answer"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
+     "label": "wikily.gg: hydroreed"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/contaminants",
+     "label": "wikily.gg: contaminants"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/hydroponic-farming-manual",
+     "label": "wikily.gg: hydroponic farming manual"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-water-purifier-hydroreed",
+     "label": "noobfeed.com: probably stolen water purifier hydroreed"
+    },
+    {
+     "url": "https://kosgames.com/probably-stolen-early-game-high-quality-water-farming-58020/",
+     "label": "kosgames.com: probably stolen early game high quality water farming 58020"
+    }
+   ],
+   "html": "<p><strong>Được, cây không chết.</strong> Sậy Nước miễn nhiễm ô nhiễm và lọc nước ngay từ đêm đầu.</p>\n<ul><li>Gen <em>Thanh Lọc Nước IV</em> bỏ 28% mỗi loại chất bẩn mỗi đêm <span class=\"tag tag-0\">thấy trong game</span>, kể cả vi sinh và kim loại nặng. Từ khoảng 85% lên 98,85% sau 7–8 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li>Mỗi lần thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li></ul>\n<p><strong>Lưu ý</strong></p>\n<ol><li>Tối đa <strong>98,85%</strong> với hạt này <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki là 99%. Muốn cao hơn phải qua Máy Lọc Nước.</li><li><strong>Không lọc khoáng chất.</strong></li><li>Mỗi đêm cây uống 20 ml.</li><li>Một hướng dẫn cũ khuyên thêm viên lọc hoặc đèn UV để diệt vi sinh. Wiki mới hơn nói Sậy Nước lọc được vi sinh. Nên đo lại sau vài đêm.</li></ol>"
+  },
+  {
+   "id": "nuoc-tinh-khiet",
+   "q": "Muốn lọc nước tinh khiết thì làm sao?",
+   "group": "Nước",
+   "date": "2026-12-19",
+   "icons": [
+    "water-purifier",
+    "refinement-module",
+    "energy-cell",
+    "water-tank",
+    "moisture-farm",
+    "water-faucet",
+    "sealed-water-ration-standard",
+    "npc/retired-water-merchant",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "water-purify"
+   ],
+   "diaNote": "Sơ đồ ghi lưới module 3×4 cho Máy Lọc Nước. Trang Modules của wiki ghi máy chuẩn là 7×5, lúc đầu dùng được 26 ô.",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
+     "label": "wikily.gg: water grades and purification"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
+     "label": "wikily.gg: water purifier"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier/quality",
+     "label": "wikily.gg: quality"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/energy-cells",
+     "label": "wikily.gg: energy cells"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    }
+   ],
+   "html": "<p><strong>Cho bình nước vào Máy Lọc Nước có gắn 4 Refinement Module</strong> (tổng 100 Quality). Nước lên 99,91%, bán 80 cr mỗi lít.</p>\n<ol><li>Lấy nước thô, bẩn cỡ nào cũng được: vòi nước, Moisture Farm hoặc Sealed Water Ration.</li><li>Cho bình nước và một Energy Cell đã sạc vào máy. Mỗi đêm lọc tốn 4 kJ, gắn 4 Refinement thì khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li>Máy lọc ngay trong bình và tự dừng khi đạt giới hạn.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Độ sạch tối đa</th><th>Hạng</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>High-Quality, 60 cr/L</td></tr><tr><td>50</td><td>99,65%</td><td>High-Quality</td></tr><tr><td>100</td><td>99,91%</td><td>Pure, 80 cr/L</td></tr><tr><td>200</td><td>100%</td><td>Pure</td></tr></tbody></table></div>\n<p><strong>Cách khác để đủ 100 Quality:</strong> 1 Neural Core (Capped) và 2 Refinement, hoặc 1 Neural Core (Uncapped), giá 1.500 cr, là hàng cấm nặng.</p>\n<p><strong>Mua ở đâu:</strong> Retired Water Merchant luôn mang Máy Lọc Nước. Dr. Jackson bán khi bạn có nâng cấp Water Trading, và tặng một Energy Cell mỗi lần ghé.</p>"
+  },
+  {
+   "id": "pheu-nap-xa",
+   "q": "Phễu nạp hàng và phễu xả hàng dùng làm gì?",
+   "group": "Máy và module",
+   "date": "2026-12-19",
+   "icons": [
+    "npc/dr-jackson"
+   ],
+   "dia": [],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://bloxodes.com/wiki/probably-stolen/machines",
+     "label": "bloxodes.com: machines"
+    }
+   ],
+   "html": "<p><strong>Chúng tự chuyển đồ từ máy hoặc thùng này sang máy hoặc thùng khác vào ban đêm.</strong> Hai phễu đi thành cặp và không tự chế ra gì.</p>\n<ul><li><strong>Phễu nạp (Intake Hopper):</strong> hút đồ từ chỗ nó gắn vào, lọc theo loại bạn chọn, rồi gửi sang phễu xả đã liên kết.</li><li><strong>Phễu xả (Outlet Hopper):</strong> nhận đồ và đưa vào máy hoặc thùng ở đầu bên kia.</li></ul>\n<p><strong>Thứ tự chạy trong đêm</strong></p>\n<ul><li>Đặt chạy sớm: chuyển <strong>trước</strong> khi máy làm. Hợp để nạp nguyên liệu.</li><li>Không đặt chạy sớm: chuyển <strong>sau</strong> khi máy làm xong. Hợp để dọn sản phẩm.</li></ul>\n<p><strong>Thông số:</strong> 2×2 ô, không tốn điện, 300 cr mỗi cái (600 cr một cặp), Dr. Jackson bán từ ngày 21.</p>\n<p>Furnace, 3D Printer và Cryptographic Desequencer vốn đã tự đẩy đồ thừa ra quầy sau, kho, tủ trưng bày rồi quầy trước. Chỉ cần phễu khi muốn đồ đi tới đúng một chỗ.</p>\n<p><strong>Chưa rõ:</strong> cách liên kết hai phễu và chỉnh bộ lọc. Tên Việt ứng với Intake/Outlet là <span class=\"tag tag-2\">đoán</span>. Chưa có hình hai phễu.</p>"
+  },
+  {
+   "id": "purifier-hay-moisture",
+   "q": "Moisture Farm tự ra Pure hay lọc bằng Máy Lọc Nước tốt hơn?",
+   "group": "Nước",
+   "date": "2026-12-19",
+   "icons": [
+    "water-purifier",
+    "moisture-farm",
+    "refinement-module",
+    "energy-cell"
+   ],
+   "dia": [
+    "purifier-vs-farm"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
+     "label": "wikily.gg: water purifier"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/moisture-farm",
+     "label": "wikily.gg: moisture farm"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    }
+   ],
+   "html": "<p><strong>Dùng Máy Lọc Nước.</strong> Để Moisture Farm không module, lấy nước đó lọc bằng Máy Lọc Nước gắn 4 Refinement.</p>\n<ul><li><strong>Gấp đôi nước sạch:</strong> khoảng 850 ml Pure mỗi đêm, so với 442 ml <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Không cần Expansion Kit:</strong> 4 Refinement vừa lưới máy mới mua, theo cách xếp <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Lọc được mọi nguồn nước</strong>, không phụ thuộc Moisture Farm.</li></ul>\n<p><strong>Đổi lại:</strong> phải lo thêm Energy Cell. Refinement làm máy lọc chậm khoảng 32%. Nếu lọc không kịp thì dùng 2 bình luân phiên.</p>"
+  },
+  {
+   "id": "say-nuoc-hay-may-loc",
+   "q": "Trồng Sậy Nước hay dùng Máy Lọc Nước tốt hơn?",
+   "group": "Nước",
+   "date": "2026-12-22",
+   "icons": [
+    "hydroreed-seed",
+    "hydroponic-system",
+    "water-purifier",
+    "aquascan",
+    "water-tank"
+   ],
+   "dia": [
+    "compare"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
+     "label": "wikily.gg: water purifier"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
+     "label": "wikily.gg: hydroreed"
+    },
+    {
+     "url": "https://www.noobfeed.com/articles/probably-stolen-water-purifier-hydroreed",
+     "label": "noobfeed.com: probably stolen water purifier hydroreed"
+    }
+   ],
+   "html": "<p><strong>Bình nhỏ dùng Máy Lọc Nước, bồn lớn trồng Sậy Nước. Tốt nhất là dùng cả hai.</strong></p>\n<div class=\"table\"><table><thead><tr><th>Nước 85%, sau 1 đêm</th><th>Sậy Nước</th><th>Máy Lọc Nước</th></tr></thead><tbody><tr><td>1 L</td><td>89%</td><td><strong>99,0%</strong></td></tr><tr><td>5 L</td><td>89%</td><td><strong>92%</strong></td></tr><tr><td>20 L</td><td><strong>89%</strong></td><td>87%</td></tr><tr><td>50 L</td><td><strong>89%</strong></td><td>86%</td></tr></tbody></table></div>\n<p>Số trong bảng là <span class=\"tag tag-1\">tự tính</span>. Bài thử của Noobfeed cho kết quả cùng hướng.</p>\n<ul><li><strong>Sậy Nước</strong> bỏ 28% chất bẩn còn lại mỗi đêm, thùng to hay nhỏ như nhau. Hạt chỉ 20 cr.</li><li><strong>Máy Lọc Nước</strong> bỏ một lượng cố định, tính tối đa 10 L. Lọc được khoáng chất và vượt được 99%.</li></ul>\n<p><strong>Cách làm với nước cống:</strong> trồng Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước. Đo bằng AquaScan.</p>"
+  },
+  {
+   "id": "serpico",
+   "q": "Serpico: trao tài liệu cho ai để có kết tốt?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-20",
+   "icons": [
+    "npc/cadet-serpico",
+    "storage-bay-extended",
+    "module-bay-expansion-kit",
+    "current-converter"
+   ],
+   "dia": [
+    "serpico-endings"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/storylines/cadet-serpico",
+     "label": "wikily.gg: cadet serpico"
+    },
+    {
+     "url": "https://allthings.how/probably-stolen-serpico/",
+     "label": "allthings.how: probably stolen serpico"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/customers/cadet-serpico",
+     "label": "gamewith.ai: cadet serpico"
+    }
+   ],
+   "html": "<p><strong>Sĩ Quan An Ninh</strong>, cần 50 danh tiếng An Ninh. Xếp hạng này là <span class=\"tag tag-2\">đoán</span> dựa trên tin tức sau đó, không guide nào gọi thẳng kết nào là tốt nhất.</p>\n<ol><li><strong>Sĩ Quan An Ninh:</strong> ngày 55 có tin cáo buộc tham nhũng lên tới lãnh đạo An Ninh. Có lẽ Serpico không bị truy nã nữa <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Quân Cách Mạng</strong>, nếu chưa đủ danh tiếng: bê bối công khai nhưng chỉ cấp dưới bị xử. Serpico bị truy nã lại vào ngày 57.</li><li><strong>Chợ Đen:</strong> không có tin tức. Serpico bán tài liệu rồi trốn, vẫn bị truy nã.</li></ol>\n<p><strong>Quà như nhau:</strong> +12 danh tiếng với phe đã chọn. Ngày 57 chọn 1 trong 3: Storage Bay (Extended) ×1, Module Bay Expansion Kit ×4 hoặc Current Converter ×2.</p>\n<p><strong>Ngày 57 đừng báo hoặc bắn Serpico.</strong> Được 600 cr nhưng mất danh tiếng.</p>"
+  },
+  {
+   "id": "vo-dan-10mm",
+   "q": "Vỏ đạn 10mm chế sao?",
+   "group": "Đạn và súng",
+   "date": "2026-12-22",
+   "icons": [
+    "3d-printer-chip-ammo",
+    "scrap-metal",
+    "3d-printer",
+    "brass-casings",
+    "used-10mm-casings",
+    "ammo-reloading-press",
+    "npc/retired-gunsmith"
+   ],
+   "dia": [
+    "casing"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/10mm-brass-casings",
+     "label": "wikily.gg: 10mm brass casings"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/3d-printer-chip-x14-10mm-brass-casings",
+     "label": "wikily.gg: 3d printer chip x14 10mm brass casings"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/used-10mm-casings",
+     "label": "wikily.gg: used 10mm casings"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/ammo-reloading-press",
+     "label": "wikily.gg: ammo reloading press"
+    }
+   ],
+   "html": "<p><strong>In bằng Máy in 3D với chip x14 10mm Brass Casings (200 cr) là rẻ nhất.</strong></p>\n<ol><li><strong>In:</strong> 4 Sắt Vụn, khoảng 40 cr, ra vỏ đủ 14 lần ép sau 1 đêm. Không cần module.</li><li><strong>Rửa vỏ đã bắn:</strong> mua của Mercenary hoặc Upper Level Citizen, 22 cr mỗi nắm 10 vỏ. Ra 10–15 vỏ sạch, tốn 80 công, tức 2 đêm.</li><li><strong>Mua sẵn:</strong> Retired Gunsmith bán 110 cr, đắt nhất.</li></ol>\n<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>\n<p><strong>Chưa rõ:</strong> tự bắn súng có rơi ra vỏ dùng lại được không.</p>"
+  }
+ ],
+ "notes": [
+  {
+   "title": "Tên Việt – Anh",
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr></tbody></table></div>"
+  },
+  {
+   "title": "Quy tắc chung của máy",
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Phễu:</strong> 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+  },
+  {
+   "title": "Nước",
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li></ul>"
+  },
+  {
+   "title": "Rượu",
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> từ 2 quả chất lượng tốt, có men, nước từ 99%. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
+  },
+  {
+   "title": "Trồng nấm và chỉnh gen",
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>"
+  },
+  {
+   "title": "Lò Luyện Kim",
+   "html": "<p>Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Metal Ore</td><td>High</td><td><strong>+200%</strong> (rẻ nhất)</td></tr><tr><td>1 Ore + 1 Scrap</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Scrap Metal</td><td>Low</td><td>+400%</td></tr><tr><td>3 Ore + module Blast (2 thỏi)</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<p>Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.</p>"
+  },
+  {
+   "title": "Đạn",
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>"
+  },
+  {
+   "title": "Súng",
+   "html": "<p>Giá gốc; người bán có thể bán đắt hơn.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Mua ở</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td>Không bán, chỉ có khi chọn nghề Gunsmith</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td>Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II)</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td>Lower Level Gunsmith, Lower Level Citizen</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td>Old Scav, Lower Level Gunsmith, Mercenary</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Security Requisition Officer, Officer Lun, Citizen</td></tr><tr><td><strong>Decker Heavy SMG</strong> (đáng tiền nhất)</td><td>10mm</td><td>200</td><td>60</td><td>Lower Level Gunsmith, Upper Level Citizen</td></tr><tr><td>Lancewell Revolver (không gắn mod)</td><td>.45 AFP</td><td>240</td><td>36</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Security Requisition Officer, Revolution Raider, Upper Level Citizen</td></tr><tr><td>Rampart Dual-Action Shotgun (mạnh nhất)</td><td>12 gauge</td><td>310</td><td>85</td><td>Security Requisition Officer</td></tr></tbody></table></div>\n<p>Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.</p>"
+  },
+  {
+   "title": "Nhân vật và quest",
+   "html": "<p><strong>Lou</strong> (lời nhất: 2.250 cr và 1 quà)</p>\n<ol><li>Bán đồ cho Lou, rồi Call Security khi cô ấy còn ở quầy: 1.500 cr, Security +5.</li><li>Cất Republic Transmitter, đừng để trên quầy khi Lou ghé.</li><li>Bom đầu tiên là bom giả, bán hoặc vứt được <span class=\"tag tag-2\">đoán</span>.</li><li>Giữ nguyên mọi món trong Box of Toys. Thiếu món là bom thật nổ, thua game.</li><li>Bỏ Transmitter <strong>vào trong hộp</strong> trước khi Lou quay lại. Chọn 1 quà: Advanced Turbo Booster, Smuggler's Bay, Backpack (Small) hoặc 2 Module Bay Expansion Kit. Hôm sau nhận 750 cr.</li></ol>\n<p>Muốn lấy <strong>Storage Bay Expansion Kit</strong> thì không bỏ Transmitter vào hộp. Khoảng 1 tuần sau Lou giả thanh tra đòi đồ (500–1.500 cr tùy độ khó); đưa ít nhất một nửa, 2 ngày sau có kit, nhưng mất 750 cr. Đưa dưới một nửa thì bom nổ.</p>\n<p><strong>Eleanor:</strong> [Nộp lại ổ cứng để cứu mẹ cô ấy] là kết tốt, +300 cr. Tuồn tin cho báo thì mẹ cô ấy chết, đổi lại hạt Nutrifruit hết vô sinh. Cách nào cũng được Nước hoa SYNC.</p>\n<p><strong>Cadet Serpico:</strong> đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất <span class=\"tag tag-2\">đoán</span>. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.</p>\n<p><strong>John Smith:</strong> mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.</p>"
+  },
+  {
+   "title": "Khác",
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
+  }
+ ],
+ "items": {
+  "10mm-ammunition": {
+   "name": "10mm Ammunition",
+   "note": ""
+  },
+  "10mm-ammunition-ap": {
+   "name": "10mm Ammunition (AP)",
+   "note": ""
+  },
+  "10mm-projectiles-ap": {
+   "name": "10mm Projectiles (AP)",
+   "note": ""
+  },
+  "12-gauge-ammunition": {
+   "name": "12 Gauge Ammunition",
+   "note": ""
+  },
+  "22-sr-ammunition": {
+   "name": ".22 SR Ammunition",
+   "note": ""
+  },
+  "22-sr-ammunition-ap": {
+   "name": ".22 SR Ammunition (AP)",
+   "note": ""
+  },
+  "22-sr-ammunition-non-lethal": {
+   "name": ".22 SR Ammunition (Non-Lethal)",
+   "note": ""
+  },
+  "22-sr-projectiles-non-lethal": {
+   "name": ".22 SR Projectiles (Non-Lethal)",
+   "note": ""
+  },
+  "3d-printer": {
+   "name": "3D Printer",
+   "note": "Máy in 3D"
+  },
+  "3d-printer-chip-ammo": {
+   "name": "3D Printer Chip (Ammo)",
+   "note": "chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings"
+  },
+  "3d-printer-chip-x3-wine-bottle": {
+   "name": "3D Printer Chip (x3 Wine Bottle)",
+   "note": ""
+  },
+  "3d-printing-filament": {
+   "name": "3D Printing Filament",
+   "note": "Nhựa In 3D"
+  },
+  "advanced-turbo-booster": {
+   "name": "Advanced Turbo Booster",
+   "note": ""
+  },
+  "agewell": {
+   "name": "AgeWell",
+   "note": ""
+  },
+  "ammo-reloading-press": {
+   "name": "Ammo Reloading Press",
+   "note": "Máy Nạp Đạn"
+  },
+  "aquascan": {
+   "name": "AquaScan",
+   "note": ""
+  },
+  "armed-plastic-explosive": {
+   "name": "Armed Plastic Explosive",
+   "note": "bom của Lou"
+  },
+  "backpack-small": {
+   "name": "Backpack (Small)",
+   "note": ""
+  },
+  "blender": {
+   "name": "Blender",
+   "note": ""
+  },
+  "bloomberry": {
+   "name": "BloomBerry",
+   "note": ""
+  },
+  "bloomberry-seed": {
+   "name": "Bloomberry Seed",
+   "note": ""
+  },
+  "blue-labeler": {
+   "name": "Blue Labeler",
+   "note": "Máy dán nhãn xanh"
+  },
+  "bottle-of-water-large": {
+   "name": "Bottle of Water (Large)",
+   "note": ""
+  },
+  "bottle-printer": {
+   "name": "Bottle Printer",
+   "note": ""
+  },
+  "brass-casings": {
+   "name": "Brass Casings",
+   "note": "hộp vỏ đạn, chung hình cho .22 SR và 10mm"
+  },
+  "chem-finisher": {
+   "name": "Chem Finisher",
+   "note": ""
+  },
+  "crowbar": {
+   "name": "Crowbar",
+   "note": "Xà beng"
+  },
+  "current-converter": {
+   "name": "Current Converter",
+   "note": "Bộ chuyển đổi điện"
+  },
+  "decker-heavy-smg": {
+   "name": "Decker Heavy SMG",
+   "note": ""
+  },
+  "disposable-turbo-booster": {
+   "name": "Disposable Turbo Booster",
+   "note": ""
+  },
+  "double-barrel-shotgun": {
+   "name": "Double Barrel Shotgun",
+   "note": ""
+  },
+  "dream-cap": {
+   "name": "Dream Cap",
+   "note": ""
+  },
+  "dream-cap-neutralizer-hydroponic-module": {
+   "name": "Dream Cap Neutralizer Hydroponic Module",
+   "note": ""
+  },
+  "dream-cap-nightmare-hydroponic-module": {
+   "name": "Dream Cap Nightmare Hydroponic Module",
+   "note": ""
+  },
+  "dream-cap-spores": {
+   "name": "Dream Cap Spores",
+   "note": "Bào Tử Nấm Mộng Ảo"
+  },
+  "energy-cell": {
+   "name": "Energy Cell",
+   "note": "Pin"
+  },
+  "energy-cell-mk-ii": {
+   "name": "Energy Cell (Mk. II)",
+   "note": ""
+  },
+  "evaporator": {
+   "name": "Evaporator",
+   "note": ""
+  },
+  "evaporator-solvent-recovery-module": {
+   "name": "Evaporator Solvent Recovery Module",
+   "note": "vài module khác dùng chung hình"
+  },
+  "flashlight": {
+   "name": "Flashlight",
+   "note": "Đèn pin"
+  },
+  "flux-smelting-agent-advanced": {
+   "name": "Flux Smelting Agent (Advanced)",
+   "note": ""
+  },
+  "flux-smelting-agent-basic": {
+   "name": "Flux Smelting Agent (Basic)",
+   "note": ""
+  },
+  "furnace": {
+   "name": "Furnace",
+   "note": "Lò Luyện Kim"
+  },
+  "furnace-module-junk-processing": {
+   "name": "Furnace Module (Junk Processing)",
+   "note": ""
+  },
+  "glass-cullet": {
+   "name": "Glass Cullet",
+   "note": ""
+  },
+  "glass-shard": {
+   "name": "Glass Shard",
+   "note": ""
+  },
+  "gunpowder": {
+   "name": "Gunpowder",
+   "note": "Thuốc súng"
+  },
+  "gutterflow-pellet": {
+   "name": "Gutterflow Pellet",
+   "note": ""
+  },
+  "gutterflow-press": {
+   "name": "Gutterflow Press",
+   "note": ""
+  },
+  "hatchet": {
+   "name": "Hatchet",
+   "note": "Rìu"
+  },
+  "heating-plate": {
+   "name": "Heating Plate",
+   "note": ""
+  },
+  "hydratech-micro-water-purifier": {
+   "name": "HydraTech Micro Water Purifier",
+   "note": ""
+  },
+  "hydroponic-system": {
+   "name": "Hydroponic System",
+   "note": "Máy Thủy Canh"
+  },
+  "hydroreed-filter": {
+   "name": "Hydroreed Filter",
+   "note": ""
+  },
+  "hydroreed-seed": {
+   "name": "Hydroreed Seed",
+   "note": "Hạt Sậy Nước"
+  },
+  "hypertech-turbo-booster": {
+   "name": "Hypertech Turbo Booster",
+   "note": ""
+  },
+  "incident-slip": {
+   "name": "Incident Slip",
+   "note": ""
+  },
+  "ironcraft-10": {
+   "name": "Ironcraft 10",
+   "note": ""
+  },
+  "jug-of-water": {
+   "name": "Jug of Water",
+   "note": ""
+  },
+  "junk": {
+   "name": "Junk",
+   "note": ""
+  },
+  "labeler": {
+   "name": "Labeler",
+   "note": "Máy dán nhãn"
+  },
+  "lancewell-revolver": {
+   "name": "Lancewell Revolver",
+   "note": ""
+  },
+  "liberator-3d-printed-pistol": {
+   "name": "Liberator 3D Printed Pistol",
+   "note": ""
+  },
+  "magnifying-glass": {
+   "name": "Magnifying Glass",
+   "note": "Kính lúp"
+  },
+  "meal-cap": {
+   "name": "Meal Cap",
+   "note": ""
+  },
+  "metal-ingot": {
+   "name": "Metal Ingot",
+   "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình"
+  },
+  "metal-ore": {
+   "name": "Metal Ore",
+   "note": "Quặng Kim loại"
+  },
+  "metallurgy-manual": {
+   "name": "Metallurgy Manual",
+   "note": ""
+  },
+  "mind-reprogrammer": {
+   "name": "Mind Reprogrammer",
+   "note": ""
+  },
+  "module-bay-expansion-kit": {
+   "name": "Module Bay Expansion Kit",
+   "note": ""
+  },
+  "module-programmer": {
+   "name": "Module Programmer",
+   "note": "wiki chỉ có một phần hình"
+  },
+  "moisture-farm": {
+   "name": "Moisture Farm",
+   "note": ""
+  },
+  "nestfire-compact": {
+   "name": "Nestfire Compact",
+   "note": ""
+  },
+  "neural-core-module-capped": {
+   "name": "Neural Core Module (Capped)",
+   "note": ""
+  },
+  "neural-core-module-uncapped": {
+   "name": "Neural Core Module (Uncapped)",
+   "note": ""
+  },
+  "nightmare-cap": {
+   "name": "Nightmare Cap",
+   "note": "Nấm ảo mộng cực độc"
+  },
+  "node-medium": {
+   "name": "Node (Medium)",
+   "note": ""
+  },
+  "nutrifruit-seed": {
+   "name": "Nutrifruit Seed",
+   "note": ""
+  },
+  "peacemaker-heavy-smg": {
+   "name": "Peacemaker Heavy SMG",
+   "note": ""
+  },
+  "performance-module": {
+   "name": "Performance Module",
+   "note": ""
+  },
+  "plasma-cutter": {
+   "name": "Plasma Cutter",
+   "note": "Máy cắt Plasma"
+  },
+  "primers": {
+   "name": "Primers",
+   "note": "Hạt nổ"
+  },
+  "quality-module": {
+   "name": "Quality Module",
+   "note": ""
+  },
+  "rampart-dual-action-shotgun": {
+   "name": "Rampart Dual-Action Shotgun",
+   "note": ""
+  },
+  "refinement-module": {
+   "name": "Refinement Module",
+   "note": ""
+  },
+  "scrap-metal": {
+   "name": "Scrap Metal",
+   "note": "Sắt Vụn"
+  },
+  "screwdriver": {
+   "name": "Screwdriver",
+   "note": "Tua vít"
+  },
+  "sealed-water-ration-small": {
+   "name": "Sealed Water Ration (Small)",
+   "note": ""
+  },
+  "sealed-water-ration-standard": {
+   "name": "Sealed Water Ration (Standard)",
+   "note": ""
+  },
+  "security-wanted-list": {
+   "name": "Security Wanted List",
+   "note": ""
+  },
+  "sentinel-mk-iii": {
+   "name": "Sentinel Mk. III",
+   "note": ""
+  },
+  "smugglers-bay": {
+   "name": "Smuggler's Bay",
+   "note": ""
+  },
+  "stinger-smg": {
+   "name": "Stinger SMG",
+   "note": ""
+  },
+  "storage-bay-expansion-kit": {
+   "name": "Storage Bay Expansion Kit",
+   "note": ""
+  },
+  "storage-bay-extended": {
+   "name": "Storage Bay (Extended)",
+   "note": ""
+  },
+  "super-yeast": {
+   "name": "Super Yeast",
+   "note": "Siêu Men"
+  },
+  "sync-self-refilling-neuroactive-perfume": {
+   "name": "SYNC Self-Refilling Neuroactive Perfume",
+   "note": "Nước hoa SYNC"
+  },
+  "synthetic-yeast": {
+   "name": "Synthetic Yeast",
+   "note": "Men Nhân tạo"
+  },
+  "toolbox": {
+   "name": "Toolbox",
+   "note": "Hộp đồ nghề"
+  },
+  "underground-exchange-directive": {
+   "name": "Underground Exchange Directive",
+   "note": "Chỉ Thị Giao Dịch Ngầm"
+  },
+  "used-10mm-casings": {
+   "name": "Used 10mm Casings",
+   "note": ""
+  },
+  "used-22-sr-casings": {
+   "name": "Used .22 SR Casings",
+   "note": ""
+  },
+  "uv-lamp": {
+   "name": "UV Lamp",
+   "note": "Đèn khử UV"
+  },
+  "vial-of-nightmare-dust": {
+   "name": "Vial of Nightmare Dust",
+   "note": ""
+  },
+  "water-drain": {
+   "name": "Water Drain",
+   "note": ""
+  },
+  "water-faucet": {
+   "name": "Water Faucet",
+   "note": ""
+  },
+  "water-purification-tablet": {
+   "name": "Water Purification Tablet",
+   "note": ""
+  },
+  "water-purifier": {
+   "name": "Water Purifier",
+   "note": "Máy Lọc Nước"
+  },
+  "water-tank": {
+   "name": "Water Tank",
+   "note": "Bồn Nước"
+  },
+  "wine-bottle": {
+   "name": "Wine Bottle",
+   "note": "chung hình cho BloomBerry Wine"
+  },
+  "wire-cutter": {
+   "name": "Wire Cutter",
+   "note": "Kìm cắt dây"
+  },
+  "yeast": {
+   "name": "Yeast",
+   "note": "Men"
+  },
+  "yeast-bioreactor": {
+   "name": "Yeast Bioreactor",
+   "note": "Máy nuôi Men"
+  }
+ },
+ "npcs": {
+  "angry-citizen": {
+   "name": "Angry Citizen",
+   "note": "Mob Leader, Young Spacer"
+  },
+  "annoyed-engineer": {
+   "name": "Annoyed Engineer",
+   "note": ""
+  },
+  "appraiser-board-member": {
+   "name": "Appraiser Board Member",
+   "note": "Lottery Representative"
+  },
+  "arthur-lafleur": {
+   "name": "Arthur Lafleur",
+   "note": ""
+  },
+  "ashish": {
+   "name": "Ashish",
+   "note": ""
+  },
+  "black-market-thug": {
+   "name": "Black Market Thug",
+   "note": "Eleanor's Uncle"
+  },
+  "blackmailer": {
+   "name": "Blackmailer",
+   "note": ""
+  },
+  "cadet-serpico": {
+   "name": "Cadet Serpico",
+   "note": ""
+  },
+  "cartel-handler": {
+   "name": "Cartel Handler",
+   "note": ""
+  },
+  "cartel-hitman": {
+   "name": "Cartel Hitman",
+   "note": "Cartel Soldier, Courier, Thief"
+  },
+  "cartel-soldier": {
+   "name": "Cartel Soldier",
+   "note": "Cartel Hitman, Courier, Thief"
+  },
+  "case-enjoyer": {
+   "name": "Case Enjoyer",
+   "note": ""
+  },
+  "citizen": {
+   "name": "Citizen",
+   "note": ""
+  },
+  "clinic-volunteer": {
+   "name": "Clinic Volunteer",
+   "note": ""
+  },
+  "conspiracy-theorist": {
+   "name": "Conspiracy Theorist",
+   "note": "Miner"
+  },
+  "corporate-representative": {
+   "name": "Corporate Representative",
+   "note": ""
+  },
+  "corporate-waste-manager": {
+   "name": "Corporate Waste Manager",
+   "note": ""
+  },
+  "courier": {
+   "name": "Courier",
+   "note": "Cartel Hitman, Cartel Soldier, Thief"
+  },
+  "dealer": {
+   "name": "Dealer",
+   "note": "Wounded Man"
+  },
+  "desperate-addict": {
+   "name": "Desperate Addict",
+   "note": ""
+  },
+  "desperate-lover": {
+   "name": "Desperate Lover",
+   "note": ""
+  },
+  "dr-jackson": {
+   "name": "Dr. Jackson",
+   "note": ""
+  },
+  "eleanor": {
+   "name": "Eleanor",
+   "note": ""
+  },
+  "eleanor-s-uncle": {
+   "name": "Eleanor's Uncle",
+   "note": "Black Market Thug"
+  },
+  "expedition-supplier": {
+   "name": "Expedition Supplier",
+   "note": ""
+  },
+  "farmer": {
+   "name": "Farmer",
+   "note": ""
+  },
+  "food-bank-supplier": {
+   "name": "Food Bank Supplier",
+   "note": ""
+  },
+  "food-buyer": {
+   "name": "Food Buyer",
+   "note": ""
+  },
+  "food-thief": {
+   "name": "Food Thief",
+   "note": "Mercenary"
+  },
+  "foodie-tourist": {
+   "name": "Foodie Tourist",
+   "note": ""
+  },
+  "foreman": {
+   "name": "Foreman",
+   "note": ""
+  },
+  "georgio": {
+   "name": "Georgio",
+   "note": ""
+  },
+  "gp-mining-courier": {
+   "name": "GP Mining Courier",
+   "note": "Red Imp Courier"
+  },
+  "hungry-spacer": {
+   "name": "Hungry Spacer",
+   "note": ""
+  },
+  "hydroponic-farmer": {
+   "name": "Hydroponic Farmer",
+   "note": ""
+  },
+  "hypertech-smuggler": {
+   "name": "Hypertech Smuggler",
+   "note": ""
+  },
+  "ice-miner": {
+   "name": "Ice Miner",
+   "note": ""
+  },
+  "injured-spacer": {
+   "name": "Injured Spacer",
+   "note": ""
+  },
+  "james-bailey": {
+   "name": "James Bailey",
+   "note": ""
+  },
+  "joe-wild": {
+   "name": "Joe Wild",
+   "note": ""
+  },
+  "john-smith": {
+   "name": "John Smith",
+   "note": ""
+  },
+  "juan": {
+   "name": "Juan",
+   "note": ""
+  },
+  "junker": {
+   "name": "Junker",
+   "note": ""
+  },
+  "lazy-security-inspector": {
+   "name": "Lazy Security Inspector",
+   "note": ""
+  },
+  "leroy": {
+   "name": "Leroy",
+   "note": ""
+  },
+  "li-bei-wen": {
+   "name": "Li Bei Wen",
+   "note": ""
+  },
+  "loan-shark": {
+   "name": "Loan Shark",
+   "note": "Scalper, Shady Merchant"
+  },
+  "lottery-representative": {
+   "name": "Lottery Representative",
+   "note": "Appraiser Board Member"
+  },
+  "lou": {
+   "name": "Lou",
+   "note": ""
+  },
+  "lower-level-chemist": {
+   "name": "Lower Level Chemist",
+   "note": "Upper Level Hospital Supplier, Upper Level Pharmacist"
+  },
+  "lower-level-citizen": {
+   "name": "Lower Level Citizen",
+   "note": ""
+  },
+  "lower-level-doctor": {
+   "name": "Lower Level Doctor",
+   "note": "Mid-Level Nurse"
+  },
+  "lower-level-elder": {
+   "name": "Lower Level Elder",
+   "note": ""
+  },
+  "lower-level-gunsmith": {
+   "name": "Lower Level Gunsmith",
+   "note": ""
+  },
+  "lower-level-inventor": {
+   "name": "Lower Level Inventor",
+   "note": ""
+  },
+  "lower-level-laborer": {
+   "name": "Lower Level Laborer",
+   "note": ""
+  },
+  "lower-level-nurse": {
+   "name": "Lower Level Nurse",
+   "note": "Pharmacist"
+  },
+  "lower-level-parent": {
+   "name": "Lower Level Parent",
+   "note": ""
+  },
+  "lower-level-repairman": {
+   "name": "Lower Level Repairman",
+   "note": ""
+  },
+  "lower-level-trader": {
+   "name": "Lower Level Trader",
+   "note": ""
+  },
+  "lower-level-vendor": {
+   "name": "Lower Level Vendor",
+   "note": ""
+  },
+  "lower-level-weapon-trader": {
+   "name": "Lower Level Weapon Trader",
+   "note": ""
+  },
+  "maintenance-worker": {
+   "name": "Maintenance Worker",
+   "note": ""
+  },
+  "mercenary": {
+   "name": "Mercenary",
+   "note": "Food Thief"
+  },
+  "merchant": {
+   "name": "Merchant",
+   "note": "Supplier, Supply Runner, Water Trader"
+  },
+  "mid-level-nurse": {
+   "name": "Mid-Level Nurse",
+   "note": "Lower Level Doctor"
+  },
+  "miner": {
+   "name": "Miner",
+   "note": "Conspiracy Theorist"
+  },
+  "mob-leader": {
+   "name": "Mob Leader",
+   "note": "Angry Citizen, Young Spacer"
+  },
+  "odin-haraldsson": {
+   "name": "Odin Haraldsson",
+   "note": ""
+  },
+  "off-duty-officer": {
+   "name": "Off Duty Officer",
+   "note": ""
+  },
+  "officer-lun": {
+   "name": "Officer Lun",
+   "note": ""
+  },
+  "old-scav": {
+   "name": "Old Scav",
+   "note": ""
+  },
+  "pale-scav": {
+   "name": "Pale Scav",
+   "note": "Retired Junker"
+  },
+  "panicked-shopkeeper": {
+   "name": "Panicked Shopkeeper",
+   "note": ""
+  },
+  "petty-thief": {
+   "name": "Petty Thief",
+   "note": ""
+  },
+  "pharmacist": {
+   "name": "Pharmacist",
+   "note": "Lower Level Nurse"
+  },
+  "poor-scav": {
+   "name": "Poor Scav",
+   "note": ""
+  },
+  "private-security-contractor": {
+   "name": "Private Security Contractor",
+   "note": ""
+  },
+  "rare-merchant": {
+   "name": "Rare Merchant",
+   "note": ""
+  },
+  "red-imp-courier": {
+   "name": "Red Imp Courier",
+   "note": "GP Mining Courier"
+  },
+  "retired-aquafarmer": {
+   "name": "Retired Aquafarmer",
+   "note": ""
+  },
+  "retired-chemist": {
+   "name": "Retired Chemist",
+   "note": ""
+  },
+  "retired-farmer": {
+   "name": "Retired Farmer",
+   "note": ""
+  },
+  "retired-gunsmith": {
+   "name": "Retired Gunsmith",
+   "note": ""
+  },
+  "retired-junker": {
+   "name": "Retired Junker",
+   "note": "Pale Scav"
+  },
+  "retired-rat-rancher": {
+   "name": "Retired Rat Rancher",
+   "note": ""
+  },
+  "retired-water-merchant": {
+   "name": "Retired Water Merchant",
+   "note": ""
+  },
+  "retired-winemaker": {
+   "name": "Retired Winemaker",
+   "note": ""
+  },
+  "revolution-quartermaster": {
+   "name": "Revolution Quartermaster",
+   "note": "Revolution Raider"
+  },
+  "revolution-raider": {
+   "name": "Revolution Raider",
+   "note": "Revolution Quartermaster"
+  },
+  "revolutionary-fighter": {
+   "name": "Revolutionary Fighter",
+   "note": ""
+  },
+  "salvage-ship-pilot": {
+   "name": "Salvage Ship Pilot",
+   "note": ""
+  },
+  "sawyer": {
+   "name": "Sawyer",
+   "note": ""
+  },
+  "scalper": {
+   "name": "Scalper",
+   "note": "Loan Shark, Shady Merchant"
+  },
+  "scav": {
+   "name": "Scav",
+   "note": ""
+  },
+  "scav-addict": {
+   "name": "Scav Addict",
+   "note": ""
+  },
+  "scavenger": {
+   "name": "Scavenger",
+   "note": ""
+  },
+  "scrap-buyer": {
+   "name": "Scrap Buyer",
+   "note": ""
+  },
+  "scrap-dealer": {
+   "name": "Scrap Dealer",
+   "note": ""
+  },
+  "scrapper": {
+   "name": "Scrapper",
+   "note": ""
+  },
+  "security-inspector": {
+   "name": "Security Inspector",
+   "note": ""
+  },
+  "security-officer": {
+   "name": "Security Officer",
+   "note": ""
+  },
+  "security-requisition-officer": {
+   "name": "Security Requisition Officer",
+   "note": ""
+  },
+  "self-defense-enthusiast": {
+   "name": "Self-Defense Enthusiast",
+   "note": ""
+  },
+  "shady-addict": {
+   "name": "Shady Addict",
+   "note": ""
+  },
+  "shady-customer": {
+   "name": "Shady Customer",
+   "note": ""
+  },
+  "shady-farmer": {
+   "name": "Shady Farmer",
+   "note": ""
+  },
+  "shady-merchant": {
+   "name": "Shady Merchant",
+   "note": "Loan Shark, Scalper"
+  },
+  "shady-security-inspector": {
+   "name": "Shady Security Inspector",
+   "note": ""
+  },
+  "shifty-dealer": {
+   "name": "Shifty Dealer",
+   "note": ""
+  },
+  "shopping-mercenary": {
+   "name": "Shopping Mercenary",
+   "note": ""
+  },
+  "shopping-thief": {
+   "name": "Shopping Thief",
+   "note": ""
+  },
+  "sick-child-caretaker": {
+   "name": "Sick Child Caretaker",
+   "note": ""
+  },
+  "sick-lower-level-citizen": {
+   "name": "Sick Lower Level Citizen",
+   "note": ""
+  },
+  "sick-scav": {
+   "name": "Sick Scav",
+   "note": ""
+  },
+  "spacer": {
+   "name": "Spacer",
+   "note": ""
+  },
+  "spacer-cook": {
+   "name": "Spacer Cook",
+   "note": ""
+  },
+  "station-engineer": {
+   "name": "Station Engineer",
+   "note": ""
+  },
+  "station-tourist": {
+   "name": "Station Tourist",
+   "note": ""
+  },
+  "supplier": {
+   "name": "Supplier",
+   "note": "Merchant, Supply Runner, Water Trader"
+  },
+  "supply-runner": {
+   "name": "Supply Runner",
+   "note": "Merchant, Supplier, Water Trader"
+  },
+  "tense-local": {
+   "name": "Tense Local",
+   "note": ""
+  },
+  "the-butcher": {
+   "name": "The Butcher",
+   "note": ""
+  },
+  "the-landlord": {
+   "name": "The Landlord",
+   "note": ""
+  },
+  "the-mentor": {
+   "name": "The Mentor",
+   "note": ""
+  },
+  "thief": {
+   "name": "Thief",
+   "note": "Cartel Hitman, Cartel Soldier, Courier"
+  },
+  "thirsty-spacer": {
+   "name": "Thirsty Spacer",
+   "note": ""
+  },
+  "tourist": {
+   "name": "Tourist",
+   "note": ""
+  },
+  "trade-board-official": {
+   "name": "Trade Board Official",
+   "note": ""
+  },
+  "upper-level-citizen": {
+   "name": "Upper Level Citizen",
+   "note": ""
+  },
+  "upper-level-hospital-supplier": {
+   "name": "Upper Level Hospital Supplier",
+   "note": "Lower Level Chemist, Upper Level Pharmacist"
+  },
+  "upper-level-pharmacist": {
+   "name": "Upper Level Pharmacist",
+   "note": "Lower Level Chemist, Upper Level Hospital Supplier"
+  },
+  "upper-level-private-chef": {
+   "name": "Upper Level Private Chef",
+   "note": ""
+  },
+  "upper-level-resident": {
+   "name": "Upper Level Resident",
+   "note": ""
+  },
+  "upper-level-servant": {
+   "name": "Upper Level Servant",
+   "note": ""
+  },
+  "upper-level-visitor": {
+   "name": "Upper Level Visitor",
+   "note": ""
+  },
+  "upper-level-volunteer": {
+   "name": "Upper Level Volunteer",
+   "note": ""
+  },
+  "upper-levels-hedonist": {
+   "name": "Upper Levels Hedonist",
+   "note": ""
+  },
+  "water-stockpiler": {
+   "name": "Water Stockpiler",
+   "note": ""
+  },
+  "water-trader": {
+   "name": "Water Trader",
+   "note": "Merchant, Supplier, Supply Runner"
+  },
+  "worn-out-spacer": {
+   "name": "Worn-Out Spacer",
+   "note": ""
+  },
+  "worried-resident": {
+   "name": "Worried Resident",
+   "note": ""
+  },
+  "wounded-man": {
+   "name": "Wounded Man",
+   "note": "Dealer"
+  },
+  "young-spacer": {
+   "name": "Young Spacer",
+   "note": "Angry Citizen, Mob Leader"
+  }
+ }
+};

@@ -1,13 +1,14 @@
 # Tra cứu game Probably Stolen
 
-Project này không có code. Người dùng đang chơi **Probably Stolen** (bản tiếng Việt) và hỏi về vật phẩm, máy, NPC, quest, thường kèm ảnh chụp màn hình. Việc của Agent là tra cứu và trả lời.
+Project gồm ghi chú tra cứu và một trang wiki tĩnh. Người dùng đang chơi **Probably Stolen** (bản tiếng Việt) và hỏi về vật phẩm, máy, NPC, quest, thường kèm ảnh chụp màn hình. Việc của Agent là tra cứu và trả lời.
 
 ## Đọc gì trước
 
 1. [game-notes.md](game-notes.md): những gì đã tra, kèm bảng tên Việt–Anh. Tìm ở đây trước khi lên web.
 2. [icons.md](icons.md): danh sách hình đã tải sẵn trong `icons/`.
+3. `wiki/qa/*.md`: từng câu hỏi đã trả lời, kèm sơ đồ trong `wiki/diagrams/`. Câu đã có thì trả lời theo đó.
 
-Hai file này là ghi chú tra cứu, không phải nguồn gốc. Nếu ảnh trong game khác với ghi chú thì tin game, rồi sửa lại ghi chú.
+Các file này là ghi chú tra cứu, không phải nguồn gốc. Nếu ảnh trong game khác với ghi chú thì tin game, rồi sửa lại ghi chú.
 
 ## Cách trả lời
 
@@ -47,3 +48,21 @@ Vẽ một ảnh PNG bằng PIL vào thư mục scratchpad, rồi mở ảnh b�
 ## Cập nhật ghi chú
 
 Tra được điều mới, hoặc người dùng xác nhận trong game, thì sửa thẳng vào `game-notes.md`. Ghi ngắn, đánh dấu `[đoán]` hoặc `[tự tính]` khi không phải nguồn ghi, và `[game]` khi đã thấy trong game.
+
+## Trang wiki
+
+`index.html` là trang tra cứu, đọc `wiki/data.js`. **Đừng sửa `data.js` bằng tay**, nó được sinh ra từ `wiki/qa/`, `game-notes.md` và `icons.md`.
+
+Trả lời xong một câu mới thì:
+
+1. Thêm `wiki/qa/<ten-khong-dau>.md` theo mẫu các file có sẵn. Hỏi tiếp cùng chủ đề thì sửa file cũ, không tạo file mới.
+   - `hoi`, `nhom`, `ngay`, `src` là bắt buộc. `nhom` phải nằm trong `GROUPS` của `tools/build.py`.
+   - `hinh`: tên file trong `icons/items/`, nhân vật thì thêm `npc/` phía trước. Hình đầu tiên là hình đại diện.
+   - `sodo`: tên file trong `wiki/diagrams/`, không có đuôi. `ghichu_sodo` để đính chính chỗ sai trong sơ đồ.
+   - `src`: ngăn cách bằng dấu phẩy, `w:` thay cho `https://wikily.gg/probably-stolen/`.
+2. Sơ đồ vẽ trong scratchpad mà dùng lại được thì chép vào `wiki/diagrams/`.
+3. Chạy `python3 tools/build.py`. Script báo lỗi nếu thiếu hình, thiếu sơ đồ hoặc `icons.md` lệch với file trên đĩa.
+
+Xem thử: `python3 -m http.server 8765 --bind 127.0.0.1` rồi mở `http://localhost:8765/`.
+
+Đừng đưa ảnh chụp màn hình, đường dẫn trên máy hay thông tin cá nhân của người dùng vào các file này.
