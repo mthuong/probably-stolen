@@ -532,7 +532,7 @@ window.WIKI = {
      "label": "wikily.gg: storage bays"
     }
    ],
-   "html": "<p><strong>Không mất.</strong> Đây là hòm cố định 8×8, nằm lại bãi phế liệu cùng đồ bên trong.</p>\n<ul><li>Loan Shark không tịch thu được, An ninh kiểm tra không thấy.</li><li>Mỗi lần chơi chỉ tìm được một lần, xác suất 0,5%.</li><li>Hòm bị kẹt, cần <strong>4 Sắt Vụn</strong> để sửa. Lần đầu mở được Energy Cell, Module Programmer, Peat và 1 Sealed Water Ration (Small).</li></ul>\n<p><strong>Trước khi bấm Quay về:</strong> mọi món khác nằm trên đất sẽ <strong>mất hết</strong>. Chỉ đồ trong ba lô và 2 túi áo được mang về.</p>\n<p><strong>Chưa rõ:</strong> hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash và Peat.</p>"
+   "html": "<p><strong>Không mất.</strong> Đây là hòm cố định 8×8, nằm lại bãi phế liệu cùng đồ bên trong.</p>\n<ul><li>Loan Shark không tịch thu được, An ninh kiểm tra không thấy.</li><li>Mỗi lần chơi chỉ tìm được một lần, xác suất 0,5%.</li><li>Hòm bị kẹt, cần <strong>4 Sắt Vụn</strong> để sửa. Lần đầu mở được Energy Cell, Module Programmer, Peat và 1 Sealed Water Ration (Small).</li></ul>\n<p><strong>Trước khi bấm Quay về:</strong> mọi món khác nằm trên đất sẽ <strong>mất hết</strong>. Chỉ đồ trong ba lô và 2 túi áo được mang về.</p>\n<p><strong>Chưa rõ:</strong> hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash.</p>"
   },
   {
    "id": "hop-do-nghe",
@@ -804,6 +804,54 @@ window.WIKI = {
    "html": "<p><strong>Nó chỉ làm được rượu GloomBerry, loại rượu giả có giá cố định 44 cr.</strong> Ủ bao lâu cũng không tăng giá, và là hàng cấm mức vừa. Mỗi chai lời khoảng 24 cr.</p>\n<p><strong>Muốn rượu có giá thì làm BloomBerry.</strong> Giá gốc 100 cr, +3 cr mỗi đêm, rồi nhân theo hạng. Master Vintage ủ 10 đêm được khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Điểm</th><th>Hạng</th><th>Giá</th></tr></thead><tbody><tr><td>6 trở lên</td><td>Master Vintage</td><td>+75%</td></tr><tr><td>5</td><td>Reserve</td><td>+50%</td></tr><tr><td>3–4</td><td>Production Wine</td><td>+25%</td></tr><tr><td>2</td><td>Homebrew</td><td>±0</td></tr><tr><td>1</td><td>Bucket Brew</td><td>−15%</td></tr><tr><td>0 trở xuống</td><td>Undrinkable</td><td>−100%</td></tr></tbody></table></div>\n<p><strong>Cách lấy điểm</strong></p>\n<ul><li>Mỗi quả: từ −1 tới +2 theo chất lượng.</li><li>Từ 2 quả trở lên: +1.</li><li>Có men, loại nào cũng được: +1.</li><li>Nước từ 99%: +1. Basewater (98–99%): 0. Ghostwater, Rustwater, Gutterflow: −1, −2, −3.</li></ul>\n<p>Nước Sậy Nước chỉ 98,85% nên được 0 điểm. Cho qua Máy Lọc Nước là được +1.</p>\n<p>Tên \"Synthetic Yeast\" ứng với Men Nhân tạo là <span class=\"tag tag-2\">đoán</span>, vì giá và công dụng khớp nhau.</p>"
   },
   {
+   "id": "mo-thit-chuot",
+   "q": "Cài Máy Mổ Thịt Tự Động cho Chuột thế nào, để 400 g hay 600 g?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-24",
+   "icons": [
+    "auto-butcher",
+    "rat",
+    "animal-cage",
+    "raw-meat-standard",
+    "raw-meat-small",
+    "morsel",
+    "small-morsel",
+    "npc/retired-rat-rancher",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "mo-thit-chuot"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/auto-butcher",
+     "label": "wikily.gg: auto butcher"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry",
+     "label": "wikily.gg: animal husbandry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/butchering",
+     "label": "wikily.gg: butchering"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/breeding",
+     "label": "wikily.gg: breeding"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/health",
+     "label": "wikily.gg: health"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/food",
+     "label": "wikily.gg: food"
+    }
+   ],
+   "html": "<p><strong>Chọn Cân nặng, từ 400 g trở lên, giữ 2 cái 1 đực, bật cả ba nút chừa con mang thai, tiêu hủy con ốm và con nhiễm prion.</strong> 400 g là mốc vừa đủ ra 1 Raw Meat (Standard).</p>\n<div class=\"table\"><table><thead><tr><th>Chuột khỏe</th><th>Mổ ra</th><th>Giá trị</th></tr></thead><tbody><tr><td>200 g</td><td>Raw Meat (Small)</td><td>65 cr</td></tr><tr><td>350 g</td><td>Raw Meat (Small), Morsel, Small Morsel</td><td>110 cr</td></tr><tr><td>400 g</td><td>Raw Meat (Standard)</td><td>159 cr</td></tr><tr><td>600 g</td><td>Raw Meat (Standard), Raw Meat (Small)</td><td>224 cr <span class=\"tag tag-1\">tự tính</span></td></tr><tr><td>800 g</td><td>2 Raw Meat (Standard)</td><td>318 cr <span class=\"tag tag-1\">tự tính</span></td></tr></tbody></table></div>\n<ul><li><strong>Lồng chật thì để 400 g:</strong> con có Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, tức 26,5 cr mỗi ngày nuôi. Mốc 600 g phải đạt trước ngày 9 mới lời hơn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lồng còn trống nhiều thì để 600 g:</strong> mỗi con thêm 65 cr. Nếu Tốc độ lớn nhân vào cân nặng tối đa thì cần khoảng 1,34 trở lên mới tới 600 g; 1,27 chỉ tới khoảng 570 g <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Con gen tốt muốn giữ làm giống:</strong> đặt tên hoặc đánh dấu trước, nếu không tới mốc là có thể bị mổ.</li><li><strong>Gen thường (Tốc độ lớn 1):</strong> cân nặng hướng tới là 350 g từ ngày 5, 450 g từ ngày 11, rồi 400 g từ ngày 14. Từ ngày 14, mỗi đêm có 75% khả năng chết già.</li><li><strong>Chuột mãi không tới 400 g:</strong> hạ xuống 350 g.</li><li><strong>Chuột gen tốt, lên được 800 g:</strong> đặt 800 g thay vì 900 g, vì thịt chia theo mốc 400 g <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Con ốm</strong> chỉ tính 75% cân nặng, khả năng sinh sản giảm 75%.</li><li><strong>Prion:</strong> chuột ăn thịt chuột dễ nhiễm, nên đừng cho chuột ăn thịt vừa mổ.</li><li><strong>Dọn khay ra:</strong> thịt không vừa khay là mất.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không giải thích Thả vào để mổ thịt, Chỉ giết và lưu kho, Mổ thịt mọi thứ bên trong. Nút cuối có thể giết luôn con giống <span class=\"tag tag-2\">đoán</span>.</p>"
+  },
+  {
    "id": "module-programmer",
    "q": "Module Programmer dùng làm gì?",
    "group": "Máy và module",
@@ -834,7 +882,7 @@ window.WIKI = {
      "label": "wikily.gg: energy cells"
     }
    ],
-   "html": "<p><strong>Đổi trait (hiệu ứng phụ) của module sang trait khác, ngẫu nhiên.</strong> Không chọn được trait mình muốn.</p>\n<ol><li><strong>Ô trái <code>[+]</code>:</strong> bỏ Energy Cell. Mỗi đêm lấy 24 kJ để nạp 1 charge, tối đa 6. Phải để pin qua đêm.</li><li><strong>Ô giữa:</strong> bỏ module cần đổi. Nhận Performance, Efficiency, Quality, Overclock, Eco, Refinement và Streamlining.</li><li><strong>Bấm Rewrite Module Trait 1 hoặc 2:</strong> tốn 1 charge. Slot NONE thì được thêm một trait mới.</li></ol>\n<p><strong>Nên dùng khi</strong> module dính trait Inferior (×0,8), còn slot NONE, hoặc muốn thử ra Premium (×1,2). Có 10 trait nên thường phải bấm vài lần.</p>\n<p><strong>Mua:</strong> 500 cr, 3×3 ô. Rare Merchant, Dr. Jackson hoặc Thief. Bản Hypertech nạp thêm 1 charge mỗi đêm.</p>\n<p><strong>Chưa rõ:</strong> các loại pin khác ngoài Energy Cell có dùng được không. Hình máy trên wiki chỉ là một phần nên trông hơi lạ.</p>"
+   "html": "<p><strong>Đổi trait (hiệu ứng phụ) của module sang trait khác, ngẫu nhiên.</strong> Không chọn được trait mình muốn.</p>\n<ol><li><strong>Ô trái <code>[+]</code>:</strong> bỏ Energy Cell. Mỗi đêm lấy 24 kJ để nạp 1 charge, tối đa 6. Phải để pin qua đêm.</li><li><strong>Ô giữa:</strong> bỏ module cần đổi. Nhận Performance, Efficiency, Quality, Overclock, Eco, Refinement và Streamlining.</li><li><strong>Bấm Rewrite Module Trait 1 hoặc 2:</strong> tốn 1 charge. Slot NONE thì được thêm một trait mới.</li></ol>\n<p><strong>Nên dùng khi</strong> module dính trait Inferior (×0,8), còn slot NONE, hoặc muốn thử ra Premium (×1,2). Module có 9 trait, mỗi lần bấm chia đều cho các trait còn hợp lệ, nên thường phải bấm vài lần. Chọn trait nào thì xem bài Trait nào tốt cho module đỏ, xanh, vàng.</p>\n<p><strong>Mua:</strong> 500 cr, 3×3 ô. Rare Merchant, Dr. Jackson hoặc Thief. Bản Hypertech nạp thêm 1 charge mỗi đêm.</p>\n<p><strong>Chưa rõ:</strong> các loại pin khác ngoài Energy Cell có dùng được không.</p>"
   },
   {
    "id": "moisture-farm-refinement",
@@ -995,6 +1043,56 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Cho bình nước vào Máy Lọc Nước có gắn 4 Refinement Module</strong> (tổng 100 Quality). Nước lên 99,91%, bán 80 cr mỗi lít.</p>\n<ol><li>Lấy nước thô, bẩn cỡ nào cũng được: vòi nước, Moisture Farm hoặc Sealed Water Ration.</li><li>Cho bình nước và một Energy Cell đã sạc vào máy. Mỗi đêm lọc tốn 4 kJ, gắn 4 Refinement thì khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li>Máy lọc ngay trong bình và tự dừng khi đạt giới hạn.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Độ sạch tối đa</th><th>Hạng</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>High-Quality, 60 cr/L</td></tr><tr><td>50</td><td>99,65%</td><td>High-Quality</td></tr><tr><td>100</td><td>99,91%</td><td>Pure, 80 cr/L</td></tr><tr><td>200</td><td>100%</td><td>Pure</td></tr></tbody></table></div>\n<p><strong>Cách khác để đủ 100 Quality:</strong> 1 Neural Core (Capped) và 2 Refinement, hoặc 1 Neural Core (Uncapped), giá 1.500 cr, là hàng cấm nặng.</p>\n<p><strong>Mua ở đâu:</strong> Retired Water Merchant luôn mang Máy Lọc Nước. Dr. Jackson bán khi bạn có nâng cấp Water Trading, và tặng một Energy Cell mỗi lần ghé.</p>"
+  },
+  {
+   "id": "nuoi-luon",
+   "q": "Nuôi Lươn thì cho thịt thẳng vào bể hay phải trộn? Peat có được không?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-24",
+   "icons": [
+    "eel",
+    "recirculating-aquaculture-system",
+    "raw-meat-small",
+    "raw-meat-standard",
+    "morsel",
+    "small-morsel",
+    "fish-scrap",
+    "livestock-feed-dispenser",
+    "peat",
+    "npc/retired-aquafarmer",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "nuoi-luon"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/eel",
+     "label": "wikily.gg: eel"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture/feeding",
+     "label": "wikily.gg: feeding"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/raw-meat-small",
+     "label": "wikily.gg: raw meat small"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/peat",
+     "label": "wikily.gg: peat"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/livestock-feed-dispenser",
+     "label": "wikily.gg: livestock feed dispenser"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/raw-meat-standard",
+     "label": "gamewith.ai: raw meat standard"
+    }
+   ],
+   "html": "<p><strong>Thả thịt sống thẳng vào Bể cá là được, không cần trộn. Đừng thả Peat.</strong> Lươn chỉ ăn thịt.</p>\n<div class=\"table\"><table><thead><tr><th>Thức ăn</th><th>Thả rời vào bể</th><th>Qua Livestock Feed Dispenser</th></tr></thead><tbody><tr><td>Raw Meat (Small), 550 kcal</td><td>được</td><td>được</td></tr><tr><td>Raw Meat (Standard), 1.200 kcal</td><td>được <span class=\"tag tag-2\">đoán</span></td><td>được <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Morsel 275 kcal, Small Morsel 140 kcal</td><td>được</td><td>được</td></tr><tr><td>Fish Scrap, 100 kcal</td><td>được</td><td>được <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Peat, 800 kcal</td><td>không, vì là đồ hộp</td><td>chưa rõ</td></tr></tbody></table></div>\n<ul><li><strong>Khi nào nên mua máy trộn (300 cr):</strong> nuôi nhiều, muốn trữ sẵn thức ăn để cá tự ăn mỗi đêm. Bật Auto Blend thì máy tự trộn, mặc định là tắt.</li><li><strong>Đừng để đói:</strong> 2 đêm ở mức 0 là chết. Dưới 37,5% thì đêm đó không lớn.</li><li><strong>Đừng nuôi chung với cá quá nhỏ:</strong> cá đói ăn con nặng tối đa 20% cân nặng của nó.</li></ul>\n<p><strong>Chưa rõ:</strong> máy nhận Peat, nhưng có vào kho thịt (kho duy nhất Lươn ăn) không thì wiki mâu thuẫn: trang đồ ăn ghi là thịt, trang Peat ghi Processed Food. Nên trộn thử 1 hộp, vì Peat chỉ 25 cr cho 800 kcal, rẻ hơn thịt chuột nhiều.</p>"
   },
   {
    "id": "phan-dong-vat",
@@ -1169,6 +1267,64 @@ window.WIKI = {
    "html": "<p><strong>Sĩ Quan An Ninh</strong>, cần 50 danh tiếng An Ninh. Xếp hạng này là <span class=\"tag tag-2\">đoán</span> dựa trên tin tức sau đó, không guide nào gọi thẳng kết nào là tốt nhất.</p>\n<ol><li><strong>Sĩ Quan An Ninh:</strong> ngày 55 có tin cáo buộc tham nhũng lên tới lãnh đạo An Ninh. Có lẽ Serpico không bị truy nã nữa <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Quân Cách Mạng</strong>, nếu chưa đủ danh tiếng: bê bối công khai nhưng chỉ cấp dưới bị xử. Serpico bị truy nã lại vào ngày 57.</li><li><strong>Chợ Đen:</strong> không có tin tức. Serpico bán tài liệu rồi trốn, vẫn bị truy nã.</li></ol>\n<p><strong>Quà như nhau:</strong> +12 danh tiếng với phe đã chọn. Ngày 57 chọn 1 trong 3: Storage Bay (Extended) ×1, Module Bay Expansion Kit ×4 hoặc Current Converter ×2.</p>\n<p><strong>Ngày 57 đừng báo hoặc bắn Serpico.</strong> Được 600 cr nhưng mất danh tiếng.</p>"
   },
   {
+   "id": "thit-chuot",
+   "q": "Thịt chuột dùng làm gì? Nuôi Lươn hay bán lời hơn?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-24",
+   "icons": [
+    "raw-meat-standard",
+    "raw-meat-small",
+    "morsel",
+    "small-morsel",
+    "rat",
+    "eel",
+    "eel-fillet",
+    "small-eel-fillet",
+    "auto-butcher",
+    "npc/upper-level-visitor",
+    "npc/foodie-tourist",
+    "npc/upper-level-private-chef",
+    "npc/officer-lun",
+    "npc/cadet-serpico",
+    "npc/retired-aquafarmer"
+   ],
+   "dia": [
+    "thit-chuot"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/raw-meat-standard",
+     "label": "wikily.gg: raw meat standard"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/morsel",
+     "label": "wikily.gg: morsel"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/eel-fillet",
+     "label": "wikily.gg: eel fillet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture/fillets",
+     "label": "wikily.gg: fillets"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture/where-to-get-fish",
+     "label": "wikily.gg: where to get fish"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/food-and-water",
+     "label": "wikily.gg: food and water"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/raw-meat-standard",
+     "label": "gamewith.ai: raw meat standard"
+    }
+   ],
+   "html": "<p><strong>Bán miếng to, thử nuôi Lươn bằng miếng vụn.</strong> Wiki không có máy nấu hay món ăn nào làm từ thịt chuột.</p>\n<div class=\"table\"><table><thead><tr><th>Món</th><th>Giá</th><th>Kcal</th><th>Giá mỗi kcal <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Raw Meat (Standard)</td><td>159 cr</td><td>1.200</td><td>0,13</td></tr><tr><td>Raw Meat (Small)</td><td>65 cr</td><td>550</td><td>0,12</td></tr><tr><td>Morsel</td><td>30 cr</td><td>275</td><td>0,11</td></tr><tr><td>Small Morsel</td><td>15 cr</td><td>140</td><td>0,11</td></tr><tr><td>Eel Fillet</td><td>136 cr</td><td>500</td><td>0,27</td></tr></tbody></table></div>\n<ul><li><strong>Bán cho ai (ngân sách gốc):</strong> Upper Level Visitor tới 1.000 cr (chỉ mua hàng xa xỉ, tức Raw Meat (Standard) và phi lê lươn), Foodie Tourist 750 cr, Upper Level Private Chef 400–500 cr.</li><li><strong>Giữ lại vài miếng Raw Meat (Standard):</strong> Officer Lun xin 1 miếng cho tiệc BBQ, Upper Level Elite xin 2 miếng. Cadet Serpico cần đủ 2.000 kcal đồ ăn. Thịt không bao giờ hỏng.</li><li><strong>Nuôi Lươn:</strong> kcal cá đã ăn nhân với tỷ lệ chuyển thành thịt rồi cắt phi lê. Một con ra khoảng 3 Eel Fillet (408 cr). Lươn non 100 cr ở Retired Aquafarmer, cần nâng cấp Aquaculture II.</li><li><strong>Điểm hòa vốn:</strong> tỷ lệ chuyển khoảng 40% với miếng vụn, 49% với Raw Meat (Standard), chưa tính tiền mua lươn <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi tỷ lệ này, nên thử 1 con trước.</li><li><strong>Đừng cho chuột ăn:</strong> dễ nhiễm prion.</li></ul>"
+  },
+  {
    "id": "thuoc-sung",
    "q": "Làm thuốc súng (Gunpowder) thế nào?",
    "group": "Đạn và súng",
@@ -1223,6 +1379,46 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist. Chỉ cần ít đạn thì mua sẵn 90 cr một nắm 60 lần dùng nhanh hơn.</p>\n<ol><li><strong>Mua đồ:</strong> Chemical Supplies (Restricted) 100 cr có 150 ml Saltpeter, Chemical Supplies (Common) 50 cr có 250 ml Lưu huỳnh. Retired Chemist ghé thứ Ba hằng tuần.</li><li><strong>Làm than:</strong> nung Plant Matter, Starch hoặc Sugar trong bình khô ở 130–150 °C, còn lại nửa thể tích. Trên 150 °C than cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt; 1 module thì lên thẳng 160 °C.</li><li><strong>Trộn:</strong> 150 ml Saltpeter, 30 ml Than, 20 ml Lưu huỳnh, được 200 ml <span class=\"tag tag-1\">tự tính</span>. Không đun, không lọc.</li><li><strong>Ép:</strong> 50 ml mỗi lần, ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<ul><li><strong>Lấy than từ đâu:</strong> xay Nutrifruit (nhiều tinh bột) hoặc Meal Cap (ra chất thực vật), rồi làm khô bằng Evaporator <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Lời hay không:</strong> một mẻ 200 ml ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất <span class=\"tag tag-1\">tự tính</span>.</li><li>Advanced Chemistry Manual (100 cr, Dr. Jackson) có công thức này trong game. Wiki không nói bắt buộc phải có sách.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>"
+  },
+  {
+   "id": "trait-module",
+   "q": "Trait nào tốt cho module đỏ, xanh, vàng?",
+   "group": "Máy và module",
+   "date": "2026-12-24",
+   "icons": [
+    "module-programmer",
+    "performance-module",
+    "overclock-module",
+    "efficiency-module",
+    "eco-module",
+    "quality-module",
+    "refinement-module",
+    "node-medium",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "trait-module"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/modules/random-effects",
+     "label": "wikily.gg: random effects"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/module-programmer",
+     "label": "wikily.gg: module programmer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/efficiency-module",
+     "label": "wikily.gg: efficiency module"
+    }
+   ],
+   "html": "<p><strong>Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.</strong> Wiki chỉ ghi tác dụng, phần xếp hạng là <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Trait</th><th>Tác dụng</th><th>Đỏ</th><th>Xanh</th><th>Vàng</th></tr></thead><tbody><tr><td>Premium</td><td>chỉ số ×1,2</td><td>rất tốt</td><td>rất tốt</td><td>rất tốt</td></tr><tr><td>Learning Algorithm</td><td>từ 0, mỗi lần chạy +1, tối đa gấp đôi gốc</td><td>tốt</td><td>tốt</td><td>rất tốt</td></tr><tr><td>Negative Feedback</td><td>×1,25, nhận 25% chỉ số âm của module kề bên</td><td>tốt</td><td>tạm</td><td>rất tốt</td></tr><tr><td>Top Mount</td><td>+20% khi chạm mép trên khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Side Mount</td><td>+20% khi chạm mép trái khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Receiver</td><td>+10% mỗi Node kề bên</td><td>tạm</td><td>tạm</td><td>tạm</td></tr><tr><td>Degrading</td><td>×2, mỗi lần chạy trừ 1</td><td>tạm</td><td>tạm</td><td>tránh</td></tr><tr><td>Overcharged</td><td>×2, mỗi lần chạy 10% hỏng</td><td>tránh</td><td>tránh</td><td>tránh</td></tr><tr><td>Inferior</td><td>chỉ số ×0,8</td><td>tránh</td><td>tránh</td><td>tránh</td></tr></tbody></table></div>\n<ul><li><strong>Đỏ</strong> là Performance Module và Overclock Module, <strong>xanh</strong> là Efficiency Module và Eco Module, <strong>vàng</strong> là Quality Module và Refinement Module.</li><li><strong>Ghép 2 trait:</strong> đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</li><li><strong>Learning Algorithm hơn chỉ số gốc sau:</strong> Quality 8 lần chạy, Performance và Efficiency 16, Refinement 25, Eco 32, Overclock 36. Đạt gấp đôi sau số lần gấp đôi.</li><li><strong>Không đi cùng nhau:</strong> Learning Algorithm với Premium, Inferior, Negative Feedback, Degrading, Overcharged; Premium với Inferior.</li><li><strong>Vì sao vàng hợp Negative Feedback:</strong> không module nào trừ Quality. Xanh thì ngại đứng cạnh Overclock Module và Neural Core Module vì bị lây chỉ số tốn điện.</li><li><strong>Ưu tiên đổi trait cho module nâng cao</strong> (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.</li><li><strong>Đừng dồn quá nhiều xanh:</strong> mức điện thấp nhất là 1, qua 100% Efficiency là thừa.</li></ul>\n<p><strong>Chưa rõ:</strong> Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có <span class=\"tag tag-2\">đoán</span>), và Top Mount với Side Mount có nằm chung một module được không.</p>"
   },
   {
    "id": "vo-dan-10mm",
@@ -1303,7 +1499,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Phễu:</strong> 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
@@ -1319,7 +1515,7 @@ window.WIKI = {
   },
   {
    "title": "Chăn nuôi",
-   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>"
+   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
   },
   {
    "title": "Lò Luyện Kim",
@@ -1662,6 +1858,17 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/armed-plastic-explosive",
     "label": "wikily.gg: armed plastic explosive"
    }
+  },
+  "auto-butcher": {
+   "name": "Auto Butcher",
+   "note": "Máy Mổ Thịt Tự Động",
+   "group": "Máy",
+   "price": "400",
+   "use": "Tự mổ chuột trong lồng hoặc cá trong bể mỗi đêm. Khay ra 10x10, đầy thì mất thịt. Không tốn điện",
+   "sell": "Dr. Jackson, Retired Rat Rancher, Retired Aquafarmer",
+   "alias": [
+    "Máy Mổ Thịt Tự Động"
+   ]
   },
   "backpack-small": {
    "name": "Backpack (Small)",
@@ -2015,6 +2222,38 @@ window.WIKI = {
     "label": "wikily.gg: eco module"
    }
   },
+  "eel": {
+   "name": "Eel",
+   "note": "Lươn",
+   "group": "Trồng trọt và chăn nuôi",
+   "size": "3x2",
+   "use": "Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước",
+   "sell": "Retired Aquafarmer",
+   "alias": [
+    "Lươn"
+   ]
+  },
+  "eel-fillet": {
+   "name": "Eel Fillet",
+   "note": "Phi lê lươn",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "136",
+   "use": "Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel",
+   "alias": [
+    "Phi lê lươn"
+   ]
+  },
+  "efficiency-module": {
+   "name": "Efficiency Module",
+   "note": "",
+   "group": "Module và nâng cấp máy",
+   "price": "70",
+   "size": "2x2",
+   "use": "Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
+  },
   "energy-cell": {
    "name": "Energy Cell",
    "note": "Pin",
@@ -2084,6 +2323,19 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/fillerweed-production-hydroponic-module",
     "label": "wikily.gg: fillerweed production hydroponic module"
+   }
+  },
+  "fish-scrap": {
+   "name": "Fish Scrap",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "4",
+   "use": "Vụn cá, 100 kcal. Người không ăn được, cá ăn thịt và cá ăn tạp ăn được",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Auto Butcher mổ cá, phần lẻ từ 25 kcal trở lên thành Fish Scrap.</li><li><strong>Dùng để:</strong> cho cá ăn thịt và cá ăn tạp ăn.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/fish-scrap",
+    "label": "wikily.gg: fish scrap"
    }
   },
   "flashlight": {
@@ -2471,6 +2723,18 @@ window.WIKI = {
     "label": "wikily.gg: liberator 3d printed pistol"
    }
   },
+  "livestock-feed-dispenser": {
+   "name": "Livestock Feed Dispenser",
+   "note": "Máy trộn thức ăn",
+   "group": "Máy",
+   "price": "300",
+   "use": "Trộn đồ ăn thành kcal rồi tự cho vật nuôi ăn mỗi đêm. Chứa 40.000 kcal, không tốn điện",
+   "sell": "Retired Rat Rancher, Retired Aquafarmer, Dr. Jackson",
+   "alias": [
+    "Máy trộn thức ăn",
+    "máy trộn thức ăn"
+   ]
+  },
   "magnifying-glass": {
    "name": "Magnifying Glass",
    "note": "Kính lúp",
@@ -2580,7 +2844,7 @@ window.WIKI = {
   },
   "module-programmer": {
    "name": "Module Programmer",
-   "note": "wiki chỉ có một phần hình",
+   "note": "",
    "group": "Máy",
    "price": "500",
    "size": "3x3",
@@ -2598,6 +2862,15 @@ window.WIKI = {
    "use": "850 ml nước Ghostwater mỗi đêm, 6 kJ",
    "sell": "Retired Water Merchant, Dr. Jackson",
    "illegal": "không",
+   "alias": []
+  },
+  "morsel": {
+   "name": "Morsel",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "30",
+   "size": "2x1",
+   "use": "Miếng thịt vụn từ 100 g chuột, 275 kcal. Cá ăn thịt như Eel ăn được",
    "alias": []
   },
   "nestfire-compact": {
@@ -2744,6 +3017,22 @@ window.WIKI = {
     "label": "wikily.gg: peacemaker heavy smg"
    }
   },
+  "peat": {
+   "name": "Peat",
+   "note": "Thịt hộp",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "25",
+   "size": "2x2",
+   "use": "Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn",
+   "sell": "Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> đồ ăn cho người. Soup Kitchen Coordinator hỏi mua 5 hộp.</li><li><strong>Lưu ý:</strong> chuột chỉ ăn Peat qua Livestock Feed Dispenser, không ăn hộp thả rời.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/peat",
+    "label": "wikily.gg: peat"
+   }
+  },
   "performance-module": {
    "name": "Performance Module",
    "note": "",
@@ -2832,6 +3121,7 @@ window.WIKI = {
    "use": "Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm",
    "sell": "Retired Rat Rancher",
    "alias": [
+    "Chuột Cống",
     "Chuột"
    ],
    "detail": "<ul><li><strong>Cách lấy:</strong> nâng cấp Ranching tặng 6 con, nghề Rat Wrangler có sẵn 6 con. Mouse Trap bắt được chuột hoang.</li><li><strong>Dùng để:</strong> nuôi lấy thịt trong Animal Cage, mỗi lứa 2–4 con. Auto Butcher mổ ra Raw Meat tùy cân nặng.</li><li><strong>Lưu ý:</strong> không khách nào mua chuột sống. Dọn phân và xác, nếu không chuột dễ bệnh.</li></ul>",
@@ -2839,6 +3129,38 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/rat",
     "label": "wikily.gg: rat"
    }
+  },
+  "raw-meat-small": {
+   "name": "Raw Meat (Small)",
+   "note": "Thịt sống miếng nhỏ",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "65",
+   "use": "Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được",
+   "alias": []
+  },
+  "raw-meat-standard": {
+   "name": "Raw Meat (Standard)",
+   "note": "Thịt sống miếng thường",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "159",
+   "size": "3x2",
+   "use": "Thịt sống, 1.200 kcal",
+   "sell": "Lower Level Citizen, Thief",
+   "illegal": "không",
+   "alias": []
+  },
+  "recirculating-aquaculture-system": {
+   "name": "Recirculating Aquaculture System",
+   "note": "Bể cá",
+   "group": "Máy",
+   "price": "300",
+   "size": "8x4",
+   "use": "Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher",
+   "sell": "Dr. Jackson",
+   "alias": [
+    "Bể cá",
+    "bể cá"
+   ]
   },
   "refinement-module": {
    "name": "Refinement Module",
@@ -2937,6 +3259,28 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/sentinel-mk-iii",
     "label": "wikily.gg: sentinel mk iii"
    }
+  },
+  "small-eel-fillet": {
+   "name": "Small Eel Fillet",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "68",
+   "use": "Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Auto Butcher cắt từ Eel hoặc Electric Eel, phần lẻ cứ đủ 250 kcal ra 1 miếng.</li><li><strong>Dùng để:</strong> bán. Giá bằng nửa Eel Fillet, là hàng xa xỉ nên Upper Level Visitor cũng mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/small-eel-fillet",
+    "label": "wikily.gg: small eel fillet"
+   }
+  },
+  "small-morsel": {
+   "name": "Small Morsel",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "15",
+   "size": "1x1",
+   "use": "Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được",
+   "alias": []
   },
   "smugglers-bay": {
    "name": "Smuggler's Bay",

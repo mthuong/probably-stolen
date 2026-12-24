@@ -13,4 +13,4 @@ src: w:items/hidden-stash, w:dumping-ground, w:storage-bays
 
 **Trước khi bấm Quay về:** mọi món khác nằm trên đất sẽ **mất hết**. Chỉ đồ trong ba lô và 2 túi áo được mang về.
 
-**Chưa rõ:** hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash và Peat.
+**Chưa rõ:** hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash.

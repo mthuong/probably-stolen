@@ -27,6 +27,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | animal-feces-small | Trồng trọt và chăn nuôi | Phân Động Vật (Bãi Nhỏ) | 0 | 1x1 | Phân của chuột dưới 600 g. Tan ra 10 ml Organic Waste và 4 ml Microbes. Không bán được | - | không |
 | aquascan | Nước | - | 200 | 2x3 | Đo độ sạch và tạp chất của nước, dùng mãi | Retired Farmer, Thief, Dr. Jackson | không |
 | armed-plastic-explosive | Giấy tờ, quest, đồ đặc biệt | - | - | 3x3 | Bom Lou cài trong cửa hàng, hẹn nổ lúc nửa đêm | - | - |
+| auto-butcher | Máy | Máy Mổ Thịt Tự Động | 400 | - | Tự mổ chuột trong lồng hoặc cá trong bể mỗi đêm. Khay ra 10x10, đầy thì mất thịt. Không tốn điện | Dr. Jackson, Retired Rat Rancher, Retired Aquafarmer | - |
 | backpack-small | Kho chứa | - | 300 | 3x4 | Ba lô nhỏ, chứa 6×6 ô | Dr. Jackson | không |
 | blender | Máy | - | 200 | 3x3 | Xay nguyên liệu, mất 35% lượng. Gắn 1–4 Chemical Equipment Module còn mất 20/10/5/0% | Retired Chemist | không |
 | bloomberry | Trồng trọt và chăn nuôi | - | 14 | 2x2 | Quả làm rượu, 150 kcal | Hydroponic Farmer, Retired Winemaker | không |
@@ -52,11 +53,15 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | dream-cap-nightmare-hydroponic-module | Module và nâng cấp máy | Dream Cap Nightmare, Module Nightmare | 150 | 1x2 | Dream Cap thành Nightmare Cap. Máy chậm 33%, điện +50% | Retired Farmer, Dr. Jackson | có |
 | dream-cap-spores | Trồng trọt và chăn nuôi | Bào Tử Nấm Mộng Ảo | 24 | 1x1 | Bào tử trồng Dream Cap | Retired Farmer | có |
 | eco-module | Module và nâng cấp máy | - | 100 | 2x2 | Điện −32%, tốc độ −16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant | không |
+| eel | Trồng trọt và chăn nuôi | Lươn | - | 3x2 | Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước | Retired Aquafarmer | - |
+| eel-fillet | Trồng trọt và chăn nuôi | Phi lê lươn | 136 | - | Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel | - | - |
+| efficiency-module | Module và nâng cấp máy | - | 70 | 2x2 | Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng | Dr. Jackson | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
 | evaporator | Máy | - | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
 | evaporator-solvent-recovery-module | Module và nâng cấp máy | - | 275 | 1x4 | Evaporator thu lại cồn. Quality +50%, điện +25% | Retired Chemist | không |
 | fillerweed-production-hydroponic-module | Module và nâng cấp máy | - | 115 | 1x4 | +4 Fillerweed mỗi vụ nhưng không trả hạt. Điện +25% | Retired Farmer, Dr. Jackson | không |
+| fish-scrap | Trồng trọt và chăn nuôi | - | 4 | - | Vụn cá, 100 kcal. Người không ăn được, cá ăn thịt và cá ăn tạp ăn được | - | - |
 | flashlight | Dụng cụ | Đèn pin | 40 | 3x1 | Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu | Dr. Jackson | không |
 | flux-smelting-agent-advanced | Kim loại, phế liệu, đồ in 3D | - | 300 | 2x2 | Nâng thỏi kim loại 1 bậc tinh khiết, dùng mãi | Rare Merchant, Revolution Raider | không |
 | flux-smelting-agent-basic | Kim loại, phế liệu, đồ in 3D | - | 4 | 1x1 | Nâng thỏi kim loại 1 bậc tinh khiết, dùng 1 lần | Dr. Jackson, Supplier, Supply Runner, Eleanor, Scavenger | không |
@@ -83,6 +88,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | labeler | Dụng cụ | Máy dán nhãn | 50 | 2x3 | Sửa nhãn món dán được, cất trong Hồ sơ được | Dr. Jackson | không |
 | lancewell-revolver | Súng | - | 240 | 4x3 | Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod | Lower Level Gunsmith, Mercenary | có |
 | liberator-3d-printed-pistol | Súng | Liberator | 40 | 4x3 | Súng nhựa .22 SR, sát thương 15, chính xác 15, tin cậy 15 | - | có |
+| livestock-feed-dispenser | Máy | Máy trộn thức ăn, máy trộn thức ăn | 300 | - | Trộn đồ ăn thành kcal rồi tự cho vật nuôi ăn mỗi đêm. Chứa 40.000 kcal, không tốn điện | Retired Rat Rancher, Retired Aquafarmer, Dr. Jackson | - |
 | magnifying-glass | Dụng cụ | Kính lúp | 50 | 3x3 | Kiểm định món chưa sở hữu | Dr. Jackson | không |
 | meal-cap | Trồng trọt và chăn nuôi | - | 19 | 1x2 | Nấm ăn hợp pháp, 195 kcal | - | không |
 | metal-ingot | Kim loại, phế liệu, đồ in 3D | Thỏi Kim Loại | 50 | 3x2 | Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr | - | không |
@@ -92,6 +98,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | module-bay-expansion-kit | Module và nâng cấp máy | - | 150 | 2x2 | Mở rộng khay module của 1 máy, dùng 1 lần, trừ máy hóa chất | Revolution Raider, Dr. Jackson | không |
 | module-programmer | Máy | - | 500 | 3x3 | Đổi ngẫu nhiên 1 trait của module, tốn 1 điểm. Mỗi đêm nạp 1 điểm, 24 kJ | Rare Merchant, Dr. Jackson, Thief | không |
 | moisture-farm | Máy | - | 350 | 3x3 | 850 ml nước Ghostwater mỗi đêm, 6 kJ | Retired Water Merchant, Dr. Jackson | không |
+| morsel | Trồng trọt và chăn nuôi | - | 30 | 2x1 | Miếng thịt vụn từ 100 g chuột, 275 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | nestfire-compact | Súng | - | 120 | 4x3 | Súng .22 SR, sát thương 20, chính xác 30, tin cậy 30 | Lower Level Gunsmith, Lower Level Citizen | có |
 | neural-core-module-capped | Module và nâng cấp máy | Neural Core (Capped) | 250 | 2x2 | Tốc độ +100%, Quality +50%, điện gấp đôi | - | có |
 | neural-core-module-uncapped | Module và nâng cấp máy | Neural Core (Uncapped) | 1500 | 2x2 | Tốc độ +200%, Quality +100%, điện gấp đôi | Hypertech Smuggler | có |
@@ -102,12 +109,16 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |
 | overclock-module | Module và nâng cấp máy | Overclock | 100 | 2x2 | Tốc độ +36%, điện +44% | Thief, Dr. Jackson, Revolution Raider | không |
 | peacemaker-heavy-smg | Súng | - | 280 | 7x3 | Súng 10mm, sát thương 65, chính xác 50, tin cậy 65 | Revolution Raider, Security Requisition Officer, Upper Level Citizen | có |
+| peat | Trồng trọt và chăn nuôi | - | 25 | 2x2 | Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn | Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief | không |
 | performance-module | Module và nâng cấp máy | - | 70 | 2x2 | Tốc độ +16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
 | plasma-cutter | Dụng cụ | Máy cắt Plasma | 80 | 1x4 | Tháo máy hỏng ra 4 Sắt Vụn | Scavenger, Retired Junker | không |
 | primers | Đạn và nguyên liệu làm đạn | Hạt nổ, hạt nổ | 50 | 3x2 | 1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
 | quality-module | Module và nâng cấp máy | - | 70 | 2x2 | Quality +8%, không tốn tốc độ hay điện | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
 | rampart-dual-action-shotgun | Súng | - | 310 | 7x3 | Súng 12 gauge, sát thương 85, chính xác 50, tin cậy 75 | Security Requisition Officer | có |
-| rat | Trồng trọt và chăn nuôi | Chuột | - | 2x1 | Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm | Retired Rat Rancher | - |
+| rat | Trồng trọt và chăn nuôi | Chuột Cống, Chuột | - | 2x1 | Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm | Retired Rat Rancher | - |
+| raw-meat-small | Trồng trọt và chăn nuôi | - | 65 | - | Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được | - | - |
+| raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
+| recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
 | scrap-metal | Kim loại, phế liệu, đồ in 3D | Sắt Vụn | 10 | 3x2 | Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi | Junker, Scav, Scavenger | không |
 | screwdriver | Dụng cụ | Tua vít | 25 | 1x3 | Tháo ốc từ máy hỏng | Retired Gunsmith, Scavenger, Retired Junker | không |
@@ -115,6 +126,8 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | sealed-water-ration-standard | Nước | Sealed Water Ration | 30 | 2x2 | 750 ml nước Basewater | Retired Winemaker, Water Trader, Scav | không |
 | security-wanted-list | Giấy tờ, quest, đồ đặc biệt | - | - | 2x3 | Danh sách truy nã, báo cáo đúng người thì có thưởng | Officer Lun | - |
 | sentinel-mk-iii | Súng | - | 200 | 4x3 | Súng 10mm, sát thương 30, chính xác 45, tin cậy 42 | Revolution Raider, Security Requisition Officer, Officer Lun, Upper Level Citizen, Lower Level Citizen | có |
+| small-eel-fillet | Trồng trọt và chăn nuôi | - | 68 | - | Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ | - | - |
+| small-morsel | Trồng trọt và chăn nuôi | - | 15 | 1x1 | Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | smugglers-bay | Kho chứa | - | - | - | Kho 5×5, Loan Shark không tịch thu, An Ninh không thấy. Quà của Lou | - | - |
 | stinger-smg | Súng | - | 170 | 7x3 | Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod | Lower Level Gunsmith, Mercenary | có |
 | storage-bay-expansion-kit | Kho chứa | - | 1000 | 2x2 | +2 tab cho Storage Bay, +1 cho bản Extended, tối đa 5 tab | Dr. Jackson | không |

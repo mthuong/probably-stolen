@@ -364,3 +364,15 @@ src: -
 - **Dùng để:** cất đồ, 17×10 ô.
 - **Nâng cấp:** mỗi Storage Bay Expansion Kit thêm 1 tab (bản thường được 2), tối đa 5 tab.
 src: -
+
+## fish-scrap
+- **Cách lấy:** Auto Butcher mổ cá, phần lẻ từ 25 kcal trở lên thành Fish Scrap.
+- **Dùng để:** cho cá ăn thịt và cá ăn tạp ăn.
+
+## peat
+- **Dùng để:** đồ ăn cho người. Soup Kitchen Coordinator hỏi mua 5 hộp.
+- **Lưu ý:** chuột chỉ ăn Peat qua Livestock Feed Dispenser, không ăn hộp thả rời.
+
+## small-eel-fillet
+- **Cách lấy:** Auto Butcher cắt từ Eel hoặc Electric Eel, phần lẻ cứ đủ 250 kcal ra 1 miếng.
+- **Dùng để:** bán. Giá bằng nửa Eel Fillet, là hàng xa xỉ nên Upper Level Visitor cũng mua.

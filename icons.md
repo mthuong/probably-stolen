@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 133 hình vật phẩm và 144 chân dung.
+Hiện có 146 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -36,6 +36,7 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | animal-feces-small | Animal Feces (Small) | Phân Động Vật (Bãi Nhỏ) |
 | aquascan | AquaScan |  |
 | armed-plastic-explosive | Armed Plastic Explosive | bom của Lou |
+| auto-butcher | Auto Butcher | Máy Mổ Thịt Tự Động |
 | backpack-small | Backpack (Small) |  |
 | blender | Blender |  |
 | bloomberry | BloomBerry |  |
@@ -61,11 +62,15 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | dream-cap-nightmare-hydroponic-module | Dream Cap Nightmare Hydroponic Module |  |
 | dream-cap-spores | Dream Cap Spores | Bào Tử Nấm Mộng Ảo |
 | eco-module | Eco Module |  |
+| eel | Eel | Lươn |
+| eel-fillet | Eel Fillet | Phi lê lươn |
+| efficiency-module | Efficiency Module |  |
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | evaporator | Evaporator |  |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
 | fillerweed-production-hydroponic-module | Fillerweed Production Hydroponic Module |  |
+| fish-scrap | Fish Scrap |  |
 | flashlight | Flashlight | Đèn pin |
 | flux-smelting-agent-advanced | Flux Smelting Agent (Advanced) |  |
 | flux-smelting-agent-basic | Flux Smelting Agent (Basic) |  |
@@ -92,6 +97,7 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
 | liberator-3d-printed-pistol | Liberator 3D Printed Pistol |  |
+| livestock-feed-dispenser | Livestock Feed Dispenser | Máy trộn thức ăn |
 | magnifying-glass | Magnifying Glass | Kính lúp |
 | meal-cap | Meal Cap |  |
 | metal-ingot | Metal Ingot | Thỏi Kim Loại, mọi độ tinh khiết chung hình |
@@ -99,8 +105,9 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | metallurgy-manual | Metallurgy Manual |  |
 | mind-reprogrammer | Mind Reprogrammer |  |
 | module-bay-expansion-kit | Module Bay Expansion Kit |  |
-| module-programmer | Module Programmer | wiki chỉ có một phần hình |
+| module-programmer | Module Programmer |  |
 | moisture-farm | Moisture Farm |  |
+| morsel | Morsel |  |
 | nestfire-compact | Nestfire Compact |  |
 | neural-core-module-capped | Neural Core Module (Capped) |  |
 | neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
@@ -111,12 +118,16 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | nutrifruit-seed | Nutrifruit Seed |  |
 | overclock-module | Overclock Module |  |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
+| peat | Peat | Thịt hộp |
 | performance-module | Performance Module |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |
 | primers | Primers | Hạt nổ |
 | quality-module | Quality Module |  |
 | rampart-dual-action-shotgun | Rampart Dual-Action Shotgun |  |
 | rat | Rat | Chuột |
+| raw-meat-small | Raw Meat (Small) | Thịt sống miếng nhỏ |
+| raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
+| recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
 | refinement-module | Refinement Module |  |
 | scrap-metal | Scrap Metal | Sắt Vụn |
 | screwdriver | Screwdriver | Tua vít |
@@ -124,6 +135,8 @@ Hiện có 133 hình vật phẩm và 144 chân dung.
 | sealed-water-ration-standard | Sealed Water Ration (Standard) |  |
 | security-wanted-list | Security Wanted List |  |
 | sentinel-mk-iii | Sentinel Mk. III |  |
+| small-eel-fillet | Small Eel Fillet |  |
+| small-morsel | Small Morsel |  |
 | smugglers-bay | Smuggler's Bay |  |
 | stinger-smg | Stinger SMG |  |
 | storage-bay-expansion-kit | Storage Bay Expansion Kit |  |
