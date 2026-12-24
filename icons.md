@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 126 hình vật phẩm và 144 chân dung.
+Hiện có 127 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -104,6 +104,7 @@ Hiện có 126 hình vật phẩm và 144 chân dung.
 | nutrifruit | Nutrifruit |  |
 | nutrifruit-hydroponic-module | Nutrifruit Hydroponic Module |  |
 | nutrifruit-seed | Nutrifruit Seed |  |
+| overclock-module | Overclock Module |  |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | performance-module | Performance Module |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |

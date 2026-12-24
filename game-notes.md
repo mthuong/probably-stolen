@@ -11,7 +11,8 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Tiếng Việt | Tiếng Anh |
 |---|---|
 | Phễu nạp / phễu xả hàng | Intake Hopper / Outlet Hopper `[đoán]` |
-| Máy Thủy Canh | Hydroponic System |
+| Máy Thủy Canh, Giàn Thủy Canh | Hydroponic System |
+| Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun) | Efficiency / Performance / Quality `[game]` |
 | Máy Lọc Nước | Water Purifier |
 | Máy Nạp Đạn, Máy ép đạn | Ammo Reloading Press |
 | Máy in 3D | 3D Printer |
@@ -56,10 +57,14 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 | Khoáng chất | Lọc được | Không lọc |
 | Hợp với | Bình nhỏ, bước cuối | Bồn lớn, nước cống |
 
-- **Cách tốt nhất:** Sậy Nước trong bồn lớn tới trần của cây (khoảng 98,85%, hoặc khi AquaScan không tăng nữa), rồi mới qua Máy Lọc Nước. Bồn 50 L từ 85% lên Pure: 8 + 12 đêm, dừng ở 97,1% thì 5 + 29 đêm `[tự tính]`.
-- **Máy Lọc Nước** mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. Chưa rõ Bồn Nước có vừa máy không.
+- **Cách tốt nhất:** Sậy Nước trong bồn 50 L, Máy Lọc Nước xử lý từng bình 5 L. Máy trống là rút ngay, không chờ cây lọc xong. Từ 85% lên Pure: 1 máy 26 đêm, 2 máy 16, 4 máy 12 `[tự tính]`.
+- **Chạy liên tục:** 4 máy, mỗi đêm rút 5 L và bù 5 L nước 85%, ra 5 L Pure mỗi đêm `[tự tính]`.
+- **Máy Lọc Nước** mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.
 - Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.
-- **Module cho Sậy Nước:** không cái nào giúp lọc nhanh hơn. Hydroreed Filter Module (105 cr) cho thêm 1 filter 20 cr mỗi lần thu hoạch; Eco Module (100 cr) giảm 32% điện, gắn 3 cái còn 1 kJ mỗi đêm mà vẫn 3 đêm một lứa `[tự tính]`. Máy Thủy Canh chỉ tính một nửa Performance và Quality.
+- **Mô-đun trên Máy Thủy Canh** `[game]`: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.
+- **Tăng tốc:** module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.
+- **Overclock Module** (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.
+- **Advanced Turbo Booster** (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ `[đoán]`.
 - Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ `[tự tính]`.
 - **Moisture Farm:** không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml `[tự tính]`. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.
 - **Đèn UV:** dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.
