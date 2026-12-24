@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Gom wiki/qa/*.md, wiki/items-info.md, game-notes.md và icons.md thành wiki/data.js.
+"""Gom wiki/qa/*.md, wiki/items-info.md, wiki/items-detail.md, game-notes.md và icons.md thành wiki/data.js.
 
 Chạy từ thư mục gốc: python3 tools/build.py
 Chỉ dùng thư viện có sẵn. Báo lỗi và dừng nếu thiếu hình hoặc sơ đồ.
 """
-import html, json, re, sys
+import hashlib, html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 GROUPS = ["Nước", "Rượu", "Trồng trọt và gen", "Máy và module",
           "Đạn và súng", "Nhân vật và quest", "Kho và trao đổi"]
+ITEM_GROUPS = ["Máy", "Module và nâng cấp máy", "Điện và tăng tốc", "Nước",
+               "Rượu", "Trồng trọt và chăn nuôi", "Hóa chất và thuốc", "Đạn và nguyên liệu làm đạn",
+               "Súng", "Kim loại, phế liệu, đồ in 3D", "Dụng cụ", "Kho chứa",
+               "Giấy tờ, quest, đồ đặc biệt"]
 TAGS = {"game": "thấy trong game", "tự tính": "tự tính", "đoán": "đoán"}
 errors = []
 
@@ -116,12 +120,15 @@ def read_info(items, npcs):
     for l in (ROOT / "wiki/items-info.md").read_text().split("\n"):
         if not l.startswith("| ") or l.startswith("| File"):
             continue
-        f, alias, *vals = [c.strip() for c in l.strip().strip("|").split("|")]
+        f, group, alias, *vals = [c.strip() for c in l.strip().strip("|").split("|")]
         if f not in items or f in seen or len(vals) != 5:
             errors.append(f"items-info.md: dòng sai, lạ hoặc trùng: {f}")
             continue
         seen.add(f)
         d = items[f]
+        d["group"] = group
+        if group not in ITEM_GROUPS:
+            errors.append(f"items-info.md: {f} có nhóm lạ {group}")
         d.update({k: v for k, v in zip(("price", "size", "use", "sell", "illegal"), vals) if v != "-"})
         d["alias"] = split(alias) if alias != "-" else []
         errors.extend(f"items-info.md: {f} có người bán lạ {n}" for n in split(d.get("sell", "")) if n not in names)
@@ -129,9 +136,33 @@ def read_info(items, npcs):
         errors.append(f"items-info.md thiếu: {missing}")
 
 
+def read_detail(items):
+    for sec in re.split(r"^## ", (ROOT / "wiki/items-detail.md").read_text(), flags=re.M)[1:]:
+        f, body = sec.split("\n", 1)
+        f = f.strip()
+        if f not in items or "detail" in items[f]:
+            errors.append(f"items-detail.md: mục lạ hoặc trùng: {f}")
+            continue
+        src = re.search(r"^src: (.+)$", body, flags=re.M)
+        url = src.group(1).strip() if src else f"w:items/{f}"
+        items[f]["detail"] = md(re.sub(r"^src: .+$", "", body, flags=re.M))
+        if url != "-":
+            items[f]["src"] = source(url)
+
+
+def check_content(items, pages):
+    """Món không có mục chi tiết thì phải được một bài nhắc tới, để trang món không bị trống."""
+    text = re.sub(r"<[^>]+>", "\n", "\n".join(pages))
+    for f, d in items.items():
+        names = "|".join(re.escape(html.escape(n, quote=False)) for n in [d["name"], *d.get("alias", [])])
+        if "detail" not in d and not re.search(rf"(?<![\w.])(?:{names})(?!\w)", text):
+            errors.append(f"items-detail.md: {f} chưa có nội dung và chưa bài nào nhắc tới")
+
+
 def main():
     items, npcs = read_icons()
     read_info(items, npcs)
+    read_detail(items)
     qa, used = [], set()
     for p in sorted((ROOT / "wiki/qa").glob("*.md")):
         _, head, body = p.read_text().split("---\n", 2)
@@ -160,10 +191,14 @@ def main():
     for sec in re.split(r"^## ", (ROOT / "game-notes.md").read_text(), flags=re.M)[1:]:
         title, body = sec.split("\n", 1)
         notes.append({"title": title.strip(), "html": md(body)})
+    check_content(items, [x["html"] for x in qa + notes])
     if errors:
         sys.exit("LỖI\n" + "\n".join(errors))
-    data = {"groups": GROUPS, "qa": qa, "notes": notes, "items": items, "npcs": npcs}
+    data = {"groups": GROUPS, "itemGroups": ITEM_GROUPS, "qa": qa, "notes": notes, "items": items, "npcs": npcs}
     (ROOT / "wiki/data.js").write_text("window.WIKI = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
+    # Gắn mã theo nội dung, để trình duyệt không dùng lại bản cũ sau khi đăng.
+    page = ROOT / "index.html"
+    page.write_text(re.sub(r'"(wiki/[\w.]+\.(?:js|css))(?:\?v=\w+)?"', lambda m: f'"{m[1]}?v={hashlib.md5((ROOT / m[1]).read_bytes()).hexdigest()[:8]}"', page.read_text()))
     print(f"{len(qa)} câu hỏi, {len(used)} sơ đồ, {len(notes)} mục ghi chú, {len(items)} vật phẩm, {len(npcs)} nhân vật")
 
 

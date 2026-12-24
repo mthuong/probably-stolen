@@ -8,6 +8,21 @@ window.WIKI = {
   "Nhân vật và quest",
   "Kho và trao đổi"
  ],
+ "itemGroups": [
+  "Máy",
+  "Module và nâng cấp máy",
+  "Điện và tăng tốc",
+  "Nước",
+  "Rượu",
+  "Trồng trọt và chăn nuôi",
+  "Hóa chất và thuốc",
+  "Đạn và nguyên liệu làm đạn",
+  "Súng",
+  "Kim loại, phế liệu, đồ in 3D",
+  "Dụng cụ",
+  "Kho chứa",
+  "Giấy tờ, quest, đồ đặc biệt"
+ ],
  "qa": [
   {
    "id": "bao-tu-nam",
@@ -982,6 +997,55 @@ window.WIKI = {
    "html": "<p><strong>Cho bình nước vào Máy Lọc Nước có gắn 4 Refinement Module</strong> (tổng 100 Quality). Nước lên 99,91%, bán 80 cr mỗi lít.</p>\n<ol><li>Lấy nước thô, bẩn cỡ nào cũng được: vòi nước, Moisture Farm hoặc Sealed Water Ration.</li><li>Cho bình nước và một Energy Cell đã sạc vào máy. Mỗi đêm lọc tốn 4 kJ, gắn 4 Refinement thì khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li>Máy lọc ngay trong bình và tự dừng khi đạt giới hạn.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Độ sạch tối đa</th><th>Hạng</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>High-Quality, 60 cr/L</td></tr><tr><td>50</td><td>99,65%</td><td>High-Quality</td></tr><tr><td>100</td><td>99,91%</td><td>Pure, 80 cr/L</td></tr><tr><td>200</td><td>100%</td><td>Pure</td></tr></tbody></table></div>\n<p><strong>Cách khác để đủ 100 Quality:</strong> 1 Neural Core (Capped) và 2 Refinement, hoặc 1 Neural Core (Uncapped), giá 1.500 cr, là hàng cấm nặng.</p>\n<p><strong>Mua ở đâu:</strong> Retired Water Merchant luôn mang Máy Lọc Nước. Dr. Jackson bán khi bạn có nâng cấp Water Trading, và tặng một Energy Cell mỗi lần ghé.</p>"
   },
   {
+   "id": "phan-dong-vat",
+   "q": "Phân Động Vật dùng làm gì?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-24",
+   "icons": [
+    "animal-feces-small",
+    "animal-feces",
+    "animal-feces-large",
+    "rat",
+    "animal-cage",
+    "cleaner-robot",
+    "bottle-of-saltpeter",
+    "gunpowder",
+    "chemical-supplies-common",
+    "npc/retired-rat-rancher"
+   ],
+   "dia": [
+    "animal-feces"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/animal-feces-small",
+     "label": "wikily.gg: animal feces small"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/animal-feces",
+     "label": "wikily.gg: animal feces"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/animal-feces-large",
+     "label": "wikily.gg: animal feces large"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/health",
+     "label": "wikily.gg: health"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/cleaner-robot",
+     "label": "wikily.gg: cleaner robot"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    }
+   ],
+   "html": "<p><strong>Gần như là rác: giá 0 cr, nên dọn khỏi Animal Cage.</strong> Công dụng duy nhất là lấy Organic Waste để làm Saltpeter, nguyên liệu của Gunpowder.</p>\n<div class=\"table\"><table><thead><tr><th>Loại</th><th>Chuột nặng</th><th>Tan ra</th></tr></thead><tbody><tr><td>Animal Feces (Small)</td><td>dưới 600 g</td><td>10 ml Organic Waste, 4 ml Microbes</td></tr><tr><td>Animal Feces</td><td>600 g đến dưới 1 kg</td><td>20 ml Organic Waste, 8 ml Microbes</td></tr><tr><td>Animal Feces (Large)</td><td>từ 1 kg</td><td>40 ml Organic Waste, 16 ml Microbes</td></tr></tbody></table></div>\n<ul><li><strong>Vì sao phải dọn:</strong> phân và xác chuột phủ từ 1/4 lồng thì chuột dễ bệnh hơn.</li><li><strong>Dọn tự động:</strong> đặt Cleaner Robot (250 cr, Retired Rat Rancher) vào lồng.</li><li><strong>Làm Saltpeter:</strong> Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Một bãi nhỏ chỉ ra khoảng 2,5 ml <span class=\"tag tag-1\">tự tính</span>, nên mua Saltpeter tiện hơn.</li><li>Wiki không ghi hòa tan phân bằng máy nào, cũng không ghi nguồn Mineral. Không thấy công thức phân bón.</li></ul>"
+  },
+  {
    "id": "pheu-nap-xa",
    "q": "Phễu nạp hàng và phễu xả hàng dùng làm gì?",
    "group": "Máy và module",
@@ -1254,6 +1318,10 @@ window.WIKI = {
    "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>"
   },
   {
+   "title": "Chăn nuôi",
+   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>"
+  },
+  {
    "title": "Lò Luyện Kim",
    "html": "<p>Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Metal Ore</td><td>High</td><td><strong>+200%</strong> (rẻ nhất)</td></tr><tr><td>1 Ore + 1 Scrap</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Scrap Metal</td><td>Low</td><td>+400%</td></tr><tr><td>3 Ore + module Blast (2 thỏi)</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<p>Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.</p>"
   },
@@ -1278,26 +1346,39 @@ window.WIKI = {
   "10mm-ammunition": {
    "name": "10mm Ammunition",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "30",
    "size": "1x1",
    "use": "Đạn 10mm thường, 1 nắm 30 lần dùng",
-   "sell": "Mercenary, Lower Level Gunsmith, Security Requisition Officer",
+   "sell": "Mercenary, Lower Level Gunsmith, Security Requisition Officer, Upper Level Citizen, Lower Level Citizen, Old Scav",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 đầu đạn 10mm, 1 vỏ 10mm, 3 Gunpowder, 1 Primers, 30 công.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 33%, thùng hàng An Ninh tối đa 2 nắm, mỗi nắm 55%.</li><li><strong>Dùng cho:</strong> Ironcraft 10, Sentinel Mk. III, Decker Heavy SMG, Peacemaker Heavy SMG.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/10mm-ammunition",
+    "label": "wikily.gg: 10mm ammunition"
+   }
   },
   "10mm-ammunition-ap": {
    "name": "10mm Ammunition (AP)",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "36",
    "size": "1x1",
    "use": "Đạn 10mm xuyên giáp, 1 nắm 36 lần dùng",
-   "sell": "Mercenary, Security Requisition Officer, Upper Level Citizen",
+   "sell": "Mercenary, Security Requisition Officer, Upper Level Citizen, Old Scav, Officer Lun",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 10mm Projectiles (AP), 1 vỏ 10mm, 3 Gunpowder, 1 Primers, 36 công.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 33%, thùng hàng An Ninh tối đa 2 nắm, mỗi nắm 55%.</li><li><strong>Dùng cho:</strong> Ironcraft 10, Sentinel Mk. III, Decker Heavy SMG, Peacemaker Heavy SMG. Xuyên được áo giáp.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung, nặng hơn đạn 10mm thường.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/10mm-ammunition-ap",
+    "label": "wikily.gg: 10mm ammunition ap"
+   }
   },
   "10mm-projectiles-ap": {
    "name": "10mm Projectiles (AP)",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "140",
    "size": "2x2",
    "use": "Đầu đạn 10mm AP, 1 nắm 20 lần dùng",
@@ -1305,61 +1386,97 @@ window.WIKI = {
    "illegal": "có",
    "alias": [
     "10mm AP Projectiles"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Retired Gunsmith bán khi đã có nâng cấp Ammo Reloading và giấy phép vũ khí II.</li><li><strong>Tự làm:</strong> 3D Printer, 1 Metal Ingot ra 10–32 lần dùng tùy độ tinh khiết. Cần chip 10mm AP Projectiles, Metal Printer Module và CNC Module.</li><li><strong>Dùng để:</strong> làm 10mm Ammunition (AP), mỗi viên tốn 1.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/10mm-projectiles-ap",
+    "label": "wikily.gg: 10mm projectiles ap"
+   }
   },
   "12-gauge-ammunition": {
    "name": "12 Gauge Ammunition",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "40",
    "size": "1x2",
    "use": "Đạn 12 gauge cho Rampart và Double Barrel, 40 lần dùng",
    "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 đầu đạn 12 gauge, 1 vỏ 12 gauge, 4 Gunpowder, 1 Primers, 40 công.</li><li><strong>Dùng cho:</strong> Rampart Dual-Action Shotgun, Double Barrel Shotgun.</li><li><strong>Lưu ý:</strong> còn có bản AP (46 cr) và bản không sát thương (34 cr).</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/12-gauge-ammunition",
+    "label": "wikily.gg: 12 gauge ammunition"
+   }
   },
   "22-sr-ammunition": {
    "name": ".22 SR Ammunition",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "20",
    "size": "1x1",
    "use": "Đạn .22 SR thường, 1 nắm 20 lần dùng",
    "sell": "Lower Level Gunsmith, Lower Level Citizen",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 đầu đạn .22 SR, 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 20 công.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 33%. Chọn nghề Gunsmith thì có sẵn 5 nắm.</li><li><strong>Dùng cho:</strong> Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/22-sr-ammunition",
+    "label": "wikily.gg: 22 sr ammunition"
+   }
   },
   "22-sr-ammunition-ap": {
    "name": ".22 SR Ammunition (AP)",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "26",
    "size": "1x1",
    "use": "Đạn .22 SR xuyên giáp, 1 nắm 26 lần dùng",
    "sell": "Lower Level Citizen",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 đầu đạn .22 SR (AP), 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 26 công.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 33%.</li><li><strong>Dùng cho:</strong> Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG. Xuyên được áo giáp.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/22-sr-ammunition-ap",
+    "label": "wikily.gg: 22 sr ammunition ap"
+   }
   },
   "22-sr-ammunition-non-lethal": {
    "name": ".22 SR Ammunition (Non-Lethal)",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "14",
    "size": "1x1",
    "use": "Đạn .22 SR đầu cao su, không gây chết, 14 lần dùng",
    "sell": "Lower Level Citizen",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Ammo Reloading Press, 1 .22 SR Projectiles (Non-Lethal), 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 14 công. Đây là loại đạn nạp nhanh nhất.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 33%. Chọn nghề Gunsmith thì có sẵn 6 nắm.</li><li><strong>Dùng cho:</strong> Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG.</li><li><strong>Lưu ý:</strong> là loại đạn .22 SR duy nhất không phải hàng cấm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/22-sr-ammunition-non-lethal",
+    "label": "wikily.gg: 22 sr ammunition non lethal"
+   }
   },
   "22-sr-projectiles-non-lethal": {
    "name": ".22 SR Projectiles (Non-Lethal)",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "10",
    "size": "2x2",
    "use": "Đầu đạn .22 SR không sát thương, 1 nắm 20 lần dùng",
    "sell": "Retired Gunsmith",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Retired Gunsmith bán khi đã có nâng cấp Ammo Reloading. Gói khởi đầu của nâng cấp này cũng tặng.</li><li><strong>Tự làm:</strong> 3D Printer, 1 3D Printing Filament ra 80 lần dùng, cần chip x80 .22 SR Non-Lethal Projectiles.</li><li><strong>Dùng để:</strong> làm .22 SR Ammunition (Non-Lethal), mỗi viên tốn 1.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/22-sr-projectiles-non-lethal",
+    "label": "wikily.gg: 22 sr projectiles non lethal"
+   }
   },
   "3d-printer": {
    "name": "3D Printer",
    "note": "Máy in 3D",
+   "group": "Máy",
    "price": "350",
    "size": "3x3",
    "use": "In đồ theo chip qua đêm, 8 kJ mỗi đêm. Đồ kim loại cần Metal Printer Module",
@@ -1373,6 +1490,7 @@ window.WIKI = {
   "3d-printer-chip-ammo": {
    "name": "3D Printer Chip (Ammo)",
    "note": "chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "use": "Chip in đầu đạn hoặc vỏ đạn, dùng mãi. Giá tùy loại: 150–300 cr",
    "sell": "Retired Gunsmith, Dr. Jackson",
    "alias": [
@@ -1382,6 +1500,7 @@ window.WIKI = {
   "3d-printer-chip-x3-wine-bottle": {
    "name": "3D Printer Chip (x3 Wine Bottle)",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "60",
    "size": "1x1",
    "use": "In 3 Wine Bottle từ 1 Glass Cullet, 1 đêm",
@@ -1394,6 +1513,7 @@ window.WIKI = {
   "3d-printing-filament": {
    "name": "3D Printing Filament",
    "note": "Nhựa In 3D",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "12",
    "size": "2x2",
    "use": "Nhựa cho máy in 3D",
@@ -1406,16 +1526,23 @@ window.WIKI = {
   "advanced-chemistry-manual": {
    "name": "Advanced Chemistry Manual",
    "note": "",
+   "group": "Hóa chất và thuốc",
    "price": "100",
    "size": "2x3",
    "use": "Công thức Charcoal, Saltpeter và Gunpowder",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> đọc công thức Charcoal, Saltpeter và Gunpowder ngay trong game.</li><li><strong>Lưu ý:</strong> wiki không nói phải có sách mới pha được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/chemistry",
+    "label": "wikily.gg: chemistry"
+   }
   },
   "advanced-turbo-booster": {
    "name": "Advanced Turbo Booster",
    "note": "",
+   "group": "Điện và tăng tốc",
    "price": "300",
    "size": "3x2",
    "use": "Làm xong ngay 1 chu kỳ máy, cứ 3 đêm dùng được 1 lần, không mất. Sạc 5 kJ mỗi đêm",
@@ -1428,6 +1555,7 @@ window.WIKI = {
   "agewell": {
    "name": "AgeWell",
    "note": "",
+   "group": "Máy",
    "price": "350",
    "size": "3x3",
    "use": "Rượu đặt trong máy được ủ thêm 1 ngày mỗi đêm, 24 kJ",
@@ -1438,6 +1566,7 @@ window.WIKI = {
   "ammo-reloading-press": {
    "name": "Ammo Reloading Press",
    "note": "Máy Nạp Đạn",
+   "group": "Máy",
    "price": "150",
    "size": "3x4",
    "use": "Ép đạn qua đêm, 6 kJ. Làm sạch được vỏ đã bắn",
@@ -1449,9 +1578,71 @@ window.WIKI = {
     "máy nạp đạn"
    ]
   },
+  "animal-cage": {
+   "name": "Animal Cage",
+   "note": "Lồng nuôi",
+   "group": "Máy",
+   "price": "250",
+   "size": "4x3",
+   "use": "Nuôi chuột trong lưới 10x3, không tốn điện",
+   "sell": "Retired Rat Rancher",
+   "alias": [
+    "Lồng nuôi"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Retired Rat Rancher lần nào ghé cũng mang theo. Nâng cấp Ranching (750 cr) tặng 1 lồng, 1 máy cho ăn và 6 Rat.</li><li><strong>Dùng để:</strong> nuôi chuột trong lưới 10×3, có ô gắn máy cho ăn và Auto Butcher. Không tốn điện.</li><li><strong>Nâng cấp:</strong> mỗi Metal Ingot thêm 1 hàng (tối đa 8) và 20 độ bền. Scrap Metal sửa 50% độ bền tối đa.</li><li><strong>Lưu ý:</strong> độ bền giảm mỗi đêm theo tổng kích thước con vật. Dưới 20 thì chuột có thể sổng: 6% mỗi đêm ở mức 19, lên 25% ở mức 0.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/machines/animal-cage",
+    "label": "wikily.gg: animal cage"
+   }
+  },
+  "animal-feces": {
+   "name": "Animal Feces",
+   "note": "Phân Động Vật",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "0",
+   "size": "1x1",
+   "use": "Phân của chuột từ 600 g đến dưới 1 kg. Tan ra 20 ml Organic Waste và 8 ml Microbes. Không bán được",
+   "illegal": "không",
+   "alias": [
+    "Phân Động Vật"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 600 g đến dưới 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> gần như là rác. Chỉ có ích khi lấy Organic Waste làm Saltpeter.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/animal-feces",
+    "label": "wikily.gg: animal feces"
+   }
+  },
+  "animal-feces-large": {
+   "name": "Animal Feces (Large)",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "0",
+   "size": "2x1",
+   "use": "Phân của chuột từ 1 kg. Tan ra 40 ml Organic Waste và 16 ml Microbes. Không bán được",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> gần như là rác. Loại này cho nhiều Organic Waste nhất để làm Saltpeter.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/animal-feces-large",
+    "label": "wikily.gg: animal feces large"
+   }
+  },
+  "animal-feces-small": {
+   "name": "Animal Feces (Small)",
+   "note": "Phân Động Vật (Bãi Nhỏ)",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "0",
+   "size": "1x1",
+   "use": "Phân của chuột dưới 600 g. Tan ra 10 ml Organic Waste và 4 ml Microbes. Không bán được",
+   "illegal": "không",
+   "alias": [
+    "Phân Động Vật (Bãi Nhỏ)"
+   ]
+  },
   "aquascan": {
    "name": "AquaScan",
    "note": "",
+   "group": "Nước",
    "price": "200",
    "size": "2x3",
    "use": "Đo độ sạch và tạp chất của nước, dùng mãi",
@@ -1462,13 +1653,20 @@ window.WIKI = {
   "armed-plastic-explosive": {
    "name": "Armed Plastic Explosive",
    "note": "bom của Lou",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "size": "3x3",
    "use": "Bom Lou cài trong cửa hàng, hẹn nổ lúc nửa đêm",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Lou giấu vào một thùng chứa của bạn, hai đêm sau lần ghé buổi sáng.</li><li><strong>Dùng để:</strong> không dùng hay bán được. Bấm kích hoạt để gỡ bom.</li><li><strong>Lưu ý:</strong> nổ lúc nửa đêm. Khác với Plastic Explosive mua bán được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/armed-plastic-explosive",
+    "label": "wikily.gg: armed plastic explosive"
+   }
   },
   "backpack-small": {
    "name": "Backpack (Small)",
    "note": "",
+   "group": "Kho chứa",
    "price": "300",
    "size": "3x4",
    "use": "Ba lô nhỏ, chứa 6×6 ô",
@@ -1479,6 +1677,7 @@ window.WIKI = {
   "blender": {
    "name": "Blender",
    "note": "",
+   "group": "Máy",
    "price": "200",
    "size": "3x3",
    "use": "Xay nguyên liệu, mất 35% lượng. Gắn 1–4 Chemical Equipment Module còn mất 20/10/5/0%",
@@ -1489,6 +1688,7 @@ window.WIKI = {
   "bloomberry": {
    "name": "BloomBerry",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "14",
    "size": "2x2",
    "use": "Quả làm rượu, 150 kcal",
@@ -1499,6 +1699,7 @@ window.WIKI = {
   "bloomberry-seed": {
    "name": "Bloomberry Seed",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "40",
    "size": "1x1",
    "use": "Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch",
@@ -1506,11 +1707,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Hạt BloomBerry"
-   ]
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> trồng trong Hydroponic System ra BloomBerry.</li><li><strong>Lưu ý:</strong> nước càng sạch quả càng tốt. Đặc tính Fertile tăng khả năng trả lại hạt. Muốn bỏ cây thì dùng Hatchet.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bloomberry-seed",
+    "label": "wikily.gg: bloomberry seed"
+   }
   },
   "blue-labeler": {
    "name": "Blue Labeler",
    "note": "Máy dán nhãn xanh",
+   "group": "Dụng cụ",
    "price": "50",
    "size": "2x3",
    "use": "Đổi tên món bạn sở hữu, cất trong Hồ sơ được",
@@ -1518,53 +1725,83 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Máy dán nhãn xanh"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ranching, nghề Rat Wrangler.</li><li><strong>Dùng để:</strong> đổi tên bất kỳ món nào bạn sở hữu, ví dụ đánh dấu từng con Rat hoặc từng bình nước.</li><li><strong>Lưu ý:</strong> Dr. Jackson chỉ bán khi bạn chưa có.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/blue-labeler",
+    "label": "wikily.gg: blue labeler"
+   }
   },
   "bottle-of-saltpeter": {
    "name": "Bottle of Saltpeter",
    "note": "",
+   "group": "Hóa chất và thuốc",
    "price": "1",
    "size": "1x1",
    "use": "Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted)",
    "illegal": "không",
    "alias": [
     "Saltpeter"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.</li><li><strong>Tự làm:</strong> trộn Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Tốn công, mua tiện hơn.</li><li><strong>Dùng để:</strong> làm Gunpowder, chiếm 15 trong 20 phần: 15 Saltpeter, 3 Than, 2 Lưu huỳnh. Một chai 150 ml pha được 200 ml, ép bằng Chem Finisher 4 lần <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lưu ý:</strong> bản thân chai không phải hàng cấm, chỉ gói chứa nó mới bị cấm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
+    "label": "wikily.gg: bottle of saltpeter"
+   }
   },
   "bottle-of-sulfur": {
    "name": "Bottle of Sulfur",
    "note": "Lưu huỳnh",
+   "group": "Hóa chất và thuốc",
    "price": "3",
    "size": "1x2",
    "use": "Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common)",
    "illegal": "không",
    "alias": [
     "Lưu huỳnh"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở Chemical Supplies (Common), 50 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ.</li><li><strong>Dùng để:</strong> làm Gunpowder, chiếm 2 trong 20 phần. Một chai 250 ml đủ cho hơn 12 mẻ dùng 1 chai Saltpeter <span class=\"tag tag-1\">tự tính</span>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bottle-of-sulfur",
+    "label": "wikily.gg: bottle of sulfur"
+   }
   },
   "bottle-of-water-large": {
    "name": "Bottle of Water (Large)",
    "note": "",
+   "group": "Nước",
    "price": "9",
    "size": "2x4",
    "use": "Chai 2 L",
-   "sell": "Spacer, Lower Level Citizen, Corporate Representative",
+   "sell": "Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> Bottle Printer đã nâng cấp 9 lần. Trang vật phẩm ghi tốn 11 kJ, trang máy ghi 9 kJ.</li><li><strong>Dùng để:</strong> chứa 2 L nước, bán cho Spacer và khách mua nước.</li><li><strong>Lưu ý:</strong> chai tự in là loại Shabby, phần giá vỏ chai bị trừ 75%.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bottle-of-water-large",
+    "label": "wikily.gg: bottle of water large"
+   }
   },
   "bottle-printer": {
    "name": "Bottle Printer",
    "note": "",
+   "group": "Máy",
    "price": "100",
    "size": "2x3",
    "use": "In chai nước ngay lập tức, 4 kJ cho chai nhỏ",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Dr. Jackson bán khi có nâng cấp Water Trading, lần nào ghé cũng có nếu bạn chưa sở hữu. Nghề Water Merchant có sẵn 1 máy.</li><li><strong>Dùng để:</strong> in chai rỗng ngay lập tức: nhỏ 4 kJ, vừa 5 kJ (cần 3 nâng cấp), lớn 9 kJ (cần 9 nâng cấp). Mỗi Electronic Parts (Common) là 1 nâng cấp.</li><li><strong>Lưu ý:</strong> chai in ra là loại Shabby, phần giá vỏ chai bị trừ 75%. Chai làm bằng 3D Printer thì không bị.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/machines/bottle-printer",
+    "label": "wikily.gg: bottle printer"
+   }
   },
   "brass-casings": {
    "name": "Brass Casings",
    "note": "hộp vỏ đạn, chung hình cho .22 SR và 10mm",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "80",
    "size": "4x3",
    "use": "Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr",
@@ -1575,6 +1812,7 @@ window.WIKI = {
   "chem-finisher": {
    "name": "Chem Finisher",
    "note": "",
+   "group": "Máy",
    "price": "300",
    "size": "3x3",
    "use": "Ép hóa chất thành viên, lọ, ống tiêm hoặc thuốc súng ngay, không cần điện",
@@ -1585,6 +1823,7 @@ window.WIKI = {
   "chemical-equipment-module": {
    "name": "Chemical Equipment Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "250",
    "size": "2x2",
    "use": "Module cho máy hóa chất. Heating Plate: 1 cái lên 160 °C, 2 cái chỉnh được nhiệt",
@@ -1597,26 +1836,49 @@ window.WIKI = {
   "chemical-supplies-common": {
    "name": "Chemical Supplies (Common)",
    "note": "",
+   "group": "Hóa chất và thuốc",
    "price": "50",
    "size": "3x2",
    "use": "Gói hóa chất: cồn, Lipobond, axit, bazơ, lưu huỳnh, men xúc tác",
-   "sell": "Thief, Revolution Raider, Retired Chemist",
+   "sell": "Thief, Revolution Raider, Retired Chemist, Scavenger",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Mở ra:</strong> 2 Mini Alcohol Bottle và 1 chai mỗi loại: Lipobond Agent, Acidic Solution, Basic Solution, Sulfur, Catalytic Culture.</li><li><strong>Cách lấy khác:</strong> gói khởi đầu của Retired Chemist, đổi đồ với Scav Addict tối đa 2 gói (8% mỗi gói), tủ tang vật An Ninh tối đa 2 gói (75%), thùng hàng Medical Bay tối đa 3 gói (75%).</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/chemical-supplies-common",
+    "label": "wikily.gg: chemical supplies common"
+   }
   },
   "chemical-supplies-restricted": {
    "name": "Chemical Supplies (Restricted)",
    "note": "",
+   "group": "Hóa chất và thuốc",
    "price": "100",
    "size": "3x2",
    "use": "Gói hóa chất: 1 Saltpeter, 1 Reducing Agent, 2 N-Methylol Base",
    "sell": "Revolution Raider, Retired Chemist",
    "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Mở ra:</strong> 2 chai N-Methylol Base, 1 chai Reducing Agent, 1 Bottle of Saltpeter.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 50%, thùng hàng Medical Bay 50%.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung. Shady Merchant có mua lại.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/chemical-supplies-restricted",
+    "label": "wikily.gg: chemical supplies restricted"
+   }
+  },
+  "cleaner-robot": {
+   "name": "Cleaner Robot",
+   "note": "",
+   "group": "Máy",
+   "price": "250",
+   "size": "3x2",
+   "use": "Đặt trong Animal Cage để tự nhặt phân, không tốn điện",
+   "sell": "Retired Rat Rancher",
    "alias": []
   },
   "crowbar": {
    "name": "Crowbar",
    "note": "Xà beng",
+   "group": "Dụng cụ",
    "price": "75",
    "size": "6x1",
    "use": "Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến",
@@ -1624,11 +1886,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Xà beng"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> bãi phế liệu 0,3% mỗi lần lục, thùng hàng Engineering Foundry 50%.</li><li><strong>Dùng để:</strong> phá đống rác cần dụng cụ. Xà beng gãy và ra 3 Electronic Parts (Common). Sawyer có lần xin một cái.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/crowbar",
+    "label": "wikily.gg: crowbar"
+   }
   },
   "current-converter": {
    "name": "Current Converter",
    "note": "Bộ chuyển đổi điện",
+   "group": "Điện và tăng tốc",
    "price": "300",
    "size": "1x2",
    "use": "Thay pin, lấy điện lưới 1,5 cr/kJ",
@@ -1641,6 +1909,7 @@ window.WIKI = {
   "decker-heavy-smg": {
    "name": "Decker Heavy SMG",
    "note": "",
+   "group": "Súng",
    "price": "200",
    "size": "7x3",
    "use": "Súng 10mm, sát thương 60, chính xác 45, tin cậy 40, 8 khe mod",
@@ -1651,15 +1920,22 @@ window.WIKI = {
   "disposable-turbo-booster": {
    "name": "Disposable Turbo Booster",
    "note": "",
+   "group": "Điện và tăng tốc",
    "price": "35",
    "size": "3x2",
    "use": "Làm xong ngay 1 chu kỳ máy, dùng 1 lần",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> không bán ở quầy. Bãi phế liệu 0,3% mỗi lần lục, thùng hàng Engineering Foundry tối đa 2 cái (25% mỗi cái), bên trong Ruined Machine 20%.</li><li><strong>Dùng để:</strong> máy làm xong ngay chu kỳ đang chạy. Dùng lên Hypertech Turbo Booster thì nạp thêm 15 điểm.</li><li><strong>Lưu ý:</strong> bỏ đủ nguyên liệu vào máy trước khi dùng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-turbo-booster",
+    "label": "wikily.gg: disposable turbo booster"
+   }
   },
   "double-barrel-shotgun": {
    "name": "Double Barrel Shotgun",
    "note": "",
+   "group": "Súng",
    "price": "100",
    "size": "7x2",
    "use": "Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60",
@@ -1672,6 +1948,7 @@ window.WIKI = {
   "dream-cap": {
    "name": "Dream Cap",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "23",
    "size": "1x2",
    "use": "Nấm, nguyên liệu hóa chất, 97 kcal",
@@ -1682,6 +1959,7 @@ window.WIKI = {
   "dream-cap-neutralizer-hydroponic-module": {
    "name": "Dream Cap Neutralizer Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "150",
    "size": "1x4",
    "use": "Dream Cap thành Meal Cap, +2 nấm. Máy nhanh hơn 15%, bớt 15% điện",
@@ -1690,11 +1968,13 @@ window.WIKI = {
    "alias": [
     "Dream Cap Neutralizer",
     "Module Neutralizer"
-   ]
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> gắn vào Hydroponic System trước khi trồng Dream Cap Spores, thu Meal Cap hợp pháp thay vì Dream Cap. Mỗi module thêm 2 nấm.</li><li><strong>Lưu ý:</strong> gắn chung với module Nightmare thì Neutralizer thắng.</li></ul>"
   },
   "dream-cap-nightmare-hydroponic-module": {
    "name": "Dream Cap Nightmare Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "150",
    "size": "1x2",
    "use": "Dream Cap thành Nightmare Cap. Máy chậm 33%, điện +50%",
@@ -1703,11 +1983,13 @@ window.WIKI = {
    "alias": [
     "Dream Cap Nightmare",
     "Module Nightmare"
-   ]
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> gắn vào Hydroponic System trước khi trồng Dream Cap Spores, thu Nightmare Cap để làm Nightmare Dust.</li><li><strong>Lưu ý:</strong> module và nấm đều là hàng cấm. Đừng gắn chung với Dream Cap Neutralizer vì Neutralizer sẽ thắng.</li></ul>"
   },
   "dream-cap-spores": {
    "name": "Dream Cap Spores",
    "note": "Bào Tử Nấm Mộng Ảo",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "24",
    "size": "1x1",
    "use": "Bào tử trồng Dream Cap",
@@ -1720,16 +2002,23 @@ window.WIKI = {
   "eco-module": {
    "name": "Eco Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "100",
    "size": "2x2",
    "use": "Điện −32%, tốc độ −16%",
-   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "sell": "Thief, Dr. Jackson, Revolution Raider, Rare Merchant",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 16%, bãi phế liệu 0,2%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.</li><li><strong>Dùng để:</strong> giảm điện 32% cho mọi loại máy, đổi lại chậm 16%.</li><li><strong>Lưu ý:</strong> module dùng chung có từ ngày 21.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/eco-module",
+    "label": "wikily.gg: eco module"
+   }
   },
   "energy-cell": {
    "name": "Energy Cell",
    "note": "Pin",
+   "group": "Điện và tăng tốc",
    "price": "110",
    "size": "1x2",
    "use": "Pin 100 kJ, sạc lại được",
@@ -1740,46 +2029,67 @@ window.WIKI = {
   "energy-cell-mk-ii": {
    "name": "Energy Cell (Mk. II)",
    "note": "",
+   "group": "Điện và tăng tốc",
    "price": "280",
    "size": "1x2",
    "use": "Pin 250 kJ, sạc lại được",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> thùng hàng Engineering Foundry (sạc một phần), tháo Ruined Machine cỡ vừa và lớn.</li><li><strong>Dùng để:</strong> cấp điện cho máy, chứa gấp 2,5 lần Energy Cell thường. Sạc bằng Recharger hoặc đặt cạnh PowerBloc.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/energy-cell-mk-ii",
+    "label": "wikily.gg: energy cell mk ii"
+   }
   },
   "evaporator": {
    "name": "Evaporator",
    "note": "",
+   "group": "Máy",
    "price": "300",
    "size": "3x3",
    "use": "Làm bay hơi 300 ml mỗi đêm",
    "sell": "Retired Chemist, Retired Water Merchant",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Nâng cấp:</strong> gắn Evaporator Solvent Recovery Module thì thu lại được cồn.</li></ul>"
   },
   "evaporator-solvent-recovery-module": {
    "name": "Evaporator Solvent Recovery Module",
    "note": "vài module khác dùng chung hình",
+   "group": "Module và nâng cấp máy",
    "price": "275",
    "size": "1x4",
    "use": "Evaporator thu lại cồn. Quality +50%, điện +25%",
    "sell": "Retired Chemist",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> gắn vào Evaporator để chỉ thu lại cồn, chất lượng cao hơn 50%, tốn thêm 25% điện. Hợp khi pha chế nhiều và muốn dùng lại cồn.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/evaporator-solvent-recovery-module",
+    "label": "wikily.gg: evaporator solvent recovery module"
+   }
   },
   "fillerweed-production-hydroponic-module": {
    "name": "Fillerweed Production Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "115",
    "size": "1x4",
    "use": "+4 Fillerweed mỗi vụ nhưng không trả hạt. Điện +25%",
    "sell": "Retired Farmer, Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 25%.</li><li><strong>Dùng để:</strong> gắn vào Hydroponic System, thêm 4 Fillerweed mỗi vụ.</li><li><strong>Lưu ý:</strong> không trả hạt, tốn thêm 25% điện, gắn nhiều cái không cộng dồn. Chỉ tác dụng với Fillerweed.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/fillerweed-production-hydroponic-module",
+    "label": "wikily.gg: fillerweed production hydroponic module"
+   }
   },
   "flashlight": {
    "name": "Flashlight",
    "note": "Đèn pin",
+   "group": "Dụng cụ",
    "price": "40",
    "size": "3x1",
    "use": "Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu",
@@ -1792,26 +2102,39 @@ window.WIKI = {
   "flux-smelting-agent-advanced": {
    "name": "Flux Smelting Agent (Advanced)",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "300",
    "size": "2x2",
    "use": "Nâng thỏi kim loại 1 bậc tinh khiết, dùng mãi",
    "sell": "Rare Merchant, Revolution Raider",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson đêm thứ Hai đặc biệt, giá +150%. Thùng hàng Engineering Foundry 12%, đổi đồ với Scav Addict 1%, quà lớn dịp Giáng sinh.</li><li><strong>Dùng để:</strong> để trong Furnace, mọi thỏi kim loại đều lên 1 bậc tinh khiết.</li><li><strong>Lưu ý:</strong> không mất khi dùng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/flux-smelting-agent-advanced",
+    "label": "wikily.gg: flux smelting agent advanced"
+   }
   },
   "flux-smelting-agent-basic": {
    "name": "Flux Smelting Agent (Basic)",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "4",
    "size": "1x1",
    "use": "Nâng thỏi kim loại 1 bậc tinh khiết, dùng 1 lần",
-   "sell": "Dr. Jackson, Supplier, Supply Runner",
+   "sell": "Dr. Jackson, Supplier, Supply Runner, Eleanor, Scavenger",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> bãi phế liệu 1,9%, thùng hàng Engineering Foundry tối đa 3 cái, mỗi cái 50%.</li><li><strong>Dùng để:</strong> bỏ vào Furnace để thỏi kim loại lên 1 bậc tinh khiết.</li><li><strong>Lưu ý:</strong> chỉ mất khi module của lò chưa tự đạt được bậc đó.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/flux-smelting-agent-basic",
+    "label": "wikily.gg: flux smelting agent basic"
+   }
   },
   "furnace": {
    "name": "Furnace",
    "note": "Lò Luyện Kim",
+   "group": "Máy",
    "price": "200",
    "size": "3x3",
    "use": "Mỗi đêm nấu 2 quặng hoặc sắt vụn thành 1 thỏi kim loại",
@@ -1825,16 +2148,23 @@ window.WIKI = {
   "furnace-module-junk-processing": {
    "name": "Furnace Module (Junk Processing)",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "120",
    "size": "1x4",
    "use": "Lò biến 6 Junk thành 4 Sắt Vụn",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 20%.</li><li><strong>Dùng để:</strong> gắn vào Furnace để nấu 6 Junk thành 4 Scrap Metal. Lợi khi hay lục bãi phế liệu vì Junk chiếm hơn nửa số đồ nhặt được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/furnace-module-junk-processing",
+    "label": "wikily.gg: furnace module junk processing"
+   }
   },
   "glass-cullet": {
    "name": "Glass Cullet",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "15",
    "size": "2x2",
    "use": "Nguyên liệu in chai thủy tinh",
@@ -1845,16 +2175,23 @@ window.WIKI = {
   "glass-shard": {
    "name": "Glass Shard",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "2",
    "size": "3x1",
    "use": "Nhặt ở bãi phế liệu, Recycler đổi 10 mảnh ra 1 Glass Cullet",
    "sell": "Eleanor",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> nhặt ở bãi phế liệu, 1,9% mỗi lần lục.</li><li><strong>Dùng để:</strong> Recycler đổi mỗi mảnh ra 10% của 1 Glass Cullet. Quấn băng gạc thì thành Glass Shiv, băng không mất.</li><li><strong>Lưu ý:</strong> chỉ Station Tourist và Merchant mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/glass-shard",
+    "label": "wikily.gg: glass shard"
+   }
   },
   "gunpowder": {
    "name": "Gunpowder",
    "note": "Thuốc súng",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "90",
    "size": "2x3",
    "use": "60 lần dùng. Mỗi viên .22 SR tốn 2, 10mm tốn 3, 12 gauge tốn 4",
@@ -1868,6 +2205,7 @@ window.WIKI = {
   "gutterflow-pellet": {
    "name": "Gutterflow Pellet",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "40",
    "size": "2x2",
    "use": "Thức ăn cho cá, 4.000 kcal. Quá 25% khẩu phần thì thịt cá mất 75% giá",
@@ -1878,6 +2216,7 @@ window.WIKI = {
   "gutterflow-press": {
    "name": "Gutterflow Press",
    "note": "",
+   "group": "Máy",
    "price": "300",
    "size": "2x3",
    "use": "Lắp vào Máy Lọc Nước, ép chất thải hữu cơ thành thức ăn cá",
@@ -1888,6 +2227,7 @@ window.WIKI = {
   "hatchet": {
    "name": "Hatchet",
    "note": "Rìu",
+   "group": "Dụng cụ",
    "price": "55",
    "size": "4x2",
    "use": "Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến",
@@ -1895,11 +2235,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Rìu"
-   ]
+   ],
+   "detail": "<ul><li><strong>Tự làm:</strong> 3D Printer, 4 Scrap Metal và 1 3D Printing Filament ra 4 cái, cần chip x4 Hatchet.</li><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 12%, thùng hàng Service Dept 25%.</li><li><strong>Dùng để:</strong> dọn cây trong Hydroponic System, giết và mổ vật nuôi của bạn, dùng được cả với cá.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hatchet",
+    "label": "wikily.gg: hatchet"
+   }
   },
   "heating-plate": {
    "name": "Heating Plate",
    "note": "",
+   "group": "Máy",
    "price": "250",
    "size": "3x3",
    "use": "Đun tới 99 °C. 1 Chemical Equipment Module lên 160 °C, 2 cái chỉnh được nhiệt",
@@ -1910,6 +2256,7 @@ window.WIKI = {
   "hydratech-micro-water-purifier": {
    "name": "HydraTech Micro Water Purifier",
    "note": "",
+   "group": "Nước",
    "price": "325",
    "size": "2x2",
    "use": "Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L",
@@ -1918,11 +2265,13 @@ window.WIKI = {
    "alias": [
     "HydraTech Micro",
     "HydraTech"
-   ]
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> đưa nước bẩn lên 98% ngay, không phải chờ qua đêm. Sau đó cho qua Water Purifier để lên Pure.</li><li><strong>Lưu ý:</strong> hết độ bền sau 30 L.</li></ul>"
   },
   "hydroponic-system": {
    "name": "Hydroponic System",
    "note": "Máy Thủy Canh",
+   "group": "Máy",
    "price": "300",
    "size": "3x4",
    "use": "Trồng 1 hạt trong bình nước, 8 kJ mỗi đêm",
@@ -1937,15 +2286,22 @@ window.WIKI = {
   "hydroreed-filter": {
    "name": "Hydroreed Filter",
    "note": "",
+   "group": "Nước",
    "price": "20",
    "size": "1x2",
    "use": "Lõi lọc nước, độ bền 200",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Hydroreed Seed trong Hydroponic System có gắn Hydroreed Filter Hydroponic Module, mỗi module ra 1 lõi mỗi vụ.</li><li><strong>Dùng để:</strong> lọc cùng các loại bẩn như Water Filter, nhưng độ bền chỉ bằng nửa (200 so với 400). Bán cho khách mua đồ gia dụng được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter",
+    "label": "wikily.gg: hydroreed filter"
+   }
   },
   "hydroreed-filter-hydroponic-module": {
    "name": "Hydroreed Filter Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "105",
    "size": "1x4",
    "use": "Mỗi lần thu hoạch Sậy Nước thêm 1 Hydroreed Filter. Điện +15%",
@@ -1953,11 +2309,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Hydroreed Filter Module"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 25%.</li><li><strong>Dùng để:</strong> gắn vào Hydroponic System trồng Sậy Nước, mỗi module thêm 1 Hydroreed Filter mỗi vụ.</li><li><strong>Lưu ý:</strong> tốn thêm 15% điện. Chỉ tác dụng với Sậy Nước.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter-hydroponic-module",
+    "label": "wikily.gg: hydroreed filter hydroponic module"
+   }
   },
   "hydroreed-seed": {
    "name": "Hydroreed Seed",
    "note": "Hạt Sậy Nước",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "20",
    "size": "1x1",
    "use": "Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai",
@@ -1971,53 +2333,84 @@ window.WIKI = {
   "hypertech-turbo-booster": {
    "name": "Hypertech Turbo Booster",
    "note": "",
+   "group": "Điện và tăng tốc",
    "price": "15000",
    "size": "3x3",
    "use": "Mỗi chu kỳ nạp 5, tốn 15 cho 1 lần tăng tốc, phần dư giữ lại",
    "sell": "Hypertech Smuggler",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> quà cực lớn dịp Giáng sinh.</li><li><strong>Dùng để:</strong> mỗi chu kỳ nạp 5 điểm, đủ 15 điểm thì làm xong ngay 1 chu kỳ máy. Chạy bằng Energy Cell. Thêm Disposable Turbo Booster thì được 15 điểm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hypertech-turbo-booster",
+    "label": "wikily.gg: hypertech turbo booster"
+   }
   },
   "incident-slip": {
    "name": "Incident Slip",
    "note": "",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "size": "2x1",
    "use": "Giấy An Ninh cấp khi báo cáo tội phạm",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mỗi lần báo An Ninh về một khách thì được 1 tờ. Cũng có sau khi báo đúng tội phạm truy nã hoặc sau một đợt kiểm tra.</li><li><strong>Dùng để:</strong> làm giấy ghi nhận vụ việc. Không khách nào mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/incident-slip",
+    "label": "wikily.gg: incident slip"
+   }
   },
   "ironcraft-10": {
    "name": "Ironcraft 10",
    "note": "",
+   "group": "Súng",
    "price": "160",
    "size": "4x3",
    "use": "Súng 10mm, sát thương 30, chính xác 40, tin cậy 34",
    "sell": "Old Scav, Lower Level Gunsmith, Mercenary",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 12%, tình trạng kém.</li><li><strong>Dùng để:</strong> bắn đạn 10mm. Dùng Screwdriver tháo ra 1 Gun Parts và 2 Scrap Metal.</li><li><strong>Lưu ý:</strong> rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/ironcraft-10",
+    "label": "wikily.gg: ironcraft 10"
+   }
   },
   "jug-of-water": {
    "name": "Jug of Water",
    "note": "",
+   "group": "Nước",
    "price": "15",
    "size": "4x4",
    "use": "Bình chứa 6 L",
-   "sell": "Water Stockpiler, Water Trader, Spacer",
+   "sell": "Water Stockpiler, Water Trader, Spacer, Lower Level Citizen, Corporate Representative",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> nghề Water Merchant có sẵn 1 bình, Aquafarmer có 2 bình.</li><li><strong>Dùng để:</strong> chứa 6 L nước. Khách mua đồ gia dụng mua cả bình.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/jug-of-water",
+    "label": "wikily.gg: jug of water"
+   }
   },
   "junk": {
    "name": "Junk",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "3",
    "size": "3x2",
    "use": "6 Junk ra 4 Sắt Vụn trong lò có module Junk Processing",
    "sell": "Eleanor",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> nhặt ở bãi phế liệu, 55,2% mỗi lần lục. Tháo Ruined Machine ra 2, 4 hoặc 6 miếng tùy cỡ máy.</li><li><strong>Dùng để:</strong> 6 Junk ra 4 Scrap Metal trong Furnace có Furnace Module (Junk Processing). Recycler phân rã thành Scrap Metal, Filament và Glass Cullet.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/junk",
+    "label": "wikily.gg: junk"
+   }
   },
   "kotton-auto-loom-hydroponic-module": {
    "name": "Kotton Auto Loom Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "200",
    "size": "1x4",
    "use": "Kotton ra vải thay vì sợi. Máy chậm 50%, điện gấp đôi",
@@ -2025,11 +2418,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Kotton Auto Loom"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 25%.</li><li><strong>Dùng để:</strong> gắn vào Hydroponic System để Kotton ra thẳng vải.</li><li><strong>Lưu ý:</strong> máy chậm 50%, điện gấp đôi. Chỉ tác dụng với Kotton.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/kotton-auto-loom-hydroponic-module",
+    "label": "wikily.gg: kotton auto loom hydroponic module"
+   }
   },
   "labeler": {
    "name": "Labeler",
    "note": "Máy dán nhãn",
+   "group": "Dụng cụ",
    "price": "50",
    "size": "2x3",
    "use": "Sửa nhãn món dán được, cất trong Hồ sơ được",
@@ -2037,11 +2436,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Máy dán nhãn"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> được giao sáng ngày 4 nếu không bỏ qua phần mở đầu.</li><li><strong>Dùng để:</strong> sửa nhãn trên món của bạn có nhãn sửa được. Muốn đổi tên món bất kỳ thì dùng Blue Labeler.</li><li><strong>Lưu ý:</strong> Dr. Jackson chỉ bán khi bạn chưa có.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/labeler",
+    "label": "wikily.gg: labeler"
+   }
   },
   "lancewell-revolver": {
    "name": "Lancewell Revolver",
    "note": "",
+   "group": "Súng",
    "price": "240",
    "size": "4x3",
    "use": "Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod",
@@ -2052,17 +2457,24 @@ window.WIKI = {
   "liberator-3d-printed-pistol": {
    "name": "Liberator 3D Printed Pistol",
    "note": "",
+   "group": "Súng",
    "price": "40",
    "size": "4x3",
    "use": "Súng nhựa .22 SR, sát thương 15, chính xác 15, tin cậy 15",
    "illegal": "có",
    "alias": [
     "Liberator"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> không bán ở quầy. Chọn nghề Gunsmith thì có sẵn 2 khẩu.</li><li><strong>Tự làm:</strong> 3D Printer, 2 3D Printing Filament ra 1 khẩu với chip .22 Pistol, hoặc 3 cuộn ra 2 khẩu với chip x2 .22 Pistol.</li><li><strong>Dùng để:</strong> bắn đạn .22 SR. Dùng Screwdriver tháo ra 1 3D Printing Filament.</li><li><strong>Lưu ý:</strong> game ghi súng chỉ bắn được vài phát.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/liberator-3d-printed-pistol",
+    "label": "wikily.gg: liberator 3d printed pistol"
+   }
   },
   "magnifying-glass": {
    "name": "Magnifying Glass",
    "note": "Kính lúp",
+   "group": "Dụng cụ",
    "price": "50",
    "size": "3x3",
    "use": "Kiểm định món chưa sở hữu",
@@ -2070,31 +2482,49 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Kính lúp"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> Appraiser Board Member và The Mentor tặng, gói khởi đầu của Retired Winemaker có 1 cái.</li><li><strong>Dùng để:</strong> soi món chưa mua, ví dụ xem chất lượng BloomBerry trước khi trả tiền.</li><li><strong>Lưu ý:</strong> cất trong Hồ sơ được nên không tốn chỗ. Dr. Jackson chỉ bán khi bạn chưa có.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/magnifying-glass",
+    "label": "wikily.gg: magnifying glass"
+   }
   },
   "meal-cap": {
    "name": "Meal Cap",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "19",
    "size": "1x2",
    "use": "Nấm ăn hợp pháp, 195 kcal",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Dream Cap Spores trong Hydroponic System có gắn Dream Cap Neutralizer Hydroponic Module.</li><li><strong>Dùng để:</strong> ăn hoặc bán cho khách mua đồ ăn.</li><li><strong>Lưu ý:</strong> hợp pháp, không chế thành Dream Dust được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/meal-cap",
+    "label": "wikily.gg: meal cap"
+   }
   },
   "metal-ingot": {
    "name": "Metal Ingot",
    "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "50",
    "size": "3x2",
    "use": "Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr",
    "illegal": "không",
    "alias": [
     "Thỏi Kim Loại"
-   ]
+   ],
+   "detail": "<ul><li><strong>Tự làm:</strong> Furnace, 2 Scrap Metal hoặc Metal Ore ra 1 thỏi. Gắn module Blast thì 3 nguyên liệu ra 2 thỏi, kém 1 bậc tinh khiết.</li><li><strong>Cách lấy khác:</strong> Giao Dịch Ngầm 11%, đổi 2 lọ Dream Dust tổng tinh khiết 60%.</li><li><strong>Dùng để:</strong> nâng cấp Animal Cage, Water Tank, máy bán hàng và bể cá; nguyên liệu in khung súng, linh kiện, dao, đầu đạn và vỏ đạn bằng 3D Printer.</li><li><strong>Lưu ý:</strong> giá theo độ tinh khiết: Perfect 150 cr, Very High 75 cr, High +25%, Low −15%, Very Low −25%.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/metal-ingot",
+    "label": "wikily.gg: metal ingot"
+   }
   },
   "metal-ore": {
    "name": "Metal Ore",
    "note": "Quặng Kim loại",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "15",
    "size": "3x2",
    "use": "2 quặng nấu ra 1 thỏi, tinh khiết hơn dùng Sắt Vụn",
@@ -2108,26 +2538,39 @@ window.WIKI = {
   "metallurgy-manual": {
    "name": "Metallurgy Manual",
    "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "25",
    "size": "2x3",
    "use": "Hướng dẫn dùng lò luyện kim",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> đọc cách nấu kim loại: 2 Scrap Metal hoặc Metal Ore ra 1 thỏi sau 1 đêm, nguyên liệu quyết định độ tinh khiết, Flux nâng thêm.</li><li><strong>Lưu ý:</strong> Dr. Jackson chỉ bán khi bạn chưa có. Merchant mua lại.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/metallurgy-manual",
+    "label": "wikily.gg: metallurgy manual"
+   }
   },
   "mind-reprogrammer": {
    "name": "Mind Reprogrammer",
    "note": "",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "price": "5000",
    "size": "3x2",
    "use": "Đổi perk, tốn điểm sạc",
    "sell": "Hypertech Smuggler",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> quà cực lớn dịp Giáng sinh.</li><li><strong>Dùng để:</strong> thêm hoặc bỏ một số perk. Mỗi Electronic Parts (Hypertech) nạp 1 điểm, đổi perk tốn số điểm bằng giá perk.</li><li><strong>Lưu ý:</strong> perk vừa đổi bị khóa 5 ngày cho mỗi điểm. Perk xấu chỉ bỏ được, không thêm được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/mind-reprogrammer",
+    "label": "wikily.gg: mind reprogrammer"
+   }
   },
   "module-bay-expansion-kit": {
    "name": "Module Bay Expansion Kit",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "150",
    "size": "2x2",
    "use": "Mở rộng khay module của 1 máy, dùng 1 lần, trừ máy hóa chất",
@@ -2138,6 +2581,7 @@ window.WIKI = {
   "module-programmer": {
    "name": "Module Programmer",
    "note": "wiki chỉ có một phần hình",
+   "group": "Máy",
    "price": "500",
    "size": "3x3",
    "use": "Đổi ngẫu nhiên 1 trait của module, tốn 1 điểm. Mỗi đêm nạp 1 điểm, 24 kJ",
@@ -2148,6 +2592,7 @@ window.WIKI = {
   "moisture-farm": {
    "name": "Moisture Farm",
    "note": "",
+   "group": "Máy",
    "price": "350",
    "size": "3x3",
    "use": "850 ml nước Ghostwater mỗi đêm, 6 kJ",
@@ -2158,6 +2603,7 @@ window.WIKI = {
   "nestfire-compact": {
    "name": "Nestfire Compact",
    "note": "",
+   "group": "Súng",
    "price": "120",
    "size": "4x3",
    "use": "Súng .22 SR, sát thương 20, chính xác 30, tin cậy 30",
@@ -2168,17 +2614,24 @@ window.WIKI = {
   "neural-core-module-capped": {
    "name": "Neural Core Module (Capped)",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "250",
    "size": "2x2",
    "use": "Tốc độ +100%, Quality +50%, điện gấp đôi",
    "illegal": "có",
    "alias": [
     "Neural Core (Capped)"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> không bán ở quầy. Quà của Secret Admirer, thùng hàng Engineering Foundry 4%, đổi đồ với Scav Addict 1%, Giao Dịch Ngầm 1%.</li><li><strong>Dùng để:</strong> tăng mạnh tốc độ và Quality cho mọi máy, bằng một nửa bản Uncapped mà tốn điện như nhau.</li><li><strong>Lưu ý:</strong> hàng cấm mức cao. Shady Merchant, Station Engineer và Lower Level Inventor mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/neural-core-module-capped",
+    "label": "wikily.gg: neural core module capped"
+   }
   },
   "neural-core-module-uncapped": {
    "name": "Neural Core Module (Uncapped)",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "1500",
    "size": "2x2",
    "use": "Tốc độ +200%, Quality +100%, điện gấp đôi",
@@ -2191,6 +2644,7 @@ window.WIKI = {
   "nightmare-cap": {
    "name": "Nightmare Cap",
    "note": "Nấm ảo mộng cực độc",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "26",
    "size": "1x2",
    "use": "Nấm độc, nguyên liệu Nightmare Dust",
@@ -2203,16 +2657,23 @@ window.WIKI = {
   "node-medium": {
    "name": "Node (Medium)",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "50",
    "size": "1x2",
    "use": "Khung gắn thêm, tăng chỉ số module kề bên",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 33%, chắc chắn có khi mở Jackson Investment. Thùng hàng Engineering Foundry tối đa 2 cái, mỗi cái 50%.</li><li><strong>Dùng để:</strong> đặt cạnh module khác trong khay, máy được cộng thêm 20% chỉ số gốc của mỗi module kề bên. Bản thân node không có chỉ số.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/node-medium",
+    "label": "wikily.gg: node medium"
+   }
   },
   "nutrifruit": {
    "name": "Nutrifruit",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "12",
    "size": "2x2",
    "use": "300 kcal, chủ yếu là nước và tinh bột",
@@ -2223,16 +2684,23 @@ window.WIKI = {
   "nutrifruit-hydroponic-module": {
    "name": "Nutrifruit Hydroponic Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "150",
    "size": "1x4",
    "use": "+1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10%",
    "sell": "Retired Farmer, Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 25%.</li><li><strong>Dùng để:</strong> gắn vào Hydroponic System, thêm 1 Nutrifruit mỗi vụ.</li><li><strong>Lưu ý:</strong> chậm 10%, tốn thêm 10% điện. Chỉ tác dụng với Nutrifruit.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/nutrifruit-hydroponic-module",
+    "label": "wikily.gg: nutrifruit hydroponic module"
+   }
   },
   "nutrifruit-seed": {
    "name": "Nutrifruit Seed",
    "note": "",
+   "group": "Trồng trọt và chăn nuôi",
    "price": "40",
    "size": "1x1",
    "use": "Gen vô sinh nên gần như không trả lại hạt",
@@ -2240,11 +2708,17 @@ window.WIKI = {
    "alias": [
     "Hạt Nutrifruit",
     "hạt Nutrifruit"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở gói Packet of Nutrifruit Seeds (9 cr), gói khởi đầu của Retired Farmer có 3 hạt, nghề Hydroponic Farmer có 2 hạt.</li><li><strong>Dùng để:</strong> trồng trong Hydroponic System ra Nutrifruit.</li><li><strong>Lưu ý:</strong> gen vô sinh nên gần như không trả hạt. Nếu Eleanor tuồn tin cho báo Lower Levels thì từ hôm sau hạt mới hết vô sinh, giá còn 8 cr; hạt đang giữ vẫn vô sinh và còn 4 cr.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/nutrifruit-seed",
+    "label": "wikily.gg: nutrifruit seed"
+   }
   },
   "overclock-module": {
    "name": "Overclock Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "100",
    "size": "2x2",
    "use": "Tốc độ +36%, điện +44%",
@@ -2257,26 +2731,39 @@ window.WIKI = {
   "peacemaker-heavy-smg": {
    "name": "Peacemaker Heavy SMG",
    "note": "",
+   "group": "Súng",
    "price": "280",
    "size": "7x3",
    "use": "Súng 10mm, sát thương 65, chính xác 50, tin cậy 65",
    "sell": "Revolution Raider, Security Requisition Officer, Upper Level Citizen",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> bắn đạn 10mm. Sát thương cao nhất trong bốn súng 10mm.</li><li><strong>Lưu ý:</strong> hàng cấm mức cao, độ kiểm soát giật chỉ 25.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/peacemaker-heavy-smg",
+    "label": "wikily.gg: peacemaker heavy smg"
+   }
   },
   "performance-module": {
    "name": "Performance Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "70",
    "size": "2x2",
    "use": "Tốc độ +16%",
-   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "sell": "Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 33%, bãi phế liệu 0,5%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.</li><li><strong>Dùng để:</strong> tăng tốc 16% cho mọi loại máy mà không tốn thêm điện.</li><li><strong>Lưu ý:</strong> module dùng chung có từ ngày 21. Trên Hydroponic System chỉ số chỉ tính một nửa.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/performance-module",
+    "label": "wikily.gg: performance module"
+   }
   },
   "plasma-cutter": {
    "name": "Plasma Cutter",
    "note": "Máy cắt Plasma",
+   "group": "Dụng cụ",
    "price": "80",
    "size": "1x4",
    "use": "Tháo máy hỏng ra 4 Sắt Vụn",
@@ -2284,11 +2771,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Máy cắt Plasma"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, thùng hàng Engineering Foundry 50%.</li><li><strong>Dùng để:</strong> máy hỏng tháo ra 4 Scrap Metal; cắt tấm vỏ và tháo rời Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/plasma-cutter",
+    "label": "wikily.gg: plasma cutter"
+   }
   },
   "primers": {
    "name": "Primers",
    "note": "Hạt nổ",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "50",
    "size": "3x2",
    "use": "1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1",
@@ -2302,26 +2795,55 @@ window.WIKI = {
   "quality-module": {
    "name": "Quality Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "70",
    "size": "2x2",
    "use": "Quality +8%, không tốn tốc độ hay điện",
-   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "sell": "Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 33%, bãi phế liệu 0,3%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.</li><li><strong>Dùng để:</strong> tăng Quality 8% cho mọi loại máy, không mất tốc độ hay điện. Cần nhiều Quality thì Refinement Module lợi hơn.</li><li><strong>Lưu ý:</strong> module dùng chung có từ ngày 21. Trên Hydroponic System chỉ số chỉ tính một nửa.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/quality-module",
+    "label": "wikily.gg: quality module"
+   }
   },
   "rampart-dual-action-shotgun": {
    "name": "Rampart Dual-Action Shotgun",
    "note": "",
+   "group": "Súng",
    "price": "310",
    "size": "7x3",
    "use": "Súng 12 gauge, sát thương 85, chính xác 50, tin cậy 75",
    "sell": "Security Requisition Officer",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> chỉ Security Requisition Officer bán, wiki không ghi nguồn nào khác.</li><li><strong>Dùng để:</strong> bắn 12 Gauge Ammunition, gồm cả bản AP và không sát thương.</li><li><strong>Lưu ý:</strong> hàng cấm mức cao.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/rampart-dual-action-shotgun",
+    "label": "wikily.gg: rampart dual action shotgun"
+   }
+  },
+  "rat": {
+   "name": "Rat",
+   "note": "Chuột",
+   "group": "Trồng trọt và chăn nuôi",
+   "size": "2x1",
+   "use": "Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm",
+   "sell": "Retired Rat Rancher",
+   "alias": [
+    "Chuột"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> nâng cấp Ranching tặng 6 con, nghề Rat Wrangler có sẵn 6 con. Mouse Trap bắt được chuột hoang.</li><li><strong>Dùng để:</strong> nuôi lấy thịt trong Animal Cage, mỗi lứa 2–4 con. Auto Butcher mổ ra Raw Meat tùy cân nặng.</li><li><strong>Lưu ý:</strong> không khách nào mua chuột sống. Dọn phân và xác, nếu không chuột dễ bệnh.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/rat",
+    "label": "wikily.gg: rat"
+   }
   },
   "refinement-module": {
    "name": "Refinement Module",
    "note": "",
+   "group": "Module và nâng cấp máy",
    "price": "100",
    "size": "2x2",
    "use": "Quality +25%, tốc độ −8%, điện +15%",
@@ -2334,6 +2856,7 @@ window.WIKI = {
   "scrap-metal": {
    "name": "Scrap Metal",
    "note": "Sắt Vụn",
+   "group": "Kim loại, phế liệu, đồ in 3D",
    "price": "10",
    "size": "3x2",
    "use": "Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi",
@@ -2346,6 +2869,7 @@ window.WIKI = {
   "screwdriver": {
    "name": "Screwdriver",
    "note": "Tua vít",
+   "group": "Dụng cụ",
    "price": "25",
    "size": "1x3",
    "use": "Tháo ốc từ máy hỏng",
@@ -2353,11 +2877,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Tua vít"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker hoặc Gunsmith, bãi phế liệu 0,3%, đổi đồ với Scav Addict 5%.</li><li><strong>Dùng để:</strong> tháo ốc từ máy hỏng, gỡ thiết bị chống phá ở Ruined Machine, tháo súng lấy linh kiện, tháo module hỏng ra Electronic Parts (Common), 3D Printing Filament và Junk.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/screwdriver",
+    "label": "wikily.gg: screwdriver"
+   }
   },
   "sealed-water-ration-small": {
    "name": "Sealed Water Ration (Small)",
    "note": "",
+   "group": "Nước",
    "price": "15",
    "size": "1x2",
    "use": "375 ml nước Basewater",
@@ -2368,6 +2898,7 @@ window.WIKI = {
   "sealed-water-ration-standard": {
    "name": "Sealed Water Ration (Standard)",
    "note": "",
+   "group": "Nước",
    "price": "30",
    "size": "2x2",
    "use": "750 ml nước Basewater",
@@ -2380,30 +2911,49 @@ window.WIKI = {
   "security-wanted-list": {
    "name": "Security Wanted List",
    "note": "",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "size": "2x3",
    "use": "Danh sách truy nã, báo cáo đúng người thì có thưởng",
    "sell": "Officer Lun",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> có sẵn trong Hồ sơ, trừ khi chọn khởi đầu Known Snitch. Mất thì mua lại của Officer Lun.</li><li><strong>Dùng để:</strong> xem mặt tội phạm bị truy nã. Người đó ghé cửa hàng thì báo An Ninh để nhận thưởng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/security-wanted-list",
+    "label": "wikily.gg: security wanted list"
+   }
   },
   "sentinel-mk-iii": {
    "name": "Sentinel Mk. III",
    "note": "",
+   "group": "Súng",
    "price": "200",
    "size": "4x3",
    "use": "Súng 10mm, sát thương 30, chính xác 45, tin cậy 42",
-   "sell": "Revolution Raider, Security Requisition Officer, Officer Lun",
+   "sell": "Revolution Raider, Security Requisition Officer, Officer Lun, Upper Level Citizen, Lower Level Citizen",
    "illegal": "có",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> thùng hàng An Ninh 20%.</li><li><strong>Dùng để:</strong> bắn đạn 10mm. Tin cậy 42, dễ cầm hơn Ironcraft 10.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung. Có liên quan tới chuỗi truyện của Officer Lun.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/sentinel-mk-iii",
+    "label": "wikily.gg: sentinel mk iii"
+   }
   },
   "smugglers-bay": {
    "name": "Smuggler's Bay",
    "note": "",
+   "group": "Kho chứa",
    "use": "Kho 5×5, Loan Shark không tịch thu, An Ninh không thấy. Quà của Lou",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> một trong các món quà Lou cho chọn ở cuối chuỗi truyện.</li><li><strong>Dùng để:</strong> cất hàng cấm và đồ quý trong kho 5×5. Loan Shark không tịch thu, An Ninh không thấy.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/storylines/lou",
+    "label": "wikily.gg: lou"
+   }
   },
   "stinger-smg": {
    "name": "Stinger SMG",
    "note": "",
+   "group": "Súng",
    "price": "170",
    "size": "7x3",
    "use": "Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod",
@@ -2414,6 +2964,7 @@ window.WIKI = {
   "storage-bay-expansion-kit": {
    "name": "Storage Bay Expansion Kit",
    "note": "",
+   "group": "Kho chứa",
    "price": "1000",
    "size": "2x2",
    "use": "+2 tab cho Storage Bay, +1 cho bản Extended, tối đa 5 tab",
@@ -2424,16 +2975,19 @@ window.WIKI = {
   "storage-bay-extended": {
    "name": "Storage Bay (Extended)",
    "note": "",
+   "group": "Kho chứa",
    "price": "850",
    "size": "3x3",
    "use": "Kho 17×10 ô",
    "sell": "Dr. Jackson",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> cất đồ, 17×10 ô.</li><li><strong>Nâng cấp:</strong> mỗi Storage Bay Expansion Kit thêm 1 tab (bản thường được 2), tối đa 5 tab.</li></ul>"
   },
   "super-yeast": {
    "name": "Super Yeast",
    "note": "Siêu Men",
+   "group": "Rượu",
    "price": "20",
    "size": "1x2",
    "use": "Rượu BloomBerry ủ 1 đêm thay vì 4",
@@ -2446,6 +3000,7 @@ window.WIKI = {
   "sync-self-refilling-neuroactive-perfume": {
    "name": "SYNC Self-Refilling Neuroactive Perfume",
    "note": "Nước hoa SYNC",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "price": "1000",
    "size": "2x3",
    "use": "+15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần",
@@ -2458,6 +3013,7 @@ window.WIKI = {
   "synthetic-yeast": {
    "name": "Synthetic Yeast",
    "note": "Men Nhân tạo",
+   "group": "Rượu",
    "price": "8",
    "size": "1x2",
    "use": "Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry",
@@ -2470,6 +3026,7 @@ window.WIKI = {
   "toolbox": {
    "name": "Toolbox",
    "note": "Hộp đồ nghề",
+   "group": "Dụng cụ",
    "price": "150",
    "size": "4x3",
    "use": "3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9",
@@ -2482,35 +3039,54 @@ window.WIKI = {
   "underground-exchange-directive": {
    "name": "Underground Exchange Directive",
    "note": "Chỉ Thị Giao Dịch Ngầm",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
    "size": "2x3",
    "use": "Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh",
    "alias": [
     "Chỉ Thị Giao Dịch Ngầm"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Sawyer đưa.</li><li><strong>Dùng để:</strong> xem danh sách đổi đồ. Bỏ đúng món vào Thùng Rác, trả Dịch vụ Vệ sinh, sáng hôm sau nhận đồ.</li><li><strong>Lưu ý:</strong> không khách nào mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/underground-exchange-directive",
+    "label": "wikily.gg: underground exchange directive"
+   }
   },
   "used-10mm-casings": {
    "name": "Used 10mm Casings",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "22",
    "size": "2x2",
    "use": "Vỏ 10mm đã bắn, máy nạp đạn làm sạch được",
    "sell": "Mercenary, Upper Level Citizen",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> khách đặt súng trả bằng hiện vật, người bán súng cũng hay mang theo.</li><li><strong>Dùng để:</strong> bỏ vào Ammo Reloading Press để làm sạch, 10 vỏ cũ ra 10–15 vỏ 10mm dùng được tùy nâng cấp tốc độ. Recycler cũng phân rã được.</li><li><strong>Lưu ý:</strong> phải làm sạch mới nạp đạn được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/used-10mm-casings",
+    "label": "wikily.gg: used 10mm casings"
+   }
   },
   "used-22-sr-casings": {
    "name": "Used .22 SR Casings",
    "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
    "price": "16",
    "size": "2x2",
    "use": "Vỏ .22 SR đã bắn, máy nạp đạn làm sạch được",
    "sell": "Lower Level Citizen",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> khách đặt súng trả bằng hiện vật, người bán súng cũng hay mang theo.</li><li><strong>Dùng để:</strong> bỏ vào Ammo Reloading Press để làm sạch, 10 vỏ cũ ra 10–15 vỏ .22 SR dùng được tùy nâng cấp tốc độ.</li><li><strong>Lưu ý:</strong> phải làm sạch mới nạp đạn được.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/used-22-sr-casings",
+    "label": "wikily.gg: used 22 sr casings"
+   }
   },
   "uv-lamp": {
    "name": "UV Lamp",
    "note": "Đèn khử UV",
+   "group": "Nước",
    "price": "150",
    "size": "5x1",
    "use": "Diệt hết vi sinh trong bình nước, dùng mãi",
@@ -2525,40 +3101,61 @@ window.WIKI = {
   "vial-of-nightmare-dust": {
    "name": "Vial of Nightmare Dust",
    "note": "",
+   "group": "Hóa chất và thuốc",
    "price": "36",
    "size": "1x1",
    "use": "Chất độc, làm bằng Chem Finisher",
    "illegal": "có",
    "alias": [
     "Nightmare Dust"
-   ]
+   ],
+   "detail": "<ul><li><strong>Tự làm:</strong> Chem Finisher, 4 ml Nightmare Extract khô ra 1 lọ. Extract làm từ Nightmare Cap.</li><li><strong>Dùng để:</strong> bán cho Shady Merchant hoặc Odin Haraldsson. Ở Giao Dịch Ngầm, 2 món độc đổi 1 Energy Cell mỗi đêm, lượng điện theo tổng giá trị, tối đa 100.</li><li><strong>Lưu ý:</strong> hàng cấm mức cao. Liều cao gây chết người.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/vial-of-nightmare-dust",
+    "label": "wikily.gg: vial of nightmare dust"
+   }
   },
   "water-drain": {
    "name": "Water Drain",
    "note": "",
+   "group": "Nước",
    "size": "8x2",
    "use": "Đổ bỏ nước trong bình, có sẵn trong cửa hàng",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> có sẵn trong cửa hàng, không cần mua.</li><li><strong>Dùng để:</strong> đổ bỏ nước bẩn trong bình trước khi chứa nước khác.</li><li><strong>Lưu ý:</strong> chưa tra được thông tin nào thêm.</li></ul>"
   },
   "water-faucet": {
    "name": "Water Faucet",
    "note": "",
+   "group": "Nước",
    "size": "10x5",
    "use": "Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mua nâng cấp nước cho cửa hàng.</li><li><strong>Dùng để:</strong> lấy nước vô hạn, rồi lọc bằng Water Purifier hoặc Sậy Nước để bán.</li><li><strong>Lưu ý:</strong> độ sạch đổi mỗi ngày, nên đo bằng AquaScan trước khi lấy. Chưa tra được giá nâng cấp.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
+    "label": "wikily.gg: water grades and purification"
+   }
   },
   "water-purification-tablet": {
    "name": "Water Purification Tablet",
    "note": "",
+   "group": "Nước",
    "price": "6",
    "size": "1x1",
    "use": "Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước",
    "illegal": "không",
-   "alias": []
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở lọ Bottle of Water Purification Tablets, 9 cr. Không ai bán viên lẻ.</li><li><strong>Dùng để:</strong> thả vào bình nước để diệt phần lớn vi sinh và bớt một phần hóa chất. Không tác dụng với loại bẩn khác.</li><li><strong>Lưu ý:</strong> mỗi viên để lại 15 ml chlorine trong nước.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/water-purification-tablet",
+    "label": "wikily.gg: water purification tablet"
+   }
   },
   "water-purifier": {
    "name": "Water Purifier",
    "note": "Máy Lọc Nước",
+   "group": "Máy",
    "price": "250",
    "size": "3x4",
    "use": "Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91%",
@@ -2576,6 +3173,7 @@ window.WIKI = {
   "water-tank": {
    "name": "Water Tank",
    "note": "Bồn Nước",
+   "group": "Nước",
    "price": "350",
    "size": "4x4",
    "use": "Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L",
@@ -2589,6 +3187,7 @@ window.WIKI = {
   "wine-bottle": {
    "name": "Wine Bottle",
    "note": "chung hình cho BloomBerry Wine",
+   "group": "Rượu",
    "price": "12",
    "size": "1x4",
    "use": "750 ml, bỏ nước và quả vào là ủ rượu, 4 đêm",
@@ -2599,6 +3198,7 @@ window.WIKI = {
   "wire-cutter": {
    "name": "Wire Cutter",
    "note": "Kìm cắt dây",
+   "group": "Dụng cụ",
    "price": "40",
    "size": "1x3",
    "use": "Cắt dây từ máy hỏng, 35% ra dây mỗi lần",
@@ -2606,11 +3206,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": [
     "Kìm cắt dây"
-   ]
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, đổi đồ với Scav Addict 5%.</li><li><strong>Dùng để:</strong> cắt từng dây trong Ruined Machine, mỗi dây 35% được 1 Wire. Còn dùng để triệt sản vật nuôi và dọn đống rác.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/wire-cutter",
+    "label": "wikily.gg: wire cutter"
+   }
   },
   "yeast": {
    "name": "Yeast",
    "note": "Men",
+   "group": "Rượu",
    "price": "10",
    "size": "1x2",
    "use": "Rượu BloomBerry ủ 2 đêm thay vì 4",
@@ -2621,6 +3227,7 @@ window.WIKI = {
   "yeast-bioreactor": {
    "name": "Yeast Bioreactor",
    "note": "Máy nuôi Men",
+   "group": "Máy",
    "price": "250",
    "size": "2x2",
    "use": "Men dùng mãi, ủ 2 đêm",
@@ -2631,6 +3238,7 @@ window.WIKI = {
   "zerochew-tab": {
    "name": "ZeroChew Tab",
    "note": "thuốc giảm thèm ăn",
+   "group": "Hóa chất và thuốc",
    "price": "8",
    "size": "1x1",
    "use": "Viên giảm thèm ăn, tính là 1 món giúp tỉnh táo",

@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 127 hình vật phẩm và 144 chân dung.
+Hiện có 133 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -30,6 +30,10 @@ Hiện có 127 hình vật phẩm và 144 chân dung.
 | advanced-turbo-booster | Advanced Turbo Booster |  |
 | agewell | AgeWell |  |
 | ammo-reloading-press | Ammo Reloading Press | Máy Nạp Đạn |
+| animal-cage | Animal Cage | Lồng nuôi |
+| animal-feces | Animal Feces | Phân Động Vật |
+| animal-feces-large | Animal Feces (Large) |  |
+| animal-feces-small | Animal Feces (Small) | Phân Động Vật (Bãi Nhỏ) |
 | aquascan | AquaScan |  |
 | armed-plastic-explosive | Armed Plastic Explosive | bom của Lou |
 | backpack-small | Backpack (Small) |  |
@@ -46,6 +50,7 @@ Hiện có 127 hình vật phẩm và 144 chân dung.
 | chemical-equipment-module | Chemical Equipment Module |  |
 | chemical-supplies-common | Chemical Supplies (Common) |  |
 | chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
+| cleaner-robot | Cleaner Robot |  |
 | crowbar | Crowbar | Xà beng |
 | current-converter | Current Converter | Bộ chuyển đổi điện |
 | decker-heavy-smg | Decker Heavy SMG |  |
@@ -111,6 +116,7 @@ Hiện có 127 hình vật phẩm và 144 chân dung.
 | primers | Primers | Hạt nổ |
 | quality-module | Quality Module |  |
 | rampart-dual-action-shotgun | Rampart Dual-Action Shotgun |  |
+| rat | Rat | Chuột |
 | refinement-module | Refinement Module |  |
 | scrap-metal | Scrap Metal | Sắt Vụn |
 | screwdriver | Screwdriver | Tua vít |

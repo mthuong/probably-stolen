@@ -24,15 +24,16 @@
   const iconCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${esc(i.name)}${i.note ? `<br><span class="dim">${esc(noteText(i))}</span>` : ""}</span></a>`;
   const cards = l => `<div class="cards">${l.map(qaCard).join("")}</div>`;
 
-  const facts = i => {
+  const facts = (i, full) => {
     if (i.npc) {
       const sells = all.filter(x => !x.npc && (x.d.sell || "").split(", ").includes(i.name)).map(x => x.name);
       return (sells.length ? `<p>Có bán: ${esc(sells.slice(0, 8).join(", "))}${sells.length > 8 ? ` và ${sells.length - 8} món khác` : ""}</p>` : "") +
         (i.note ? `<p class="dim">${esc(noteText(i))}</p>` : "");
     }
     const {price, size, use, sell, illegal} = i.d;
+    const shops = (sell || "").split(", "), where = full || shops.length < 6 ? sell : `${shops.slice(0, 4).join(", ")} và ${shops.length - 4} nơi khác`;
     const row = (k, v) => v ? `<dt>${k}</dt><dd>${esc(v)}</dd>` : "";
-    return `${use ? `<p>${esc(use)}</p>` : ""}<dl>${row("Giá gốc", price && Number(price).toLocaleString("vi") + " cr")}${row("Cỡ", size && size.replace("x", "×") + " ô")}${row("Bán ở", sell)}</dl>` +
+    return `${use ? `<p>${esc(use)}</p>` : ""}<dl>${row("Giá gốc", price && Number(price).toLocaleString("vi") + " cr")}${row("Cỡ", size && size.replace("x", "×") + " ô")}${row("Bán ở", where)}</dl>` +
       (illegal === "có" ? '<p class="bad">Hàng cấm</p>' : "");
   };
 
@@ -52,6 +53,45 @@
       });
       if (h.includes('class="it"')) { const t = document.createElement("template"); t.innerHTML = h; n.replaceWith(t.content); }
     }
+  }
+
+  // Gom các đoạn trong bài hướng dẫn và ghi chú có nhắc tới từng món, để trang món có nội dung thật.
+  let quotes = null;
+  function mentions(id) {
+    if (!quotes) {
+      quotes = new Map();
+      const scan = (key, href, title, html) => {
+        const t = document.createElement("template"), root = document.createElement("div");
+        root.innerHTML = html; t.content.append(root); decorate(root);
+        root.querySelectorAll("[data-tip]").forEach(a => {
+          const block = a.closest("li,tr,p"), k = a.dataset.tip;
+          if (!block) return;
+          if (!quotes.has(k)) quotes.set(k, new Map());
+          const m = quotes.get(k);
+          if (!m.has(key)) m.set(key, {key, href, title, blocks: new Set()});
+          m.get(key).blocks.add(block);
+        });
+      };
+      W.qa.forEach(x => scan(x.id, `#/hoi/${x.id}`, x.q, x.html));
+      W.notes.forEach((x, n) => scan("n" + n, `#/ghi-chu/${n}`, "Ghi chú: " + x.title, x.html));
+    }
+    // Bài lấy món này làm hình đầu thì đứng trước, ghi chú đứng cuối.
+    const rank = m => { const x = W.qa.find(q => q.id === m.key), n = x ? x.icons.indexOf(id) : 98; return n < 0 ? 97 : n; };
+    return [...(quotes.get(id) || new Map()).values()].sort((a, b) => rank(a) - rank(b));
+  }
+  function quoteHtml(m) {
+    let h = "", table = null;
+    const close = () => { if (table) h += "</tbody></table></div>"; table = null; };
+    for (const b of [...m.blocks].slice(0, 5)) {
+      if (b.matches("tr")) {
+        const t = b.closest("table"), head = t.querySelector("thead");
+        if (head.contains(b)) continue;
+        if (t !== table) { close(); h += `<div class="table"><table>${head.outerHTML}<tbody>`; table = t; }
+        h += b.outerHTML;
+      } else { close(); h += `<p>${b.innerHTML}</p>`; }
+    }
+    close();
+    return `<section class="quote"><h3><a href="${m.href}">${esc(m.title)}</a></h3>${h}</section>`;
   }
 
   const tip = Object.assign(document.createElement("div"), {id: "tip", hidden: true});
@@ -100,15 +140,33 @@
     "nhan-vat": s => iconPage("Nhân vật", all.filter(i => i.npc), s && "npc/" + s),
   };
 
+  const itemCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${esc(i.name)}${i.note ? `<br><span class="dim">${esc(i.note)}</span>` : ""}<span class="use">${esc(i.d.use || "")}</span></span></a>`;
+  function itemList(title, list) {
+    const groups = W.itemGroups.map((g, n) => ({g, n, l: list.filter(i => i.d.group === g)}));
+    return `<h1>${title}</h1><p class="dim">${list.length} món. Bấm vào món để xem cách lấy, cách dùng và các bài có nhắc tới.</p>
+      <div class="jump">${groups.map(x => `<a href="#/vat-pham/nhom-${x.n}">${esc(x.g)} <span class="dim">${x.l.length}</span></a>`).join("")}</div>` +
+      groups.map(x => `<section id="nhom-${x.n}"><h2>${esc(x.g)}</h2><div class="icons">${x.l.map(itemCard).join("")}</div></section>`).join("");
+  }
+
   function iconPage(title, list, id) {
-    if (!id) return `<h1>${title}</h1><p class="dim">${list.length} hình đã có.</p><div class="icons">${list.map(iconCard).join("")}</div>`;
+    const items = !list[0].npc;
+    if (!id && !items) return `<h1>${title}</h1><p class="dim">${list.length} hình đã có.</p><div class="icons">${list.map(iconCard).join("")}</div>`;
+    if (items && (!id || W.itemGroups[id.replace("nhom-", "")])) return itemList(title, list);
     const i = list.find(x => x.id === id);
     if (!i) return null;
-    const qa = W.qa.filter(x => x.icons.includes(id));
-    return `<p class="dim"><a href="${i.href.split("/").slice(0, 2).join("/")}">${title}</a></p><h1>${esc(i.name)}</h1>
-      <figure><img src="${i.src}" alt="${esc(i.name)}" style="height:160px;image-rendering:pixelated;border:0"></figure>
-      ${i.note && !i.npc ? `<p>${esc(noteText(i))}</p>` : ""}<div class="facts">${facts(i)}</div><h2>Câu hỏi liên quan</h2>${qa.length ? cards(qa) : '<p class="dim">Chưa có câu nào nhắc tới.</p>'}`;
+    const said = mentions(id), first = said.slice(0, 5), rest = said.slice(5), {group, detail, src} = i.d;
+    const qa = W.qa.filter(x => x.icons.includes(id) && !said.some(m => m.key === x.id));
+    const near = all.filter(x => !x.npc && x.id !== id && refs(x).has(id));
+    return `<p class="dim"><a href="${i.href.split("/").slice(0, 2).join("/")}">${title}</a>${group ? ` · <a href="#/vat-pham/nhom-${W.itemGroups.indexOf(group)}">${esc(group)}</a>` : ""}</p><h1>${esc(i.name)}</h1>
+      <div class="item"><img src="${i.src}" alt="${esc(i.name)}"><div>${i.note && !i.npc ? `<p class="dim">${esc(noteText(i))}</p>` : ""}<div class="facts">${facts(i, true)}</div></div></div>
+      ${detail ? `<h2>Cách lấy và cách dùng</h2><div class="answer more">${detail}</div>` : ""}
+      ${said.length ? `<h2>Trong bài hướng dẫn</h2>${first.map(quoteHtml).join("")}${rest.length ? `<details><summary>Xem thêm ${rest.length} bài</summary>${rest.map(quoteHtml).join("")}</details>` : ""}` : ""}
+      ${near.length ? `<h2>Món liên quan</h2><ul class="strip">${near.map(x => `<li><a href="${x.href}" data-tip="${x.id}">${pic(x)}${esc(x.name)}</a></li>`).join("")}</ul>` : ""}
+      ${qa.length ? `<h2>Câu hỏi liên quan</h2>${cards(qa)}` : ""}
+      ${src ? `<h2>Nguồn</h2><ul class="src"><li><a href="${esc(src.url)}" rel="noopener">${esc(src.label)}</a></li></ul>` : ""}`;
   }
+  // Các món được nhắc trong công dụng và nội dung của một món khác.
+  const refs = x => x.refs || (x.refs = new Set([...text(`${esc(x.d.use || "")} ${x.d.detail || ""}`).matchAll(nameRe)].map(m => byName.get(m[1])).filter(Boolean).map(i => i.id)));
 
   function search(raw) {
     const words = norm(raw).split(/\s+/).filter(Boolean), has = s => words.every(w => s.includes(w));
@@ -126,12 +184,12 @@
     const [page = "", arg] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     if (page === "tim") { if (document.activeElement !== box) box.value = arg || ""; main.innerHTML = search(arg || ""); }
     else { box.value = ""; main.innerHTML = (pages[page] && pages[page](arg)) || '<h1>Không có trang này</h1><p><a href="#/">Về trang hỏi đáp</a></p>'; }
-    main.querySelectorAll(".answer,.note").forEach(decorate);
+    main.querySelectorAll(".answer,.note,.facts").forEach(decorate);
     const tab = page === "hoi" ? "" : page;
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
     document.title = (page && h ? h.textContent + " · " : "") + "Tra cứu Probably Stolen";
-    const sec = page === "ghi-chu" && arg && document.getElementById("n" + arg);
+    const sec = arg && (page === "ghi-chu" ? document.getElementById("n" + arg) : page === "vat-pham" && document.getElementById(arg));
     window.scrollTo(0, sec ? sec.offsetTop - document.querySelector("header").offsetHeight : 0);
   }
 

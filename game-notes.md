@@ -93,6 +93,13 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Chưa rõ có truyền sang hạt thu hoạch không.
 - Gene Scanner dùng cho động vật.
 
+## Chăn nuôi
+
+**Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)** `[game]` tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.
+- Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.
+- Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.
+- Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.
+
 ## Lò Luyện Kim
 
 Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:

@@ -1,0 +1,366 @@
+# Nội dung trang từng vật phẩm
+
+Mỗi món một mục `## <tên file hình>`, gồm các gạch đầu dòng **Cách lấy**, **Dùng để**, **Lưu ý**. Trang món tự gom thêm các đoạn hướng dẫn có nhắc tới món đó, nên ở đây không chép lại bài.
+Món nào chưa bài hướng dẫn nào nhắc tới thì bắt buộc phải có mục ở đây. Người bán đã có trong `items-info.md`, chỉ ghi lại khi có điều kiện kèm theo.
+Nguồn mặc định là `w:items/<tên file>`. Trang khác thì thêm dòng `src: w:machines/...`, không có trang riêng thì `src: -`.
+
+## 10mm-ammunition
+- **Tự làm:** Ammo Reloading Press, 1 đầu đạn 10mm, 1 vỏ 10mm, 3 Gunpowder, 1 Primers, 30 công.
+- **Cách lấy khác:** tủ tang vật An Ninh 33%, thùng hàng An Ninh tối đa 2 nắm, mỗi nắm 55%.
+- **Dùng cho:** Ironcraft 10, Sentinel Mk. III, Decker Heavy SMG, Peacemaker Heavy SMG.
+
+## 10mm-ammunition-ap
+- **Tự làm:** Ammo Reloading Press, 1 10mm Projectiles (AP), 1 vỏ 10mm, 3 Gunpowder, 1 Primers, 36 công.
+- **Cách lấy khác:** tủ tang vật An Ninh 33%, thùng hàng An Ninh tối đa 2 nắm, mỗi nắm 55%.
+- **Dùng cho:** Ironcraft 10, Sentinel Mk. III, Decker Heavy SMG, Peacemaker Heavy SMG. Xuyên được áo giáp.
+- **Lưu ý:** hàng cấm mức trung, nặng hơn đạn 10mm thường.
+
+## 10mm-projectiles-ap
+- **Cách lấy:** Retired Gunsmith bán khi đã có nâng cấp Ammo Reloading và giấy phép vũ khí II.
+- **Tự làm:** 3D Printer, 1 Metal Ingot ra 10–32 lần dùng tùy độ tinh khiết. Cần chip 10mm AP Projectiles, Metal Printer Module và CNC Module.
+- **Dùng để:** làm 10mm Ammunition (AP), mỗi viên tốn 1.
+
+## 12-gauge-ammunition
+- **Tự làm:** Ammo Reloading Press, 1 đầu đạn 12 gauge, 1 vỏ 12 gauge, 4 Gunpowder, 1 Primers, 40 công.
+- **Dùng cho:** Rampart Dual-Action Shotgun, Double Barrel Shotgun.
+- **Lưu ý:** còn có bản AP (46 cr) và bản không sát thương (34 cr).
+
+## 22-sr-ammunition
+- **Tự làm:** Ammo Reloading Press, 1 đầu đạn .22 SR, 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 20 công.
+- **Cách lấy khác:** tủ tang vật An Ninh 33%. Chọn nghề Gunsmith thì có sẵn 5 nắm.
+- **Dùng cho:** Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG.
+
+## 22-sr-ammunition-ap
+- **Tự làm:** Ammo Reloading Press, 1 đầu đạn .22 SR (AP), 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 26 công.
+- **Cách lấy khác:** tủ tang vật An Ninh 33%.
+- **Dùng cho:** Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG. Xuyên được áo giáp.
+- **Lưu ý:** hàng cấm mức trung.
+
+## 22-sr-ammunition-non-lethal
+- **Tự làm:** Ammo Reloading Press, 1 .22 SR Projectiles (Non-Lethal), 1 vỏ .22 SR, 2 Gunpowder, 1 Primers, 14 công. Đây là loại đạn nạp nhanh nhất.
+- **Cách lấy khác:** tủ tang vật An Ninh 33%. Chọn nghề Gunsmith thì có sẵn 6 nắm.
+- **Dùng cho:** Liberator 3D Printed Pistol, Nestfire Compact, Stinger SMG.
+- **Lưu ý:** là loại đạn .22 SR duy nhất không phải hàng cấm.
+
+## 22-sr-projectiles-non-lethal
+- **Cách lấy:** Retired Gunsmith bán khi đã có nâng cấp Ammo Reloading. Gói khởi đầu của nâng cấp này cũng tặng.
+- **Tự làm:** 3D Printer, 1 3D Printing Filament ra 80 lần dùng, cần chip x80 .22 SR Non-Lethal Projectiles.
+- **Dùng để:** làm .22 SR Ammunition (Non-Lethal), mỗi viên tốn 1.
+
+## used-10mm-casings
+- **Cách lấy khác:** khách đặt súng trả bằng hiện vật, người bán súng cũng hay mang theo.
+- **Dùng để:** bỏ vào Ammo Reloading Press để làm sạch, 10 vỏ cũ ra 10–15 vỏ 10mm dùng được tùy nâng cấp tốc độ. Recycler cũng phân rã được.
+- **Lưu ý:** phải làm sạch mới nạp đạn được.
+
+## used-22-sr-casings
+- **Cách lấy khác:** khách đặt súng trả bằng hiện vật, người bán súng cũng hay mang theo.
+- **Dùng để:** bỏ vào Ammo Reloading Press để làm sạch, 10 vỏ cũ ra 10–15 vỏ .22 SR dùng được tùy nâng cấp tốc độ.
+- **Lưu ý:** phải làm sạch mới nạp đạn được.
+
+## ironcraft-10
+- **Cách lấy khác:** tủ tang vật An Ninh 12%, tình trạng kém.
+- **Dùng để:** bắn đạn 10mm. Dùng Screwdriver tháo ra 1 Gun Parts và 2 Scrap Metal.
+- **Lưu ý:** rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.
+
+## sentinel-mk-iii
+- **Cách lấy khác:** thùng hàng An Ninh 20%.
+- **Dùng để:** bắn đạn 10mm. Tin cậy 42, dễ cầm hơn Ironcraft 10.
+- **Lưu ý:** hàng cấm mức trung. Có liên quan tới chuỗi truyện của Officer Lun.
+
+## peacemaker-heavy-smg
+- **Dùng để:** bắn đạn 10mm. Sát thương cao nhất trong bốn súng 10mm.
+- **Lưu ý:** hàng cấm mức cao, độ kiểm soát giật chỉ 25.
+
+## rampart-dual-action-shotgun
+- **Cách lấy:** chỉ Security Requisition Officer bán, wiki không ghi nguồn nào khác.
+- **Dùng để:** bắn 12 Gauge Ammunition, gồm cả bản AP và không sát thương.
+- **Lưu ý:** hàng cấm mức cao.
+
+## liberator-3d-printed-pistol
+- **Cách lấy:** không bán ở quầy. Chọn nghề Gunsmith thì có sẵn 2 khẩu.
+- **Tự làm:** 3D Printer, 2 3D Printing Filament ra 1 khẩu với chip .22 Pistol, hoặc 3 cuộn ra 2 khẩu với chip x2 .22 Pistol.
+- **Dùng để:** bắn đạn .22 SR. Dùng Screwdriver tháo ra 1 3D Printing Filament.
+- **Lưu ý:** game ghi súng chỉ bắn được vài phát.
+
+## crowbar
+- **Cách lấy khác:** bãi phế liệu 0,3% mỗi lần lục, thùng hàng Engineering Foundry 50%.
+- **Dùng để:** phá đống rác cần dụng cụ. Xà beng gãy và ra 3 Electronic Parts (Common). Sawyer có lần xin một cái.
+
+## hatchet
+- **Tự làm:** 3D Printer, 4 Scrap Metal và 1 3D Printing Filament ra 4 cái, cần chip x4 Hatchet.
+- **Cách lấy khác:** tủ tang vật An Ninh 12%, thùng hàng Service Dept 25%.
+- **Dùng để:** dọn cây trong Hydroponic System, giết và mổ vật nuôi của bạn, dùng được cả với cá.
+
+## plasma-cutter
+- **Cách lấy khác:** gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, thùng hàng Engineering Foundry 50%.
+- **Dùng để:** máy hỏng tháo ra 4 Scrap Metal; cắt tấm vỏ và tháo rời Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.
+
+## screwdriver
+- **Cách lấy khác:** gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker hoặc Gunsmith, bãi phế liệu 0,3%, đổi đồ với Scav Addict 5%.
+- **Dùng để:** tháo ốc từ máy hỏng, gỡ thiết bị chống phá ở Ruined Machine, tháo súng lấy linh kiện, tháo module hỏng ra Electronic Parts (Common), 3D Printing Filament và Junk.
+
+## wire-cutter
+- **Cách lấy khác:** gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, đổi đồ với Scav Addict 5%.
+- **Dùng để:** cắt từng dây trong Ruined Machine, mỗi dây 35% được 1 Wire. Còn dùng để triệt sản vật nuôi và dọn đống rác.
+
+## magnifying-glass
+- **Cách lấy khác:** Appraiser Board Member và The Mentor tặng, gói khởi đầu của Retired Winemaker có 1 cái.
+- **Dùng để:** soi món chưa mua, ví dụ xem chất lượng BloomBerry trước khi trả tiền.
+- **Lưu ý:** cất trong Hồ sơ được nên không tốn chỗ. Dr. Jackson chỉ bán khi bạn chưa có.
+
+## bloomberry-seed
+- **Dùng để:** trồng trong Hydroponic System ra BloomBerry.
+- **Lưu ý:** nước càng sạch quả càng tốt. Đặc tính Fertile tăng khả năng trả lại hạt. Muốn bỏ cây thì dùng Hatchet.
+
+## bottle-of-saltpeter
+- **Cách lấy:** mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.
+- **Tự làm:** trộn Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Tốn công, mua tiện hơn.
+- **Dùng để:** làm Gunpowder, chiếm 15 trong 20 phần: 15 Saltpeter, 3 Than, 2 Lưu huỳnh. Một chai 150 ml pha được 200 ml, ép bằng Chem Finisher 4 lần `[tự tính]`.
+- **Lưu ý:** bản thân chai không phải hàng cấm, chỉ gói chứa nó mới bị cấm.
+
+## bottle-of-sulfur
+- **Cách lấy:** mở Chemical Supplies (Common), 50 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ.
+- **Dùng để:** làm Gunpowder, chiếm 2 trong 20 phần. Một chai 250 ml đủ cho hơn 12 mẻ dùng 1 chai Saltpeter `[tự tính]`.
+
+## chemical-supplies-common
+- **Mở ra:** 2 Mini Alcohol Bottle và 1 chai mỗi loại: Lipobond Agent, Acidic Solution, Basic Solution, Sulfur, Catalytic Culture.
+- **Cách lấy khác:** gói khởi đầu của Retired Chemist, đổi đồ với Scav Addict tối đa 2 gói (8% mỗi gói), tủ tang vật An Ninh tối đa 2 gói (75%), thùng hàng Medical Bay tối đa 3 gói (75%).
+
+## chemical-supplies-restricted
+- **Mở ra:** 2 chai N-Methylol Base, 1 chai Reducing Agent, 1 Bottle of Saltpeter.
+- **Cách lấy khác:** tủ tang vật An Ninh 50%, thùng hàng Medical Bay 50%.
+- **Lưu ý:** hàng cấm mức trung. Shady Merchant có mua lại.
+
+## advanced-chemistry-manual
+- **Dùng để:** đọc công thức Charcoal, Saltpeter và Gunpowder ngay trong game.
+- **Lưu ý:** wiki không nói phải có sách mới pha được.
+src: w:chemistry
+
+## vial-of-nightmare-dust
+- **Tự làm:** Chem Finisher, 4 ml Nightmare Extract khô ra 1 lọ. Extract làm từ Nightmare Cap.
+- **Dùng để:** bán cho Shady Merchant hoặc Odin Haraldsson. Ở Giao Dịch Ngầm, 2 món độc đổi 1 Energy Cell mỗi đêm, lượng điện theo tổng giá trị, tối đa 100.
+- **Lưu ý:** hàng cấm mức cao. Liều cao gây chết người.
+
+## water-purification-tablet
+- **Cách lấy:** mở lọ Bottle of Water Purification Tablets, 9 cr. Không ai bán viên lẻ.
+- **Dùng để:** thả vào bình nước để diệt phần lớn vi sinh và bớt một phần hóa chất. Không tác dụng với loại bẩn khác.
+- **Lưu ý:** mỗi viên để lại 15 ml chlorine trong nước.
+
+## hydroreed-filter
+- **Cách lấy:** trồng Hydroreed Seed trong Hydroponic System có gắn Hydroreed Filter Hydroponic Module, mỗi module ra 1 lõi mỗi vụ.
+- **Dùng để:** lọc cùng các loại bẩn như Water Filter, nhưng độ bền chỉ bằng nửa (200 so với 400). Bán cho khách mua đồ gia dụng được.
+
+## bottle-of-water-large
+- **Tự làm:** Bottle Printer đã nâng cấp 9 lần. Trang vật phẩm ghi tốn 11 kJ, trang máy ghi 9 kJ.
+- **Dùng để:** chứa 2 L nước, bán cho Spacer và khách mua nước.
+- **Lưu ý:** chai tự in là loại Shabby, phần giá vỏ chai bị trừ 75%.
+
+## jug-of-water
+- **Cách lấy khác:** nghề Water Merchant có sẵn 1 bình, Aquafarmer có 2 bình.
+- **Dùng để:** chứa 6 L nước. Khách mua đồ gia dụng mua cả bình.
+
+## bottle-printer
+- **Cách lấy:** Dr. Jackson bán khi có nâng cấp Water Trading, lần nào ghé cũng có nếu bạn chưa sở hữu. Nghề Water Merchant có sẵn 1 máy.
+- **Dùng để:** in chai rỗng ngay lập tức: nhỏ 4 kJ, vừa 5 kJ (cần 3 nâng cấp), lớn 9 kJ (cần 9 nâng cấp). Mỗi Electronic Parts (Common) là 1 nâng cấp.
+- **Lưu ý:** chai in ra là loại Shabby, phần giá vỏ chai bị trừ 75%. Chai làm bằng 3D Printer thì không bị.
+src: w:machines/bottle-printer
+
+## water-drain
+- **Cách lấy:** có sẵn trong cửa hàng, không cần mua.
+- **Dùng để:** đổ bỏ nước bẩn trong bình trước khi chứa nước khác.
+- **Lưu ý:** chưa tra được thông tin nào thêm.
+src: -
+
+## water-faucet
+- **Cách lấy:** mua nâng cấp nước cho cửa hàng.
+- **Dùng để:** lấy nước vô hạn, rồi lọc bằng Water Purifier hoặc Sậy Nước để bán.
+- **Lưu ý:** độ sạch đổi mỗi ngày, nên đo bằng AquaScan trước khi lấy. Chưa tra được giá nâng cấp.
+src: w:water-grades-and-purification
+
+## meal-cap
+- **Cách lấy:** trồng Dream Cap Spores trong Hydroponic System có gắn Dream Cap Neutralizer Hydroponic Module.
+- **Dùng để:** ăn hoặc bán cho khách mua đồ ăn.
+- **Lưu ý:** hợp pháp, không chế thành Dream Dust được.
+
+## nutrifruit-seed
+- **Cách lấy:** mở gói Packet of Nutrifruit Seeds (9 cr), gói khởi đầu của Retired Farmer có 3 hạt, nghề Hydroponic Farmer có 2 hạt.
+- **Dùng để:** trồng trong Hydroponic System ra Nutrifruit.
+- **Lưu ý:** gen vô sinh nên gần như không trả hạt. Nếu Eleanor tuồn tin cho báo Lower Levels thì từ hôm sau hạt mới hết vô sinh, giá còn 8 cr; hạt đang giữ vẫn vô sinh và còn 4 cr.
+
+## rat
+- **Cách lấy:** nâng cấp Ranching tặng 6 con, nghề Rat Wrangler có sẵn 6 con. Mouse Trap bắt được chuột hoang.
+- **Dùng để:** nuôi lấy thịt trong Animal Cage, mỗi lứa 2–4 con. Auto Butcher mổ ra Raw Meat tùy cân nặng.
+- **Lưu ý:** không khách nào mua chuột sống. Dọn phân và xác, nếu không chuột dễ bệnh.
+
+## animal-cage
+- **Cách lấy:** Retired Rat Rancher lần nào ghé cũng mang theo. Nâng cấp Ranching (750 cr) tặng 1 lồng, 1 máy cho ăn và 6 Rat.
+- **Dùng để:** nuôi chuột trong lưới 10×3, có ô gắn máy cho ăn và Auto Butcher. Không tốn điện.
+- **Nâng cấp:** mỗi Metal Ingot thêm 1 hàng (tối đa 8) và 20 độ bền. Scrap Metal sửa 50% độ bền tối đa.
+- **Lưu ý:** độ bền giảm mỗi đêm theo tổng kích thước con vật. Dưới 20 thì chuột có thể sổng: 6% mỗi đêm ở mức 19, lên 25% ở mức 0.
+src: w:machines/animal-cage
+
+## metal-ingot
+- **Tự làm:** Furnace, 2 Scrap Metal hoặc Metal Ore ra 1 thỏi. Gắn module Blast thì 3 nguyên liệu ra 2 thỏi, kém 1 bậc tinh khiết.
+- **Cách lấy khác:** Giao Dịch Ngầm 11%, đổi 2 lọ Dream Dust tổng tinh khiết 60%.
+- **Dùng để:** nâng cấp Animal Cage, Water Tank, máy bán hàng và bể cá; nguyên liệu in khung súng, linh kiện, dao, đầu đạn và vỏ đạn bằng 3D Printer.
+- **Lưu ý:** giá theo độ tinh khiết: Perfect 150 cr, Very High 75 cr, High +25%, Low −15%, Very Low −25%.
+
+## junk
+- **Cách lấy:** nhặt ở bãi phế liệu, 55,2% mỗi lần lục. Tháo Ruined Machine ra 2, 4 hoặc 6 miếng tùy cỡ máy.
+- **Dùng để:** 6 Junk ra 4 Scrap Metal trong Furnace có Furnace Module (Junk Processing). Recycler phân rã thành Scrap Metal, Filament và Glass Cullet.
+
+## glass-shard
+- **Cách lấy:** nhặt ở bãi phế liệu, 1,9% mỗi lần lục.
+- **Dùng để:** Recycler đổi mỗi mảnh ra 10% của 1 Glass Cullet. Quấn băng gạc thì thành Glass Shiv, băng không mất.
+- **Lưu ý:** chỉ Station Tourist và Merchant mua.
+
+## flux-smelting-agent-basic
+- **Cách lấy khác:** bãi phế liệu 1,9%, thùng hàng Engineering Foundry tối đa 3 cái, mỗi cái 50%.
+- **Dùng để:** bỏ vào Furnace để thỏi kim loại lên 1 bậc tinh khiết.
+- **Lưu ý:** chỉ mất khi module của lò chưa tự đạt được bậc đó.
+
+## flux-smelting-agent-advanced
+- **Cách lấy khác:** cửa hàng Dr. Jackson đêm thứ Hai đặc biệt, giá +150%. Thùng hàng Engineering Foundry 12%, đổi đồ với Scav Addict 1%, quà lớn dịp Giáng sinh.
+- **Dùng để:** để trong Furnace, mọi thỏi kim loại đều lên 1 bậc tinh khiết.
+- **Lưu ý:** không mất khi dùng.
+
+## metallurgy-manual
+- **Dùng để:** đọc cách nấu kim loại: 2 Scrap Metal hoặc Metal Ore ra 1 thỏi sau 1 đêm, nguyên liệu quyết định độ tinh khiết, Flux nâng thêm.
+- **Lưu ý:** Dr. Jackson chỉ bán khi bạn chưa có. Merchant mua lại.
+
+## disposable-turbo-booster
+- **Cách lấy:** không bán ở quầy. Bãi phế liệu 0,3% mỗi lần lục, thùng hàng Engineering Foundry tối đa 2 cái (25% mỗi cái), bên trong Ruined Machine 20%.
+- **Dùng để:** máy làm xong ngay chu kỳ đang chạy. Dùng lên Hypertech Turbo Booster thì nạp thêm 15 điểm.
+- **Lưu ý:** bỏ đủ nguyên liệu vào máy trước khi dùng.
+
+## hypertech-turbo-booster
+- **Cách lấy khác:** quà cực lớn dịp Giáng sinh.
+- **Dùng để:** mỗi chu kỳ nạp 5 điểm, đủ 15 điểm thì làm xong ngay 1 chu kỳ máy. Chạy bằng Energy Cell. Thêm Disposable Turbo Booster thì được 15 điểm.
+
+## energy-cell-mk-ii
+- **Cách lấy khác:** thùng hàng Engineering Foundry (sạc một phần), tháo Ruined Machine cỡ vừa và lớn.
+- **Dùng để:** cấp điện cho máy, chứa gấp 2,5 lần Energy Cell thường. Sạc bằng Recharger hoặc đặt cạnh PowerBloc.
+
+## node-medium
+- **Cách lấy khác:** cửa hàng Dr. Jackson 33%, chắc chắn có khi mở Jackson Investment. Thùng hàng Engineering Foundry tối đa 2 cái, mỗi cái 50%.
+- **Dùng để:** đặt cạnh module khác trong khay, máy được cộng thêm 20% chỉ số gốc của mỗi module kề bên. Bản thân node không có chỉ số.
+
+## eco-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 16%, bãi phế liệu 0,2%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.
+- **Dùng để:** giảm điện 32% cho mọi loại máy, đổi lại chậm 16%.
+- **Lưu ý:** module dùng chung có từ ngày 21.
+
+## performance-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 33%, bãi phế liệu 0,5%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.
+- **Dùng để:** tăng tốc 16% cho mọi loại máy mà không tốn thêm điện.
+- **Lưu ý:** module dùng chung có từ ngày 21. Trên Hydroponic System chỉ số chỉ tính một nửa.
+
+## quality-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 33%, bãi phế liệu 0,3%, đổi 2 module ở Giao Dịch Ngầm ra ngẫu nhiên.
+- **Dùng để:** tăng Quality 8% cho mọi loại máy, không mất tốc độ hay điện. Cần nhiều Quality thì Refinement Module lợi hơn.
+- **Lưu ý:** module dùng chung có từ ngày 21. Trên Hydroponic System chỉ số chỉ tính một nửa.
+
+## neural-core-module-capped
+- **Cách lấy:** không bán ở quầy. Quà của Secret Admirer, thùng hàng Engineering Foundry 4%, đổi đồ với Scav Addict 1%, Giao Dịch Ngầm 1%.
+- **Dùng để:** tăng mạnh tốc độ và Quality cho mọi máy, bằng một nửa bản Uncapped mà tốn điện như nhau.
+- **Lưu ý:** hàng cấm mức cao. Shady Merchant, Station Engineer và Lower Level Inventor mua.
+
+## evaporator-solvent-recovery-module
+- **Dùng để:** gắn vào Evaporator để chỉ thu lại cồn, chất lượng cao hơn 50%, tốn thêm 25% điện. Hợp khi pha chế nhiều và muốn dùng lại cồn.
+
+## fillerweed-production-hydroponic-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 25%.
+- **Dùng để:** gắn vào Hydroponic System, thêm 4 Fillerweed mỗi vụ.
+- **Lưu ý:** không trả hạt, tốn thêm 25% điện, gắn nhiều cái không cộng dồn. Chỉ tác dụng với Fillerweed.
+
+## hydroreed-filter-hydroponic-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 25%.
+- **Dùng để:** gắn vào Hydroponic System trồng Sậy Nước, mỗi module thêm 1 Hydroreed Filter mỗi vụ.
+- **Lưu ý:** tốn thêm 15% điện. Chỉ tác dụng với Sậy Nước.
+
+## kotton-auto-loom-hydroponic-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 25%.
+- **Dùng để:** gắn vào Hydroponic System để Kotton ra thẳng vải.
+- **Lưu ý:** máy chậm 50%, điện gấp đôi. Chỉ tác dụng với Kotton.
+
+## nutrifruit-hydroponic-module
+- **Cách lấy khác:** cửa hàng Dr. Jackson 25%.
+- **Dùng để:** gắn vào Hydroponic System, thêm 1 Nutrifruit mỗi vụ.
+- **Lưu ý:** chậm 10%, tốn thêm 10% điện. Chỉ tác dụng với Nutrifruit.
+
+## furnace-module-junk-processing
+- **Cách lấy khác:** cửa hàng Dr. Jackson 20%.
+- **Dùng để:** gắn vào Furnace để nấu 6 Junk thành 4 Scrap Metal. Lợi khi hay lục bãi phế liệu vì Junk chiếm hơn nửa số đồ nhặt được.
+
+## mind-reprogrammer
+- **Cách lấy khác:** quà cực lớn dịp Giáng sinh.
+- **Dùng để:** thêm hoặc bỏ một số perk. Mỗi Electronic Parts (Hypertech) nạp 1 điểm, đổi perk tốn số điểm bằng giá perk.
+- **Lưu ý:** perk vừa đổi bị khóa 5 ngày cho mỗi điểm. Perk xấu chỉ bỏ được, không thêm được.
+
+## labeler
+- **Cách lấy khác:** được giao sáng ngày 4 nếu không bỏ qua phần mở đầu.
+- **Dùng để:** sửa nhãn trên món của bạn có nhãn sửa được. Muốn đổi tên món bất kỳ thì dùng Blue Labeler.
+- **Lưu ý:** Dr. Jackson chỉ bán khi bạn chưa có.
+
+## blue-labeler
+- **Cách lấy khác:** gói khởi đầu của nâng cấp Ranching, nghề Rat Wrangler.
+- **Dùng để:** đổi tên bất kỳ món nào bạn sở hữu, ví dụ đánh dấu từng con Rat hoặc từng bình nước.
+- **Lưu ý:** Dr. Jackson chỉ bán khi bạn chưa có.
+
+## incident-slip
+- **Cách lấy:** mỗi lần báo An Ninh về một khách thì được 1 tờ. Cũng có sau khi báo đúng tội phạm truy nã hoặc sau một đợt kiểm tra.
+- **Dùng để:** làm giấy ghi nhận vụ việc. Không khách nào mua.
+
+## security-wanted-list
+- **Cách lấy:** có sẵn trong Hồ sơ, trừ khi chọn khởi đầu Known Snitch. Mất thì mua lại của Officer Lun.
+- **Dùng để:** xem mặt tội phạm bị truy nã. Người đó ghé cửa hàng thì báo An Ninh để nhận thưởng.
+
+## underground-exchange-directive
+- **Cách lấy:** Sawyer đưa.
+- **Dùng để:** xem danh sách đổi đồ. Bỏ đúng món vào Thùng Rác, trả Dịch vụ Vệ sinh, sáng hôm sau nhận đồ.
+- **Lưu ý:** không khách nào mua.
+
+## armed-plastic-explosive
+- **Cách lấy:** Lou giấu vào một thùng chứa của bạn, hai đêm sau lần ghé buổi sáng.
+- **Dùng để:** không dùng hay bán được. Bấm kích hoạt để gỡ bom.
+- **Lưu ý:** nổ lúc nửa đêm. Khác với Plastic Explosive mua bán được.
+
+## smugglers-bay
+- **Cách lấy:** một trong các món quà Lou cho chọn ở cuối chuỗi truyện.
+- **Dùng để:** cất hàng cấm và đồ quý trong kho 5×5. Loan Shark không tịch thu, An Ninh không thấy.
+src: w:storylines/lou
+
+## animal-feces
+- **Cách lấy:** Rat nặng từ 600 g đến dưới 1 kg thải ra trong Animal Cage.
+- **Dùng để:** gần như là rác. Chỉ có ích khi lấy Organic Waste làm Saltpeter.
+- **Lưu ý:** nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.
+
+## animal-feces-large
+- **Cách lấy:** Rat nặng từ 1 kg thải ra trong Animal Cage.
+- **Dùng để:** gần như là rác. Loại này cho nhiều Organic Waste nhất để làm Saltpeter.
+- **Lưu ý:** nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.
+
+## evaporator
+- **Dùng để:** làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder `[đoán]`.
+- **Nâng cấp:** gắn Evaporator Solvent Recovery Module thì thu lại được cồn.
+src: -
+
+## dream-cap-neutralizer-hydroponic-module
+- **Dùng để:** gắn vào Hydroponic System trước khi trồng Dream Cap Spores, thu Meal Cap hợp pháp thay vì Dream Cap. Mỗi module thêm 2 nấm.
+- **Lưu ý:** gắn chung với module Nightmare thì Neutralizer thắng.
+src: -
+
+## dream-cap-nightmare-hydroponic-module
+- **Dùng để:** gắn vào Hydroponic System trước khi trồng Dream Cap Spores, thu Nightmare Cap để làm Nightmare Dust.
+- **Lưu ý:** module và nấm đều là hàng cấm. Đừng gắn chung với Dream Cap Neutralizer vì Neutralizer sẽ thắng.
+src: -
+
+## hydratech-micro-water-purifier
+- **Dùng để:** đưa nước bẩn lên 98% ngay, không phải chờ qua đêm. Sau đó cho qua Water Purifier để lên Pure.
+- **Lưu ý:** hết độ bền sau 30 L.
+src: -
+
+## storage-bay-extended
+- **Dùng để:** cất đồ, 17×10 ô.
+- **Nâng cấp:** mỗi Storage Bay Expansion Kit thêm 1 tab (bản thường được 2), tối đa 5 tab.
+src: -

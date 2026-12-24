@@ -51,12 +51,14 @@ Tra được điều mới, hoặc người dùng xác nhận trong game, thì s
 
 ## Trang wiki
 
-`index.html` là trang tra cứu, đọc `wiki/data.js`. **Đừng sửa `data.js` bằng tay**, nó được sinh ra từ `wiki/qa/`, `wiki/items-info.md`, `game-notes.md` và `icons.md`.
+`index.html` là trang tra cứu, đọc `wiki/data.js`. **Đừng sửa `data.js` bằng tay**, nó được sinh ra từ `wiki/qa/`, `wiki/items-info.md`, `wiki/items-detail.md`, `game-notes.md` và `icons.md`.
 
 **Món nào nhắc tới trong bài cũng phải có icon ngay trong câu và tooltip khi rê chuột** (công dụng, giá, cỡ, nơi bán). Trang tự làm việc này dựa vào tên, nên:
 
 - Mỗi món trong `icons.md` phải có một dòng trong `wiki/items-info.md`. `build.py` báo lỗi nếu thiếu.
 - Viết đúng tên tiếng Anh hoặc một tên trong cột "Tên khác". Gọi món bằng tên mới thì thêm tên đó vào cột này.
+- Cột "Nhóm" quyết định món nằm ở mục nào trên trang Vật phẩm. Nhóm phải có trong `ITEM_GROUPS` của `tools/build.py`.
+- Trang của từng món hiện nội dung trong `wiki/items-detail.md` (cách lấy, dùng để, lưu ý), rồi tự gom các đoạn trong bài và ghi chú có nhắc tới món đó. Thêm món mới thì viết luôn một mục ở đây. `build.py` báo lỗi nếu món không có mục và cũng chưa bài nào nhắc tới.
 - Nhắc món chưa có hình thì tải hình và thêm vào cả hai file.
 
 **Viết bài ngắn:** chỉ giữ kết luận, các bước làm và một bảng. Thông tin của từng món để tooltip lo.
