@@ -1040,7 +1040,10 @@ window.WIKI = {
     "hydroreed-seed",
     "water-tank",
     "jug-of-water",
-    "overclock-module"
+    "overclock-module",
+    "refinement-module",
+    "neural-core-module-uncapped",
+    "neural-core-module-capped"
    ],
    "dia": [
     "loc-nhieu-may"
@@ -1058,9 +1061,17 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/items/overclock-module",
      "label": "wikily.gg: overclock module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/neural-core-module-uncapped",
+     "label": "wikily.gg: neural core module uncapped"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/neural-core-module-capped",
+     "label": "wikily.gg: neural core module capped"
     }
    ],
-   "html": "<p><strong>Cho mọi máy lọc chạy ngay từ đêm đầu và đừng để máy nào trống.</strong> Không cần chờ cây lọc xong.</p>\n<ol><li>Rút 5 L từ bồn cho mỗi máy lọc (từ 100 Quality).</li><li>Máy nào ra 99,91% thì lấy nước đi, rút 5 L khác cho vào.</li><li>Rút bao nhiêu thì đổ bù bấy nhiêu nước bẩn vào bồn.</li></ol>\n<div class=\"table\"><table><thead><tr><th></th><th>Mẻ đầu xong</th><th>Sau đó, trung bình mỗi đêm</th></tr></thead><tbody><tr><td>3 máy</td><td>đêm 8</td><td>4 L</td></tr><tr><td>4 máy</td><td>đêm 8</td><td>5 L</td></tr><tr><td>3 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>5 L</td></tr><tr><td><strong>4 máy, mỗi máy thêm 1 Overclock</strong></td><td><strong>đêm 6</strong></td><td><strong>6 L (480 cr)</strong></td></tr></tbody></table></div>\n<p>Số đêm là <span class=\"tag tag-1\">tự tính</span>, với nước đổ vào khoảng 85%.</p>"
+   "html": "<p><strong>Cho mọi máy lọc chạy ngay từ đêm đầu và đừng để máy nào trống.</strong> Không cần chờ cây lọc xong.</p>\n<ol><li>Rút 5 L từ bồn cho mỗi máy lọc (từ 100 Quality).</li><li>Máy nào ra 99,91% thì lấy nước đi, rút 5 L khác cho vào.</li><li>Rút bao nhiêu thì đổ bù bấy nhiêu nước bẩn vào bồn.</li></ol>\n<div class=\"table\"><table><thead><tr><th></th><th>Mẻ đầu xong</th><th>Sau đó, trung bình mỗi đêm</th></tr></thead><tbody><tr><td>3 máy</td><td>đêm 8</td><td>4 L</td></tr><tr><td>4 máy</td><td>đêm 8</td><td>5 L</td></tr><tr><td>3 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>5 L</td></tr><tr><td>4 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>6 L</td></tr><tr><td><strong>4 máy, mỗi máy 1 Neural Core (Uncapped)</strong></td><td><strong>đêm 3</strong></td><td><strong>10 L (800 cr)</strong></td></tr></tbody></table></div>\n<p>Số đêm là <span class=\"tag tag-1\">tự tính</span>, với nước đổ vào khoảng 85%.</p>\n<p><strong>Module nên gắn vào máy lọc</strong></p>\n<ul><li>Neural Core (Uncapped) nhanh nhất: một cái đã đủ 100 Quality và chạy nhanh gấp 3. Là hàng cấm, giá 1.500 cr. Hai cái Neural Core (Capped) cho chỉ số tương đương.</li><li>Không muốn dùng hàng cấm: Refinement để đủ 100 Quality, còn chỗ thì thêm Overclock.</li></ul>"
   },
   {
    "id": "serpico",
@@ -1232,7 +1243,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Neural Core Module:</strong> Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",
@@ -1266,511 +1277,1368 @@ window.WIKI = {
  "items": {
   "10mm-ammunition": {
    "name": "10mm Ammunition",
-   "note": ""
+   "note": "",
+   "price": "30",
+   "size": "1x1",
+   "use": "Đạn 10mm thường, 1 nắm 30 lần dùng",
+   "sell": "Mercenary, Lower Level Gunsmith, Security Requisition Officer",
+   "illegal": "có",
+   "alias": []
   },
   "10mm-ammunition-ap": {
    "name": "10mm Ammunition (AP)",
-   "note": ""
+   "note": "",
+   "price": "36",
+   "size": "1x1",
+   "use": "Đạn 10mm xuyên giáp, 1 nắm 36 lần dùng",
+   "sell": "Mercenary, Security Requisition Officer, Upper Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "10mm-projectiles-ap": {
    "name": "10mm Projectiles (AP)",
-   "note": ""
+   "note": "",
+   "price": "140",
+   "size": "2x2",
+   "use": "Đầu đạn 10mm AP, 1 nắm 20 lần dùng",
+   "sell": "Retired Gunsmith",
+   "illegal": "có",
+   "alias": [
+    "10mm AP Projectiles"
+   ]
   },
   "12-gauge-ammunition": {
    "name": "12 Gauge Ammunition",
-   "note": ""
+   "note": "",
+   "price": "40",
+   "size": "1x2",
+   "use": "Đạn 12 gauge cho Rampart và Double Barrel, 40 lần dùng",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "22-sr-ammunition": {
    "name": ".22 SR Ammunition",
-   "note": ""
+   "note": "",
+   "price": "20",
+   "size": "1x1",
+   "use": "Đạn .22 SR thường, 1 nắm 20 lần dùng",
+   "sell": "Lower Level Gunsmith, Lower Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "22-sr-ammunition-ap": {
    "name": ".22 SR Ammunition (AP)",
-   "note": ""
+   "note": "",
+   "price": "26",
+   "size": "1x1",
+   "use": "Đạn .22 SR xuyên giáp, 1 nắm 26 lần dùng",
+   "sell": "Lower Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "22-sr-ammunition-non-lethal": {
    "name": ".22 SR Ammunition (Non-Lethal)",
-   "note": ""
+   "note": "",
+   "price": "14",
+   "size": "1x1",
+   "use": "Đạn .22 SR đầu cao su, không gây chết, 14 lần dùng",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "22-sr-projectiles-non-lethal": {
    "name": ".22 SR Projectiles (Non-Lethal)",
-   "note": ""
+   "note": "",
+   "price": "10",
+   "size": "2x2",
+   "use": "Đầu đạn .22 SR không sát thương, 1 nắm 20 lần dùng",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
   },
   "3d-printer": {
    "name": "3D Printer",
-   "note": "Máy in 3D"
+   "note": "Máy in 3D",
+   "price": "350",
+   "size": "3x3",
+   "use": "In đồ theo chip qua đêm, 8 kJ mỗi đêm. Đồ kim loại cần Metal Printer Module",
+   "sell": "Retired Gunsmith, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Máy in 3D",
+    "Máy In 3D"
+   ]
   },
   "3d-printer-chip-ammo": {
    "name": "3D Printer Chip (Ammo)",
-   "note": "chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings"
+   "note": "chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings",
+   "use": "Chip in đầu đạn hoặc vỏ đạn, dùng mãi. Giá tùy loại: 150–300 cr",
+   "sell": "Retired Gunsmith, Dr. Jackson",
+   "alias": [
+    "3D Printer Chip"
+   ]
   },
   "3d-printer-chip-x3-wine-bottle": {
    "name": "3D Printer Chip (x3 Wine Bottle)",
-   "note": ""
+   "note": "",
+   "price": "60",
+   "size": "1x1",
+   "use": "In 3 Wine Bottle từ 1 Glass Cullet, 1 đêm",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "x3 Wine Bottle"
+   ]
   },
   "3d-printing-filament": {
    "name": "3D Printing Filament",
-   "note": "Nhựa In 3D"
+   "note": "Nhựa In 3D",
+   "price": "12",
+   "size": "2x2",
+   "use": "Nhựa cho máy in 3D",
+   "sell": "Junker, Revolution Raider, Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Nhựa In 3D"
+   ]
   },
   "advanced-chemistry-manual": {
    "name": "Advanced Chemistry Manual",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "2x3",
+   "use": "Công thức Charcoal, Saltpeter và Gunpowder",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "advanced-turbo-booster": {
    "name": "Advanced Turbo Booster",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "3x2",
+   "use": "Làm xong ngay 1 chu kỳ máy, cứ 3 đêm dùng được 1 lần, không mất. Sạc 5 kJ mỗi đêm",
+   "sell": "Thief, Rare Merchant, Revolution Raider",
+   "illegal": "không",
+   "alias": [
+    "Advanced Turbo"
+   ]
   },
   "agewell": {
    "name": "AgeWell",
-   "note": ""
+   "note": "",
+   "price": "350",
+   "size": "3x3",
+   "use": "Rượu đặt trong máy được ủ thêm 1 ngày mỗi đêm, 24 kJ",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "ammo-reloading-press": {
    "name": "Ammo Reloading Press",
-   "note": "Máy Nạp Đạn"
+   "note": "Máy Nạp Đạn",
+   "price": "150",
+   "size": "3x4",
+   "use": "Ép đạn qua đêm, 6 kJ. Làm sạch được vỏ đã bắn",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Máy Nạp Đạn",
+    "Máy ép đạn",
+    "máy nạp đạn"
+   ]
   },
   "aquascan": {
    "name": "AquaScan",
-   "note": ""
+   "note": "",
+   "price": "200",
+   "size": "2x3",
+   "use": "Đo độ sạch và tạp chất của nước, dùng mãi",
+   "sell": "Retired Farmer, Thief, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "armed-plastic-explosive": {
    "name": "Armed Plastic Explosive",
-   "note": "bom của Lou"
+   "note": "bom của Lou",
+   "size": "3x3",
+   "use": "Bom Lou cài trong cửa hàng, hẹn nổ lúc nửa đêm",
+   "alias": []
   },
   "backpack-small": {
    "name": "Backpack (Small)",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "3x4",
+   "use": "Ba lô nhỏ, chứa 6×6 ô",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "blender": {
    "name": "Blender",
-   "note": ""
+   "note": "",
+   "price": "200",
+   "size": "3x3",
+   "use": "Xay nguyên liệu, mất 35% lượng. Gắn 1–4 Chemical Equipment Module còn mất 20/10/5/0%",
+   "sell": "Retired Chemist",
+   "illegal": "không",
+   "alias": []
   },
   "bloomberry": {
    "name": "BloomBerry",
-   "note": ""
+   "note": "",
+   "price": "14",
+   "size": "2x2",
+   "use": "Quả làm rượu, 150 kcal",
+   "sell": "Hydroponic Farmer, Retired Winemaker",
+   "illegal": "không",
+   "alias": []
   },
   "bloomberry-seed": {
    "name": "Bloomberry Seed",
-   "note": ""
+   "note": "",
+   "price": "40",
+   "size": "1x1",
+   "use": "Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch",
+   "sell": "Retired Farmer, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Hạt BloomBerry"
+   ]
   },
   "blue-labeler": {
    "name": "Blue Labeler",
-   "note": "Máy dán nhãn xanh"
+   "note": "Máy dán nhãn xanh",
+   "price": "50",
+   "size": "2x3",
+   "use": "Đổi tên món bạn sở hữu, cất trong Hồ sơ được",
+   "sell": "Dr. Jackson, Retired Rat Rancher",
+   "illegal": "không",
+   "alias": [
+    "Máy dán nhãn xanh"
+   ]
   },
   "bottle-of-saltpeter": {
    "name": "Bottle of Saltpeter",
-   "note": ""
+   "note": "",
+   "price": "1",
+   "size": "1x1",
+   "use": "Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted)",
+   "illegal": "không",
+   "alias": [
+    "Saltpeter"
+   ]
   },
   "bottle-of-sulfur": {
    "name": "Bottle of Sulfur",
-   "note": "Lưu huỳnh"
+   "note": "Lưu huỳnh",
+   "price": "3",
+   "size": "1x2",
+   "use": "Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common)",
+   "illegal": "không",
+   "alias": [
+    "Lưu huỳnh"
+   ]
   },
   "bottle-of-water-large": {
    "name": "Bottle of Water (Large)",
-   "note": ""
+   "note": "",
+   "price": "9",
+   "size": "2x4",
+   "use": "Chai 2 L",
+   "sell": "Spacer, Lower Level Citizen, Corporate Representative",
+   "illegal": "không",
+   "alias": []
   },
   "bottle-printer": {
    "name": "Bottle Printer",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "2x3",
+   "use": "In chai nước ngay lập tức, 4 kJ cho chai nhỏ",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "brass-casings": {
    "name": "Brass Casings",
-   "note": "hộp vỏ đạn, chung hình cho .22 SR và 10mm"
+   "note": "hộp vỏ đạn, chung hình cho .22 SR và 10mm",
+   "price": "80",
+   "size": "4x3",
+   "use": "Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
   },
   "chem-finisher": {
    "name": "Chem Finisher",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "3x3",
+   "use": "Ép hóa chất thành viên, lọ, ống tiêm hoặc thuốc súng ngay, không cần điện",
+   "sell": "Retired Chemist",
+   "illegal": "không",
+   "alias": []
   },
   "chemical-equipment-module": {
    "name": "Chemical Equipment Module",
-   "note": ""
+   "note": "",
+   "price": "250",
+   "size": "2x2",
+   "use": "Module cho máy hóa chất. Heating Plate: 1 cái lên 160 °C, 2 cái chỉnh được nhiệt",
+   "sell": "Retired Chemist, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Chem Module"
+   ]
   },
   "chemical-supplies-common": {
    "name": "Chemical Supplies (Common)",
-   "note": ""
+   "note": "",
+   "price": "50",
+   "size": "3x2",
+   "use": "Gói hóa chất: cồn, Lipobond, axit, bazơ, lưu huỳnh, men xúc tác",
+   "sell": "Thief, Revolution Raider, Retired Chemist",
+   "illegal": "không",
+   "alias": []
   },
   "chemical-supplies-restricted": {
    "name": "Chemical Supplies (Restricted)",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "3x2",
+   "use": "Gói hóa chất: 1 Saltpeter, 1 Reducing Agent, 2 N-Methylol Base",
+   "sell": "Revolution Raider, Retired Chemist",
+   "illegal": "có",
+   "alias": []
   },
   "crowbar": {
    "name": "Crowbar",
-   "note": "Xà beng"
+   "note": "Xà beng",
+   "price": "75",
+   "size": "6x1",
+   "use": "Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến",
+   "sell": "Lower Level Citizen, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Xà beng"
+   ]
   },
   "current-converter": {
    "name": "Current Converter",
-   "note": "Bộ chuyển đổi điện"
+   "note": "Bộ chuyển đổi điện",
+   "price": "300",
+   "size": "1x2",
+   "use": "Thay pin, lấy điện lưới 1,5 cr/kJ",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Bộ chuyển đổi điện"
+   ]
   },
   "decker-heavy-smg": {
    "name": "Decker Heavy SMG",
-   "note": ""
+   "note": "",
+   "price": "200",
+   "size": "7x3",
+   "use": "Súng 10mm, sát thương 60, chính xác 45, tin cậy 40, 8 khe mod",
+   "sell": "Lower Level Gunsmith, Upper Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "disposable-turbo-booster": {
    "name": "Disposable Turbo Booster",
-   "note": ""
+   "note": "",
+   "price": "35",
+   "size": "3x2",
+   "use": "Làm xong ngay 1 chu kỳ máy, dùng 1 lần",
+   "illegal": "không",
+   "alias": []
   },
   "double-barrel-shotgun": {
    "name": "Double Barrel Shotgun",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "7x2",
+   "use": "Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60",
+   "sell": "Lower Level Gunsmith, Lower Level Citizen, Mercenary",
+   "illegal": "có",
+   "alias": [
+    "Double Barrel"
+   ]
   },
   "dream-cap": {
    "name": "Dream Cap",
-   "note": ""
+   "note": "",
+   "price": "23",
+   "size": "1x2",
+   "use": "Nấm, nguyên liệu hóa chất, 97 kcal",
+   "sell": "Shady Farmer",
+   "illegal": "có",
+   "alias": []
   },
   "dream-cap-neutralizer-hydroponic-module": {
    "name": "Dream Cap Neutralizer Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "150",
+   "size": "1x4",
+   "use": "Dream Cap thành Meal Cap, +2 nấm. Máy nhanh hơn 15%, bớt 15% điện",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Dream Cap Neutralizer",
+    "Module Neutralizer"
+   ]
   },
   "dream-cap-nightmare-hydroponic-module": {
    "name": "Dream Cap Nightmare Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "150",
+   "size": "1x2",
+   "use": "Dream Cap thành Nightmare Cap. Máy chậm 33%, điện +50%",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "có",
+   "alias": [
+    "Dream Cap Nightmare",
+    "Module Nightmare"
+   ]
   },
   "dream-cap-spores": {
    "name": "Dream Cap Spores",
-   "note": "Bào Tử Nấm Mộng Ảo"
+   "note": "Bào Tử Nấm Mộng Ảo",
+   "price": "24",
+   "size": "1x1",
+   "use": "Bào tử trồng Dream Cap",
+   "sell": "Retired Farmer",
+   "illegal": "có",
+   "alias": [
+    "Bào Tử Nấm Mộng Ảo"
+   ]
   },
   "eco-module": {
    "name": "Eco Module",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "2x2",
+   "use": "Điện −32%, tốc độ −16%",
+   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "illegal": "không",
+   "alias": []
   },
   "energy-cell": {
    "name": "Energy Cell",
-   "note": "Pin"
+   "note": "Pin",
+   "price": "110",
+   "size": "1x2",
+   "use": "Pin 100 kJ, sạc lại được",
+   "sell": "Supplier, Supply Runner, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "energy-cell-mk-ii": {
    "name": "Energy Cell (Mk. II)",
-   "note": ""
+   "note": "",
+   "price": "280",
+   "size": "1x2",
+   "use": "Pin 250 kJ, sạc lại được",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "evaporator": {
    "name": "Evaporator",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "3x3",
+   "use": "Làm bay hơi 300 ml mỗi đêm",
+   "sell": "Retired Chemist, Retired Water Merchant",
+   "illegal": "không",
+   "alias": []
   },
   "evaporator-solvent-recovery-module": {
    "name": "Evaporator Solvent Recovery Module",
-   "note": "vài module khác dùng chung hình"
+   "note": "vài module khác dùng chung hình",
+   "price": "275",
+   "size": "1x4",
+   "use": "Evaporator thu lại cồn. Quality +50%, điện +25%",
+   "sell": "Retired Chemist",
+   "illegal": "không",
+   "alias": []
   },
   "fillerweed-production-hydroponic-module": {
    "name": "Fillerweed Production Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "115",
+   "size": "1x4",
+   "use": "+4 Fillerweed mỗi vụ nhưng không trả hạt. Điện +25%",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "flashlight": {
    "name": "Flashlight",
-   "note": "Đèn pin"
+   "note": "Đèn pin",
+   "price": "40",
+   "size": "3x1",
+   "use": "Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Đèn pin"
+   ]
   },
   "flux-smelting-agent-advanced": {
    "name": "Flux Smelting Agent (Advanced)",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "2x2",
+   "use": "Nâng thỏi kim loại 1 bậc tinh khiết, dùng mãi",
+   "sell": "Rare Merchant, Revolution Raider",
+   "illegal": "không",
+   "alias": []
   },
   "flux-smelting-agent-basic": {
    "name": "Flux Smelting Agent (Basic)",
-   "note": ""
+   "note": "",
+   "price": "4",
+   "size": "1x1",
+   "use": "Nâng thỏi kim loại 1 bậc tinh khiết, dùng 1 lần",
+   "sell": "Dr. Jackson, Supplier, Supply Runner",
+   "illegal": "không",
+   "alias": []
   },
   "furnace": {
    "name": "Furnace",
-   "note": "Lò Luyện Kim"
+   "note": "Lò Luyện Kim",
+   "price": "200",
+   "size": "3x3",
+   "use": "Mỗi đêm nấu 2 quặng hoặc sắt vụn thành 1 thỏi kim loại",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Lò Luyện Kim",
+    "Lò Nung"
+   ]
   },
   "furnace-module-junk-processing": {
    "name": "Furnace Module (Junk Processing)",
-   "note": ""
+   "note": "",
+   "price": "120",
+   "size": "1x4",
+   "use": "Lò biến 6 Junk thành 4 Sắt Vụn",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "glass-cullet": {
    "name": "Glass Cullet",
-   "note": ""
+   "note": "",
+   "price": "15",
+   "size": "2x2",
+   "use": "Nguyên liệu in chai thủy tinh",
+   "sell": "Scavenger",
+   "illegal": "không",
+   "alias": []
   },
   "glass-shard": {
    "name": "Glass Shard",
-   "note": ""
+   "note": "",
+   "price": "2",
+   "size": "3x1",
+   "use": "Nhặt ở bãi phế liệu, Recycler đổi 10 mảnh ra 1 Glass Cullet",
+   "sell": "Eleanor",
+   "illegal": "không",
+   "alias": []
   },
   "gunpowder": {
    "name": "Gunpowder",
-   "note": "Thuốc súng"
+   "note": "Thuốc súng",
+   "price": "90",
+   "size": "2x3",
+   "use": "60 lần dùng. Mỗi viên .22 SR tốn 2, 10mm tốn 3, 12 gauge tốn 4",
+   "sell": "Retired Gunsmith, Lower Level Citizen, Mercenary",
+   "illegal": "không",
+   "alias": [
+    "Thuốc súng",
+    "thuốc súng"
+   ]
   },
   "gutterflow-pellet": {
    "name": "Gutterflow Pellet",
-   "note": ""
+   "note": "",
+   "price": "40",
+   "size": "2x2",
+   "use": "Thức ăn cho cá, 4.000 kcal. Quá 25% khẩu phần thì thịt cá mất 75% giá",
+   "sell": "Retired Aquafarmer",
+   "illegal": "không",
+   "alias": []
   },
   "gutterflow-press": {
    "name": "Gutterflow Press",
-   "note": ""
+   "note": "",
+   "price": "300",
+   "size": "2x3",
+   "use": "Lắp vào Máy Lọc Nước, ép chất thải hữu cơ thành thức ăn cá",
+   "sell": "Retired Aquafarmer",
+   "illegal": "không",
+   "alias": []
   },
   "hatchet": {
    "name": "Hatchet",
-   "note": "Rìu"
+   "note": "Rìu",
+   "price": "55",
+   "size": "4x2",
+   "use": "Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến",
+   "sell": "Lower Level Weapon Trader, Scavenger, Retired Farmer",
+   "illegal": "không",
+   "alias": [
+    "Rìu"
+   ]
   },
   "heating-plate": {
    "name": "Heating Plate",
-   "note": ""
+   "note": "",
+   "price": "250",
+   "size": "3x3",
+   "use": "Đun tới 99 °C. 1 Chemical Equipment Module lên 160 °C, 2 cái chỉnh được nhiệt",
+   "sell": "Retired Chemist",
+   "illegal": "không",
+   "alias": []
   },
   "hydratech-micro-water-purifier": {
    "name": "HydraTech Micro Water Purifier",
-   "note": ""
+   "note": "",
+   "price": "325",
+   "size": "2x2",
+   "use": "Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L",
+   "sell": "Upper Level Citizen, Thief, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "HydraTech Micro",
+    "HydraTech"
+   ]
   },
   "hydroponic-system": {
    "name": "Hydroponic System",
-   "note": "Máy Thủy Canh"
+   "note": "Máy Thủy Canh",
+   "price": "300",
+   "size": "3x4",
+   "use": "Trồng 1 hạt trong bình nước, 8 kJ mỗi đêm",
+   "sell": "Dr. Jackson, Retired Farmer",
+   "illegal": "không",
+   "alias": [
+    "Máy Thủy Canh",
+    "máy thủy canh",
+    "Giàn Thủy Canh"
+   ]
   },
   "hydroreed-filter": {
    "name": "Hydroreed Filter",
-   "note": ""
+   "note": "",
+   "price": "20",
+   "size": "1x2",
+   "use": "Lõi lọc nước, độ bền 200",
+   "illegal": "không",
+   "alias": []
   },
   "hydroreed-filter-hydroponic-module": {
    "name": "Hydroreed Filter Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "105",
+   "size": "1x4",
+   "use": "Mỗi lần thu hoạch Sậy Nước thêm 1 Hydroreed Filter. Điện +15%",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Hydroreed Filter Module"
+   ]
   },
   "hydroreed-seed": {
    "name": "Hydroreed Seed",
-   "note": "Hạt Sậy Nước"
+   "note": "Hạt Sậy Nước",
+   "price": "20",
+   "size": "1x1",
+   "use": "Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai",
+   "sell": "Retired Farmer",
+   "illegal": "không",
+   "alias": [
+    "Sậy Nước",
+    "Hydroreed"
+   ]
   },
   "hypertech-turbo-booster": {
    "name": "Hypertech Turbo Booster",
-   "note": ""
+   "note": "",
+   "price": "15000",
+   "size": "3x3",
+   "use": "Mỗi chu kỳ nạp 5, tốn 15 cho 1 lần tăng tốc, phần dư giữ lại",
+   "sell": "Hypertech Smuggler",
+   "illegal": "không",
+   "alias": []
   },
   "incident-slip": {
    "name": "Incident Slip",
-   "note": ""
+   "note": "",
+   "size": "2x1",
+   "use": "Giấy An Ninh cấp khi báo cáo tội phạm",
+   "alias": []
   },
   "ironcraft-10": {
    "name": "Ironcraft 10",
-   "note": ""
+   "note": "",
+   "price": "160",
+   "size": "4x3",
+   "use": "Súng 10mm, sát thương 30, chính xác 40, tin cậy 34",
+   "sell": "Old Scav, Lower Level Gunsmith, Mercenary",
+   "illegal": "có",
+   "alias": []
   },
   "jug-of-water": {
    "name": "Jug of Water",
-   "note": ""
+   "note": "",
+   "price": "15",
+   "size": "4x4",
+   "use": "Bình chứa 6 L",
+   "sell": "Water Stockpiler, Water Trader, Spacer",
+   "illegal": "không",
+   "alias": []
   },
   "junk": {
    "name": "Junk",
-   "note": ""
+   "note": "",
+   "price": "3",
+   "size": "3x2",
+   "use": "6 Junk ra 4 Sắt Vụn trong lò có module Junk Processing",
+   "sell": "Eleanor",
+   "illegal": "không",
+   "alias": []
   },
   "kotton-auto-loom-hydroponic-module": {
    "name": "Kotton Auto Loom Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "200",
+   "size": "1x4",
+   "use": "Kotton ra vải thay vì sợi. Máy chậm 50%, điện gấp đôi",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Kotton Auto Loom"
+   ]
   },
   "labeler": {
    "name": "Labeler",
-   "note": "Máy dán nhãn"
+   "note": "Máy dán nhãn",
+   "price": "50",
+   "size": "2x3",
+   "use": "Sửa nhãn món dán được, cất trong Hồ sơ được",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Máy dán nhãn"
+   ]
   },
   "lancewell-revolver": {
    "name": "Lancewell Revolver",
-   "note": ""
+   "note": "",
+   "price": "240",
+   "size": "4x3",
+   "use": "Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod",
+   "sell": "Lower Level Gunsmith, Mercenary",
+   "illegal": "có",
+   "alias": []
   },
   "liberator-3d-printed-pistol": {
    "name": "Liberator 3D Printed Pistol",
-   "note": ""
+   "note": "",
+   "price": "40",
+   "size": "4x3",
+   "use": "Súng nhựa .22 SR, sát thương 15, chính xác 15, tin cậy 15",
+   "illegal": "có",
+   "alias": [
+    "Liberator"
+   ]
   },
   "magnifying-glass": {
    "name": "Magnifying Glass",
-   "note": "Kính lúp"
+   "note": "Kính lúp",
+   "price": "50",
+   "size": "3x3",
+   "use": "Kiểm định món chưa sở hữu",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Kính lúp"
+   ]
   },
   "meal-cap": {
    "name": "Meal Cap",
-   "note": ""
+   "note": "",
+   "price": "19",
+   "size": "1x2",
+   "use": "Nấm ăn hợp pháp, 195 kcal",
+   "illegal": "không",
+   "alias": []
   },
   "metal-ingot": {
    "name": "Metal Ingot",
-   "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình"
+   "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình",
+   "price": "50",
+   "size": "3x2",
+   "use": "Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr",
+   "illegal": "không",
+   "alias": [
+    "Thỏi Kim Loại"
+   ]
   },
   "metal-ore": {
    "name": "Metal Ore",
-   "note": "Quặng Kim loại"
+   "note": "Quặng Kim loại",
+   "price": "15",
+   "size": "3x2",
+   "use": "2 quặng nấu ra 1 thỏi, tinh khiết hơn dùng Sắt Vụn",
+   "sell": "Miner, Revolution Quartermaster, GP Mining Courier",
+   "illegal": "không",
+   "alias": [
+    "Quặng Kim loại",
+    "Quặng Kim Loại"
+   ]
   },
   "metallurgy-manual": {
    "name": "Metallurgy Manual",
-   "note": ""
+   "note": "",
+   "price": "25",
+   "size": "2x3",
+   "use": "Hướng dẫn dùng lò luyện kim",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "mind-reprogrammer": {
    "name": "Mind Reprogrammer",
-   "note": ""
+   "note": "",
+   "price": "5000",
+   "size": "3x2",
+   "use": "Đổi perk, tốn điểm sạc",
+   "sell": "Hypertech Smuggler",
+   "illegal": "không",
+   "alias": []
   },
   "module-bay-expansion-kit": {
    "name": "Module Bay Expansion Kit",
-   "note": ""
+   "note": "",
+   "price": "150",
+   "size": "2x2",
+   "use": "Mở rộng khay module của 1 máy, dùng 1 lần, trừ máy hóa chất",
+   "sell": "Revolution Raider, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "module-programmer": {
    "name": "Module Programmer",
-   "note": "wiki chỉ có một phần hình"
+   "note": "wiki chỉ có một phần hình",
+   "price": "500",
+   "size": "3x3",
+   "use": "Đổi ngẫu nhiên 1 trait của module, tốn 1 điểm. Mỗi đêm nạp 1 điểm, 24 kJ",
+   "sell": "Rare Merchant, Dr. Jackson, Thief",
+   "illegal": "không",
+   "alias": []
   },
   "moisture-farm": {
    "name": "Moisture Farm",
-   "note": ""
+   "note": "",
+   "price": "350",
+   "size": "3x3",
+   "use": "850 ml nước Ghostwater mỗi đêm, 6 kJ",
+   "sell": "Retired Water Merchant, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "nestfire-compact": {
    "name": "Nestfire Compact",
-   "note": ""
+   "note": "",
+   "price": "120",
+   "size": "4x3",
+   "use": "Súng .22 SR, sát thương 20, chính xác 30, tin cậy 30",
+   "sell": "Lower Level Gunsmith, Lower Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "neural-core-module-capped": {
    "name": "Neural Core Module (Capped)",
-   "note": ""
+   "note": "",
+   "price": "250",
+   "size": "2x2",
+   "use": "Tốc độ +100%, Quality +50%, điện gấp đôi",
+   "illegal": "có",
+   "alias": [
+    "Neural Core (Capped)"
+   ]
   },
   "neural-core-module-uncapped": {
    "name": "Neural Core Module (Uncapped)",
-   "note": ""
+   "note": "",
+   "price": "1500",
+   "size": "2x2",
+   "use": "Tốc độ +200%, Quality +100%, điện gấp đôi",
+   "sell": "Hypertech Smuggler",
+   "illegal": "có",
+   "alias": [
+    "Neural Core (Uncapped)"
+   ]
   },
   "nightmare-cap": {
    "name": "Nightmare Cap",
-   "note": "Nấm ảo mộng cực độc"
+   "note": "Nấm ảo mộng cực độc",
+   "price": "26",
+   "size": "1x2",
+   "use": "Nấm độc, nguyên liệu Nightmare Dust",
+   "sell": "Shady Farmer",
+   "illegal": "có",
+   "alias": [
+    "Nấm ảo mộng cực độc"
+   ]
   },
   "node-medium": {
    "name": "Node (Medium)",
-   "note": ""
+   "note": "",
+   "price": "50",
+   "size": "1x2",
+   "use": "Khung gắn thêm, tăng chỉ số module kề bên",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "nutrifruit": {
    "name": "Nutrifruit",
-   "note": ""
+   "note": "",
+   "price": "12",
+   "size": "2x2",
+   "use": "300 kcal, chủ yếu là nước và tinh bột",
+   "sell": "Hydroponic Farmer, Scavenger, Food Thief",
+   "illegal": "không",
+   "alias": []
   },
   "nutrifruit-hydroponic-module": {
    "name": "Nutrifruit Hydroponic Module",
-   "note": ""
+   "note": "",
+   "price": "150",
+   "size": "1x4",
+   "use": "+1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10%",
+   "sell": "Retired Farmer, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "nutrifruit-seed": {
    "name": "Nutrifruit Seed",
-   "note": ""
+   "note": "",
+   "price": "40",
+   "size": "1x1",
+   "use": "Gen vô sinh nên gần như không trả lại hạt",
+   "illegal": "không",
+   "alias": [
+    "Hạt Nutrifruit",
+    "hạt Nutrifruit"
+   ]
   },
   "overclock-module": {
    "name": "Overclock Module",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "2x2",
+   "use": "Tốc độ +36%, điện +44%",
+   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "illegal": "không",
+   "alias": [
+    "Overclock"
+   ]
   },
   "peacemaker-heavy-smg": {
    "name": "Peacemaker Heavy SMG",
-   "note": ""
+   "note": "",
+   "price": "280",
+   "size": "7x3",
+   "use": "Súng 10mm, sát thương 65, chính xác 50, tin cậy 65",
+   "sell": "Revolution Raider, Security Requisition Officer, Upper Level Citizen",
+   "illegal": "có",
+   "alias": []
   },
   "performance-module": {
    "name": "Performance Module",
-   "note": ""
+   "note": "",
+   "price": "70",
+   "size": "2x2",
+   "use": "Tốc độ +16%",
+   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "illegal": "không",
+   "alias": []
   },
   "plasma-cutter": {
    "name": "Plasma Cutter",
-   "note": "Máy cắt Plasma"
+   "note": "Máy cắt Plasma",
+   "price": "80",
+   "size": "1x4",
+   "use": "Tháo máy hỏng ra 4 Sắt Vụn",
+   "sell": "Scavenger, Retired Junker",
+   "illegal": "không",
+   "alias": [
+    "Máy cắt Plasma"
+   ]
   },
   "primers": {
    "name": "Primers",
-   "note": "Hạt nổ"
+   "note": "Hạt nổ",
+   "price": "50",
+   "size": "3x2",
+   "use": "1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1",
+   "sell": "Retired Gunsmith, Lower Level Citizen, Mercenary",
+   "illegal": "không",
+   "alias": [
+    "Hạt nổ",
+    "hạt nổ"
+   ]
   },
   "quality-module": {
    "name": "Quality Module",
-   "note": ""
+   "note": "",
+   "price": "70",
+   "size": "2x2",
+   "use": "Quality +8%, không tốn tốc độ hay điện",
+   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "illegal": "không",
+   "alias": []
   },
   "rampart-dual-action-shotgun": {
    "name": "Rampart Dual-Action Shotgun",
-   "note": ""
+   "note": "",
+   "price": "310",
+   "size": "7x3",
+   "use": "Súng 12 gauge, sát thương 85, chính xác 50, tin cậy 75",
+   "sell": "Security Requisition Officer",
+   "illegal": "có",
+   "alias": []
   },
   "refinement-module": {
    "name": "Refinement Module",
-   "note": ""
+   "note": "",
+   "price": "100",
+   "size": "2x2",
+   "use": "Quality +25%, tốc độ −8%, điện +15%",
+   "sell": "Thief, Dr. Jackson, Revolution Raider",
+   "illegal": "không",
+   "alias": [
+    "Refinement"
+   ]
   },
   "scrap-metal": {
    "name": "Scrap Metal",
-   "note": "Sắt Vụn"
+   "note": "Sắt Vụn",
+   "price": "10",
+   "size": "3x2",
+   "use": "Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi",
+   "sell": "Junker, Scav, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Sắt Vụn"
+   ]
   },
   "screwdriver": {
    "name": "Screwdriver",
-   "note": "Tua vít"
+   "note": "Tua vít",
+   "price": "25",
+   "size": "1x3",
+   "use": "Tháo ốc từ máy hỏng",
+   "sell": "Retired Gunsmith, Scavenger, Retired Junker",
+   "illegal": "không",
+   "alias": [
+    "Tua vít"
+   ]
   },
   "sealed-water-ration-small": {
    "name": "Sealed Water Ration (Small)",
-   "note": ""
+   "note": "",
+   "price": "15",
+   "size": "1x2",
+   "use": "375 ml nước Basewater",
+   "sell": "Water Trader, Scavenger",
+   "illegal": "không",
+   "alias": []
   },
   "sealed-water-ration-standard": {
    "name": "Sealed Water Ration (Standard)",
-   "note": ""
+   "note": "",
+   "price": "30",
+   "size": "2x2",
+   "use": "750 ml nước Basewater",
+   "sell": "Retired Winemaker, Water Trader, Scav",
+   "illegal": "không",
+   "alias": [
+    "Sealed Water Ration"
+   ]
   },
   "security-wanted-list": {
    "name": "Security Wanted List",
-   "note": ""
+   "note": "",
+   "size": "2x3",
+   "use": "Danh sách truy nã, báo cáo đúng người thì có thưởng",
+   "sell": "Officer Lun",
+   "alias": []
   },
   "sentinel-mk-iii": {
    "name": "Sentinel Mk. III",
-   "note": ""
+   "note": "",
+   "price": "200",
+   "size": "4x3",
+   "use": "Súng 10mm, sát thương 30, chính xác 45, tin cậy 42",
+   "sell": "Revolution Raider, Security Requisition Officer, Officer Lun",
+   "illegal": "có",
+   "alias": []
   },
   "smugglers-bay": {
    "name": "Smuggler's Bay",
-   "note": ""
+   "note": "",
+   "use": "Kho 5×5, Loan Shark không tịch thu, An Ninh không thấy. Quà của Lou",
+   "alias": []
   },
   "stinger-smg": {
    "name": "Stinger SMG",
-   "note": ""
+   "note": "",
+   "price": "170",
+   "size": "7x3",
+   "use": "Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod",
+   "sell": "Lower Level Gunsmith, Mercenary",
+   "illegal": "có",
+   "alias": []
   },
   "storage-bay-expansion-kit": {
    "name": "Storage Bay Expansion Kit",
-   "note": ""
+   "note": "",
+   "price": "1000",
+   "size": "2x2",
+   "use": "+2 tab cho Storage Bay, +1 cho bản Extended, tối đa 5 tab",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "storage-bay-extended": {
    "name": "Storage Bay (Extended)",
-   "note": ""
+   "note": "",
+   "price": "850",
+   "size": "3x3",
+   "use": "Kho 17×10 ô",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "super-yeast": {
    "name": "Super Yeast",
-   "note": "Siêu Men"
+   "note": "Siêu Men",
+   "price": "20",
+   "size": "1x2",
+   "use": "Rượu BloomBerry ủ 1 đêm thay vì 4",
+   "sell": "Retired Winemaker, Thief",
+   "illegal": "không",
+   "alias": [
+    "Siêu Men"
+   ]
   },
   "sync-self-refilling-neuroactive-perfume": {
    "name": "SYNC Self-Refilling Neuroactive Perfume",
-   "note": "Nước hoa SYNC"
+   "note": "Nước hoa SYNC",
+   "price": "1000",
+   "size": "2x3",
+   "use": "+15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần",
+   "sell": "Eleanor",
+   "illegal": "không",
+   "alias": [
+    "Nước hoa SYNC"
+   ]
   },
   "synthetic-yeast": {
    "name": "Synthetic Yeast",
-   "note": "Men Nhân tạo"
+   "note": "Men Nhân tạo",
+   "price": "8",
+   "size": "1x2",
+   "use": "Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry",
+   "sell": "Petty Thief, Thief",
+   "illegal": "có",
+   "alias": [
+    "Men Nhân tạo"
+   ]
   },
   "toolbox": {
    "name": "Toolbox",
-   "note": "Hộp đồ nghề"
+   "note": "Hộp đồ nghề",
+   "price": "150",
+   "size": "4x3",
+   "use": "3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9",
+   "sell": "Dr. Jackson, Retired Junker",
+   "illegal": "không",
+   "alias": [
+    "Hộp đồ nghề"
+   ]
   },
   "underground-exchange-directive": {
    "name": "Underground Exchange Directive",
-   "note": "Chỉ Thị Giao Dịch Ngầm"
+   "note": "Chỉ Thị Giao Dịch Ngầm",
+   "size": "2x3",
+   "use": "Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh",
+   "alias": [
+    "Chỉ Thị Giao Dịch Ngầm"
+   ]
   },
   "used-10mm-casings": {
    "name": "Used 10mm Casings",
-   "note": ""
+   "note": "",
+   "price": "22",
+   "size": "2x2",
+   "use": "Vỏ 10mm đã bắn, máy nạp đạn làm sạch được",
+   "sell": "Mercenary, Upper Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "used-22-sr-casings": {
    "name": "Used .22 SR Casings",
-   "note": ""
+   "note": "",
+   "price": "16",
+   "size": "2x2",
+   "use": "Vỏ .22 SR đã bắn, máy nạp đạn làm sạch được",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "uv-lamp": {
    "name": "UV Lamp",
-   "note": "Đèn khử UV"
+   "note": "Đèn khử UV",
+   "price": "150",
+   "size": "5x1",
+   "use": "Diệt hết vi sinh trong bình nước, dùng mãi",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Đèn khử UV",
+    "Đèn UV",
+    "đèn UV"
+   ]
   },
   "vial-of-nightmare-dust": {
    "name": "Vial of Nightmare Dust",
-   "note": ""
+   "note": "",
+   "price": "36",
+   "size": "1x1",
+   "use": "Chất độc, làm bằng Chem Finisher",
+   "illegal": "có",
+   "alias": [
+    "Nightmare Dust"
+   ]
   },
   "water-drain": {
    "name": "Water Drain",
-   "note": ""
+   "note": "",
+   "size": "8x2",
+   "use": "Đổ bỏ nước trong bình, có sẵn trong cửa hàng",
+   "alias": []
   },
   "water-faucet": {
    "name": "Water Faucet",
-   "note": ""
+   "note": "",
+   "size": "10x5",
+   "use": "Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày",
+   "alias": []
   },
   "water-purification-tablet": {
    "name": "Water Purification Tablet",
-   "note": ""
+   "note": "",
+   "price": "6",
+   "size": "1x1",
+   "use": "Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước",
+   "illegal": "không",
+   "alias": []
   },
   "water-purifier": {
    "name": "Water Purifier",
-   "note": "Máy Lọc Nước"
+   "note": "Máy Lọc Nước",
+   "price": "250",
+   "size": "3x4",
+   "use": "Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91%",
+   "sell": "Retired Water Merchant, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Máy lọc",
+    "máy lọc",
+    "Máy Lọc Nước",
+    "Máy lọc nước",
+    "máy lọc nước",
+    "Water Purifier"
+   ]
   },
   "water-tank": {
    "name": "Water Tank",
-   "note": "Bồn Nước"
+   "note": "Bồn Nước",
+   "price": "350",
+   "size": "4x4",
+   "use": "Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L",
+   "sell": "Retired Water Merchant, Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Bồn Nước",
+    "bồn nước"
+   ]
   },
   "wine-bottle": {
    "name": "Wine Bottle",
-   "note": "chung hình cho BloomBerry Wine"
+   "note": "chung hình cho BloomBerry Wine",
+   "price": "12",
+   "size": "1x4",
+   "use": "750 ml, bỏ nước và quả vào là ủ rượu, 4 đêm",
+   "sell": "Junker, Retired Winemaker, Supplier",
+   "illegal": "không",
+   "alias": []
   },
   "wire-cutter": {
    "name": "Wire Cutter",
-   "note": "Kìm cắt dây"
+   "note": "Kìm cắt dây",
+   "price": "40",
+   "size": "1x3",
+   "use": "Cắt dây từ máy hỏng, 35% ra dây mỗi lần",
+   "sell": "Retired Rat Rancher, Scavenger, Retired Junker",
+   "illegal": "không",
+   "alias": [
+    "Kìm cắt dây"
+   ]
   },
   "yeast": {
    "name": "Yeast",
-   "note": "Men"
+   "note": "Men",
+   "price": "10",
+   "size": "1x2",
+   "use": "Rượu BloomBerry ủ 2 đêm thay vì 4",
+   "sell": "Retired Winemaker, Supplier, Supply Runner",
+   "illegal": "không",
+   "alias": []
   },
   "yeast-bioreactor": {
    "name": "Yeast Bioreactor",
-   "note": "Máy nuôi Men"
+   "note": "Máy nuôi Men",
+   "price": "250",
+   "size": "2x2",
+   "use": "Men dùng mãi, ủ 2 đêm",
+   "sell": "Retired Winemaker, Dr. Jackson",
+   "illegal": "không",
+   "alias": []
   },
   "zerochew-tab": {
    "name": "ZeroChew Tab",
-   "note": "thuốc giảm thèm ăn"
+   "note": "thuốc giảm thèm ăn",
+   "price": "8",
+   "size": "1x1",
+   "use": "Viên giảm thèm ăn, tính là 1 món giúp tỉnh táo",
+   "sell": "Petty Thief, Lower Level Trader, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "ZeroChew"
+   ]
   }
  },
  "npcs": {

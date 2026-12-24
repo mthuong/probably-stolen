@@ -37,6 +37,16 @@ th{background:var(--card2)}
 code{padding:1px 5px;background:var(--card2);border-radius:4px;font-size:.9em}
 .tag{padding:1px 7px;border-radius:9px;background:var(--card2);font-size:12px;white-space:nowrap}
 .tag-0{color:var(--green)}.tag-1{color:var(--blue)}.tag-2{color:var(--red)}
+.it{color:var(--text);text-decoration:underline dotted var(--dim);text-underline-offset:3px}
+.it:hover,.it:focus-visible{color:var(--gold)}
+.it img{height:22px;width:22px;object-fit:contain;image-rendering:pixelated;vertical-align:-5px;margin-right:4px}
+#tip{position:fixed;z-index:5;width:max-content;max-width:min(320px,calc(100vw - 16px));padding:12px 14px;background:#1d1e26;border:1px solid var(--gold);border-radius:10px;box-shadow:0 8px 24px #000a;font-size:14px;line-height:1.45;pointer-events:none}
+#tip[hidden]{display:none}
+#tip p{margin:8px 0 0}
+.tip-head{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:15px}
+#tip dl,.facts dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:8px 0 0}
+dt{color:var(--dim)}dd{margin:0}
+.bad{color:var(--red)}
 figure{margin:20px 0}
 figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
 figcaption{margin-top:6px;color:var(--dim);font-size:14px}

@@ -57,7 +57,8 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 | Khoáng chất | Lọc được | Không lọc |
 | Hợp với | Bình nhỏ, bước cuối | Bồn lớn, nước cống |
 
-- **Cách tốt nhất:** Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L `[tự tính]`.
+- **Cách tốt nhất:** Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L `[tự tính]`.
+- **Neural Core Module:** Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.
 - **Máy Lọc Nước** mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.
 - Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.
 - **Mô-đun trên Máy Thủy Canh** `[game]`: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.

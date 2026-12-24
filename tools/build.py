@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gom wiki/qa/*.md, game-notes.md và icons.md thành wiki/data.js.
+"""Gom wiki/qa/*.md, wiki/items-info.md, game-notes.md và icons.md thành wiki/data.js.
 
 Chạy từ thư mục gốc: python3 tools/build.py
 Chỉ dùng thư viện có sẵn. Báo lỗi và dừng nếu thiếu hình hoặc sơ đồ.
@@ -110,8 +110,28 @@ def read_icons():
     return items, npcs
 
 
+def read_info(items, npcs):
+    """Thông tin tooltip. Thiếu dòng nào thì báo lỗi, để món mới luôn có tooltip."""
+    names, seen = {n["name"] for n in npcs.values()}, set()
+    for l in (ROOT / "wiki/items-info.md").read_text().split("\n"):
+        if not l.startswith("| ") or l.startswith("| File"):
+            continue
+        f, alias, *vals = [c.strip() for c in l.strip().strip("|").split("|")]
+        if f not in items or f in seen or len(vals) != 5:
+            errors.append(f"items-info.md: dòng sai, lạ hoặc trùng: {f}")
+            continue
+        seen.add(f)
+        d = items[f]
+        d.update({k: v for k, v in zip(("price", "size", "use", "sell", "illegal"), vals) if v != "-"})
+        d["alias"] = split(alias) if alias != "-" else []
+        errors.extend(f"items-info.md: {f} có người bán lạ {n}" for n in split(d.get("sell", "")) if n not in names)
+    if missing := sorted(set(items) - seen):
+        errors.append(f"items-info.md thiếu: {missing}")
+
+
 def main():
     items, npcs = read_icons()
+    read_info(items, npcs)
     qa, used = [], set()
     for p in sorted((ROOT / "wiki/qa").glob("*.md")):
         _, head, body = p.read_text().split("---\n", 2)
