@@ -1032,70 +1032,35 @@ window.WIKI = {
   },
   {
    "id": "say-nuoc-hay-may-loc",
-   "q": "Trồng Sậy Nước hay dùng Máy Lọc Nước tốt hơn?",
+   "q": "Bồn Sậy Nước 50 L và 3–4 máy lọc: ra nước tinh khiết nhanh nhất thế nào?",
    "group": "Nước",
    "date": "2026-12-24",
    "icons": [
-    "hydroreed-seed",
-    "hydroponic-system",
     "water-purifier",
-    "aquascan",
+    "hydroreed-seed",
     "water-tank",
-    "refinement-module",
-    "energy-cell",
     "jug-of-water",
-    "uv-lamp",
-    "hydratech-micro-water-purifier",
     "overclock-module"
    ],
    "dia": [
-    "loc-nhieu-may",
-    "compare"
+    "loc-nhieu-may"
    ],
-   "diaNote": "Sơ đồ so sánh cũ ghi lọc thô tới ~98% rồi mới chuyển máy. Nếu có nhiều máy và dùng bình nhỏ thì nên rút ngay từ đầu.",
+   "diaNote": "",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
      "label": "wikily.gg: water purifier"
     },
     {
-     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system/modules",
-     "label": "wikily.gg: modules"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/modules",
-     "label": "wikily.gg: modules"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/items/hydratech-micro-water-purifier",
-     "label": "wikily.gg: hydratech micro water purifier"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/items/uv-lamp",
-     "label": "wikily.gg: uv lamp"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/items/overclock-module",
-     "label": "wikily.gg: overclock module"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/machines/water-purifier/nights-to-clean",
-     "label": "wikily.gg: nights to clean"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/containers",
-     "label": "wikily.gg: containers"
-    },
-    {
      "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
      "label": "wikily.gg: hydroreed"
     },
     {
-     "url": "https://www.noobfeed.com/articles/probably-stolen-water-purifier-hydroreed",
-     "label": "noobfeed.com: probably stolen water purifier hydroreed"
+     "url": "https://wikily.gg/probably-stolen/items/overclock-module",
+     "label": "wikily.gg: overclock module"
     }
    ],
-   "html": "<p><strong>Bình nhỏ dùng Máy Lọc Nước, bồn lớn trồng Sậy Nước. Tốt nhất là dùng cả hai.</strong></p>\n<div class=\"table\"><table><thead><tr><th>Nước 85%, sau 1 đêm</th><th>Sậy Nước</th><th>Máy Lọc Nước</th></tr></thead><tbody><tr><td>1 L</td><td>89%</td><td><strong>99,0%</strong></td></tr><tr><td>5 L</td><td>89%</td><td><strong>92%</strong></td></tr><tr><td>20 L</td><td><strong>89%</strong></td><td>87%</td></tr><tr><td>50 L</td><td><strong>89%</strong></td><td>86%</td></tr></tbody></table></div>\n<p>Số trong bảng là <span class=\"tag tag-1\">tự tính</span>. Bài thử của Noobfeed cho kết quả cùng hướng.</p>\n<ul><li><strong>Sậy Nước</strong> bỏ 28% chất bẩn còn lại mỗi đêm, thùng to hay nhỏ như nhau. Hạt chỉ 20 cr.</li><li><strong>Máy Lọc Nước</strong> bỏ một lượng cố định, tính tối đa 10 L. Lọc được khoáng chất và vượt được 99%.</li></ul>\n<h2>Bồn 50 L trồng cây, Máy Lọc Nước dùng bình 5 L: dừng ở bao nhiêu %?</h2>\n<p><strong>Không cần chờ mức nào cả. Máy lọc nào trống thì rút ngay 5 L từ bồn cho vào,</strong> cây vẫn lọc tiếp phần còn lại. Rút lúc nước còn bẩn thì bình nằm trong máy lâu hơn, nhưng máy không phải đứng không.</p>\n<p>Số đêm để cả 50 L từ 85% lên Pure (99,91%) <span class=\"tag tag-1\">tự tính</span>:</p>\n<div class=\"table\"><table><thead><tr><th>Số Máy Lọc Nước</th><th>Chờ tới 98,85% rồi rút</th><th>Rút ngay từ đêm đầu</th></tr></thead><tbody><tr><td>1</td><td>28</td><td><strong>26</strong></td></tr><tr><td>2</td><td>18</td><td><strong>16</strong></td></tr><tr><td>3</td><td>16</td><td><strong>14</strong></td></tr><tr><td>4</td><td>14</td><td><strong>12</strong></td></tr><tr><td>5</td><td>12</td><td><strong>10</strong></td></tr></tbody></table></div>\n<p>Máy cần từ 100 Quality mới ra Pure. Bảng tính theo máy gắn 4 Refinement Module, chậm đi 32%.</p>\n<p>Mỗi bình 5 L nằm trong máy bao lâu, tùy độ sạch lúc rút: 94,4% là 6 đêm, 97,1% là 4 đêm, 97,9% là 3 đêm, 98,85% là 2 đêm.</p>\n<p><strong>Chạy liên tục:</strong> mỗi đêm rút 5 L, đổ bù 5 L nước khoảng 85%. Bồn tự giữ ở khoảng 96,9%, mỗi bình mất 4 đêm, nên <strong>4 máy xoay vòng ra 5 L Pure mỗi đêm, bán 400 cr</strong> <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Muốn nhanh hơn nữa</strong></p>\n<ul><li>Thêm máy lọc trước, vì máy là chỗ nghẽn.</li><li><strong>HydraTech Micro Water Purifier</strong> (325 cr) đưa 30 L lên 98% ngay. Dùng 2 cái cho cả bồn thì 4 máy chỉ mất 7 đêm thay vì 12 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Overclock Module</strong> (100 cr, tốc độ +36%) gắn vào Máy Lọc Nước nếu còn chỗ, miễn là vẫn giữ từ 100 Quality.</li><li><strong>Đèn khử UV</strong> (150 cr, dùng mãi) diệt hết vi sinh trong bồn ngay.</li><li><strong>Đừng gắn Overclock hay module chất lượng vào Máy Thủy Canh để lọc nước.</strong> Hướng dẫn trong game ghi Hiệu năng chỉ tăng tốc độ sinh trưởng, Chất lượng chỉ tăng sản lượng <span class=\"tag tag-0\">thấy trong game</span>. Để chúng ở Máy Lọc Nước. Nhớ giữ pin đủ điện, thiếu điện thì đêm đó máy không làm gì.</li><li>Đừng thả viên dinh dưỡng vào bồn, vì cây không lọc được khoáng chất.</li></ul>"
+   "html": "<p><strong>Cho mọi máy lọc chạy ngay từ đêm đầu và đừng để máy nào trống.</strong> Không cần chờ cây lọc xong.</p>\n<ol><li>Rút 5 L từ bồn cho mỗi máy lọc (từ 100 Quality).</li><li>Máy nào ra 99,91% thì lấy nước đi, rút 5 L khác cho vào.</li><li>Rút bao nhiêu thì đổ bù bấy nhiêu nước bẩn vào bồn.</li></ol>\n<div class=\"table\"><table><thead><tr><th></th><th>Mẻ đầu xong</th><th>Sau đó, trung bình mỗi đêm</th></tr></thead><tbody><tr><td>3 máy</td><td>đêm 8</td><td>4 L</td></tr><tr><td>4 máy</td><td>đêm 8</td><td>5 L</td></tr><tr><td>3 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>5 L</td></tr><tr><td><strong>4 máy, mỗi máy thêm 1 Overclock</strong></td><td><strong>đêm 6</strong></td><td><strong>6 L (480 cr)</strong></td></tr></tbody></table></div>\n<p>Số đêm là <span class=\"tag tag-1\">tự tính</span>, với nước đổ vào khoảng 85%.</p>"
   },
   {
    "id": "serpico",
@@ -1267,7 +1232,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, Máy Lọc Nước xử lý từng bình 5 L. Máy trống là rút ngay, không chờ cây lọc xong. Từ 85% lên Pure: 1 máy 26 đêm, 2 máy 16, 4 máy 12 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chạy liên tục:</strong> 4 máy, mỗi đêm rút 5 L và bù 5 L nước 85%, ra 5 L Pure mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",
