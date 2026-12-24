@@ -1034,22 +1034,59 @@ window.WIKI = {
    "id": "say-nuoc-hay-may-loc",
    "q": "Trồng Sậy Nước hay dùng Máy Lọc Nước tốt hơn?",
    "group": "Nước",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "icons": [
     "hydroreed-seed",
     "hydroponic-system",
     "water-purifier",
     "aquascan",
-    "water-tank"
+    "water-tank",
+    "refinement-module",
+    "energy-cell",
+    "jug-of-water",
+    "hydroreed-filter-hydroponic-module",
+    "hydroreed-filter",
+    "eco-module",
+    "dream-cap-neutralizer-hydroponic-module",
+    "fillerweed-production-hydroponic-module",
+    "nutrifruit-hydroponic-module",
+    "kotton-auto-loom-hydroponic-module",
+    "dream-cap-nightmare-hydroponic-module"
    ],
    "dia": [
+    "say-nuoc-diem-dung",
+    "say-nuoc-module",
     "compare"
    ],
-   "diaNote": "",
+   "diaNote": "Sơ đồ so sánh cũ ghi lọc thô tới ~98% là chưa tối ưu. Nên để tới khoảng 98,85%.",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/machines/water-purifier",
      "label": "wikily.gg: water purifier"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter-hydroponic-module",
+     "label": "wikily.gg: hydroreed filter hydroponic module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/eco-module",
+     "label": "wikily.gg: eco module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier/nights-to-clean",
+     "label": "wikily.gg: nights to clean"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/containers",
+     "label": "wikily.gg: containers"
     },
     {
      "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
@@ -1060,7 +1097,7 @@ window.WIKI = {
      "label": "noobfeed.com: probably stolen water purifier hydroreed"
     }
    ],
-   "html": "<p><strong>Bình nhỏ dùng Máy Lọc Nước, bồn lớn trồng Sậy Nước. Tốt nhất là dùng cả hai.</strong></p>\n<div class=\"table\"><table><thead><tr><th>Nước 85%, sau 1 đêm</th><th>Sậy Nước</th><th>Máy Lọc Nước</th></tr></thead><tbody><tr><td>1 L</td><td>89%</td><td><strong>99,0%</strong></td></tr><tr><td>5 L</td><td>89%</td><td><strong>92%</strong></td></tr><tr><td>20 L</td><td><strong>89%</strong></td><td>87%</td></tr><tr><td>50 L</td><td><strong>89%</strong></td><td>86%</td></tr></tbody></table></div>\n<p>Số trong bảng là <span class=\"tag tag-1\">tự tính</span>. Bài thử của Noobfeed cho kết quả cùng hướng.</p>\n<ul><li><strong>Sậy Nước</strong> bỏ 28% chất bẩn còn lại mỗi đêm, thùng to hay nhỏ như nhau. Hạt chỉ 20 cr.</li><li><strong>Máy Lọc Nước</strong> bỏ một lượng cố định, tính tối đa 10 L. Lọc được khoáng chất và vượt được 99%.</li></ul>\n<p><strong>Cách làm với nước cống:</strong> trồng Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước. Đo bằng AquaScan.</p>"
+   "html": "<p><strong>Bình nhỏ dùng Máy Lọc Nước, bồn lớn trồng Sậy Nước. Tốt nhất là dùng cả hai.</strong></p>\n<div class=\"table\"><table><thead><tr><th>Nước 85%, sau 1 đêm</th><th>Sậy Nước</th><th>Máy Lọc Nước</th></tr></thead><tbody><tr><td>1 L</td><td>89%</td><td><strong>99,0%</strong></td></tr><tr><td>5 L</td><td>89%</td><td><strong>92%</strong></td></tr><tr><td>20 L</td><td><strong>89%</strong></td><td>87%</td></tr><tr><td>50 L</td><td><strong>89%</strong></td><td>86%</td></tr></tbody></table></div>\n<p>Số trong bảng là <span class=\"tag tag-1\">tự tính</span>. Bài thử của Noobfeed cho kết quả cùng hướng.</p>\n<ul><li><strong>Sậy Nước</strong> bỏ 28% chất bẩn còn lại mỗi đêm, thùng to hay nhỏ như nhau. Hạt chỉ 20 cr.</li><li><strong>Máy Lọc Nước</strong> bỏ một lượng cố định, tính tối đa 10 L. Lọc được khoáng chất và vượt được 99%.</li></ul>\n<h2>Bồn 50 L: dừng Sậy Nước ở bao nhiêu %?</h2>\n<p><strong>Để tới trần của cây, khoảng 98,85%, rồi mới chuyển sang Máy Lọc Nước.</strong> Đừng chuyển sớm: ở bồn 50 L, Sậy Nước luôn bỏ được nhiều chất bẩn hơn máy cho tới khi chạm trần.</p>\n<div class=\"table\"><table><thead><tr><th>Dừng Sậy Nước ở</th><th>Đêm trồng (từ 85%)</th><th>Đêm lọc lên 99,91%</th><th>Tổng</th></tr></thead><tbody><tr><td>96,0%</td><td>4</td><td>37</td><td>41</td></tr><tr><td>97,1%</td><td>5</td><td>29</td><td>34</td></tr><tr><td>97,9%</td><td>6</td><td>22</td><td>28</td></tr><tr><td>98,5%</td><td>7</td><td>16</td><td>23</td></tr><tr><td><strong>98,85%</strong></td><td>8</td><td>12</td><td><strong>20</strong></td></tr></tbody></table></div>\n<p>Bảng là <span class=\"tag tag-1\">tự tính</span> từ công thức wiki, cho cả bồn 50 L và máy gắn 4 Refinement.</p>\n<ul><li><strong>Dấu hiệu chuyển:</strong> số AquaScan không tăng thêm qua một đêm. Nếu đứng ở mức thấp hơn 98,85% thì phần còn lại là khoáng chất, cây không lọc được, chuyển máy ngay.</li><li><strong>Pure hay High-Quality:</strong> từ 98,85%, máy không module chỉ cần 2 đêm để lên 99,01%, bán 3.000 cr cả bồn. Lên Pure mất 12 đêm, bán 4.000 cr. Nếu chỉ có một bồn và muốn quay vòng nhanh thì bán High-Quality lời hơn mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chưa rõ:</strong> Bồn Nước có bỏ vừa Máy Lọc Nước không. Wiki chỉ ghi máy nhận mọi bình chứa nước. Nếu phải chia ra bình 6 L thì mỗi bình 2 đêm, cả bồn khoảng 17–18 đêm <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<h2>Gắn module gì cho máy trồng Sậy Nước?</h2>\n<p><strong>Chỉ cần lọc nước thì để trống.</strong> Wiki không ghi module nào giúp cây lọc nhanh hơn hay nâng trần độ sạch. Nếu dùng lâu dài:</p>\n<ol><li><strong>Hydroreed Filter Module</strong> (105 cr, Retired Farmer hoặc Dr. Jackson): mỗi lần thu hoạch thêm 1 Hydroreed Filter giá 20 cr, điện +15%. Hoàn vốn sau khoảng 22 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Eco Module</strong> (100 cr): điện −32%. Tốc độ −16% nhưng máy này chỉ tính một nửa. Gắn tới 3 cái vẫn thu hoạch sau 3 đêm, điện từ 8 kJ xuống 1 kJ <span class=\"tag tag-1\">tự tính</span>.</li></ol>\n<ul><li><strong>Đừng mua:</strong> Fillerweed (không trả hạt), Nutrifruit, Kotton Auto Loom, Dream Cap Nightmare (hàng cấm).</li><li><strong>Có sẵn Dream Cap Neutralizer</strong> thì gắn tạm được: nhanh hơn 15%, bớt 15% điện.</li><li>Đừng thả viên dinh dưỡng vào bồn: thêm 15 ml khoáng chất, cây không lọc được.</li></ul>"
   },
   {
    "id": "serpico",
@@ -1232,7 +1269,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn lớn tới trần của cây (khoảng 98,85%, hoặc khi AquaScan không tăng nữa), rồi mới qua Máy Lọc Nước. Bồn 50 L từ 85% lên Pure: 8 + 12 đêm, dừng ở 97,1% thì 5 + 29 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. Chưa rõ Bồn Nước có vừa máy không.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Module cho Sậy Nước:</strong> không cái nào giúp lọc nhanh hơn. Hydroreed Filter Module (105 cr) cho thêm 1 filter 20 cr mỗi lần thu hoạch; Eco Module (100 cr) giảm 32% điện, gắn 3 cái còn 1 kJ mỗi đêm mà vẫn 3 đêm một lứa <span class=\"tag tag-1\">tự tính</span>. Máy Thủy Canh chỉ tính một nửa Performance và Quality.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",
@@ -1428,6 +1465,10 @@ window.WIKI = {
    "name": "Dream Cap Spores",
    "note": "Bào Tử Nấm Mộng Ảo"
   },
+  "eco-module": {
+   "name": "Eco Module",
+   "note": ""
+  },
   "energy-cell": {
    "name": "Energy Cell",
    "note": "Pin"
@@ -1443,6 +1484,10 @@ window.WIKI = {
   "evaporator-solvent-recovery-module": {
    "name": "Evaporator Solvent Recovery Module",
    "note": "vài module khác dùng chung hình"
+  },
+  "fillerweed-production-hydroponic-module": {
+   "name": "Fillerweed Production Hydroponic Module",
+   "note": ""
   },
   "flashlight": {
    "name": "Flashlight",
@@ -1504,6 +1549,10 @@ window.WIKI = {
    "name": "Hydroreed Filter",
    "note": ""
   },
+  "hydroreed-filter-hydroponic-module": {
+   "name": "Hydroreed Filter Hydroponic Module",
+   "note": ""
+  },
   "hydroreed-seed": {
    "name": "Hydroreed Seed",
    "note": "Hạt Sậy Nước"
@@ -1526,6 +1575,10 @@ window.WIKI = {
   },
   "junk": {
    "name": "Junk",
+   "note": ""
+  },
+  "kotton-auto-loom-hydroponic-module": {
+   "name": "Kotton Auto Loom Hydroponic Module",
    "note": ""
   },
   "labeler": {
@@ -1598,6 +1651,10 @@ window.WIKI = {
   },
   "nutrifruit": {
    "name": "Nutrifruit",
+   "note": ""
+  },
+  "nutrifruit-hydroponic-module": {
+   "name": "Nutrifruit Hydroponic Module",
    "note": ""
   },
   "nutrifruit-seed": {

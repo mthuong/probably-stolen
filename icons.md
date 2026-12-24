@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 121 hình vật phẩm và 144 chân dung.
+Hiện có 126 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -55,10 +55,12 @@ Hiện có 121 hình vật phẩm và 144 chân dung.
 | dream-cap-neutralizer-hydroponic-module | Dream Cap Neutralizer Hydroponic Module |  |
 | dream-cap-nightmare-hydroponic-module | Dream Cap Nightmare Hydroponic Module |  |
 | dream-cap-spores | Dream Cap Spores | Bào Tử Nấm Mộng Ảo |
+| eco-module | Eco Module |  |
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | evaporator | Evaporator |  |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
+| fillerweed-production-hydroponic-module | Fillerweed Production Hydroponic Module |  |
 | flashlight | Flashlight | Đèn pin |
 | flux-smelting-agent-advanced | Flux Smelting Agent (Advanced) |  |
 | flux-smelting-agent-basic | Flux Smelting Agent (Basic) |  |
@@ -74,12 +76,14 @@ Hiện có 121 hình vật phẩm và 144 chân dung.
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
 | hydroponic-system | Hydroponic System | Máy Thủy Canh |
 | hydroreed-filter | Hydroreed Filter |  |
+| hydroreed-filter-hydroponic-module | Hydroreed Filter Hydroponic Module |  |
 | hydroreed-seed | Hydroreed Seed | Hạt Sậy Nước |
 | hypertech-turbo-booster | Hypertech Turbo Booster |  |
 | incident-slip | Incident Slip |  |
 | ironcraft-10 | Ironcraft 10 |  |
 | jug-of-water | Jug of Water |  |
 | junk | Junk |  |
+| kotton-auto-loom-hydroponic-module | Kotton Auto Loom Hydroponic Module |  |
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
 | liberator-3d-printed-pistol | Liberator 3D Printed Pistol |  |
@@ -98,6 +102,7 @@ Hiện có 121 hình vật phẩm và 144 chân dung.
 | nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
 | node-medium | Node (Medium) |  |
 | nutrifruit | Nutrifruit |  |
+| nutrifruit-hydroponic-module | Nutrifruit Hydroponic Module |  |
 | nutrifruit-seed | Nutrifruit Seed |  |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | performance-module | Performance Module |  |

@@ -56,8 +56,10 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 | Khoáng chất | Lọc được | Không lọc |
 | Hợp với | Bình nhỏ, bước cuối | Bồn lớn, nước cống |
 
-- **Cách tốt nhất:** Sậy Nước trong bồn lớn tới khoảng 97–98%, rồi cho từng phần qua Máy Lọc Nước.
+- **Cách tốt nhất:** Sậy Nước trong bồn lớn tới trần của cây (khoảng 98,85%, hoặc khi AquaScan không tăng nữa), rồi mới qua Máy Lọc Nước. Bồn 50 L từ 85% lên Pure: 8 + 12 đêm, dừng ở 97,1% thì 5 + 29 đêm `[tự tính]`.
+- **Máy Lọc Nước** mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. Chưa rõ Bồn Nước có vừa máy không.
 - Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.
+- **Module cho Sậy Nước:** không cái nào giúp lọc nhanh hơn. Hydroreed Filter Module (105 cr) cho thêm 1 filter 20 cr mỗi lần thu hoạch; Eco Module (100 cr) giảm 32% điện, gắn 3 cái còn 1 kJ mỗi đêm mà vẫn 3 đêm một lứa `[tự tính]`. Máy Thủy Canh chỉ tính một nửa Performance và Quality.
 - Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ `[tự tính]`.
 - **Moisture Farm:** không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml `[tự tính]`. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.
 - **Đèn UV:** dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.
