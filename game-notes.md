@@ -121,6 +121,12 @@ Chip in 3D dùng mãi không mất:
 - **Cleaning Input** nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.
 - **Chưa rõ:** hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.
 
+**Thuốc súng (Gunpowder)** (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.
+- 1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng `[tự tính]`.
+- **Than:** Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt.
+- Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.
+- Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.
+
 ## Súng
 
 Giá gốc; người bán có thể bán đắt hơn.
@@ -161,6 +167,7 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 
 - **Giao Dịch Ngầm:** bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.
   - Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.
+- **ZeroChew Tab** (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.
 - **Hidden Stash:** hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.
 - **Smuggler's Bay:** 5×5, Loan Shark không tịch thu được, Security không thấy.
 - **Storage Bay Expansion Kit:** +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.

@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 113 hình vật phẩm và 144 chân dung.
+Hiện có 121 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -26,6 +26,7 @@ Hiện có 113 hình vật phẩm và 144 chân dung.
 | 3d-printer-chip-ammo | 3D Printer Chip (Ammo) | chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings |
 | 3d-printer-chip-x3-wine-bottle | 3D Printer Chip (x3 Wine Bottle) |  |
 | 3d-printing-filament | 3D Printing Filament | Nhựa In 3D |
+| advanced-chemistry-manual | Advanced Chemistry Manual |  |
 | advanced-turbo-booster | Advanced Turbo Booster |  |
 | agewell | AgeWell |  |
 | ammo-reloading-press | Ammo Reloading Press | Máy Nạp Đạn |
@@ -36,10 +37,15 @@ Hiện có 113 hình vật phẩm và 144 chân dung.
 | bloomberry | BloomBerry |  |
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
+| bottle-of-saltpeter | Bottle of Saltpeter |  |
+| bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) |  |
 | bottle-printer | Bottle Printer |  |
 | brass-casings | Brass Casings | hộp vỏ đạn, chung hình cho .22 SR và 10mm |
 | chem-finisher | Chem Finisher |  |
+| chemical-equipment-module | Chemical Equipment Module |  |
+| chemical-supplies-common | Chemical Supplies (Common) |  |
+| chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
 | crowbar | Crowbar | Xà beng |
 | current-converter | Current Converter | Bộ chuyển đổi điện |
 | decker-heavy-smg | Decker Heavy SMG |  |
@@ -91,6 +97,7 @@ Hiện có 113 hình vật phẩm và 144 chân dung.
 | neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
 | nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
 | node-medium | Node (Medium) |  |
+| nutrifruit | Nutrifruit |  |
 | nutrifruit-seed | Nutrifruit Seed |  |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | performance-module | Performance Module |  |
@@ -127,6 +134,7 @@ Hiện có 113 hình vật phẩm và 144 chân dung.
 | wire-cutter | Wire Cutter | Kìm cắt dây |
 | yeast | Yeast | Men |
 | yeast-bioreactor | Yeast Bioreactor | Máy nuôi Men |
+| zerochew-tab | ZeroChew Tab | thuốc giảm thèm ăn |
 
 ## Nhân vật
 

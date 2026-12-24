@@ -1094,6 +1094,62 @@ window.WIKI = {
    "html": "<p><strong>Sĩ Quan An Ninh</strong>, cần 50 danh tiếng An Ninh. Xếp hạng này là <span class=\"tag tag-2\">đoán</span> dựa trên tin tức sau đó, không guide nào gọi thẳng kết nào là tốt nhất.</p>\n<ol><li><strong>Sĩ Quan An Ninh:</strong> ngày 55 có tin cáo buộc tham nhũng lên tới lãnh đạo An Ninh. Có lẽ Serpico không bị truy nã nữa <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Quân Cách Mạng</strong>, nếu chưa đủ danh tiếng: bê bối công khai nhưng chỉ cấp dưới bị xử. Serpico bị truy nã lại vào ngày 57.</li><li><strong>Chợ Đen:</strong> không có tin tức. Serpico bán tài liệu rồi trốn, vẫn bị truy nã.</li></ol>\n<p><strong>Quà như nhau:</strong> +12 danh tiếng với phe đã chọn. Ngày 57 chọn 1 trong 3: Storage Bay (Extended) ×1, Module Bay Expansion Kit ×4 hoặc Current Converter ×2.</p>\n<p><strong>Ngày 57 đừng báo hoặc bắn Serpico.</strong> Được 600 cr nhưng mất danh tiếng.</p>"
   },
   {
+   "id": "thuoc-sung",
+   "q": "Làm thuốc súng (Gunpowder) thế nào?",
+   "group": "Đạn và súng",
+   "date": "2026-12-24",
+   "icons": [
+    "gunpowder",
+    "bottle-of-saltpeter",
+    "bottle-of-sulfur",
+    "nutrifruit",
+    "meal-cap",
+    "blender",
+    "evaporator",
+    "heating-plate",
+    "chemical-equipment-module",
+    "chem-finisher",
+    "chemical-supplies-common",
+    "chemical-supplies-restricted",
+    "advanced-chemistry-manual",
+    "ammo-reloading-press",
+    "npc/retired-chemist",
+    "npc/dr-jackson",
+    "npc/retired-gunsmith"
+   ],
+   "dia": [
+    "gunpowder"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gunpowder",
+     "label": "wikily.gg: gunpowder"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
+     "label": "wikily.gg: bottle of saltpeter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-sulfur",
+     "label": "wikily.gg: bottle of sulfur"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/heating-plate",
+     "label": "wikily.gg: heating plate"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/chem-finisher",
+     "label": "wikily.gg: chem finisher"
+    }
+   ],
+   "html": "<p><strong>Trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist. Chỉ cần ít đạn thì mua sẵn 90 cr một nắm 60 lần dùng nhanh hơn.</p>\n<ol><li><strong>Mua đồ:</strong> Chemical Supplies (Restricted) 100 cr có 150 ml Saltpeter, Chemical Supplies (Common) 50 cr có 250 ml Lưu huỳnh. Retired Chemist ghé thứ Ba hằng tuần.</li><li><strong>Làm than:</strong> nung Plant Matter, Starch hoặc Sugar trong bình khô ở 130–150 °C, còn lại nửa thể tích. Trên 150 °C than cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt; 1 module thì lên thẳng 160 °C.</li><li><strong>Trộn:</strong> 150 ml Saltpeter, 30 ml Than, 20 ml Lưu huỳnh, được 200 ml <span class=\"tag tag-1\">tự tính</span>. Không đun, không lọc.</li><li><strong>Ép:</strong> 50 ml mỗi lần, ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<ul><li><strong>Lấy than từ đâu:</strong> xay Nutrifruit (nhiều tinh bột) hoặc Meal Cap (ra chất thực vật), rồi làm khô bằng Evaporator <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Lời hay không:</strong> một mẻ 200 ml ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất <span class=\"tag tag-1\">tự tính</span>.</li><li>Advanced Chemistry Manual (100 cr, Dr. Jackson) có công thức này trong game. Wiki không nói bắt buộc phải có sách.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>"
+  },
+  {
    "id": "vo-dan-10mm",
    "q": "Vỏ đạn 10mm chế sao?",
    "group": "Đạn và súng",
@@ -1130,6 +1186,39 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>In bằng Máy in 3D với chip x14 10mm Brass Casings (200 cr) là rẻ nhất.</strong></p>\n<ol><li><strong>In:</strong> 4 Sắt Vụn, khoảng 40 cr, ra vỏ đủ 14 lần ép sau 1 đêm. Không cần module.</li><li><strong>Rửa vỏ đã bắn:</strong> mua của Mercenary hoặc Upper Level Citizen, 22 cr mỗi nắm 10 vỏ. Ra 10–15 vỏ sạch, tốn 80 công, tức 2 đêm.</li><li><strong>Mua sẵn:</strong> Retired Gunsmith bán 110 cr, đắt nhất.</li></ol>\n<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>\n<p><strong>Chưa rõ:</strong> tự bắn súng có rơi ra vỏ dùng lại được không.</p>"
+  },
+  {
+   "id": "zerochew",
+   "q": "Ai bán ZeroChew, mua ở đâu?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-23",
+   "icons": [
+    "zerochew-tab",
+    "npc/scavenger",
+    "npc/petty-thief",
+    "npc/lower-level-trader",
+    "npc/scav-addict",
+    "npc/eleanor"
+   ],
+   "dia": [
+    "zerochew"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/zerochew-tab",
+     "label": "wikily.gg: zerochew tab"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/dumping-ground",
+     "label": "wikily.gg: dumping ground"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/zerochew-tab",
+     "label": "gamewith.ai: zerochew tab"
+    }
+   ],
+   "html": "<p><strong>Chờ Scavenger, Petty Thief hoặc Lower Level Trader ghé quầy.</strong> Tên đầy đủ là <strong>ZeroChew Tab</strong>, giá gốc 8 cr. Không phải lần nào họ cũng có hàng.</p>\n<div class=\"table\"><table><thead><tr><th>Người bán</th><th>Phe</th><th>Có hàng thế nào</th></tr></thead><tbody><tr><td>Scavenger</td><td>Lower Levels</td><td>Thỉnh thoảng. Gamewith ghi số lượng 5–7 nhưng không rõ là số viên hay tổng số món mang theo</td></tr><tr><td>Petty Thief</td><td>Black Market</td><td>Thỉnh thoảng, 1 viên</td></tr><tr><td>Lower Level Trader</td><td>Lower Levels</td><td>Chỉ wikily ghi, không nói số lượng</td></tr><tr><td>Scav Addict</td><td></td><td>Rất hiếm, chỉ đổi lấy chất gây nghiện. Chỉ gamewith ghi</td></tr><tr><td>Eleanor</td><td></td><td>Hiếm, sớm nhất từ ngày 35. Chỉ gamewith ghi</td></tr></tbody></table></div>\n<p><strong>Không mua thì tìm ở đâu</strong></p>\n<ul><li>Bãi phế liệu: 0,4% mỗi lần tìm thành công.</li><li>Service Department Supply Crate: có thể ra ZeroChew, ngẫu nhiên. Chưa có hình thùng này.</li></ul>\n<p><strong>Dùng để làm gì:</strong> viên giảm thèm ăn, không phải hàng cấm. Wikily ghi Lower Level Worker đôi khi hỏi mua 3 món giúp tỉnh táo, và ZeroChew được tính là một món.</p>"
   }
  ],
  "notes": [
@@ -1159,7 +1248,7 @@ window.WIKI = {
   },
   {
    "title": "Đạn",
-   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>"
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
   },
   {
    "title": "Súng",
@@ -1171,7 +1260,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
   }
  ],
  "items": {
@@ -1223,6 +1312,10 @@ window.WIKI = {
    "name": "3D Printing Filament",
    "note": "Nhựa In 3D"
   },
+  "advanced-chemistry-manual": {
+   "name": "Advanced Chemistry Manual",
+   "note": ""
+  },
   "advanced-turbo-booster": {
    "name": "Advanced Turbo Booster",
    "note": ""
@@ -1263,6 +1356,14 @@ window.WIKI = {
    "name": "Blue Labeler",
    "note": "Máy dán nhãn xanh"
   },
+  "bottle-of-saltpeter": {
+   "name": "Bottle of Saltpeter",
+   "note": ""
+  },
+  "bottle-of-sulfur": {
+   "name": "Bottle of Sulfur",
+   "note": "Lưu huỳnh"
+  },
   "bottle-of-water-large": {
    "name": "Bottle of Water (Large)",
    "note": ""
@@ -1277,6 +1378,18 @@ window.WIKI = {
   },
   "chem-finisher": {
    "name": "Chem Finisher",
+   "note": ""
+  },
+  "chemical-equipment-module": {
+   "name": "Chemical Equipment Module",
+   "note": ""
+  },
+  "chemical-supplies-common": {
+   "name": "Chemical Supplies (Common)",
+   "note": ""
+  },
+  "chemical-supplies-restricted": {
+   "name": "Chemical Supplies (Restricted)",
    "note": ""
   },
   "crowbar": {
@@ -1483,6 +1596,10 @@ window.WIKI = {
    "name": "Node (Medium)",
    "note": ""
   },
+  "nutrifruit": {
+   "name": "Nutrifruit",
+   "note": ""
+  },
   "nutrifruit-seed": {
    "name": "Nutrifruit Seed",
    "note": ""
@@ -1626,6 +1743,10 @@ window.WIKI = {
   "yeast-bioreactor": {
    "name": "Yeast Bioreactor",
    "note": "Máy nuôi Men"
+  },
+  "zerochew-tab": {
+   "name": "ZeroChew Tab",
+   "note": "thuốc giảm thèm ăn"
   }
  },
  "npcs": {
