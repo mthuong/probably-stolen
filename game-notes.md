@@ -157,7 +157,7 @@ Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.
 | .22 SR không sát thương | 14 | 2 |
 | 10mm (AP) | 36 | 3 |
 
-Chip in 3D dùng mãi không mất:
+Chip in 3D dùng mãi không mất. Đủ 55 chip nằm ở `wiki/qa/chip-may-in-3d.md`. Màu chip theo nhóm: cam là đạn, xanh lõi đỏ là mod và băng đạn, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh, tím là chip lập trình được:
 
 | Chip | Giá | Nguyên liệu → ra |
 |---|---|---|

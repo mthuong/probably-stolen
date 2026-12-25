@@ -5,17 +5,35 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 
 | File | Nhóm | Tên khác | Giá | Cỡ ô | Công dụng | Bán ở | Hàng cấm |
 |---|---|---|---|---|---|---|---|
+| 1-8x-variable-scope | Súng | - | 100 | 3x1 | Mod gắn ray, chính xác +40%, khó cầm hơn. Không hợp Liberator, Nestfire Compact, Ironcraft 10 | Security Requisition Officer, Upper Level Citizen, Retired Gunsmith | không |
 | 10mm-ammunition | Đạn và nguyên liệu làm đạn | - | 30 | 1x1 | Đạn 10mm thường, 1 nắm 30 lần dùng | Mercenary, Lower Level Gunsmith, Security Requisition Officer, Upper Level Citizen, Lower Level Citizen, Old Scav | có |
 | 10mm-ammunition-ap | Đạn và nguyên liệu làm đạn | - | 36 | 1x1 | Đạn 10mm xuyên giáp, 1 nắm 36 lần dùng | Mercenary, Security Requisition Officer, Upper Level Citizen, Old Scav, Officer Lun | có |
+| 10mm-magazine | Súng | - | 30 | 1x2 | Băng đạn 10mm, chứa 9 viên | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
+| 10mm-projectiles | Đạn và nguyên liệu làm đạn | - | 80 | 2x2 | Đầu đạn 10mm thường, để nạp đạn | Retired Gunsmith | không |
 | 10mm-projectiles-ap | Đạn và nguyên liệu làm đạn | 10mm AP Projectiles | 140 | 2x2 | Đầu đạn 10mm AP, 1 nắm 20 lần dùng | Retired Gunsmith | có |
+| 10mm-projectiles-non-lethal | Đạn và nguyên liệu làm đạn | 10mm Non-Lethal Projectiles | 20 | 2x2 | Đầu đạn 10mm không sát thương, để nạp đạn | Retired Gunsmith | không |
 | 12-gauge-ammunition | Đạn và nguyên liệu làm đạn | - | 40 | 1x2 | Đạn 12 gauge cho Rampart và Double Barrel, 40 lần dùng | Security Requisition Officer, Mercenary, Upper Level Citizen | có |
+| 12-gauge-hulls | Đạn và nguyên liệu làm đạn | - | 120 | 4x3 | Vỏ đạn 12 gauge, mỗi viên tốn 1 | Retired Gunsmith | không |
+| 12-gauge-projectiles | Đạn và nguyên liệu làm đạn | - | 80 | 2x2 | Đạn chì 12 gauge, để nạp đạn | Retired Gunsmith | không |
+| 12-gauge-projectiles-flechettes | Đạn và nguyên liệu làm đạn | 12 Gauge Flechettes | 130 | 2x2 | Phi tiêu thép 12 gauge xuyên giáp, để nạp đạn | Retired Gunsmith | có |
+| 12-gauge-projectiles-non-lethal | Đạn và nguyên liệu làm đạn | 12 Gauge Non-Lethal Projectiles | 30 | 2x2 | Đạn cao su 12 gauge, để nạp đạn | Retired Gunsmith | không |
+| 22-magazine | Súng | - | 15 | 1x2 | Băng đạn .22, chứa 12 viên | Lower Level Citizen | không |
 | 22-sr-ammunition | Đạn và nguyên liệu làm đạn | - | 20 | 1x1 | Đạn .22 SR thường, 1 nắm 20 lần dùng | Lower Level Gunsmith, Lower Level Citizen | có |
 | 22-sr-ammunition-ap | Đạn và nguyên liệu làm đạn | - | 26 | 1x1 | Đạn .22 SR xuyên giáp, 1 nắm 26 lần dùng | Lower Level Citizen | có |
 | 22-sr-ammunition-non-lethal | Đạn và nguyên liệu làm đạn | - | 14 | 1x1 | Đạn .22 SR đầu cao su, không gây chết, 14 lần dùng | Lower Level Citizen | không |
+| 22-sr-projectiles | Đạn và nguyên liệu làm đạn | - | 40 | 2x2 | Đầu đạn .22 SR thường, để nạp đạn ở Ammo Reloading Press | Retired Gunsmith | không |
+| 22-sr-projectiles-ap | Đạn và nguyên liệu làm đạn | .22 SR AP Projectiles | 100 | 2x2 | Đầu đạn .22 SR xuyên giáp, để nạp đạn | Retired Gunsmith | có |
 | 22-sr-projectiles-non-lethal | Đạn và nguyên liệu làm đạn | - | 10 | 2x2 | Đầu đạn .22 SR không sát thương, 1 nắm 20 lần dùng | Retired Gunsmith | không |
+| 25mm-cartridge-case | Đạn và nguyên liệu làm đạn | - | 13 | 1x3 | Vỏ cho 1 quả 25mm Grenade, ráp ở Ammo Reloading Press | Retired Gunsmith | không |
+| 25mm-projectile-ap | Đạn và nguyên liệu làm đạn | - | 29 | 1x1 | Đầu đạn 25mm xuyên giáp | Retired Gunsmith | có |
+| 25mm-projectile-high-explosive | Đạn và nguyên liệu làm đạn | - | 31 | 1x1 | Đầu đạn 25mm nổ mạnh | Retired Gunsmith | có |
+| 25mm-projectile-high-explosive-airburst | Đạn và nguyên liệu làm đạn | - | 43 | 1x1 | Đầu đạn 25mm nổ trên không | Retired Gunsmith, Dr. Jackson | có |
+| 25mm-projectile-less-than-lethal | Đạn và nguyên liệu làm đạn | - | 13 | 1x1 | Đầu đạn 25mm ít sát thương | Retired Gunsmith | không |
 | 3d-printer | Máy | Máy in 3D, Máy In 3D | 350 | 3x3 | In đồ theo chip qua đêm, 8 kJ mỗi đêm. Đồ kim loại cần Metal Printer Module | Retired Gunsmith, Dr. Jackson | không |
-| 3d-printer-chip-ammo | Kim loại, phế liệu, đồ in 3D | 3D Printer Chip | - | - | Chip in đầu đạn hoặc vỏ đạn, dùng mãi. Giá tùy loại: 150–300 cr | Retired Gunsmith, Dr. Jackson | - |
+| 3d-printer-chip-ammo | Kim loại, phế liệu, đồ in 3D | 3D Printer Chip, Chip cam | - | - | Chip in đầu đạn, vỏ đạn, hạt nổ, dùng mãi. Giá tùy loại: 150–400 cr | Retired Gunsmith, Dr. Jackson | - |
 | 3d-printer-chip-gun | Kim loại, phế liệu, đồ in 3D | Ironcraft 10 Frame 3D Printer Chip, Nestfire Compact Frame 3D Printer Chip, Stinger SMG Frame 3D Printer Chip, Decker Heavy SMG Frame 3D Printer Chip, Gun Part 3D Printer Chip, Double Barrel Shotgun 3D Printer Chip, Chip Máy In 3D Khung Súng Ironcraft 10, Chip khung súng, chip khung súng | - | 1x1 | Chip in khung súng hoặc Gun Parts, dùng mãi. Giá tùy loại: 250–600 cr | Retired Gunsmith | không |
+| 3d-printer-chip-knife | Kim loại, phế liệu, đồ in 3D | Chip xanh lõi lam | - | 1x1 | Chip in dao và rìu, dùng mãi. Giá tùy loại: 150–480 cr | Retired Gunsmith | không |
+| 3d-printer-chip-mod | Kim loại, phế liệu, đồ in 3D | Chip xanh lõi đỏ | - | 1x1 | Chip in mod súng, băng đạn và chai nước nhỏ, dùng mãi. Giá tùy loại: 100–500 cr | Retired Gunsmith | không |
 | 3d-printer-chip-x3-wine-bottle | Kim loại, phế liệu, đồ in 3D | x3 Wine Bottle | 60 | 1x1 | In 3 Wine Bottle từ 1 Glass Cullet, 1 đêm | Dr. Jackson | không |
 | 3d-printing-filament | Kim loại, phế liệu, đồ in 3D | Nhựa In 3D | 12 | 2x2 | Nhựa cho máy in 3D | Junker, Revolution Raider, Retired Gunsmith | không |
 | advanced-chemistry-manual | Hóa chất và thuốc | - | 100 | 2x3 | Công thức Charcoal, Saltpeter và Gunpowder | Dr. Jackson | không |
@@ -28,6 +46,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | animal-feces-small | Trồng trọt và chăn nuôi | Phân Động Vật (Bãi Nhỏ) | 0 | 1x1 | Phân của chuột dưới 600 g. Tan ra 10 ml Organic Waste và 4 ml Microbes. Không bán được | - | không |
 | aquascan | Nước | - | 200 | 2x3 | Đo độ sạch và tạp chất của nước, dùng mãi | Retired Farmer, Thief, Dr. Jackson | không |
 | armed-plastic-explosive | Giấy tờ, quest, đồ đặc biệt | - | - | 3x3 | Bom Lou cài trong cửa hàng, hẹn nổ lúc nửa đêm | - | - |
+| attachable-extended-barrel | Súng | nòng nối dài | 60 | 2x1 | Nòng nối dài, tăng tốc độ đạn và độ chính xác. Không hợp Rampart, Double Barrel | - | không |
 | auto-butcher | Máy | Máy Mổ Thịt Tự Động | 400 | - | Tự mổ chuột trong lồng hoặc cá trong bể mỗi đêm. Khay ra 10x10, đầy thì mất thịt. Không tốn điện | Dr. Jackson, Retired Rat Rancher, Retired Aquafarmer | - |
 | backpack-small | Kho chứa | - | 300 | 3x4 | Ba lô nhỏ, chứa 6×6 ô | Dr. Jackson | không |
 | blender | Máy | - | 200 | 3x3 | Xay nguyên liệu, mất 35% lượng. Gắn 1–4 Chemical Equipment Module còn mất 20/10/5/0% | Retired Chemist | không |
@@ -38,7 +57,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
 | bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
+| bottle-of-water-small | Nước | - | 4 | 1x3 | Chai nước cỡ nhỏ | Scav, Spacer, Thirsty Spacer | không |
 | bottle-printer | Máy | - | 100 | 2x3 | In chai nước ngay lập tức, 4 kJ cho chai nhỏ | Dr. Jackson | không |
+| box-cutter | Dụng cụ | - | 28 | 4x1 | Dao rọc giấy | Scav Addict, Scavenger, Eleanor | không |
 | brass-casings | Đạn và nguyên liệu làm đạn | - | 80 | 4x3 | Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr | Retired Gunsmith | không |
 | caffeine-pill | Hóa chất và thuốc | viên caffeine | 10 | - | Tính là 1 món giúp tỉnh táo. Ép từ 5 ml bột Caffeine khô bằng Chem Finisher | Petty Thief, Lower Level Vendor | không |
 | chem-finisher | Máy | - | 300 | 3x3 | Ép hóa chất thành viên, lọ, ống tiêm hoặc thuốc súng ngay, không cần điện | Retired Chemist | không |
@@ -47,6 +68,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | chemical-supplies-restricted | Hóa chất và thuốc | - | 100 | 3x2 | Gói hóa chất: 1 Saltpeter, 1 Reducing Agent, 2 N-Methylol Base | Revolution Raider, Retired Chemist | có |
 | cleaner-robot | Máy | - | 250 | 3x2 | Đặt trong Animal Cage để tự nhặt phân, không tốn điện | Retired Rat Rancher | - |
 | coffee-beans | Trồng trọt và chăn nuôi | Hạt cà phê, hạt cà phê | 28 | - | Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill | Shady Farmer, Retired Farmer | không |
+| combat-knife | Dụng cụ | - | 75 | 5x1 | Dao chiến đấu | Scav Addict, Scavenger | không |
+| combat-machete | Dụng cụ | - | 185 | 9x1 | Mã tấu, đáng giá nhất trong các loại dao in được | - | không |
+| compact-scope | Súng | - | 80 | 2x1 | Mod gắn ray, chính xác +30%. Hợp mọi súng gắn được mod | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
 | computer-numerical-control-module | Module và nâng cấp máy | CNC Module, Mô-Đun Điều Khiển Số | 400 | 1x4 | Gắn vào 3D Printer để in khung súng, Gun Parts, đầu đạn AP. In chậm 25%, điện +25% | Retired Gunsmith | không |
 | crowbar | Dụng cụ | Xà beng | 75 | 6x1 | Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến | Lower Level Citizen, Scavenger | không |
 | cryptographic-desequencer | Máy | Desequencer | 350 | 3x3 | Biến 1 thẻ bất kỳ thành thẻ theo chip đang gắn, chip không mất | Dr. Jackson | - |
@@ -62,7 +86,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | disposable-turbo-booster | Điện và tăng tốc | - | 35 | 3x2 | Làm xong ngay 1 chu kỳ máy, dùng 1 lần | - | không |
 | dna-data-disk | Trồng trọt và chăn nuôi | Đĩa Dữ Liệu ADN | 140 | 2x1 | Đĩa chứa 1 đặc tính của hạt, dùng trong DNA Manipulator để cài sang hạt khác | Dr. Jackson | không |
 | dna-manipulator | Máy | Máy Chỉnh Sửa ADN | 1000 | 3x3 | Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại | Dr. Jackson | không |
+| double-barrel-pistol-grip | Súng | - | 25 | 2x3 | Tay cầm ngắn cho Double Barrel Shotgun, kiểm soát giật +25, dễ cầm +50. Chung khe với báng | Lower Level Citizen, Mercenary | không |
 | double-barrel-shotgun | Súng | Double Barrel | 100 | 7x2 | Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60 | Lower Level Gunsmith, Lower Level Citizen, Mercenary | có |
+| double-barrel-stock | Súng | - | 25 | 4x2 | Báng cho Double Barrel Shotgun, kiểm soát giật +35, dễ cầm +40 | Lower Level Citizen, Mercenary | không |
 | dream-cap | Trồng trọt và chăn nuôi | - | 23 | 1x2 | Nấm, nguyên liệu hóa chất, 97 kcal | Shady Farmer | có |
 | dream-cap-neutralizer-hydroponic-module | Module và nâng cấp máy | Dream Cap Neutralizer, Module Neutralizer | 150 | 1x4 | Dream Cap thành Meal Cap, +2 nấm. Máy nhanh hơn 15%, bớt 15% điện | Retired Farmer, Dr. Jackson | không |
 | dream-cap-nightmare-hydroponic-module | Module và nâng cấp máy | Dream Cap Nightmare, Module Nightmare | 150 | 1x2 | Dream Cap thành Nightmare Cap. Máy chậm 33%, điện +50% | Retired Farmer, Dr. Jackson | có |
@@ -72,11 +98,15 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | eel-fillet | Trồng trọt và chăn nuôi | Phi lê lươn | 136 | - | Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel | - | - |
 | efficiency-module | Module và nâng cấp máy | - | 70 | 2x2 | Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng | Dr. Jackson | không |
 | electronic-parts-common | Kim loại, phế liệu, đồ in 3D | - | 33 | 3x2 | Nâng cấp hoặc sửa nhiều loại máy | Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger | không |
+| empty-beer-bottle | Kim loại, phế liệu, đồ in 3D | - | 5 | 1x4 | Vỏ chai bia rỗng, uống Red Imp Beer cũng để lại 1 cái | Eleanor | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
 | energy-drink | Trồng trọt và chăn nuôi | Nước tăng lực, nước tăng lực | 18 | 1x2 | Đồ uống, tính là 1 món giúp tỉnh táo và 350 ml nước | Petty Thief, Lower Level Trader, Scavenger | không |
 | evaporator | Máy | - | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
 | evaporator-solvent-recovery-module | Module và nâng cấp máy | - | 275 | 1x4 | Evaporator thu lại cồn. Quality +50%, điện +25% | Retired Chemist | không |
+| express-foregrip | Súng | - | 40 | 2x2 | Tay cầm dưới nòng, kiểm soát giật +10%, dễ cầm +20%. Cho Peacemaker, Rampart, Double Barrel, Stinger, Decker | Security Requisition Officer | không |
+| extended-10mm-magazine | Súng | - | 50 | 1x3 | Băng đạn 10mm, chứa 19 viên | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
+| extended-22-magazine | Súng | - | 35 | 1x3 | Băng đạn .22, chứa 48 viên | Lower Level Citizen | không |
 | fillerweed | Trồng trọt và chăn nuôi | - | 11 | 1x2 | Rau trồng 1 đêm là thu, 150 kcal, trả lại 1-2 hạt mỗi vụ | - | - |
 | fillerweed-production-hydroponic-module | Module và nâng cấp máy | - | 115 | 1x4 | +4 Fillerweed mỗi vụ nhưng không trả hạt. Điện +25% | Retired Farmer, Dr. Jackson | không |
 | fish-scrap | Trồng trọt và chăn nuôi | - | 4 | - | Vụn cá, 100 kcal. Người không ăn được, cá ăn thịt và cá ăn tạp ăn được | - | - |
@@ -100,6 +130,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | hacked-blank-keycard | Dụng cụ | - | 400 | 2x2 | Lưu lượt mở khóa: mỗi Disposable Keycard chép vào thành 1 lượt, mỗi lượt mở 1 ổ | Dr. Jackson | không |
 | hatchet | Dụng cụ | Rìu | 55 | 4x2 | Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến | Lower Level Weapon Trader, Scavenger, Retired Farmer | không |
 | heating-plate | Máy | - | 250 | 3x3 | Đun tới 99 °C. 1 Chemical Equipment Module lên 160 °C, 2 cái chỉnh được nhiệt | Retired Chemist | không |
+| high-capacity-10mm-magazine | Súng | - | 40 | 1x2 | Băng đạn 10mm, chứa 14 viên | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
+| high-capacity-22-magazine | Súng | - | 25 | 1x2 | Băng đạn .22, chứa 24 viên | Lower Level Citizen, Retired Gunsmith | không |
+| hivemind-ar-reflex-sight | Súng | - | 120 | 2x1 | Mod gắn ray, chính xác +30%, không làm khó cầm. Hợp mọi súng gắn được mod | Security Requisition Officer, Upper Level Citizen, Retired Gunsmith | không |
 | hydratech-micro-water-purifier | Nước | HydraTech Micro, HydraTech | 325 | 2x2 | Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L | Upper Level Citizen, Thief, Dr. Jackson | không |
 | hydroponic-nutrient-tablet | Trồng trọt và chăn nuôi | - | 5 | 1x1 | Hòa tan ra 15 ml Mineral cho cây thủy canh, cũng dùng làm Saltpeter | - | không |
 | hydroponic-nutrient-tablet-bottle | Trồng trọt và chăn nuôi | - | 1 | 1x2 | Lọ đựng tối đa 9 viên Hydroponic Nutrient Tablet, mua thì có sẵn 9 viên. Giá ghi là của lọ | Supplier, Supply Runner, Retired Farmer | không |
@@ -108,19 +141,24 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | hydroreed-filter-hydroponic-module | Module và nâng cấp máy | Hydroreed Filter Module | 105 | 1x4 | Mỗi lần thu hoạch Sậy Nước thêm 1 Hydroreed Filter. Điện +15% | Retired Farmer, Dr. Jackson | không |
 | hydroreed-seed | Trồng trọt và chăn nuôi | Sậy Nước, Hydroreed | 20 | 1x1 | Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai | Retired Farmer | không |
 | hypertech-turbo-booster | Điện và tăng tốc | - | 15000 | 3x3 | Mỗi chu kỳ nạp 5, tốn 15 cho 1 lần tăng tốc, phần dư giữ lại | Hypertech Smuggler | không |
+| improved-internal-springs | Súng | - | 20 | 1x1 | Lò xo chắc hơn, giúp súng lên đạn ổn định | Retired Gunsmith, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | incident-slip | Giấy tờ, quest, đồ đặc biệt | - | - | 2x1 | Giấy An Ninh cấp khi báo cáo tội phạm | - | - |
 | intake-hopper | Máy | Phễu nạp | - | 2x2 | Mỗi đêm hút đồ theo loại đã chọn rồi gửi sang Outlet Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn | Dr. Jackson | không |
 | ironcraft-10 | Súng | - | 160 | 4x3 | Súng 10mm, sát thương 30, chính xác 40, tin cậy 34 | Old Scav, Lower Level Gunsmith, Mercenary | có |
 | ironcraft-10-frame | Súng | khung súng Ironcraft 10, Khung Súng Ironcraft 10 | 100 | 4x3 | Khung súng, gắn 1 Gun Parts thành Ironcraft 10 | - | có |
 | jug-of-water | Nước | - | 15 | 4x4 | Bình chứa 6 L | Water Stockpiler, Water Trader, Spacer, Lower Level Citizen, Corporate Representative | không |
 | junk | Kim loại, phế liệu, đồ in 3D | - | 3 | 3x2 | 6 Junk ra 4 Sắt Vụn trong lò có module Junk Processing | Eleanor | không |
+| kitchen-knife | Dụng cụ | - | 45 | 5x1 | Dao bếp | Scavenger, Eleanor | không |
 | kotton-auto-loom-hydroponic-module | Module và nâng cấp máy | Kotton Auto Loom | 200 | 1x4 | Kotton ra vải thay vì sợi. Máy chậm 50%, điện gấp đôi | Retired Farmer, Dr. Jackson | không |
 | labeler | Dụng cụ | Máy dán nhãn | 50 | 2x3 | Sửa nhãn món dán được, cất trong Hồ sơ được | Dr. Jackson | không |
 | lancewell-revolver | Súng | - | 240 | 4x3 | Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod | Lower Level Gunsmith, Mercenary | có |
+| laser-sight | Súng | - | 50 | 1x1 | Tia laser ngắm, súng dễ cầm hơn | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | liberator-3d-printed-pistol | Súng | Liberator | 40 | 4x3 | Súng nhựa .22 SR, sát thương 15, chính xác 15, tin cậy 15 | - | có |
 | livestock-feed-dispenser | Máy | Máy trộn thức ăn, máy trộn thức ăn | 300 | - | Trộn đồ ăn thành kcal rồi tự cho vật nuôi ăn mỗi đêm. Chứa 40.000 kcal, không tốn điện | Retired Rat Rancher, Retired Aquafarmer, Dr. Jackson | - |
 | magnifying-glass | Dụng cụ | Kính lúp | 50 | 3x3 | Kiểm định món chưa sở hữu | Dr. Jackson | không |
+| makeshift-red-dot-sight | Súng | - | 25 | 1x1 | Kính chấm đỏ in 3D, kém tin cậy hơn loại thật | Lower Level Citizen | không |
 | meal-cap | Trồng trọt và chăn nuôi | - | 19 | 1x2 | Nấm ăn hợp pháp, 195 kcal | - | không |
+| meat-cleaver | Dụng cụ | - | 65 | 5x2 | Dao chặt thịt | Retired Rat Rancher, Scavenger, Retired Aquafarmer, Thief | không |
 | metal-ingot | Kim loại, phế liệu, đồ in 3D | Thỏi Kim Loại | 50 | 3x2 | Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr | - | không |
 | metal-ore | Kim loại, phế liệu, đồ in 3D | Quặng Kim loại, Quặng Kim Loại | 15 | 3x2 | 2 quặng nấu ra 1 thỏi, tinh khiết hơn dùng Sắt Vụn | Miner, Revolution Quartermaster, GP Mining Courier | không |
 | metal-printer-module | Module và nâng cấp máy | Mô-Đun In Kim Loại | 300 | 1x4 | Gắn vào 3D Printer để in đồ kim loại. Điện +50% | Retired Gunsmith | không |
@@ -147,12 +185,14 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | pilk | Trồng trọt và chăn nuôi | - | 16 | 2x3 | Hộp sữa, 600 kcal, rẻ nhất tính theo kcal | Food Thief, Lower Level Laborer, Petty Thief, Lower Level Trader, Scavenger | - |
 | plasma-cutter | Dụng cụ | Máy cắt Plasma | 80 | 1x4 | Tháo máy hỏng ra 4 Sắt Vụn | Scavenger, Retired Junker | không |
 | primers | Đạn và nguyên liệu làm đạn | Hạt nổ, hạt nổ | 50 | 3x2 | 1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
+| programmable-3d-printer-chip | Kim loại, phế liệu, đồ in 3D | - | 400 | 1x1 | Chép công thức của các chip bạn có vào một chip, chip gốc vẫn còn | Dr. Jackson | không |
 | quality-module | Module và nâng cấp máy | - | 70 | 2x2 | Quality +8%, không tốn tốc độ hay điện | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
 | rampart-dual-action-shotgun | Súng | - | 310 | 7x3 | Súng 12 gauge, sát thương 85, chính xác 50, tin cậy 75 | Security Requisition Officer | có |
 | rat | Trồng trọt và chăn nuôi | Chuột Cống, Chuột | - | 2x1 | Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm | Retired Rat Rancher | - |
 | raw-meat-small | Trồng trọt và chăn nuôi | - | 65 | - | Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
 | recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
+| red-dot-sight | Súng | - | 60 | 1x1 | Kính ngắm chấm đỏ, bắt mục tiêu nhanh | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
 | republic-transmitter | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện | - | - |
 | scrap-metal | Kim loại, phế liệu, đồ in 3D | Sắt Vụn | 10 | 3x2 | Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi | Junker, Scav, Scavenger | không |
@@ -171,11 +211,13 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | storage-bay-extended | Kho chứa | - | 850 | 3x3 | Kho 17×10 ô | Dr. Jackson | không |
 | sturgeon | Trồng trọt và chăn nuôi | Cá tầm | - | - | Cá ăn thịt, cần 3.000 ml nước, trưởng thành sau 18 ngày, già từ ngày 80, không sinh sản | - | - |
 | super-yeast | Rượu | Siêu Men | 20 | 1x2 | Rượu BloomBerry ủ 1 đêm thay vì 4 | Retired Winemaker, Thief | không |
+| suppressor | Súng | giảm thanh | 55 | 2x1 | Giảm thanh, gắn khe nòng | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | sync-self-refilling-neuroactive-perfume | Giấy tờ, quest, đồ đặc biệt | Nước hoa SYNC | 1000 | 2x3 | +15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần | Eleanor | không |
 | synthetic-yeast | Rượu | Men Nhân tạo | 8 | 1x2 | Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry | Petty Thief, Thief | có |
 | tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27 | - | - |
 | tilapia-roe | Trồng trọt và chăn nuôi | - | 30 | 1x1 | Trứng Tilapia. Đã thụ tinh thì sau 1 đêm nở 6 cá con. 60 kcal | Retired Aquafarmer | không |
 | toolbox | Dụng cụ | Hộp đồ nghề | 150 | 4x3 | 3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9 | Dr. Jackson, Retired Junker | không |
+| toy-laser-pointer | Súng | - | 18 | 2x1 | Bút laser đồ chơi, công suất thấp | Lower Level Citizen | không |
 | underground-exchange-directive | Giấy tờ, quest, đồ đặc biệt | Chỉ Thị Giao Dịch Ngầm | - | 2x3 | Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh | - | - |
 | used-10mm-casings | Đạn và nguyên liệu làm đạn | - | 22 | 2x2 | Vỏ 10mm đã bắn, máy nạp đạn làm sạch được | Mercenary, Upper Level Citizen | không |
 | used-22-sr-casings | Đạn và nguyên liệu làm đạn | - | 16 | 2x2 | Vỏ .22 SR đã bắn, máy nạp đạn làm sạch được | Lower Level Citizen | không |

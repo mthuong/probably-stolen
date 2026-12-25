@@ -27,4 +27,4 @@ src: w:items/ironcraft-10-frame, w:items/ironcraft-10-frame-3d-printer-chip, w:i
 - **Mua chip:** Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.
 - **Súng không tự làm được:** Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.
 - **Hàng cấm:** chip, module và Gun Parts thì không, nhưng khung và súng thì có.
-- Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.
+- Chip in mod súng, băng đạn, dao, đạn: xem [tất cả chip Máy in 3D](#/hoi/chip-may-in-3d).

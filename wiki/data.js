@@ -261,6 +261,56 @@ window.WIKI = {
    "html": "<p><strong>Đầu đạn .22 SR không sát thương</strong>, một lần in đủ cho 80 viên.</p>\n<ul><li><strong>Cách in:</strong> cắm chip vào Máy in 3D, cho <strong>1 Nhựa In 3D</strong> (khoảng 12 cr), chờ 1 đêm. Không cần module.</li><li><strong>Mỗi viên đạn cần:</strong> 1 đầu đạn, 1 vỏ đạn .22 SR, 2 lần dùng thuốc súng và 1 hạt nổ.</li></ul>\n<p>Chip này đi cặp với chip vỏ đạn .22 SR. Muốn tự làm đạn .22 không sát thương thì cần cả hai.</p>"
   },
   {
+   "id": "chip-may-in-3d",
+   "q": "Tất cả chip Máy in 3D in ra gì, giá bao nhiêu?",
+   "group": "Máy và module",
+   "date": "2026-12-25",
+   "icons": [
+    "3d-printer",
+    "3d-printer-chip-ammo",
+    "3d-printer-chip-mod",
+    "3d-printer-chip-knife",
+    "3d-printer-chip-gun",
+    "3d-printer-chip-x3-wine-bottle",
+    "programmable-3d-printer-chip",
+    "metal-printer-module",
+    "computer-numerical-control-module",
+    "npc/retired-gunsmith",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "chip-may-in-3d"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/crafting-recipes/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/retired-gunsmith",
+     "label": "wikily.gg: retired gunsmith"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/dr-jackson",
+     "label": "wikily.gg: dr jackson"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/programmable-3d-printer-chip",
+     "label": "wikily.gg: programmable 3d printer chip"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items",
+     "label": "gamewith.ai: items"
+    }
+   ],
+   "html": "<p><strong>Có 55 chip, và màu chip cho biết nó in nhóm gì:</strong> cam là đạn, xanh lõi đỏ là mod súng, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh. Trong một nhóm thì hình giống hệt nhau, phải đọc tên.</p>\n<ul><li><strong>Nên mua đầu tiên:</strong> chip Improved Internal Springs, 150 cr. Mỗi đêm lời khoảng 60 cr, không cần module, 3 lần in là hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lời nhất mỗi đêm:</strong> Combat Machete, khoảng 81 cr mỗi đêm, nhưng chip 480 cr và cần Metal Printer Module <span class=\"tag tag-1\">tự tính</span>.</li><li>Tiền lời tính theo giá gốc, chưa tính tiền điện và chuyện có khách mua hay không.</li></ul>\n<p><strong>Cách đọc bảng</strong></p>\n<ul><li>Chip dùng mãi, không mất. Giá là giá gốc, người bán cộng thêm tùy độ khó. Ví dụ chip 450 cr bán 518 cr <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Đêm</strong> là thời gian ở tốc độ gốc. Món cần CNC Module in chậm hơn 25%, nên có thể lâu thêm một đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Số ra dạng 14–45</strong> là tùy độ tinh khiết của Metal Ingot. \"Lần\" là số viên đạn nạp được.</li><li><strong>Có bán:</strong> ở Retired Gunsmith, trừ khi ghi khác. \"Giấy phép\" là giấy phép vũ khí: có thì lần nào ghé cũng bán, miễn là bạn chưa có chip đó. \"Ammo Reloading\" là luôn có, sau khi mua nâng cấp này. Dấu <code>*</code> là thêm 10% ở giấy phép II và thêm 10% ở III.</li><li>Dr. Jackson cũng bán chip đạn, và một phần chip dao, băng đạn, khung súng.</li></ul>\n<h2>Đạn .22, 10mm, 12 gauge</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>Brass Casings .22 SR</td><td>15 lần</td><td>3 Scrap Metal</td><td>-</td><td>1</td><td>150</td><td>Ammo Reloading</td></tr><tr><td>.22 SR Projectiles</td><td>30 lần</td><td>2 Scrap Metal</td><td>Metal Printer Module</td><td>1</td><td>200</td><td>Ammo Reloading</td></tr><tr><td>.22 SR Projectiles (AP)</td><td>14–45 lần</td><td>1 Metal Ingot</td><td>Metal Printer Module, CNC Module</td><td>1</td><td>250</td><td>Ammo Reloading</td></tr><tr><td>.22 SR Projectiles (Non-Lethal)</td><td>80 lần</td><td>1 3D Printing Filament</td><td>-</td><td>1</td><td>150</td><td>Ammo Reloading</td></tr><tr><td>Brass Casings 10mm</td><td>14 lần</td><td>4 Scrap Metal</td><td>-</td><td>1</td><td>200</td><td>giấy phép II</td></tr><tr><td>10mm Projectiles</td><td>18 lần</td><td>3 Scrap Metal</td><td>Metal Printer Module</td><td>1</td><td>250</td><td>giấy phép II</td></tr><tr><td>10mm Projectiles (AP)</td><td>10–32 lần</td><td>1 Metal Ingot</td><td>Metal Printer Module, CNC Module</td><td>1</td><td>300</td><td>giấy phép II</td></tr><tr><td>10mm Projectiles (Non-Lethal)</td><td>40 lần</td><td>1 3D Printing Filament</td><td>-</td><td>1</td><td>150</td><td>giấy phép II</td></tr><tr><td>12 Gauge Hulls</td><td>16 lần</td><td>3 Scrap Metal, 2 3D Printing Filament</td><td>-</td><td>1</td><td>250</td><td>giấy phép II</td></tr><tr><td>12 Gauge Projectiles</td><td>16 lần</td><td>2 Scrap Metal</td><td>Metal Printer Module</td><td>1</td><td>300</td><td>giấy phép II</td></tr><tr><td>12 Gauge Projectiles (Flechettes)</td><td>11–36 lần</td><td>1 Metal Ingot</td><td>Metal Printer Module, CNC Module</td><td>1</td><td>350</td><td>giấy phép II</td></tr><tr><td>12 Gauge Projectiles (Non-Lethal)</td><td>28 lần</td><td>1 3D Printing Filament</td><td>-</td><td>1</td><td>150</td><td>giấy phép II</td></tr><tr><td>Primers</td><td>100 lần</td><td>1 Scrap Metal, 30 Gunpowder</td><td>-</td><td>2</td><td>200</td><td>Ammo Reloading</td></tr></tbody></table></div>\n<h2>Đạn 25mm</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>25mm Cartridge Case</td><td>4–14</td><td>1 Metal Ingot</td><td>Metal Printer Module</td><td>1</td><td>250</td><td>giấy phép III</td></tr><tr><td>25mm Projectile (Less-Than-Lethal)</td><td>5–16</td><td>1 Metal Ingot, 1 3D Printing Filament</td><td>Metal Printer Module</td><td>1</td><td>250</td><td>giấy phép III</td></tr><tr><td>25mm Projectile (High Explosive)</td><td>3–9</td><td>1 Metal Ingot, 1 Scrap Metal, 24 Gunpowder</td><td>Metal Printer Module</td><td>1</td><td>300</td><td>giấy phép III</td></tr><tr><td>25mm Projectile (AP)</td><td>3–9</td><td>1 Metal Ingot, 2 Scrap Metal, 12 Gunpowder</td><td>Metal Printer Module</td><td>1</td><td>350</td><td>giấy phép III</td></tr><tr><td>25mm Projectile (High Explosive Airburst)</td><td>3–9</td><td>1 Metal Ingot, 1 Scrap Metal, 32 Gunpowder, 1 Electronic Parts (Common)</td><td>Metal Printer Module, CNC Module</td><td>1</td><td>400</td><td>giấy phép III</td></tr></tbody></table></div>\n<h2>Mod súng</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>Improved Internal Springs</td><td>4</td><td>2 Scrap Metal</td><td>-</td><td>1</td><td>150</td><td>luôn có</td></tr><tr><td>Makeshift Red Dot Sight</td><td>4</td><td>1 3D Printing Filament, 1 Electronic Parts (Common)</td><td>-</td><td>1</td><td>200</td><td>luôn có</td></tr><tr><td>Toy Laser Pointer</td><td>4</td><td>1 3D Printing Filament, 1 Electronic Parts (Common)</td><td>-</td><td>1</td><td>200</td><td>luôn có</td></tr><tr><td>Suppressor</td><td>2</td><td>5 Scrap Metal</td><td>-</td><td>1</td><td>300</td><td>15%, từ ngày 20 là 40%</td></tr><tr><td>Laser Sight</td><td>2</td><td>2 Scrap Metal, 1 Electronic Parts (Common)</td><td>-</td><td>1</td><td>300</td><td>15%, từ ngày 20 là 40%</td></tr><tr><td>Red Dot Sight</td><td>2</td><td>3 Scrap Metal, 1 Electronic Parts (Common)</td><td>-</td><td>1</td><td>300</td><td>15%, từ ngày 20 là 40%</td></tr><tr><td>Express Foregrip</td><td>2</td><td>1 Scrap Metal, 2 3D Printing Filament</td><td>-</td><td>1</td><td>250</td><td>15%, từ ngày 20 là 40%</td></tr><tr><td>Attachable Extended Barrel</td><td>2</td><td>6 Scrap Metal</td><td>Metal Printer Module</td><td>2</td><td>350</td><td>15%, từ ngày 20 là 40%</td></tr><tr><td>Compact Scope</td><td>2</td><td>1 Glass Cullet, 4 Scrap Metal</td><td>Metal Printer Module</td><td>2</td><td>350</td><td>20%</td></tr><tr><td>1-8x Variable Scope</td><td>2</td><td>2 Glass Cullet, 5 Scrap Metal</td><td>CNC Module</td><td>2</td><td>450</td><td>12% <code>*</code></td></tr><tr><td>HIVEMIND AR Reflex Sight</td><td>2</td><td>1 Glass Cullet, 2 Electronic Parts (Common)</td><td>CNC Module</td><td>3</td><td>500</td><td>10% <code>*</code></td></tr><tr><td>Double Barrel Stock</td><td>3</td><td>2 Scrap Metal</td><td>-</td><td>1</td><td>150</td><td>30%, cần giấy phép II</td></tr><tr><td>Double Barrel Pistol Grip</td><td>3</td><td>2 Scrap Metal</td><td>-</td><td>1</td><td>150</td><td>30%, cần giấy phép II</td></tr></tbody></table></div>\n<h2>Băng đạn</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>.22 Magazine</td><td>2</td><td>1 3D Printing Filament</td><td>-</td><td>1</td><td>250</td><td>giấy phép I, không có thì 33%</td></tr><tr><td>High Capacity .22 Magazine</td><td>2</td><td>2 3D Printing Filament</td><td>-</td><td>2</td><td>300</td><td>giấy phép I, không có thì 20%</td></tr><tr><td>Extended .22 Magazine</td><td>2</td><td>3 3D Printing Filament</td><td>-</td><td>2</td><td>350</td><td>25%</td></tr><tr><td>10mm Magazine</td><td>2</td><td>3 Scrap Metal</td><td>Metal Printer Module</td><td>2</td><td>300</td><td>giấy phép II, không có thì 25%</td></tr><tr><td>High Capacity 10mm Magazine</td><td>1</td><td>2 Scrap Metal</td><td>Metal Printer Module</td><td>2</td><td>350</td><td>giấy phép II, không có thì 15%</td></tr><tr><td>Extended 10mm Magazine</td><td>1</td><td>3 Scrap Metal</td><td>Metal Printer Module</td><td>3</td><td>400</td><td>20%</td></tr></tbody></table></div>\n<h2>Dao và rìu</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>Box Cutter</td><td>3</td><td>2 Scrap Metal, 1 3D Printing Filament</td><td>-</td><td>2</td><td>150</td><td>luôn có</td></tr><tr><td>Kitchen Knife</td><td>4</td><td>3 Scrap Metal, 1 3D Printing Filament</td><td>-</td><td>3</td><td>200</td><td>luôn có</td></tr><tr><td>Hatchet</td><td>4</td><td>4 Scrap Metal, 1 3D Printing Filament</td><td>-</td><td>4</td><td>250</td><td>giấy phép II, không có thì 15%, từ ngày 20 là 40%</td></tr><tr><td>Meat Cleaver</td><td>4</td><td>5 Scrap Metal, 2 3D Printing Filament</td><td>-</td><td>4</td><td>300</td><td>giấy phép II, không có thì 15%, từ ngày 20 là 40%</td></tr><tr><td>Combat Knife</td><td>5</td><td>2 Metal Ingot</td><td>Metal Printer Module</td><td>5</td><td>380</td><td>giấy phép III, không có thì 20% <code>*</code></td></tr><tr><td>Combat Machete</td><td>3</td><td>3 Metal Ingot</td><td>Metal Printer Module</td><td>5</td><td>480</td><td>giấy phép III, không có thì 15% <code>*</code></td></tr></tbody></table></div>\n<h2>Súng, khung súng, linh kiện</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>1</td><td>2 3D Printing Filament</td><td>-</td><td>3</td><td>250</td><td>luôn có</td></tr><tr><td>Liberator 3D Printed Pistol</td><td>2</td><td>3 3D Printing Filament</td><td>-</td><td>3</td><td>400</td><td>25% từ ngày 20</td></tr><tr><td>Double Barrel Shotgun</td><td>1</td><td>1 Gun Parts, 3 Scrap Metal</td><td>Metal Printer Module</td><td>2</td><td>400</td><td>15% <code>*</code></td></tr><tr><td>Nestfire Compact Frame</td><td>1</td><td>1 Metal Ingot</td><td>Metal Printer Module, CNC Module</td><td>3</td><td>350</td><td>giấy phép I, không có thì 20% <code>*</code></td></tr><tr><td>Ironcraft 10 Frame</td><td>1</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>Metal Printer Module, CNC Module</td><td>3</td><td>450</td><td>giấy phép II, không có thì 15% <code>*</code></td></tr><tr><td>Stinger SMG Frame</td><td>1</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>Metal Printer Module, CNC Module</td><td>4</td><td>500</td><td>12% <code>*</code></td></tr><tr><td>Decker Heavy SMG Frame</td><td>1</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>Metal Printer Module, CNC Module</td><td>4</td><td>600</td><td>8% <code>*</code></td></tr><tr><td>Gun Parts</td><td>2–5</td><td>1 Metal Ingot</td><td>Metal Printer Module, CNC Module</td><td>2</td><td>300</td><td>25% <code>*</code></td></tr></tbody></table></div>\n<h2>Chai lọ</h2>\n<div class=\"table\"><table><thead><tr><th>In ra</th><th>Số ra</th><th>Nguyên liệu</th><th>Module</th><th>Đêm</th><th>Giá chip</th><th>Có bán</th></tr></thead><tbody><tr><td>Bottle of Water (Small)</td><td>6</td><td>1 3D Printing Filament</td><td>-</td><td>1</td><td>100</td><td>luôn có</td></tr><tr><td>Empty Beer Bottle</td><td>7</td><td>1 Glass Cullet</td><td>-</td><td>1</td><td>40</td><td>Dr. Jackson</td></tr><tr><td>Wine Bottle</td><td>3</td><td>1 Glass Cullet</td><td>-</td><td>1</td><td>60</td><td>Dr. Jackson</td></tr></tbody></table></div>\n<h2>Chip lập trình được</h2>\n<p><strong>Programmable 3D Printer Chip</strong> (400 cr) chép công thức của những chip bạn đang có, chip gốc vẫn còn. Chọn công thức nào thì nó in y như chip đó, vẫn cần đúng nguyên liệu và module. Dr. Jackson bán, 8% mỗi lần ghé khi bạn đã có Máy in 3D.</p>"
+  },
+  {
    "id": "chip-vo-dan-22",
    "q": "Chip x15 .22 SR Brass Casings in ra gì?",
    "group": "Đạn và súng",
@@ -1548,7 +1598,7 @@ window.WIKI = {
      "label": "gamewith.ai: ironcraft 10 frame"
     }
    ],
-   "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>.22 Pistol</td><td>250</td><td>2 Nhựa In 3D</td><td>1 Liberator nguyên khẩu</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Súng không tự làm được:</strong> Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.</li></ul>"
+   "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>.22 Pistol</td><td>250</td><td>2 Nhựa In 3D</td><td>1 Liberator nguyên khẩu</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Súng không tự làm được:</strong> Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Chip in mod súng, băng đạn, dao, đạn: xem <a href=\"#/hoi/chip-may-in-3d\">tất cả chip Máy in 3D</a>.</li></ul>"
   },
   {
    "id": "say-nuoc-hay-may-loc",
@@ -2505,6 +2555,406 @@ window.WIKI = {
       }
      ],
      "say": "<p>Mỗi viên cần 1 vỏ.</p>"
+    }
+   ]
+  },
+  "chip-may-in-3d": {
+   "title": "Màu chip cho biết nó in ra gì",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đạn .22, 10mm, 12 gauge",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "cam",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "ra 15 lần, chip 150 cr",
+       "label": "Brass Casings .22 SR"
+      },
+      {
+       "id": "22-sr-projectiles",
+       "sub": "ra 30 lần, chip 200 cr",
+       "label": ""
+      },
+      {
+       "id": "22-sr-projectiles-ap",
+       "sub": "ra 14–45 lần, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "22-sr-projectiles-non-lethal",
+       "sub": "ra 80 lần, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "brass-casings",
+       "sub": "ra 14 lần, chip 200 cr",
+       "label": "Brass Casings 10mm"
+      },
+      {
+       "id": "10mm-projectiles",
+       "sub": "ra 18 lần, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "10mm-projectiles-ap",
+       "sub": "ra 10–32 lần, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "10mm-projectiles-non-lethal",
+       "sub": "ra 40 lần, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "12-gauge-hulls",
+       "sub": "ra 16 lần, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "12-gauge-projectiles",
+       "sub": "ra 16 lần, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "12-gauge-projectiles-flechettes",
+       "sub": "ra 11–36 lần, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "12-gauge-projectiles-non-lethal",
+       "sub": "ra 28 lần, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "primers",
+       "sub": "ra 100 lần, chip 200 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đầu đạn, vỏ và hạt nổ còn phải ép ở Ammo Reloading Press mới thành viên đạn.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đạn 25mm",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "cam",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "25mm-cartridge-case",
+       "sub": "ra 4–14, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "25mm-projectile-less-than-lethal",
+       "sub": "ra 5–16, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "25mm-projectile-high-explosive",
+       "sub": "ra 3–9, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "25mm-projectile-ap",
+       "sub": "ra 3–9, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "25mm-projectile-high-explosive-airburst",
+       "sub": "ra 3–9, chip 400 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mod súng",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-mod",
+       "sub": "xanh lõi đỏ",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "improved-internal-springs",
+       "sub": "ra 4, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "makeshift-red-dot-sight",
+       "sub": "ra 4, chip 200 cr",
+       "label": ""
+      },
+      {
+       "id": "toy-laser-pointer",
+       "sub": "ra 4, chip 200 cr",
+       "label": ""
+      },
+      {
+       "id": "suppressor",
+       "sub": "ra 2, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "laser-sight",
+       "sub": "ra 2, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "red-dot-sight",
+       "sub": "ra 2, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "express-foregrip",
+       "sub": "ra 2, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "attachable-extended-barrel",
+       "sub": "ra 2, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "compact-scope",
+       "sub": "ra 2, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "1-8x-variable-scope",
+       "sub": "ra 2, chip 450 cr",
+       "label": ""
+      },
+      {
+       "id": "hivemind-ar-reflex-sight",
+       "sub": "ra 2, chip 500 cr",
+       "label": ""
+      },
+      {
+       "id": "double-barrel-stock",
+       "sub": "ra 3, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "double-barrel-pistol-grip",
+       "sub": "ra 3, chip 150 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Băng đạn",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-mod",
+       "sub": "xanh lõi đỏ",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "22-magazine",
+       "sub": "ra 2, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "high-capacity-22-magazine",
+       "sub": "ra 2, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "extended-22-magazine",
+       "sub": "ra 2, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "10mm-magazine",
+       "sub": "ra 2, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "high-capacity-10mm-magazine",
+       "sub": "ra 1, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "extended-10mm-magazine",
+       "sub": "ra 1, chip 400 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Dao và rìu",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-knife",
+       "sub": "xanh lõi lam",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "box-cutter",
+       "sub": "ra 3, chip 150 cr",
+       "label": ""
+      },
+      {
+       "id": "kitchen-knife",
+       "sub": "ra 4, chip 200 cr",
+       "label": ""
+      },
+      {
+       "id": "hatchet",
+       "sub": "ra 4, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "meat-cleaver",
+       "sub": "ra 4, chip 300 cr",
+       "label": ""
+      },
+      {
+       "id": "combat-knife",
+       "sub": "ra 5, chip 380 cr",
+       "label": ""
+      },
+      {
+       "id": "combat-machete",
+       "sub": "ra 3, chip 480 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Súng, khung súng, linh kiện",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-gun",
+       "sub": "xanh lõi xanh đậm",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "liberator-3d-printed-pistol",
+       "sub": "ra 1, chip 250 cr",
+       "label": ""
+      },
+      {
+       "id": "liberator-3d-printed-pistol",
+       "sub": "ra 2, chip 400 cr",
+       "label": ""
+      },
+      {
+       "id": "double-barrel-shotgun",
+       "sub": "ra 1, chip 400 cr",
+       "label": ""
+      },
+      {
+       "id": "nestfire-compact-frame",
+       "sub": "ra 1, chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "ironcraft-10-frame",
+       "sub": "ra 1, chip 450 cr",
+       "label": ""
+      },
+      {
+       "id": "stinger-smg-frame",
+       "sub": "ra 1, chip 500 cr",
+       "label": ""
+      },
+      {
+       "id": "decker-heavy-smg-frame",
+       "sub": "ra 1, chip 600 cr",
+       "label": ""
+      },
+      {
+       "id": "gun-parts",
+       "sub": "ra 2–5, chip 300 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khung súng cần gắn thêm 1 Gun Parts.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Chai nhựa",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-mod",
+       "sub": "xanh lõi đỏ",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "bottle-of-water-small",
+       "sub": "ra 6, chip 100 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Chai thủy tinh",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-x3-wine-bottle",
+       "sub": "xám",
+       "label": "Chip"
+      },
+      "->",
+      {
+       "id": "empty-beer-bottle",
+       "sub": "ra 7, chip 40 cr",
+       "label": ""
+      },
+      {
+       "id": "wine-bottle",
+       "sub": "ra 3, chip 60 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Chip lập trình được",
+     "nodes": [
+      {
+       "id": "programmable-3d-printer-chip",
+       "sub": "400 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chép công thức của các chip bạn có, chip gốc vẫn còn.</p>"
     }
    ]
   },
@@ -6171,7 +6621,7 @@ window.WIKI = {
   },
   {
    "title": "Đạn",
-   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li><strong>Module máy in:</strong> Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.</li><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất. Đủ 55 chip nằm ở <code>wiki/qa/chip-may-in-3d.md</code>. Màu chip theo nhóm: cam là đạn, xanh lõi đỏ là mod và băng đạn, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh, tím là chip lập trình được:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li><strong>Module máy in:</strong> Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.</li><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
   },
   {
    "title": "Súng",
@@ -6191,6 +6641,17 @@ window.WIKI = {
   }
  ],
  "items": {
+  "1-8x-variable-scope": {
+   "name": "1-8x Variable Scope",
+   "note": "",
+   "group": "Súng",
+   "price": "100",
+   "size": "3x1",
+   "use": "Mod gắn ray, chính xác +40%, khó cầm hơn. Không hợp Liberator, Nestfire Compact, Ironcraft 10",
+   "sell": "Security Requisition Officer, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
   "10mm-ammunition": {
    "name": "10mm Ammunition",
    "note": "",
@@ -6223,6 +6684,28 @@ window.WIKI = {
     "label": "wikily.gg: 10mm ammunition ap"
    }
   },
+  "10mm-magazine": {
+   "name": "10mm Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "30",
+   "size": "1x2",
+   "use": "Băng đạn 10mm, chứa 9 viên",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "10mm-projectiles": {
+   "name": "10mm Projectiles",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "80",
+   "size": "2x2",
+   "use": "Đầu đạn 10mm thường, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
   "10mm-projectiles-ap": {
    "name": "10mm Projectiles (AP)",
    "note": "",
@@ -6241,6 +6724,19 @@ window.WIKI = {
     "label": "wikily.gg: 10mm projectiles ap"
    }
   },
+  "10mm-projectiles-non-lethal": {
+   "name": "10mm Projectiles (Non-Lethal)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "20",
+   "size": "2x2",
+   "use": "Đầu đạn 10mm không sát thương, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "10mm Non-Lethal Projectiles"
+   ]
+  },
   "12-gauge-ammunition": {
    "name": "12 Gauge Ammunition",
    "note": "",
@@ -6256,6 +6752,65 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/12-gauge-ammunition",
     "label": "wikily.gg: 12 gauge ammunition"
    }
+  },
+  "12-gauge-hulls": {
+   "name": "12 Gauge Hulls",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "120",
+   "size": "4x3",
+   "use": "Vỏ đạn 12 gauge, mỗi viên tốn 1",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "12-gauge-projectiles": {
+   "name": "12 Gauge Projectiles",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "80",
+   "size": "2x2",
+   "use": "Đạn chì 12 gauge, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "12-gauge-projectiles-flechettes": {
+   "name": "12 Gauge Projectiles (Flechettes)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "130",
+   "size": "2x2",
+   "use": "Phi tiêu thép 12 gauge xuyên giáp, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "có",
+   "alias": [
+    "12 Gauge Flechettes"
+   ]
+  },
+  "12-gauge-projectiles-non-lethal": {
+   "name": "12 Gauge Projectiles (Non-Lethal)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "30",
+   "size": "2x2",
+   "use": "Đạn cao su 12 gauge, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "12 Gauge Non-Lethal Projectiles"
+   ]
+  },
+  "22-magazine": {
+   "name": ".22 Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "15",
+   "size": "1x2",
+   "use": "Băng đạn .22, chứa 12 viên",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "22-sr-ammunition": {
    "name": ".22 SR Ammunition",
@@ -6305,6 +6860,30 @@ window.WIKI = {
     "label": "wikily.gg: 22 sr ammunition non lethal"
    }
   },
+  "22-sr-projectiles": {
+   "name": ".22 SR Projectiles",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "40",
+   "size": "2x2",
+   "use": "Đầu đạn .22 SR thường, để nạp đạn ở Ammo Reloading Press",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "22-sr-projectiles-ap": {
+   "name": ".22 SR Projectiles (AP)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "100",
+   "size": "2x2",
+   "use": "Đầu đạn .22 SR xuyên giáp, để nạp đạn",
+   "sell": "Retired Gunsmith",
+   "illegal": "có",
+   "alias": [
+    ".22 SR AP Projectiles"
+   ]
+  },
   "22-sr-projectiles-non-lethal": {
    "name": ".22 SR Projectiles (Non-Lethal)",
    "note": "",
@@ -6320,6 +6899,61 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/22-sr-projectiles-non-lethal",
     "label": "wikily.gg: 22 sr projectiles non lethal"
    }
+  },
+  "25mm-cartridge-case": {
+   "name": "25mm Cartridge Case",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "13",
+   "size": "1x3",
+   "use": "Vỏ cho 1 quả 25mm Grenade, ráp ở Ammo Reloading Press",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "25mm-projectile-ap": {
+   "name": "25mm Projectile (AP)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "29",
+   "size": "1x1",
+   "use": "Đầu đạn 25mm xuyên giáp",
+   "sell": "Retired Gunsmith",
+   "illegal": "có",
+   "alias": []
+  },
+  "25mm-projectile-high-explosive": {
+   "name": "25mm Projectile (High Explosive)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "31",
+   "size": "1x1",
+   "use": "Đầu đạn 25mm nổ mạnh",
+   "sell": "Retired Gunsmith",
+   "illegal": "có",
+   "alias": []
+  },
+  "25mm-projectile-high-explosive-airburst": {
+   "name": "25mm Projectile (High Explosive Airburst)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "43",
+   "size": "1x1",
+   "use": "Đầu đạn 25mm nổ trên không",
+   "sell": "Retired Gunsmith, Dr. Jackson",
+   "illegal": "có",
+   "alias": []
+  },
+  "25mm-projectile-less-than-lethal": {
+   "name": "25mm Projectile (Less-Than-Lethal)",
+   "note": "",
+   "group": "Đạn và nguyên liệu làm đạn",
+   "price": "13",
+   "size": "1x1",
+   "use": "Đầu đạn 25mm ít sát thương",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
   },
   "3d-printer": {
    "name": "3D Printer",
@@ -6339,10 +6973,11 @@ window.WIKI = {
    "name": "3D Printer Chip (Ammo)",
    "note": "chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings",
    "group": "Kim loại, phế liệu, đồ in 3D",
-   "use": "Chip in đầu đạn hoặc vỏ đạn, dùng mãi. Giá tùy loại: 150–300 cr",
+   "use": "Chip in đầu đạn, vỏ đạn, hạt nổ, dùng mãi. Giá tùy loại: 150–400 cr",
    "sell": "Retired Gunsmith, Dr. Jackson",
    "alias": [
-    "3D Printer Chip"
+    "3D Printer Chip",
+    "Chip cam"
    ]
   },
   "3d-printer-chip-gun": {
@@ -6368,6 +7003,40 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame-3d-printer-chip",
     "label": "wikily.gg: ironcraft 10 frame 3d printer chip"
+   }
+  },
+  "3d-printer-chip-knife": {
+   "name": "3D Printer Chip (Blade)",
+   "note": "chip xanh lõi lam: dao và rìu",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "size": "1x1",
+   "use": "Chip in dao và rìu, dùng mãi. Giá tùy loại: 150–480 cr",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Chip xanh lõi lam"
+   ],
+   "detail": "<ul><li><strong>In ra:</strong> Box Cutter, Kitchen Knife, Hatchet, Meat Cleaver, Combat Knife, Combat Machete. Xem <a href=\"#/hoi/chip-may-in-3d\">bảng đầy đủ</a>.</li><li><strong>Lưu ý:</strong> Combat Knife và Combat Machete cần Metal Printer Module.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/crafting-recipes/3d-printer",
+    "label": "wikily.gg: 3d printer"
+   }
+  },
+  "3d-printer-chip-mod": {
+   "name": "3D Printer Chip (Mod)",
+   "note": "chip xanh lõi đỏ: mod súng, băng đạn, chai nước nhỏ",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "size": "1x1",
+   "use": "Chip in mod súng, băng đạn và chai nước nhỏ, dùng mãi. Giá tùy loại: 100–500 cr",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Chip xanh lõi đỏ"
+   ],
+   "detail": "<ul><li><strong>In ra:</strong> 13 loại mod súng, 6 loại băng đạn và chai nước nhỏ. Xem <a href=\"#/hoi/chip-may-in-3d\">bảng đầy đủ</a>.</li><li><strong>Lưu ý:</strong> các chip này chung một hình, phải đọc tên trong tooltip.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/crafting-recipes/3d-printer",
+    "label": "wikily.gg: 3d printer"
    }
   },
   "3d-printer-chip-x3-wine-bottle": {
@@ -6536,6 +7205,18 @@ window.WIKI = {
     "label": "wikily.gg: armed plastic explosive"
    }
   },
+  "attachable-extended-barrel": {
+   "name": "Attachable Extended Barrel",
+   "note": "nòng nối dài",
+   "group": "Súng",
+   "price": "60",
+   "size": "2x1",
+   "use": "Nòng nối dài, tăng tốc độ đạn và độ chính xác. Không hợp Rampart, Double Barrel",
+   "illegal": "không",
+   "alias": [
+    "nòng nối dài"
+   ]
+  },
   "auto-butcher": {
    "name": "Auto Butcher",
    "note": "Máy Mổ Thịt Tự Động",
@@ -6683,6 +7364,17 @@ window.WIKI = {
     "label": "wikily.gg: bottle of water large"
    }
   },
+  "bottle-of-water-small": {
+   "name": "Bottle of Water (Small)",
+   "note": "",
+   "group": "Nước",
+   "price": "4",
+   "size": "1x3",
+   "use": "Chai nước cỡ nhỏ",
+   "sell": "Scav, Spacer, Thirsty Spacer",
+   "illegal": "không",
+   "alias": []
+  },
   "bottle-printer": {
    "name": "Bottle Printer",
    "note": "",
@@ -6698,6 +7390,17 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/machines/bottle-printer",
     "label": "wikily.gg: bottle printer"
    }
+  },
+  "box-cutter": {
+   "name": "Box Cutter",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "28",
+   "size": "4x1",
+   "use": "Dao rọc giấy",
+   "sell": "Scav Addict, Scavenger, Eleanor",
+   "illegal": "không",
+   "alias": []
   },
   "brass-casings": {
    "name": "Brass Casings",
@@ -6800,6 +7503,38 @@ window.WIKI = {
     "Hạt cà phê",
     "hạt cà phê"
    ]
+  },
+  "combat-knife": {
+   "name": "Combat Knife",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "75",
+   "size": "5x1",
+   "use": "Dao chiến đấu",
+   "sell": "Scav Addict, Scavenger",
+   "illegal": "không",
+   "alias": []
+  },
+  "combat-machete": {
+   "name": "Combat Machete",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "185",
+   "size": "9x1",
+   "use": "Mã tấu, đáng giá nhất trong các loại dao in được",
+   "illegal": "không",
+   "alias": []
+  },
+  "compact-scope": {
+   "name": "Compact Scope",
+   "note": "",
+   "group": "Súng",
+   "price": "80",
+   "size": "2x1",
+   "use": "Mod gắn ray, chính xác +30%. Hợp mọi súng gắn được mod",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
   },
   "computer-numerical-control-module": {
    "name": "Computer Numerical Control Module",
@@ -7026,6 +7761,17 @@ window.WIKI = {
     "Máy Chỉnh Sửa ADN"
    ]
   },
+  "double-barrel-pistol-grip": {
+   "name": "Double Barrel Pistol Grip",
+   "note": "",
+   "group": "Súng",
+   "price": "25",
+   "size": "2x3",
+   "use": "Tay cầm ngắn cho Double Barrel Shotgun, kiểm soát giật +25, dễ cầm +50. Chung khe với báng",
+   "sell": "Lower Level Citizen, Mercenary",
+   "illegal": "không",
+   "alias": []
+  },
   "double-barrel-shotgun": {
    "name": "Double Barrel Shotgun",
    "note": "",
@@ -7038,6 +7784,17 @@ window.WIKI = {
    "alias": [
     "Double Barrel"
    ]
+  },
+  "double-barrel-stock": {
+   "name": "Double Barrel Stock",
+   "note": "",
+   "group": "Súng",
+   "price": "25",
+   "size": "4x2",
+   "use": "Báng cho Double Barrel Shotgun, kiểm soát giật +35, dễ cầm +40",
+   "sell": "Lower Level Citizen, Mercenary",
+   "illegal": "không",
+   "alias": []
   },
   "dream-cap": {
    "name": "Dream Cap",
@@ -7152,6 +7909,17 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "empty-beer-bottle": {
+   "name": "Empty Beer Bottle",
+   "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "5",
+   "size": "1x4",
+   "use": "Vỏ chai bia rỗng, uống Red Imp Beer cũng để lại 1 cái",
+   "sell": "Eleanor",
+   "illegal": "không",
+   "alias": []
+  },
   "energy-cell": {
    "name": "Energy Cell",
    "note": "Pin",
@@ -7225,6 +7993,39 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/evaporator-solvent-recovery-module",
     "label": "wikily.gg: evaporator solvent recovery module"
    }
+  },
+  "express-foregrip": {
+   "name": "Express Foregrip",
+   "note": "",
+   "group": "Súng",
+   "price": "40",
+   "size": "2x2",
+   "use": "Tay cầm dưới nòng, kiểm soát giật +10%, dễ cầm +20%. Cho Peacemaker, Rampart, Double Barrel, Stinger, Decker",
+   "sell": "Security Requisition Officer",
+   "illegal": "không",
+   "alias": []
+  },
+  "extended-10mm-magazine": {
+   "name": "Extended 10mm Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "50",
+   "size": "1x3",
+   "use": "Băng đạn 10mm, chứa 19 viên",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "extended-22-magazine": {
+   "name": "Extended .22 Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "35",
+   "size": "1x3",
+   "use": "Băng đạn .22, chứa 48 viên",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "fillerweed": {
    "name": "Fillerweed",
@@ -7548,6 +8349,39 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "high-capacity-10mm-magazine": {
+   "name": "High Capacity 10mm Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "40",
+   "size": "1x2",
+   "use": "Băng đạn 10mm, chứa 14 viên",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "high-capacity-22-magazine": {
+   "name": "High Capacity .22 Magazine",
+   "note": "",
+   "group": "Súng",
+   "price": "25",
+   "size": "1x2",
+   "use": "Băng đạn .22, chứa 24 viên",
+   "sell": "Lower Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
+  "hivemind-ar-reflex-sight": {
+   "name": "HIVEMIND AR Reflex Sight",
+   "note": "",
+   "group": "Súng",
+   "price": "120",
+   "size": "2x1",
+   "use": "Mod gắn ray, chính xác +30%, không làm khó cầm. Hợp mọi súng gắn được mod",
+   "sell": "Security Requisition Officer, Upper Level Citizen, Retired Gunsmith",
+   "illegal": "không",
+   "alias": []
+  },
   "hydratech-micro-water-purifier": {
    "name": "HydraTech Micro Water Purifier",
    "note": "",
@@ -7672,6 +8506,17 @@ window.WIKI = {
     "label": "wikily.gg: hypertech turbo booster"
    }
   },
+  "improved-internal-springs": {
+   "name": "Improved Internal Springs",
+   "note": "",
+   "group": "Súng",
+   "price": "20",
+   "size": "1x1",
+   "use": "Lò xo chắc hơn, giúp súng lên đạn ổn định",
+   "sell": "Retired Gunsmith, Mercenary, Upper Level Citizen, Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
+  },
   "incident-slip": {
    "name": "Incident Slip",
    "note": "",
@@ -7763,6 +8608,17 @@ window.WIKI = {
     "label": "wikily.gg: junk"
    }
   },
+  "kitchen-knife": {
+   "name": "Kitchen Knife",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "45",
+   "size": "5x1",
+   "use": "Dao bếp",
+   "sell": "Scavenger, Eleanor",
+   "illegal": "không",
+   "alias": []
+  },
   "kotton-auto-loom-hydroponic-module": {
    "name": "Kotton Auto Loom Hydroponic Module",
    "note": "",
@@ -7808,6 +8664,17 @@ window.WIKI = {
    "use": "Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod",
    "sell": "Lower Level Gunsmith, Mercenary",
    "illegal": "có",
+   "alias": []
+  },
+  "laser-sight": {
+   "name": "Laser Sight",
+   "note": "",
+   "group": "Súng",
+   "price": "50",
+   "size": "1x1",
+   "use": "Tia laser ngắm, súng dễ cầm hơn",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen",
+   "illegal": "không",
    "alias": []
   },
   "liberator-3d-printed-pistol": {
@@ -7857,6 +8724,17 @@ window.WIKI = {
     "label": "wikily.gg: magnifying glass"
    }
   },
+  "makeshift-red-dot-sight": {
+   "name": "Makeshift Red Dot Sight",
+   "note": "",
+   "group": "Súng",
+   "price": "25",
+   "size": "1x1",
+   "use": "Kính chấm đỏ in 3D, kém tin cậy hơn loại thật",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
+  },
   "meal-cap": {
    "name": "Meal Cap",
    "note": "",
@@ -7871,6 +8749,17 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/meal-cap",
     "label": "wikily.gg: meal cap"
    }
+  },
+  "meat-cleaver": {
+   "name": "Meat Cleaver",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "65",
+   "size": "5x2",
+   "use": "Dao chặt thịt",
+   "sell": "Retired Rat Rancher, Scavenger, Retired Aquafarmer, Thief",
+   "illegal": "không",
+   "alias": []
   },
   "metal-ingot": {
    "name": "Metal Ingot",
@@ -8245,6 +9134,22 @@ window.WIKI = {
     "hạt nổ"
    ]
   },
+  "programmable-3d-printer-chip": {
+   "name": "Programmable 3D Printer Chip",
+   "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "400",
+   "size": "1x1",
+   "use": "Chép công thức của các chip bạn có vào một chip, chip gốc vẫn còn",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách dùng:</strong> dùng nó lên một chip bạn có để chép công thức, chip gốc vẫn còn. Bật lên rồi chọn công thức muốn in.</li><li><strong>Cách lấy khác:</strong> thùng hàng Engineering Foundry 8%.</li><li><strong>Lưu ý:</strong> vẫn cần đúng nguyên liệu và module của chip gốc.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/programmable-3d-printer-chip",
+    "label": "wikily.gg: programmable 3d printer chip"
+   }
+  },
   "quality-module": {
    "name": "Quality Module",
    "note": "",
@@ -8325,6 +9230,17 @@ window.WIKI = {
     "Bể cá",
     "bể cá"
    ]
+  },
+  "red-dot-sight": {
+   "name": "Red Dot Sight",
+   "note": "",
+   "group": "Súng",
+   "price": "60",
+   "size": "1x1",
+   "use": "Kính ngắm chấm đỏ, bắt mục tiêu nhanh",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "refinement-module": {
    "name": "Refinement Module",
@@ -8553,6 +9469,19 @@ window.WIKI = {
     "Siêu Men"
    ]
   },
+  "suppressor": {
+   "name": "Suppressor",
+   "note": "giảm thanh",
+   "group": "Súng",
+   "price": "55",
+   "size": "2x1",
+   "use": "Giảm thanh, gắn khe nòng",
+   "sell": "Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen",
+   "illegal": "không",
+   "alias": [
+    "giảm thanh"
+   ]
+  },
   "sync-self-refilling-neuroactive-perfume": {
    "name": "SYNC Self-Refilling Neuroactive Perfume",
    "note": "Nước hoa SYNC",
@@ -8614,6 +9543,17 @@ window.WIKI = {
    "alias": [
     "Hộp đồ nghề"
    ]
+  },
+  "toy-laser-pointer": {
+   "name": "Toy Laser Pointer",
+   "note": "",
+   "group": "Súng",
+   "price": "18",
+   "size": "2x1",
+   "use": "Bút laser đồ chơi, công suất thấp",
+   "sell": "Lower Level Citizen",
+   "illegal": "không",
+   "alias": []
   },
   "underground-exchange-directive": {
    "name": "Underground Exchange Directive",

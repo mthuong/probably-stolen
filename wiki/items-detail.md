@@ -507,3 +507,18 @@ src: w:items/ironcraft-10-frame-3d-printer-chip
 ## decker-heavy-smg-frame
 - **Tự làm:** 3D Printer, 2 Metal Ingot và 1 Scrap Metal ra 1 khung. Cần chip khung súng 600 cr, Metal Printer Module và CNC Module.
 - **Lưu ý:** hàng cấm mức cao.
+
+## 3d-printer-chip-mod
+- **In ra:** 13 loại mod súng, 6 loại băng đạn và chai nước nhỏ. Xem [bảng đầy đủ](#/hoi/chip-may-in-3d).
+- **Lưu ý:** các chip này chung một hình, phải đọc tên trong tooltip.
+src: w:crafting-recipes/3d-printer
+
+## 3d-printer-chip-knife
+- **In ra:** Box Cutter, Kitchen Knife, Hatchet, Meat Cleaver, Combat Knife, Combat Machete. Xem [bảng đầy đủ](#/hoi/chip-may-in-3d).
+- **Lưu ý:** Combat Knife và Combat Machete cần Metal Printer Module.
+src: w:crafting-recipes/3d-printer
+
+## programmable-3d-printer-chip
+- **Cách dùng:** dùng nó lên một chip bạn có để chép công thức, chip gốc vẫn còn. Bật lên rồi chọn công thức muốn in.
+- **Cách lấy khác:** thùng hàng Engineering Foundry 8%.
+- **Lưu ý:** vẫn cần đúng nguyên liệu và module của chip gốc.

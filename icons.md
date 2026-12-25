@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 188 hình vật phẩm và 144 chân dung.
+Hiện có 230 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -15,17 +15,35 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 
 | File | Tên | Ghi chú |
 |---|---|---|
+| 1-8x-variable-scope | 1-8x Variable Scope |  |
 | 10mm-ammunition | 10mm Ammunition |  |
 | 10mm-ammunition-ap | 10mm Ammunition (AP) |  |
+| 10mm-magazine | 10mm Magazine |  |
+| 10mm-projectiles | 10mm Projectiles |  |
 | 10mm-projectiles-ap | 10mm Projectiles (AP) |  |
+| 10mm-projectiles-non-lethal | 10mm Projectiles (Non-Lethal) |  |
 | 12-gauge-ammunition | 12 Gauge Ammunition |  |
+| 12-gauge-hulls | 12 Gauge Hulls |  |
+| 12-gauge-projectiles | 12 Gauge Projectiles |  |
+| 12-gauge-projectiles-flechettes | 12 Gauge Projectiles (Flechettes) |  |
+| 12-gauge-projectiles-non-lethal | 12 Gauge Projectiles (Non-Lethal) |  |
+| 22-magazine | .22 Magazine |  |
 | 22-sr-ammunition | .22 SR Ammunition |  |
 | 22-sr-ammunition-ap | .22 SR Ammunition (AP) |  |
 | 22-sr-ammunition-non-lethal | .22 SR Ammunition (Non-Lethal) |  |
+| 22-sr-projectiles | .22 SR Projectiles |  |
+| 22-sr-projectiles-ap | .22 SR Projectiles (AP) |  |
 | 22-sr-projectiles-non-lethal | .22 SR Projectiles (Non-Lethal) |  |
+| 25mm-cartridge-case | 25mm Cartridge Case |  |
+| 25mm-projectile-ap | 25mm Projectile (AP) |  |
+| 25mm-projectile-high-explosive | 25mm Projectile (High Explosive) |  |
+| 25mm-projectile-high-explosive-airburst | 25mm Projectile (High Explosive Airburst) |  |
+| 25mm-projectile-less-than-lethal | 25mm Projectile (Less-Than-Lethal) |  |
 | 3d-printer | 3D Printer | Máy in 3D |
 | 3d-printer-chip-ammo | 3D Printer Chip (Ammo) | chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings |
 | 3d-printer-chip-gun | 3D Printer Chip (Gun) | chip khung súng, Gun Part, .22 Pistol, Double Barrel; chung một hình chip xanh lá |
+| 3d-printer-chip-knife | 3D Printer Chip (Blade) | chip xanh lõi lam: dao và rìu |
+| 3d-printer-chip-mod | 3D Printer Chip (Mod) | chip xanh lõi đỏ: mod súng, băng đạn, chai nước nhỏ |
 | 3d-printer-chip-x3-wine-bottle | 3D Printer Chip (x3 Wine Bottle) |  |
 | 3d-printing-filament | 3D Printing Filament | Nhựa In 3D |
 | advanced-chemistry-manual | Advanced Chemistry Manual |  |
@@ -38,6 +56,7 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | animal-feces-small | Animal Feces (Small) | Phân Động Vật (Bãi Nhỏ) |
 | aquascan | AquaScan |  |
 | armed-plastic-explosive | Armed Plastic Explosive | bom của Lou |
+| attachable-extended-barrel | Attachable Extended Barrel | nòng nối dài |
 | auto-butcher | Auto Butcher | Máy Mổ Thịt Tự Động |
 | backpack-small | Backpack (Small) |  |
 | blender | Blender |  |
@@ -48,7 +67,9 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) |  |
+| bottle-of-water-small | Bottle of Water (Small) |  |
 | bottle-printer | Bottle Printer |  |
+| box-cutter | Box Cutter |  |
 | brass-casings | Brass Casings | hộp vỏ đạn, chung hình cho .22 SR và 10mm |
 | caffeine-pill | Caffeine Pill |  |
 | chem-finisher | Chem Finisher |  |
@@ -57,6 +78,9 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
 | cleaner-robot | Cleaner Robot |  |
 | coffee-beans | Coffee Beans | Hạt cà phê |
+| combat-knife | Combat Knife |  |
+| combat-machete | Combat Machete |  |
+| compact-scope | Compact Scope |  |
 | computer-numerical-control-module | Computer Numerical Control Module | CNC Module, Mô-Đun Điều Khiển Số - CNC |
 | crowbar | Crowbar | Xà beng |
 | cryptographic-desequencer | Cryptographic Desequencer | Máy giải mã thẻ |
@@ -72,7 +96,9 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | disposable-turbo-booster | Disposable Turbo Booster |  |
 | dna-data-disk | DNA Data Disk | Đĩa Dữ Liệu ADN |
 | dna-manipulator | DNA Manipulator | Máy Chỉnh Sửa ADN |
+| double-barrel-pistol-grip | Double Barrel Pistol Grip |  |
 | double-barrel-shotgun | Double Barrel Shotgun |  |
+| double-barrel-stock | Double Barrel Stock |  |
 | dream-cap | Dream Cap |  |
 | dream-cap-neutralizer-hydroponic-module | Dream Cap Neutralizer Hydroponic Module |  |
 | dream-cap-nightmare-hydroponic-module | Dream Cap Nightmare Hydroponic Module |  |
@@ -82,11 +108,15 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | eel-fillet | Eel Fillet | Phi lê lươn |
 | efficiency-module | Efficiency Module |  |
 | electronic-parts-common | Electronic Parts (Common) |  |
+| empty-beer-bottle | Empty Beer Bottle |  |
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | energy-drink | Energy Drink | Nước tăng lực |
 | evaporator | Evaporator |  |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
+| express-foregrip | Express Foregrip |  |
+| extended-10mm-magazine | Extended 10mm Magazine |  |
+| extended-22-magazine | Extended .22 Magazine |  |
 | fillerweed | Fillerweed |  |
 | fillerweed-production-hydroponic-module | Fillerweed Production Hydroponic Module |  |
 | fish-scrap | Fish Scrap |  |
@@ -110,6 +140,9 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | hacked-blank-keycard | Hacked Blank Keycard |  |
 | hatchet | Hatchet | Rìu |
 | heating-plate | Heating Plate |  |
+| high-capacity-10mm-magazine | High Capacity 10mm Magazine |  |
+| high-capacity-22-magazine | High Capacity .22 Magazine |  |
+| hivemind-ar-reflex-sight | HIVEMIND AR Reflex Sight |  |
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
 | hydroponic-nutrient-tablet | Hydroponic Nutrient Tablet |  |
 | hydroponic-nutrient-tablet-bottle | Hydroponic Nutrient Tablet Bottle |  |
@@ -118,19 +151,24 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | hydroreed-filter-hydroponic-module | Hydroreed Filter Hydroponic Module |  |
 | hydroreed-seed | Hydroreed Seed | Hạt Sậy Nước |
 | hypertech-turbo-booster | Hypertech Turbo Booster |  |
+| improved-internal-springs | Improved Internal Springs |  |
 | incident-slip | Incident Slip |  |
 | intake-hopper | Intake Hopper | Phễu nạp |
 | ironcraft-10 | Ironcraft 10 |  |
 | ironcraft-10-frame | Ironcraft 10 Frame | khung súng Ironcraft 10 |
 | jug-of-water | Jug of Water |  |
 | junk | Junk |  |
+| kitchen-knife | Kitchen Knife |  |
 | kotton-auto-loom-hydroponic-module | Kotton Auto Loom Hydroponic Module |  |
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
+| laser-sight | Laser Sight |  |
 | liberator-3d-printed-pistol | Liberator 3D Printed Pistol |  |
 | livestock-feed-dispenser | Livestock Feed Dispenser | Máy trộn thức ăn |
 | magnifying-glass | Magnifying Glass | Kính lúp |
+| makeshift-red-dot-sight | Makeshift Red Dot Sight |  |
 | meal-cap | Meal Cap |  |
+| meat-cleaver | Meat Cleaver |  |
 | metal-ingot | Metal Ingot | Thỏi Kim Loại, mọi độ tinh khiết chung hình |
 | metal-ore | Metal Ore | Quặng Kim loại |
 | metal-printer-module | Metal Printer Module | Mô-Đun In Kim Loại |
@@ -157,12 +195,14 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | pilk | Pilk |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |
 | primers | Primers | Hạt nổ |
+| programmable-3d-printer-chip | Programmable 3D Printer Chip |  |
 | quality-module | Quality Module |  |
 | rampart-dual-action-shotgun | Rampart Dual-Action Shotgun |  |
 | rat | Rat | Chuột |
 | raw-meat-small | Raw Meat (Small) | Thịt sống miếng nhỏ |
 | raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
 | recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
+| red-dot-sight | Red Dot Sight |  |
 | refinement-module | Refinement Module |  |
 | republic-transmitter | Republic Transmitter | Máy phát trong cốt truyện Lou |
 | scrap-metal | Scrap Metal | Sắt Vụn |
@@ -181,11 +221,13 @@ Hiện có 188 hình vật phẩm và 144 chân dung.
 | storage-bay-extended | Storage Bay (Extended) |  |
 | sturgeon | Sturgeon | Cá tầm |
 | super-yeast | Super Yeast | Siêu Men |
+| suppressor | Suppressor | giảm thanh |
 | sync-self-refilling-neuroactive-perfume | SYNC Self-Refilling Neuroactive Perfume | Nước hoa SYNC |
 | synthetic-yeast | Synthetic Yeast | Men Nhân tạo |
 | tilapia | Tilapia | Cá rô phi |
 | tilapia-roe | Tilapia Roe |  |
 | toolbox | Toolbox | Hộp đồ nghề |
+| toy-laser-pointer | Toy Laser Pointer |  |
 | underground-exchange-directive | Underground Exchange Directive | Chỉ Thị Giao Dịch Ngầm |
 | used-10mm-casings | Used 10mm Casings |  |
 | used-22-sr-casings | Used .22 SR Casings |  |
