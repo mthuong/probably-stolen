@@ -70,6 +70,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | electronic-parts-common | Kim loại, phế liệu, đồ in 3D | - | 33 | 3x2 | Nâng cấp hoặc sửa nhiều loại máy | Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
+| energy-drink | Trồng trọt và chăn nuôi | Nước tăng lực, nước tăng lực | 18 | 1x2 | Đồ uống, tính là 1 món giúp tỉnh táo và 350 ml nước | Petty Thief, Lower Level Trader, Scavenger | không |
 | evaporator | Máy | - | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
 | evaporator-solvent-recovery-module | Module và nâng cấp máy | - | 275 | 1x4 | Evaporator thu lại cồn. Quality +50%, điện +25% | Retired Chemist | không |
 | fillerweed | Trồng trọt và chăn nuôi | - | 11 | 1x2 | Rau trồng 1 đêm là thu, 150 kcal, trả lại 1-2 hạt mỗi vụ | - | - |
@@ -78,6 +79,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | flashlight | Dụng cụ | Đèn pin | 40 | 3x1 | Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu | Dr. Jackson | không |
 | flux-smelting-agent-advanced | Kim loại, phế liệu, đồ in 3D | - | 300 | 2x2 | Nâng thỏi kim loại 1 bậc tinh khiết, dùng mãi | Rare Merchant, Revolution Raider | không |
 | flux-smelting-agent-basic | Kim loại, phế liệu, đồ in 3D | - | 4 | 1x1 | Nâng thỏi kim loại 1 bậc tinh khiết, dùng 1 lần | Dr. Jackson, Supplier, Supply Runner, Eleanor, Scavenger | không |
+| fridge | Máy | Tủ lạnh, tủ lạnh | 100 | 3x3 | Ướp lạnh đồ uống qua đêm, bán thêm 20% giá. Tốn 2 kJ mỗi đêm | Dr. Jackson | không |
 | furnace | Máy | Lò Luyện Kim, Lò Nung | 200 | 3x3 | Mỗi đêm nấu 2 quặng hoặc sắt vụn thành 1 thỏi kim loại | Dr. Jackson | không |
 | furnace-module-junk-processing | Module và nâng cấp máy | - | 120 | 1x4 | Lò biến 6 Junk thành 4 Sắt Vụn | Dr. Jackson | không |
 | gene-scanner | Dụng cụ | Máy Quét Gen | 500 | 2x3 | Đang bật thì xem được toàn bộ gen của con vật | Dr. Jackson, Retired Rat Rancher | không |
@@ -150,6 +152,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | small-eel-fillet | Trồng trọt và chăn nuôi | - | 68 | - | Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ | - | - |
 | small-morsel | Trồng trọt và chăn nuôi | - | 15 | 1x1 | Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | smugglers-bay | Kho chứa | - | - | - | Kho 5×5, Loan Shark không tịch thu, An Ninh không thấy. Quà của Lou | - | - |
+| soda | Trồng trọt và chăn nuôi | - | 15 | 1x2 | Nước ngọt có ga, tính là 350 ml nước | Scavenger, Petty Thief, Lower Level Trader | không |
 | stinger-smg | Súng | - | 170 | 7x3 | Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod | Lower Level Gunsmith, Mercenary | có |
 | storage-bay-expansion-kit | Kho chứa | - | 1000 | 2x2 | +2 tab cho Storage Bay, +1 cho bản Extended, tối đa 5 tab | Dr. Jackson | không |
 | storage-bay-extended | Kho chứa | - | 850 | 3x3 | Kho 17×10 ô | Dr. Jackson | không |

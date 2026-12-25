@@ -1218,6 +1218,40 @@ window.WIKI = {
    "html": "<p><strong>Đổ nước Basewater (98–99%) rồi gắn Water Filter vào bể là đủ.</strong> Wiki không ghi nước Pure giúp cá lớn nhanh hay thịt đắt hơn. Thứ hại cá là Organic Waste (chất thải hữu cơ).</p>\n<div class=\"table\"><table><thead><tr><th>Nước</th><th>Cả bể 12 L trị giá <span class=\"tag tag-1\">tự tính</span></th><th>Dùng nuôi cá</th></tr></thead><tbody><tr><td>Pure, từ 99,9%</td><td>960 cr</td><td>được, nhưng phí</td></tr><tr><td>High-Quality, 99–99,9%</td><td>720 cr</td><td>được, hợp với Graft Tilapia</td></tr><tr><td><strong>Basewater, 98–99%</strong></td><td>480 cr</td><td><strong>nên dùng</strong></td></tr><tr><td>Ghostwater, 96–98%</td><td>322 cr</td><td>đo bằng AquaScan trước</td></tr><tr><td>Rustwater, Gutterflow, dưới 96%</td><td>48–120 cr</td><td>lọc đã, trừ khi nuôi Gutter Tilapia</td></tr></tbody></table></div>\n<ul><li><strong>Ngưỡng hại:</strong> Organic Waste từ 3% thể tích bể (360 ml <span class=\"tag tag-1\">tự tính</span>) thì cá mất máu, 8% (960 ml <span class=\"tag tag-1\">tự tính</span>) thì chết. Basewater có tối đa 2% tạp chất nên luôn an toàn lúc mới đổ.</li><li><strong>Giữ nước sạch:</strong> cá thải mỗi đêm. Bể có 4 ô cho Water Filter (25 cr, Retired Aquafarmer bán), chỉ lọc vào đêm có điện.</li><li><strong>Đừng để mất điện:</strong> mỗi đêm mất điện cá mất 34% máu tối đa.</li><li><strong>Đủ nước:</strong> Tilapia 750 ml mỗi con, Eel 1.200 ml, Sturgeon 3.000 ml. Bể đầy nuôi tối đa 16 Tilapia, 10 Eel hoặc 4 Sturgeon <span class=\"tag tag-1\">tự tính</span>. Dưới một nửa lượng cần là chết hết.</li><li><strong>Graft Tilapia</strong> nhạy chất thải gấp đôi, nên dùng từ 99% <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Gutter Tilapia</strong> không bị chất thải làm hại, còn hút kim loại nặng và hóa chất khỏi bể.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi con thải bao nhiêu và lõi lọc được bao nhiêu mỗi đêm, cũng không ghi chlorine từ Water Purification Tablet có hại cá không. Nên thỉnh thoảng đo lại bằng AquaScan.</p>"
   },
   {
+   "id": "nuoc-tang-luc",
+   "q": "Nước tăng lực bán ở đâu?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-25",
+   "icons": [
+    "energy-drink",
+    "npc/lower-level-trader",
+    "npc/scavenger",
+    "npc/petty-thief",
+    "npc/dr-jackson",
+    "fridge",
+    "soda"
+   ],
+   "dia": [
+    "nuoc-tang-luc"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/energy-drink",
+     "label": "wikily.gg: energy drink"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/soda",
+     "label": "wikily.gg: soda"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/fridge",
+     "label": "wikily.gg: fridge"
+    }
+   ],
+   "html": "<p><strong>Chờ Lower Level Trader, Scavenger hoặc Petty Thief ghé quầy.</strong> Energy Drink giá gốc 18 cr, không phải hàng cấm.</p>\n<div class=\"table\"><table><thead><tr><th>Người bán</th><th>Khu</th></tr></thead><tbody><tr><td>Lower Level Trader</td><td>Lower Levels</td></tr><tr><td>Scavenger</td><td>Lower Levels</td></tr><tr><td>Petty Thief</td><td>Black Market</td></tr></tbody></table></div>\n<ul><li><strong>Nguồn khác:</strong> bãi phế liệu 0,4% mỗi lần lục trúng. Service Department Supply Crate có thể ra 2 lon, trúng 1 trong 13 loại đồ ăn ngẫu nhiên.</li><li><strong>Nên giữ lại 4 lon:</strong> Dr. Jackson có thể đăng yêu cầu 4 lon. Lower Level Worker hỏi 3 món giúp tỉnh táo thì Energy Drink cũng được tính.</li><li><strong>Muốn bán lại:</strong> để trong Fridge có điện 1 đêm, thêm 20% giá, khoảng 22 cr <span class=\"tag tag-1\">tự tính</span>. Ai mua thì xem trang món Energy Drink.</li><li><strong>Đừng nhầm với Soda</strong> (15 cr): cùng ba người bán, nhưng wiki không ghi Soda giúp tỉnh táo.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi tỉ lệ mỗi người mang theo Energy Drink, cũng không ghi giá riêng của từng người.</p>"
+  },
+  {
    "id": "nuoc-tinh-khiet",
    "q": "Muốn lọc nước tinh khiết thì làm sao?",
    "group": "Nước",
@@ -4372,6 +4406,74 @@ window.WIKI = {
     }
    ]
   },
+  "nuoc-tang-luc": {
+   "title": "Nước tăng lực: chờ 3 người này ghé quầy",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mua của ai",
+     "nodes": [
+      {
+       "id": "npc/lower-level-trader",
+       "sub": "Lower Levels",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/scavenger",
+       "sub": "Lower Levels",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/petty-thief",
+       "sub": "Black Market",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "energy-drink",
+       "sub": "giá gốc 18 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không phải lần nào họ cũng có hàng <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Nguồn khác, hên xui",
+     "nodes": [
+      {
+       "id": "? Service Department Supply Crate",
+       "sub": "có thể ra 2 lon",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bãi phế liệu cũng có, 0,4% mỗi lần lục trúng.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Để dành làm gì",
+     "nodes": [
+      {
+       "id": "energy-drink",
+       "sub": "4 lon",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/dr-jackson",
+       "sub": "có thể đăng yêu cầu",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cũng tính là món giúp tỉnh táo cho Lower Level Worker.</p>"
+    }
+   ]
+  },
   "nuoi-luon": {
    "title": "Nuôi Lươn: thả thịt sống thẳng vào bể",
    "lanes": [
@@ -5664,7 +5766,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
   }
  ],
  "items": {
@@ -6580,6 +6682,25 @@ window.WIKI = {
     "label": "wikily.gg: energy cell mk ii"
    }
   },
+  "energy-drink": {
+   "name": "Energy Drink",
+   "note": "Nước tăng lực",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "18",
+   "size": "1x2",
+   "use": "Đồ uống, tính là 1 món giúp tỉnh táo và 350 ml nước",
+   "sell": "Petty Thief, Lower Level Trader, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Nước tăng lực",
+    "nước tăng lực"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> bãi phế liệu 0,4% mỗi lần lục trúng, hoặc trong Service Department Supply Crate.</li><li><strong>Dùng để:</strong> Dr. Jackson có thể đăng yêu cầu 4 lon. Tính là 1 trong 3 món giúp tỉnh táo Lower Level Worker hỏi mua. Uống vào tính là 350 ml nước.</li><li><strong>Loại hàng:</strong> đồ ăn, đồ ăn vặt và đồ uống. Độ nóng khi là hàng trộm: 25%, wiki không giải thích thêm.</li><li><strong>Bán được giá hơn:</strong> để trong Fridge có điện 1 đêm thì thành Chilled, thêm 20% giá, khoảng 22 cr <span class=\"tag tag-1\">tự tính</span>. Hôm sau không giữ lạnh nữa thì mất phần thêm.</li><li><strong>Khách mua đồ ăn:</strong> Security Requisition Officer, Tourist, Upper Level Citizen, Food Bank Supplier, Lower Level Citizen, Food Buyer, Lower Level Elder, Officer Lun, Hungry Spacer, Spacer Cook, Expedition Supplier, Upper Level Private Chef, John Smith, Eleanor.</li><li><strong>Khách mua đồ ăn và đồ uống:</strong> Spacer, Foodie Tourist, Cadet Serpico (mua cả đồ ăn vặt).</li><li><strong>Khách mua đồ ăn vặt:</strong> Security Officer, Off Duty Officer.</li><li><strong>Khách mua mọi thứ trừ hàng cấm:</strong> Merchant.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/energy-drink",
+    "label": "wikily.gg: energy drink"
+   }
+  },
   "evaporator": {
    "name": "Evaporator",
    "note": "",
@@ -6694,6 +6815,25 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/flux-smelting-agent-basic",
     "label": "wikily.gg: flux smelting agent basic"
+   }
+  },
+  "fridge": {
+   "name": "Fridge",
+   "note": "Tủ lạnh",
+   "group": "Máy",
+   "price": "100",
+   "size": "3x3",
+   "use": "Ướp lạnh đồ uống qua đêm, bán thêm 20% giá. Tốn 2 kJ mỗi đêm",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Tủ lạnh",
+    "tủ lạnh"
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> đồ uống, khẩu phần nước và Bottle of Spring Water để qua đêm thêm 20% giá. Không nhận đồ ăn thường, máy hay Wine Bottle.</li><li><strong>Ngăn:</strong> ngăn mát 5×2 ô ở 3 °C, ngăn đông 3×2 ô ở -18 °C.</li><li><strong>Nâng cấp:</strong> mỗi Scrap Metal thêm 1 hàng cho mỗi ngăn và tốn thêm 2 kJ, tối đa 7 lần. Mỗi Electronic Parts (Common) giảm 2 kJ, không xuống dưới 2 kJ.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/fridge",
+    "label": "wikily.gg: fridge"
    }
   },
   "furnace": {
@@ -7695,6 +7835,22 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/storylines/lou",
     "label": "wikily.gg: lou"
+   }
+  },
+  "soda": {
+   "name": "Soda",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "15",
+   "size": "1x2",
+   "use": "Nước ngọt có ga, tính là 350 ml nước",
+   "sell": "Scavenger, Petty Thief, Lower Level Trader",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> bãi phế liệu 0,4% mỗi lần lục trúng, Service Department Supply Crate, hoặc đổi với Scav Addict.</li><li><strong>Dùng để:</strong> bán cho khách mua đồ ăn.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/soda",
+    "label": "wikily.gg: soda"
    }
   },
   "stinger-smg": {

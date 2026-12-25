@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 171 hình vật phẩm và 144 chân dung.
+Hiện có 174 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -80,6 +80,7 @@ Hiện có 171 hình vật phẩm và 144 chân dung.
 | electronic-parts-common | Electronic Parts (Common) |  |
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
+| energy-drink | Energy Drink | Nước tăng lực |
 | evaporator | Evaporator |  |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
 | fillerweed | Fillerweed |  |
@@ -88,6 +89,7 @@ Hiện có 171 hình vật phẩm và 144 chân dung.
 | flashlight | Flashlight | Đèn pin |
 | flux-smelting-agent-advanced | Flux Smelting Agent (Advanced) |  |
 | flux-smelting-agent-basic | Flux Smelting Agent (Basic) |  |
+| fridge | Fridge | Tủ lạnh |
 | furnace | Furnace | Lò Luyện Kim |
 | furnace-module-junk-processing | Furnace Module (Junk Processing) |  |
 | gene-scanner | Gene Scanner | Máy Quét Gen |
@@ -160,6 +162,7 @@ Hiện có 171 hình vật phẩm và 144 chân dung.
 | small-eel-fillet | Small Eel Fillet |  |
 | small-morsel | Small Morsel |  |
 | smugglers-bay | Smuggler's Bay |  |
+| soda | Soda |  |
 | stinger-smg | Stinger SMG |  |
 | storage-bay-expansion-kit | Storage Bay Expansion Kit |  |
 | storage-bay-extended | Storage Bay (Extended) |  |

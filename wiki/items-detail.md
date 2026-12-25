@@ -416,6 +416,25 @@ src: -
 - **Cách lấy khác:** Commissary, 16 phiếu, thêm 2 hộp mỗi ngày.
 - **Dùng để:** đồ uống có 600 kcal. Trộn qua Livestock Feed Dispenser cho Rat ăn được `[đoán]`.
 
+## energy-drink
+- **Cách lấy khác:** bãi phế liệu 0,4% mỗi lần lục trúng, hoặc trong Service Department Supply Crate.
+- **Dùng để:** Dr. Jackson có thể đăng yêu cầu 4 lon. Tính là 1 trong 3 món giúp tỉnh táo Lower Level Worker hỏi mua. Uống vào tính là 350 ml nước.
+- **Loại hàng:** đồ ăn, đồ ăn vặt và đồ uống. Độ nóng khi là hàng trộm: 25%, wiki không giải thích thêm.
+- **Bán được giá hơn:** để trong Fridge có điện 1 đêm thì thành Chilled, thêm 20% giá, khoảng 22 cr `[tự tính]`. Hôm sau không giữ lạnh nữa thì mất phần thêm.
+- **Khách mua đồ ăn:** Security Requisition Officer, Tourist, Upper Level Citizen, Food Bank Supplier, Lower Level Citizen, Food Buyer, Lower Level Elder, Officer Lun, Hungry Spacer, Spacer Cook, Expedition Supplier, Upper Level Private Chef, John Smith, Eleanor.
+- **Khách mua đồ ăn và đồ uống:** Spacer, Foodie Tourist, Cadet Serpico (mua cả đồ ăn vặt).
+- **Khách mua đồ ăn vặt:** Security Officer, Off Duty Officer.
+- **Khách mua mọi thứ trừ hàng cấm:** Merchant.
+
+## fridge
+- **Dùng để:** đồ uống, khẩu phần nước và Bottle of Spring Water để qua đêm thêm 20% giá. Không nhận đồ ăn thường, máy hay Wine Bottle.
+- **Ngăn:** ngăn mát 5×2 ô ở 3 °C, ngăn đông 3×2 ô ở -18 °C.
+- **Nâng cấp:** mỗi Scrap Metal thêm 1 hàng cho mỗi ngăn và tốn thêm 2 kJ, tối đa 7 lần. Mỗi Electronic Parts (Common) giảm 2 kJ, không xuống dưới 2 kJ.
+
+## soda
+- **Cách lấy khác:** bãi phế liệu 0,4% mỗi lần lục trúng, Service Department Supply Crate, hoặc đổi với Scav Addict.
+- **Dùng để:** bán cho khách mua đồ ăn.
+
 ## peat
 - **Dùng để:** đồ ăn cho người. Soup Kitchen Coordinator hỏi mua 5 hộp.
 - **Lưu ý:** chuột chỉ ăn Peat qua Livestock Feed Dispenser, không ăn hộp thả rời.
