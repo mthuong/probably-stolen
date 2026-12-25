@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 180 hình vật phẩm và 144 chân dung.
+Hiện có 188 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -25,6 +25,7 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | 22-sr-projectiles-non-lethal | .22 SR Projectiles (Non-Lethal) |  |
 | 3d-printer | 3D Printer | Máy in 3D |
 | 3d-printer-chip-ammo | 3D Printer Chip (Ammo) | chip đạn: 10mm AP Projectiles, x14 10mm Brass Casings |
+| 3d-printer-chip-gun | 3D Printer Chip (Gun) | chip khung súng, Gun Part, .22 Pistol, Double Barrel; chung một hình chip xanh lá |
 | 3d-printer-chip-x3-wine-bottle | 3D Printer Chip (x3 Wine Bottle) |  |
 | 3d-printing-filament | 3D Printing Filament | Nhựa In 3D |
 | advanced-chemistry-manual | Advanced Chemistry Manual |  |
@@ -56,10 +57,12 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
 | cleaner-robot | Cleaner Robot |  |
 | coffee-beans | Coffee Beans | Hạt cà phê |
+| computer-numerical-control-module | Computer Numerical Control Module | CNC Module, Mô-Đun Điều Khiển Số - CNC |
 | crowbar | Crowbar | Xà beng |
 | cryptographic-desequencer | Cryptographic Desequencer | Máy giải mã thẻ |
 | current-converter | Current Converter | Bộ chuyển đổi điện |
 | decker-heavy-smg | Decker Heavy SMG |  |
+| decker-heavy-smg-frame | Decker Heavy SMG Frame |  |
 | disposable-keycard-blank | Disposable Keycard (Blank) | Thẻ trắng |
 | disposable-keycard-command | Disposable Keycard (Command) |  |
 | disposable-keycard-engineering | Disposable Keycard (Engineering) |  |
@@ -98,12 +101,13 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | glass-shard | Glass Shard |  |
 | graft-tilapia | Graft Tilapia |  |
 | graft-tilapia-roe | Graft Tilapia Roe |  |
+| gun-parts | Gun Parts | linh kiện súng |
 | gunpowder | Gunpowder | Thuốc súng |
+| gutter-tilapia | Gutter Tilapia |  |
 | gutter-tilapia-roe | Gutter Tilapia Roe |  |
 | gutterflow-pellet | Gutterflow Pellet |  |
 | gutterflow-press | Gutterflow Press |  |
 | hacked-blank-keycard | Hacked Blank Keycard |  |
-| gutter-tilapia | Gutter Tilapia |  |
 | hatchet | Hatchet | Rìu |
 | heating-plate | Heating Plate |  |
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
@@ -117,6 +121,7 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | incident-slip | Incident Slip |  |
 | intake-hopper | Intake Hopper | Phễu nạp |
 | ironcraft-10 | Ironcraft 10 |  |
+| ironcraft-10-frame | Ironcraft 10 Frame | khung súng Ironcraft 10 |
 | jug-of-water | Jug of Water |  |
 | junk | Junk |  |
 | kotton-auto-loom-hydroponic-module | Kotton Auto Loom Hydroponic Module |  |
@@ -128,6 +133,7 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | meal-cap | Meal Cap |  |
 | metal-ingot | Metal Ingot | Thỏi Kim Loại, mọi độ tinh khiết chung hình |
 | metal-ore | Metal Ore | Quặng Kim loại |
+| metal-printer-module | Metal Printer Module | Mô-Đun In Kim Loại |
 | metallurgy-manual | Metallurgy Manual |  |
 | mind-reprogrammer | Mind Reprogrammer |  |
 | module-bay-expansion-kit | Module Bay Expansion Kit |  |
@@ -135,6 +141,7 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | moisture-farm | Moisture Farm |  |
 | morsel | Morsel |  |
 | nestfire-compact | Nestfire Compact |  |
+| nestfire-compact-frame | Nestfire Compact Frame |  |
 | neural-core-module-capped | Neural Core Module (Capped) |  |
 | neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
 | nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
@@ -169,6 +176,7 @@ Hiện có 180 hình vật phẩm và 144 chân dung.
 | smugglers-bay | Smuggler's Bay |  |
 | soda | Soda |  |
 | stinger-smg | Stinger SMG |  |
+| stinger-smg-frame | Stinger SMG Frame |  |
 | storage-bay-expansion-kit | Storage Bay Expansion Kit |  |
 | storage-bay-extended | Storage Bay (Extended) |  |
 | sturgeon | Sturgeon | Cá tầm |

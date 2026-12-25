@@ -2,7 +2,7 @@
 hoi: Đạn 10mm AP dùng chip nào để chế?
 nhom: Đạn và súng
 ngay: 2026-12-22
-hinh: 3d-printer-chip-ammo, metal-ingot, 3d-printer, 10mm-projectiles-ap, brass-casings, gunpowder, primers, ammo-reloading-press, 10mm-ammunition-ap, npc/retired-gunsmith, npc/dr-jackson
+hinh: 3d-printer-chip-ammo, metal-ingot, 3d-printer, metal-printer-module, computer-numerical-control-module, 10mm-projectiles-ap, brass-casings, gunpowder, primers, ammo-reloading-press, 10mm-ammunition-ap, npc/retired-gunsmith, npc/dr-jackson
 sodo: ammo
 src: w:items/10mm-ammunition-ap, w:items/3d-printer-chip-10mm-ap-projectiles, w:items/10mm-projectiles-ap, w:machines/ammo-reloading-press, w:machines/3d-printer
 ---
@@ -13,4 +13,4 @@ src: w:items/10mm-ammunition-ap, w:items/3d-printer-chip-10mm-ap-projectiles, w:
 
 **Mua:** Retired Gunsmith hoặc Dr. Jackson. Cần nâng cấp **Ammo Reloading** và **Giấy phép vũ khí II**. Khách đặt súng đôi khi trả công bằng chip này.
 
-**Chưa rõ:** giá và nơi mua hai module cho máy in. Chưa có hình hai module đó.
+**Hai module:** Metal Printer Module 300 cr và CNC Module 400 cr, cũng mua của Retired Gunsmith.

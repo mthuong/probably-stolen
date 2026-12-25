@@ -347,6 +347,8 @@ window.WIKI = {
     "3d-printer-chip-ammo",
     "metal-ingot",
     "3d-printer",
+    "metal-printer-module",
+    "computer-numerical-control-module",
     "10mm-projectiles-ap",
     "brass-casings",
     "gunpowder",
@@ -382,7 +384,7 @@ window.WIKI = {
      "label": "wikily.gg: 3d printer"
     }
    ],
-   "html": "<p><strong>Chip \"3D Printer Chip (10mm AP Projectiles)\", 300 cr.</strong> Chip dùng mãi, nhưng chỉ in ra đầu đạn, chưa phải viên đạn.</p>\n<ol><li><strong>In đầu đạn:</strong> chip và 1 Thỏi Kim Loại trong Máy in 3D có gắn <strong>Metal Printer Module</strong> và <strong>CNC Module</strong>. Thỏi Fair ra 14 lần ép, từ 10 đến 32 tùy độ tinh khiết.</li><li><strong>Ép đạn:</strong> 1 đầu đạn, 1 vỏ đạn 10mm, 3 thuốc súng và 1 hạt nổ. Tốn 36 công, vừa một đêm.</li></ol>\n<p><strong>Mua:</strong> Retired Gunsmith hoặc Dr. Jackson. Cần nâng cấp <strong>Ammo Reloading</strong> và <strong>Giấy phép vũ khí II</strong>. Khách đặt súng đôi khi trả công bằng chip này.</p>\n<p><strong>Chưa rõ:</strong> giá và nơi mua hai module cho máy in. Chưa có hình hai module đó.</p>"
+   "html": "<p><strong>Chip \"3D Printer Chip (10mm AP Projectiles)\", 300 cr.</strong> Chip dùng mãi, nhưng chỉ in ra đầu đạn, chưa phải viên đạn.</p>\n<ol><li><strong>In đầu đạn:</strong> chip và 1 Thỏi Kim Loại trong Máy in 3D có gắn <strong>Metal Printer Module</strong> và <strong>CNC Module</strong>. Thỏi Fair ra 14 lần ép, từ 10 đến 32 tùy độ tinh khiết.</li><li><strong>Ép đạn:</strong> 1 đầu đạn, 1 vỏ đạn 10mm, 3 thuốc súng và 1 hạt nổ. Tốn 36 công, vừa một đêm.</li></ol>\n<p><strong>Mua:</strong> Retired Gunsmith hoặc Dr. Jackson. Cần nâng cấp <strong>Ammo Reloading</strong> và <strong>Giấy phép vũ khí II</strong>. Khách đặt súng đôi khi trả công bằng chip này.</p>\n<p><strong>Hai module:</strong> Metal Printer Module 300 cr và CNC Module 400 cr, cũng mua của Retired Gunsmith.</p>"
   },
   {
    "id": "danh-sach-sung",
@@ -1467,6 +1469,66 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Dùng Máy Lọc Nước.</strong> Để Moisture Farm không module, lấy nước đó lọc bằng Máy Lọc Nước gắn 4 Refinement.</p>\n<ul><li><strong>Gấp đôi nước sạch:</strong> khoảng 850 ml Pure mỗi đêm, so với 442 ml <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Không cần Expansion Kit:</strong> 4 Refinement vừa lưới máy mới mua, theo cách xếp <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Lọc được mọi nguồn nước</strong>, không phụ thuộc Moisture Farm.</li></ul>\n<p><strong>Đổi lại:</strong> phải lo thêm Energy Cell. Refinement làm máy lọc chậm khoảng 32%. Nếu lọc không kịp thì dùng 2 bình luân phiên.</p>"
+  },
+  {
+   "id": "rap-sung-ironcraft",
+   "q": "Các loại chip súng và cách ráp Ironcraft 10",
+   "group": "Đạn và súng",
+   "date": "2026-12-25",
+   "icons": [
+    "ironcraft-10",
+    "3d-printer-chip-gun",
+    "ironcraft-10-frame",
+    "gun-parts",
+    "metal-printer-module",
+    "computer-numerical-control-module",
+    "3d-printer",
+    "metal-ingot",
+    "scrap-metal",
+    "nestfire-compact-frame",
+    "stinger-smg-frame",
+    "decker-heavy-smg-frame",
+    "npc/retired-gunsmith"
+   ],
+   "dia": [
+    "rap-sung-ironcraft"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame",
+     "label": "wikily.gg: ironcraft 10 frame"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame-3d-printer-chip",
+     "label": "wikily.gg: ironcraft 10 frame 3d printer chip"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gun-parts",
+     "label": "wikily.gg: gun parts"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gun-part-3d-printer-chip",
+     "label": "wikily.gg: gun part 3d printer chip"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/metal-printer-module",
+     "label": "wikily.gg: metal printer module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/computer-numerical-control-module",
+     "label": "wikily.gg: computer numerical control module"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/retired-gunsmith",
+     "label": "wikily.gg: retired gunsmith"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/ironcraft-10-frame",
+     "label": "gamewith.ai: ironcraft 10 frame"
+    }
+   ],
+   "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.</li></ul>"
   },
   {
    "id": "say-nuoc-hay-may-loc",
@@ -4833,6 +4895,170 @@ window.WIKI = {
     }
    ]
   },
+  "rap-sung-ironcraft": {
+   "title": "Ráp Ironcraft 10: in khung, rồi gắn 1 Gun Parts",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "1. Gắn 2 module vào máy in",
+     "nodes": [
+      {
+       "id": "metal-printer-module",
+       "sub": "300 cr, điện +50%",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "computer-numerical-control-module",
+       "sub": "400 cr, chậm 25%, điện +25%",
+       "label": "CNC Module"
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "350 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "2. In khung súng",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-gun",
+       "sub": "450 cr, dùng mãi",
+       "label": "Chip khung Ironcraft 10"
+      },
+      "+",
+      {
+       "id": "metal-ingot",
+       "sub": "1",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "1",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "70 công",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ironcraft-10-frame",
+       "sub": "1 khung",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 4 đêm khi đã gắn CNC Module <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "3. Gắn Gun Parts vào khung",
+     "nodes": [
+      {
+       "id": "ironcraft-10-frame",
+       "sub": "1",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gun-parts",
+       "sub": "1, giá 25 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ironcraft-10",
+       "sub": "tình trạng New",
+       "label": ""
+      }
+     ],
+     "say": "<p>Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Lấy Gun Parts ở đâu",
+     "nodes": [
+      {
+       "id": "npc/thief",
+       "sub": "Chợ Đen",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/eleanor",
+       "sub": "",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "screwdriver",
+       "sub": "tháo súng cũ",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "3d-printer-chip-gun",
+       "sub": "300 cr, 1 Metal Ingot ra 2–5 cái",
+       "label": "Chip Gun Part"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Bốn loại chip khung súng",
+     "nodes": [
+      {
+       "id": "nestfire-compact-frame",
+       "sub": "chip 350 cr",
+       "label": ""
+      },
+      {
+       "id": "ironcraft-10-frame",
+       "sub": "chip 450 cr",
+       "label": ""
+      },
+      {
+       "id": "stinger-smg-frame",
+       "sub": "chip 500 cr",
+       "label": ""
+      },
+      {
+       "id": "decker-heavy-smg-frame",
+       "sub": "chip 600 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đều cần 2 module và 1 Gun Parts. Bốn chip chung một hình chip xanh lá, phải đọc tên để phân biệt.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Mua chip và module",
+     "nodes": [
+      {
+       "id": "npc/retired-gunsmith",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào.</p>"
+    }
+   ]
+  },
   "serpico-endings": {
    "title": "Serpico: trao tài liệu cho Sĩ Quan An Ninh",
    "lanes": [
@@ -5919,11 +6145,11 @@ window.WIKI = {
   },
   {
    "title": "Đạn",
-   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li><strong>Module máy in:</strong> Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.</li><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
   },
   {
    "title": "Súng",
-   "html": "<p>Giá gốc; người bán có thể bán đắt hơn.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Mua ở</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td>Không bán, chỉ có khi chọn nghề Gunsmith</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td>Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II)</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td>Lower Level Gunsmith, Lower Level Citizen</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td>Old Scav, Lower Level Gunsmith, Mercenary</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Security Requisition Officer, Officer Lun, Citizen</td></tr><tr><td><strong>Decker Heavy SMG</strong> (đáng tiền nhất)</td><td>10mm</td><td>200</td><td>60</td><td>Lower Level Gunsmith, Upper Level Citizen</td></tr><tr><td>Lancewell Revolver (không gắn mod)</td><td>.45 AFP</td><td>240</td><td>36</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Security Requisition Officer, Revolution Raider, Upper Level Citizen</td></tr><tr><td>Rampart Dual-Action Shotgun (mạnh nhất)</td><td>12 gauge</td><td>310</td><td>85</td><td>Security Requisition Officer</td></tr></tbody></table></div>\n<p>Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.</p>"
+   "html": "<p>Giá gốc; người bán có thể bán đắt hơn.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Mua ở</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td>Không bán, chỉ có khi chọn nghề Gunsmith</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td>Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II)</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td>Lower Level Gunsmith, Lower Level Citizen</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td>Old Scav, Lower Level Gunsmith, Mercenary</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Security Requisition Officer, Officer Lun, Citizen</td></tr><tr><td><strong>Decker Heavy SMG</strong> (đáng tiền nhất)</td><td>10mm</td><td>200</td><td>60</td><td>Lower Level Gunsmith, Upper Level Citizen</td></tr><tr><td>Lancewell Revolver (không gắn mod)</td><td>.45 AFP</td><td>240</td><td>36</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Security Requisition Officer, Revolution Raider, Upper Level Citizen</td></tr><tr><td>Rampart Dual-Action Shotgun (mạnh nhất)</td><td>12 gauge</td><td>310</td><td>85</td><td>Security Requisition Officer</td></tr></tbody></table></div>\n<p><strong>Tự ráp súng:</strong> in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn <span class=\"tag tag-0\">thấy trong game</span>; khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào.</p>\n<p>Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.</p>"
   },
   {
    "title": "Nhân vật và quest",
@@ -6092,6 +6318,31 @@ window.WIKI = {
    "alias": [
     "3D Printer Chip"
    ]
+  },
+  "3d-printer-chip-gun": {
+   "name": "3D Printer Chip (Gun)",
+   "note": "chip khung súng, Gun Part, .22 Pistol, Double Barrel; chung một hình chip xanh lá",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "size": "1x1",
+   "use": "Chip in khung súng hoặc Gun Parts, dùng mãi. Giá tùy loại: 300–600 cr",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Ironcraft 10 Frame 3D Printer Chip",
+    "Nestfire Compact Frame 3D Printer Chip",
+    "Stinger SMG Frame 3D Printer Chip",
+    "Decker Heavy SMG Frame 3D Printer Chip",
+    "Gun Part 3D Printer Chip",
+    "Double Barrel Shotgun 3D Printer Chip",
+    "Chip Máy In 3D Khung Súng Ironcraft 10",
+    "Chip khung súng",
+    "chip khung súng"
+   ],
+   "detail": "<ul><li><strong>Chip khung súng:</strong> Nestfire Compact 350 cr, Ironcraft 10 450 cr, Stinger SMG 500 cr, Decker Heavy SMG 600 cr. Đều cần Metal Printer Module và CNC Module.</li><li><strong>Chip khác chung hình:</strong> Gun Part 300 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.</li><li><strong>Lưu ý:</strong> hình giống hệt nhau, phải đọc tên trong tooltip. Bản thân chip không phải hàng cấm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame-3d-printer-chip",
+    "label": "wikily.gg: ironcraft 10 frame 3d printer chip"
+   }
   },
   "3d-printer-chip-x3-wine-bottle": {
    "name": "3D Printer Chip (x3 Wine Bottle)",
@@ -6524,6 +6775,25 @@ window.WIKI = {
     "hạt cà phê"
    ]
   },
+  "computer-numerical-control-module": {
+   "name": "Computer Numerical Control Module",
+   "note": "CNC Module, Mô-Đun Điều Khiển Số - CNC",
+   "group": "Module và nâng cấp máy",
+   "price": "400",
+   "size": "1x4",
+   "use": "Gắn vào 3D Printer để in khung súng, Gun Parts, đầu đạn AP. In chậm 25%, điện +25%",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "CNC Module",
+    "Mô-Đun Điều Khiển Số"
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> in khung súng, Gun Parts và đầu đạn 10mm AP, dùng chung với Metal Printer Module.</li><li><strong>Lưu ý:</strong> Retired Gunsmith có 25% mỗi lần ghé, thêm 15% ở giấy phép vũ khí II và thêm 15% ở III. Có 3D Printer mà chưa có module thì mỗi ngày thêm 1%.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/computer-numerical-control-module",
+    "label": "wikily.gg: computer numerical control module"
+   }
+  },
   "crowbar": {
    "name": "Crowbar",
    "note": "Xà beng",
@@ -6582,6 +6852,21 @@ window.WIKI = {
    "sell": "Lower Level Gunsmith, Upper Level Citizen",
    "illegal": "có",
    "alias": []
+  },
+  "decker-heavy-smg-frame": {
+   "name": "Decker Heavy SMG Frame",
+   "note": "",
+   "group": "Súng",
+   "price": "130",
+   "size": "4x2",
+   "use": "Khung súng, gắn 1 Gun Parts thành Decker Heavy SMG",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> 3D Printer, 2 Metal Ingot và 1 Scrap Metal ra 1 khung. Cần chip khung súng 600 cr, Metal Printer Module và CNC Module.</li><li><strong>Lưu ý:</strong> hàng cấm mức cao.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/decker-heavy-smg-frame",
+    "label": "wikily.gg: decker heavy smg frame"
+   }
   },
   "disposable-keycard-blank": {
    "name": "Disposable Keycard (Blank)",
@@ -7115,6 +7400,24 @@ window.WIKI = {
     "label": "wikily.gg: graft tilapia roe"
    }
   },
+  "gun-parts": {
+   "name": "Gun Parts",
+   "note": "linh kiện súng",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "25",
+   "size": "3x2",
+   "use": "Gắn 1 cái vào khung là thành súng, hoặc sửa súng cũ lên một bậc",
+   "sell": "Thief, Eleanor",
+   "illegal": "không",
+   "alias": [
+    "linh kiện súng"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> dùng Screwdriver tháo súng, ví dụ Ironcraft 10 ra 1 Gun Parts và 2 Scrap Metal. Bãi phế liệu 1,9% mỗi lần lục. Nghề Gunsmith có sẵn 1 cái.</li><li><strong>Tự làm:</strong> 3D Printer với Gun Part 3D Printer Chip (300 cr), Metal Printer Module và CNC Module. 1 Metal Ingot ra 2 cái (Very Low), 3 (Low, Fair), 4 (High, Very High) hoặc 5 (Perfect).</li><li><strong>Dùng để:</strong> gắn vào khung Nestfire Compact, Ironcraft 10, Stinger SMG hoặc Decker Heavy SMG. Cũng dùng để nâng tình trạng súng cũ lên một bậc, Ironcraft 10 có 80% thành công, hỏng vẫn mất Gun Parts.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/gun-parts",
+    "label": "wikily.gg: gun parts"
+   }
+  },
   "gunpowder": {
    "name": "Gunpowder",
    "note": "Thuốc súng",
@@ -7128,6 +7431,13 @@ window.WIKI = {
     "Thuốc súng",
     "thuốc súng"
    ]
+  },
+  "gutter-tilapia": {
+   "name": "Gutter Tilapia",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "use": "Cá chịu nước bẩn, hút kim loại nặng và hóa chất khỏi bể. Cần 750 ml nước, trưởng thành sau 10 ngày",
+   "alias": []
   },
   "gutter-tilapia-roe": {
    "name": "Gutter Tilapia Roe",
@@ -7182,13 +7492,6 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/hacked-blank-keycard",
     "label": "wikily.gg: hacked blank keycard"
    }
-  },
-  "gutter-tilapia": {
-   "name": "Gutter Tilapia",
-   "note": "",
-   "group": "Trồng trọt và chăn nuôi",
-   "use": "Cá chịu nước bẩn, hút kim loại nặng và hóa chất khỏi bể. Cần 750 ml nước, trưởng thành sau 10 ngày",
-   "alias": []
   },
   "hatchet": {
    "name": "Hatchet",
@@ -7378,10 +7681,28 @@ window.WIKI = {
    "sell": "Old Scav, Lower Level Gunsmith, Mercenary",
    "illegal": "có",
    "alias": [],
-   "detail": "<ul><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 12%, tình trạng kém.</li><li><strong>Dùng để:</strong> bắn đạn 10mm. Dùng Screwdriver tháo ra 1 Gun Parts và 2 Scrap Metal.</li><li><strong>Lưu ý:</strong> rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> tủ tang vật An Ninh 12%, tình trạng kém.</li><li><strong>Tự làm:</strong> in Ironcraft 10 Frame bằng 3D Printer, rồi gắn 1 Gun Parts.</li><li><strong>Dùng để:</strong> bắn đạn 10mm. Dùng Screwdriver tháo ra 1 Gun Parts và 2 Scrap Metal.</li><li><strong>Lưu ý:</strong> rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/ironcraft-10",
     "label": "wikily.gg: ironcraft 10"
+   }
+  },
+  "ironcraft-10-frame": {
+   "name": "Ironcraft 10 Frame",
+   "note": "khung súng Ironcraft 10",
+   "group": "Súng",
+   "price": "100",
+   "size": "4x3",
+   "use": "Khung súng, gắn 1 Gun Parts thành Ironcraft 10",
+   "illegal": "có",
+   "alias": [
+    "khung súng Ironcraft 10",
+    "Khung Súng Ironcraft 10"
+   ],
+   "detail": "<ul><li><strong>Tự làm:</strong> 3D Printer, 1 Metal Ingot và 1 Scrap Metal ra 1 khung. Cần chip khung súng 450 cr, Metal Printer Module và CNC Module.</li><li><strong>Dùng để:</strong> gắn 1 Gun Parts thành Ironcraft 10 tình trạng New. Chất lượng bản in ảnh hưởng chỉ số súng.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame",
+    "label": "wikily.gg: ironcraft 10 frame"
    }
   },
   "jug-of-water": {
@@ -7556,6 +7877,24 @@ window.WIKI = {
     "Quặng Kim Loại"
    ]
   },
+  "metal-printer-module": {
+   "name": "Metal Printer Module",
+   "note": "Mô-Đun In Kim Loại",
+   "group": "Module và nâng cấp máy",
+   "price": "300",
+   "size": "1x4",
+   "use": "Gắn vào 3D Printer để in đồ kim loại. Điện +50%",
+   "sell": "Retired Gunsmith",
+   "illegal": "không",
+   "alias": [
+    "Mô-Đun In Kim Loại"
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> in khung súng, Gun Parts, băng đạn 10mm, dao, ống ngắm, nòng súng, Double Barrel Shotgun.</li><li><strong>Lưu ý:</strong> Retired Gunsmith có 33% mỗi lần ghé, thêm 15% ở giấy phép vũ khí II và thêm 15% ở III. Có 3D Printer mà chưa có module thì mỗi ngày thêm 2%.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/metal-printer-module",
+    "label": "wikily.gg: metal printer module"
+   }
+  },
   "metallurgy-manual": {
    "name": "Metallurgy Manual",
    "note": "",
@@ -7640,6 +7979,21 @@ window.WIKI = {
    "sell": "Lower Level Gunsmith, Lower Level Citizen",
    "illegal": "có",
    "alias": []
+  },
+  "nestfire-compact-frame": {
+   "name": "Nestfire Compact Frame",
+   "note": "",
+   "group": "Súng",
+   "price": "70",
+   "size": "4x3",
+   "use": "Khung súng, gắn 1 Gun Parts thành Nestfire Compact",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> 3D Printer, 1 Metal Ingot ra 1 khung. Cần chip khung súng 350 cr, Metal Printer Module và CNC Module.</li><li><strong>Lưu ý:</strong> hàng cấm mức thấp.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/nestfire-compact-frame",
+    "label": "wikily.gg: nestfire compact frame"
+   }
   },
   "neural-core-module-capped": {
    "name": "Neural Core Module (Capped)",
@@ -8112,6 +8466,21 @@ window.WIKI = {
    "sell": "Lower Level Gunsmith, Mercenary",
    "illegal": "có",
    "alias": []
+  },
+  "stinger-smg-frame": {
+   "name": "Stinger SMG Frame",
+   "note": "",
+   "group": "Súng",
+   "price": "110",
+   "size": "4x2",
+   "use": "Khung súng, gắn 1 Gun Parts thành Stinger SMG",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Tự làm:</strong> 3D Printer, 1 Metal Ingot và 2 Scrap Metal ra 1 khung. Cần chip khung súng 500 cr, Metal Printer Module và CNC Module.</li><li><strong>Lưu ý:</strong> hàng cấm mức trung.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/stinger-smg-frame",
+    "label": "wikily.gg: stinger smg frame"
+   }
   },
   "storage-bay-expansion-kit": {
    "name": "Storage Bay Expansion Kit",

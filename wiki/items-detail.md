@@ -59,6 +59,7 @@ Nguồn mặc định là `w:items/<tên file>`. Trang khác thì thêm dòng `s
 
 ## ironcraft-10
 - **Cách lấy khác:** tủ tang vật An Ninh 12%, tình trạng kém.
+- **Tự làm:** in Ironcraft 10 Frame bằng 3D Printer, rồi gắn 1 Gun Parts.
 - **Dùng để:** bắn đạn 10mm. Dùng Screwdriver tháo ra 1 Gun Parts và 2 Scrap Metal.
 - **Lưu ý:** rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.
 
@@ -468,3 +469,39 @@ src: -
 ## hydroponic-nutrient-tablet-bottle
 - **Cách lấy khác:** khởi đầu Hydroponic Farmer có sẵn 1 lọ.
 - **Dùng để:** chỉ đựng Hydroponic Nutrient Tablet, đầy là 9 viên.
+
+## 3d-printer-chip-gun
+- **Chip khung súng:** Nestfire Compact 350 cr, Ironcraft 10 450 cr, Stinger SMG 500 cr, Decker Heavy SMG 600 cr. Đều cần Metal Printer Module và CNC Module.
+- **Chip khác chung hình:** Gun Part 300 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.
+- **Lưu ý:** hình giống hệt nhau, phải đọc tên trong tooltip. Bản thân chip không phải hàng cấm.
+src: w:items/ironcraft-10-frame-3d-printer-chip
+
+## computer-numerical-control-module
+- **Dùng để:** in khung súng, Gun Parts và đầu đạn 10mm AP, dùng chung với Metal Printer Module.
+- **Lưu ý:** Retired Gunsmith có 25% mỗi lần ghé, thêm 15% ở giấy phép vũ khí II và thêm 15% ở III. Có 3D Printer mà chưa có module thì mỗi ngày thêm 1%.
+
+## metal-printer-module
+- **Dùng để:** in khung súng, Gun Parts, băng đạn 10mm, dao, ống ngắm, nòng súng, Double Barrel Shotgun.
+- **Lưu ý:** Retired Gunsmith có 33% mỗi lần ghé, thêm 15% ở giấy phép vũ khí II và thêm 15% ở III. Có 3D Printer mà chưa có module thì mỗi ngày thêm 2%.
+
+## gun-parts
+- **Cách lấy khác:** dùng Screwdriver tháo súng, ví dụ Ironcraft 10 ra 1 Gun Parts và 2 Scrap Metal. Bãi phế liệu 1,9% mỗi lần lục. Nghề Gunsmith có sẵn 1 cái.
+- **Tự làm:** 3D Printer với Gun Part 3D Printer Chip (300 cr), Metal Printer Module và CNC Module. 1 Metal Ingot ra 2 cái (Very Low), 3 (Low, Fair), 4 (High, Very High) hoặc 5 (Perfect).
+- **Dùng để:** gắn vào khung Nestfire Compact, Ironcraft 10, Stinger SMG hoặc Decker Heavy SMG. Cũng dùng để nâng tình trạng súng cũ lên một bậc, Ironcraft 10 có 80% thành công, hỏng vẫn mất Gun Parts.
+
+## ironcraft-10-frame
+- **Tự làm:** 3D Printer, 1 Metal Ingot và 1 Scrap Metal ra 1 khung. Cần chip khung súng 450 cr, Metal Printer Module và CNC Module.
+- **Dùng để:** gắn 1 Gun Parts thành Ironcraft 10 tình trạng New. Chất lượng bản in ảnh hưởng chỉ số súng.
+- **Lưu ý:** hàng cấm mức trung.
+
+## nestfire-compact-frame
+- **Tự làm:** 3D Printer, 1 Metal Ingot ra 1 khung. Cần chip khung súng 350 cr, Metal Printer Module và CNC Module.
+- **Lưu ý:** hàng cấm mức thấp.
+
+## stinger-smg-frame
+- **Tự làm:** 3D Printer, 1 Metal Ingot và 2 Scrap Metal ra 1 khung. Cần chip khung súng 500 cr, Metal Printer Module và CNC Module.
+- **Lưu ý:** hàng cấm mức trung.
+
+## decker-heavy-smg-frame
+- **Tự làm:** 3D Printer, 2 Metal Ingot và 1 Scrap Metal ra 1 khung. Cần chip khung súng 600 cr, Metal Printer Module và CNC Module.
+- **Lưu ý:** hàng cấm mức cao.

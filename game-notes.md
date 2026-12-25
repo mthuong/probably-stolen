@@ -166,6 +166,7 @@ Chip in 3D dùng mãi không mất:
 | 10mm Brass Casings (x14) | 200 | 4 Sắt Vụn → 14 lần |
 | 10mm AP Projectiles | 300 | 1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module |
 
+- **Module máy in:** Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.
 - Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.
 - **Cleaning Input** nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.
 - **Chưa rõ:** hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.
@@ -192,6 +193,8 @@ Giá gốc; người bán có thể bán đắt hơn.
 | Lancewell Revolver (không gắn mod) | .45 AFP | 240 | 36 | Lower Level Gunsmith, Mercenary |
 | Peacemaker Heavy SMG | 10mm | 280 | 65 | Security Requisition Officer, Revolution Raider, Upper Level Citizen |
 | Rampart Dual-Action Shotgun (mạnh nhất) | 12 gauge | 310 | 85 | Security Requisition Officer |
+
+**Tự ráp súng:** in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn `[game]`; khoảng 4 đêm `[tự tính]`. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào.
 
 Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.
 
