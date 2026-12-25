@@ -183,7 +183,7 @@ Giá gốc; người bán có thể bán đắt hơn.
 
 | Súng | Đạn | Giá | Sát thương | Mua ở |
 |---|---|---|---|---|
-| Liberator 3D Printed Pistol | .22 SR | 40 | 15 | Không bán, chỉ có khi chọn nghề Gunsmith |
+| Liberator 3D Printed Pistol | .22 SR | 40 | 15 | Không ai bán; tự in, hoặc có sẵn khi chọn nghề Gunsmith |
 | Double Barrel Shotgun | 12 gauge | 100 | 28 | Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II) |
 | Nestfire Compact | .22 SR | 120 | 20 | Lower Level Gunsmith, Lower Level Citizen |
 | Ironcraft 10 | 10mm | 160 | 30 | Old Scav, Lower Level Gunsmith, Mercenary |
@@ -194,7 +194,7 @@ Giá gốc; người bán có thể bán đắt hơn.
 | Peacemaker Heavy SMG | 10mm | 280 | 65 | Security Requisition Officer, Revolution Raider, Upper Level Citizen |
 | Rampart Dual-Action Shotgun (mạnh nhất) | 12 gauge | 310 | 85 | Security Requisition Officer |
 
-**Tự ráp súng:** in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn `[game]`; khoảng 4 đêm `[tự tính]`. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào. Sentinel Mk. III không có chip, khung hay công thức, phải mua.
+**Tự ráp súng:** in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn `[game]`; khoảng 4 đêm `[tự tính]`. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào. In nguyên khẩu: Liberator (chip .22 Pistol 250 cr, 2 Nhựa In 3D), Double Barrel (chip 400 cr, 1 Gun Parts và 3 Sắt Vụn, cần Metal Printer Module). Sentinel, Lancewell, Peacemaker, Rampart không có chip, khung hay công thức, phải mua.
 
 Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.
 

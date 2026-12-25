@@ -124,7 +124,7 @@
   function flowNode(n) {
     if (n === "->") return '<span class="arrow" aria-hidden="true"></span>';
     if (typeof n === "string") return `<span class="op">${n}</span>`;
-    const sub = n.sub ? `<span class="dim">${esc(n.sub)}</span>` : "";
+    const sub = (n.craft ? '<span class="tag tag-3">tự chế được</span>' : "") + (n.sub ? `<span class="dim">${esc(n.sub)}</span>` : "");
     if (n.id.startsWith("? ")) return `<span class="node"><span class="pic none">chưa có hình</span><b>${esc(n.id.slice(2))}</b>${sub}</span>`;
     const i = icon(n.id);
     return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;

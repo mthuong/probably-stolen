@@ -74,7 +74,7 @@ Trả lời xong một câu mới thì:
    - `# Tiêu đề`: dòng đầu, nên là kết luận.
    - `## màu: Tên hàng`: một hàng ngang. Màu là `xanh` (nên), `vàng` (cẩn thận), `đỏ` (đừng), `lam` (thông tin). Viết `## lam, bước: 1. Xay` thì các bước liền nhau xếp cạnh nhau.
    - `- ten-file-icon | chú thích ngắn | tên thay thế`: một món, hai phần sau bỏ được. Nhân vật thêm `npc/`. Món chưa có hình viết `- ? Tên món | chú thích`.
-   - `->`, `+`, `hoặc`: đặt riêng một dòng giữa hai món. Hàng không có món nào thì chỉ hiện chữ. `> câu`: lời giải thích của hàng, viết được `[tự tính]`, `[đoán]` như trong bài.
+   - `->`, `+`, `hoặc`: đặt riêng một dòng giữa hai món. Hàng không có món nào thì chỉ hiện chữ. `> câu`: lời giải thích của hàng, viết được `[tự tính]`, `[đoán]` như trong bài. Chú thích bắt đầu bằng `[tự chế]` thì hiện nhãn xanh "tự chế được"; trong bài viết `` `[tự chế]` ``.
 3. Chạy `python3 tools/build.py`. Script báo lỗi nếu thiếu hình, thiếu sơ đồ hoặc `icons.md` lệch với file trên đĩa.
 
 Xem thử: `python3 -m http.server 8765 --bind 127.0.0.1` rồi mở `http://localhost:8765/`.

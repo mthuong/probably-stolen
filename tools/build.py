@@ -14,7 +14,7 @@ ITEM_GROUPS = ["Máy", "Module và nâng cấp máy", "Điện và tăng tốc",
                "Rượu", "Trồng trọt và chăn nuôi", "Hóa chất và thuốc", "Đạn và nguyên liệu làm đạn",
                "Súng", "Kim loại, phế liệu, đồ in 3D", "Dụng cụ", "Kho chứa",
                "Giấy tờ, quest, đồ đặc biệt"]
-TAGS = {"game": "thấy trong game", "tự tính": "tự tính", "đoán": "đoán"}
+TAGS = {"game": "thấy trong game", "tự tính": "tự tính", "đoán": "đoán", "tự chế": "tự chế được"}
 errors = []
 
 
@@ -30,7 +30,7 @@ def inline(s):
         return f"\0{len(codes) - 1}\0"
 
     s = re.sub(r"`([^`]+)`", code, s)
-    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|[\w./-]+)\)", r'<a href="\2">\1</a>', s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|#?[\w./-]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*(.+?)\*", r"<em>\1</em>", s)
     return re.sub(r"\0(\d+)\0", lambda m: codes[int(m.group(1))], s)
@@ -181,7 +181,10 @@ def read_flow(p, items, npcs):
             ic, sub, label = ([x.strip() for x in l[2:].split("|")] + ["", ""])[:3]
             if not ic.startswith("? ") and ic.removeprefix("npc/") not in (npcs if ic.startswith("npc/") else items):
                 errors.append(f"diagrams/{p.name}:{n}: không có hình {ic}")
-            out["lanes"][-1]["nodes"].append({"id": ic, "sub": sub, "label": label})
+            node = {"id": ic, "sub": sub.removeprefix("[tự chế]").strip(), "label": label}
+            if sub.startswith("[tự chế]"):
+                node["craft"] = True
+            out["lanes"][-1]["nodes"].append(node)
         elif l.startswith("> "):
             out["lanes"][-1]["say"] += f"<p>{inline(l[2:])}</p>"
         else:

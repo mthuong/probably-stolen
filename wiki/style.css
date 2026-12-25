@@ -36,7 +36,7 @@ th,td{padding:7px 12px;border:1px solid var(--line);text-align:left;vertical-ali
 th{background:var(--card2)}
 code{padding:1px 5px;background:var(--card2);border-radius:4px;font-size:.9em}
 .tag{padding:1px 7px;border-radius:9px;background:var(--card2);font-size:12px;white-space:nowrap}
-.tag-0{color:var(--green)}.tag-1{color:var(--blue)}.tag-2{color:var(--red)}
+.tag-0{color:var(--green)}.tag-1{color:var(--blue)}.tag-2{color:var(--red)}.tag-3{background:var(--green);color:var(--bg);font-weight:600}
 .it{color:var(--text);text-decoration:underline dotted var(--dim);text-underline-offset:3px}
 .it:hover,.it:focus-visible{color:var(--gold)}
 .it img{height:22px;width:22px;object-fit:contain;image-rendering:pixelated;vertical-align:-5px;margin-right:4px}

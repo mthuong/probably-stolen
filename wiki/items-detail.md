@@ -474,7 +474,7 @@ src: -
 
 ## 3d-printer-chip-gun
 - **Chip khung súng:** Nestfire Compact 350 cr, Ironcraft 10 450 cr, Stinger SMG 500 cr, Decker Heavy SMG 600 cr. Đều cần Metal Printer Module và CNC Module.
-- **Chip khác chung hình:** Gun Part 300 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.
+- **Chip khác chung hình:** Gun Part 300 cr, .22 Pistol 250 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.
 - **Lưu ý:** hình giống hệt nhau, phải đọc tên trong tooltip. Bản thân chip không phải hàng cấm.
 src: w:items/ironcraft-10-frame-3d-printer-chip
 

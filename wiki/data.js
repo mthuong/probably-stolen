@@ -427,9 +427,29 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/items/12-gauge-ammunition",
      "label": "wikily.gg: 12 gauge ammunition"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gun-parts",
+     "label": "wikily.gg: gun parts"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/22-pistol-3d-printer-chip",
+     "label": "wikily.gg: 22 pistol 3d printer chip"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/double-barrel-shotgun-3d-printer-chip",
+     "label": "wikily.gg: double barrel shotgun 3d printer chip"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/lancewell-revolver",
+     "label": "wikily.gg: lancewell revolver"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/peacemaker-heavy-smg",
+     "label": "wikily.gg: peacemaker heavy smg"
     }
    ],
-   "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu hiện khi rê chuột vào hình.</li><li><strong>Liberator</strong> không bán ở đâu, chỉ có khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
+   "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Tự chế (giá chip)</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td><span class=\"tag tag-3\">tự chế được</span> chip 250</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td><span class=\"tag tag-3\">tự chế được</span> chip 400</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 350</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 450</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 500</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Không</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 600</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td><td>Không</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Không</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td><td>Không</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu hiện khi rê chuột vào hình.</li><li><strong>Tự chế</strong> bằng Máy in 3D và chip mua của Retired Gunsmith. Bốn súng ghi \"khung\" thì in khung rồi gắn 1 Gun Parts, xem <a href=\"#/hoi/rap-sung-ironcraft\">cách ráp</a>. Bốn súng ghi \"Không\" thì wiki không có chip hay công thức, phải mua.</li><li><strong>Liberator</strong> không ai bán: tự in, hoặc có sẵn khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
   },
   {
    "id": "den-uv",
@@ -1528,7 +1548,7 @@ window.WIKI = {
      "label": "gamewith.ai: ironcraft 10 frame"
     }
    ],
-   "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Súng không tự làm được:</strong> Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.</li></ul>"
+   "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>.22 Pistol</td><td>250</td><td>2 Nhựa In 3D</td><td>1 Liberator nguyên khẩu</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Súng không tự làm được:</strong> Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.</li></ul>"
   },
   {
    "id": "say-nuoc-hay-may-loc",
@@ -3420,20 +3440,23 @@ window.WIKI = {
       {
        "id": "liberator-3d-printed-pistol",
        "sub": "40 cr, sát thương 15",
-       "label": ""
+       "label": "",
+       "craft": true
       },
       {
        "id": "nestfire-compact",
        "sub": "120 cr, sát thương 20",
-       "label": ""
+       "label": "",
+       "craft": true
       },
       {
        "id": "stinger-smg",
        "sub": "170 cr, sát thương 30",
-       "label": ""
+       "label": "",
+       "craft": true
       }
      ],
-     "say": "<p>Liberator không bán, chỉ có khi bắt đầu bằng nghề Gunsmith.</p>"
+     "say": "<p>Liberator không ai bán: tự in, hoặc có sẵn khi bắt đầu bằng nghề Gunsmith.</p>"
     },
     {
      "color": "xanh",
@@ -3443,7 +3466,8 @@ window.WIKI = {
       {
        "id": "ironcraft-10",
        "sub": "160 cr, sát thương 30",
-       "label": ""
+       "label": "",
+       "craft": true
       },
       {
        "id": "sentinel-mk-iii",
@@ -3453,7 +3477,8 @@ window.WIKI = {
       {
        "id": "decker-heavy-smg",
        "sub": "200 cr, sát thương 60",
-       "label": ""
+       "label": "",
+       "craft": true
       },
       {
        "id": "peacemaker-heavy-smg",
@@ -3471,7 +3496,8 @@ window.WIKI = {
       {
        "id": "double-barrel-shotgun",
        "sub": "100 cr, sát thương 28",
-       "label": ""
+       "label": "",
+       "craft": true
       },
       {
        "id": "rampart-dual-action-shotgun",
@@ -6149,7 +6175,7 @@ window.WIKI = {
   },
   {
    "title": "Súng",
-   "html": "<p>Giá gốc; người bán có thể bán đắt hơn.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Mua ở</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td>Không bán, chỉ có khi chọn nghề Gunsmith</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td>Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II)</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td>Lower Level Gunsmith, Lower Level Citizen</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td>Old Scav, Lower Level Gunsmith, Mercenary</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Security Requisition Officer, Officer Lun, Citizen</td></tr><tr><td><strong>Decker Heavy SMG</strong> (đáng tiền nhất)</td><td>10mm</td><td>200</td><td>60</td><td>Lower Level Gunsmith, Upper Level Citizen</td></tr><tr><td>Lancewell Revolver (không gắn mod)</td><td>.45 AFP</td><td>240</td><td>36</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Security Requisition Officer, Revolution Raider, Upper Level Citizen</td></tr><tr><td>Rampart Dual-Action Shotgun (mạnh nhất)</td><td>12 gauge</td><td>310</td><td>85</td><td>Security Requisition Officer</td></tr></tbody></table></div>\n<p><strong>Tự ráp súng:</strong> in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn <span class=\"tag tag-0\">thấy trong game</span>; khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào. Sentinel Mk. III không có chip, khung hay công thức, phải mua.</p>\n<p>Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.</p>"
+   "html": "<p>Giá gốc; người bán có thể bán đắt hơn.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Mua ở</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td>Không ai bán; tự in, hoặc có sẵn khi chọn nghề Gunsmith</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td>Lower Level Gunsmith; Citizen, Mercenary (cần giấy phép II)</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td>Lower Level Gunsmith, Lower Level Citizen</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td>Old Scav, Lower Level Gunsmith, Mercenary</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Security Requisition Officer, Officer Lun, Citizen</td></tr><tr><td><strong>Decker Heavy SMG</strong> (đáng tiền nhất)</td><td>10mm</td><td>200</td><td>60</td><td>Lower Level Gunsmith, Upper Level Citizen</td></tr><tr><td>Lancewell Revolver (không gắn mod)</td><td>.45 AFP</td><td>240</td><td>36</td><td>Lower Level Gunsmith, Mercenary</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Security Requisition Officer, Revolution Raider, Upper Level Citizen</td></tr><tr><td>Rampart Dual-Action Shotgun (mạnh nhất)</td><td>12 gauge</td><td>310</td><td>85</td><td>Security Requisition Officer</td></tr></tbody></table></div>\n<p><strong>Tự ráp súng:</strong> in khung (Frame) bằng Máy in 3D có Metal Printer Module và CNC Module, rồi gắn 1 Gun Parts (25 cr) là ra súng tình trạng New. Chip Ironcraft 10 giá gốc 450 cr, 70 công, 1 Thỏi Kim Loại và 1 Sắt Vụn <span class=\"tag tag-0\">thấy trong game</span>; khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>. Chip khung khác: Nestfire 350, Stinger 500, Decker 600. Chip Gun Part 300 cr: 1 thỏi ra 2–5 cái. Wiki không ghi gắn Gun Parts bằng máy hay dụng cụ nào. In nguyên khẩu: Liberator (chip .22 Pistol 250 cr, 2 Nhựa In 3D), Double Barrel (chip 400 cr, 1 Gun Parts và 3 Sắt Vụn, cần Metal Printer Module). Sentinel, Lancewell, Peacemaker, Rampart không có chip, khung hay công thức, phải mua.</p>\n<p>Giá đạn: .22 SR 20 · .22 AP 26 · .22 không sát thương 14 · 10mm 30 · 10mm AP 36 · 12 gauge 40.</p>"
   },
   {
    "title": "Nhân vật và quest",
@@ -6324,7 +6350,7 @@ window.WIKI = {
    "note": "chip khung súng, Gun Part, .22 Pistol, Double Barrel; chung một hình chip xanh lá",
    "group": "Kim loại, phế liệu, đồ in 3D",
    "size": "1x1",
-   "use": "Chip in khung súng hoặc Gun Parts, dùng mãi. Giá tùy loại: 300–600 cr",
+   "use": "Chip in khung súng hoặc Gun Parts, dùng mãi. Giá tùy loại: 250–600 cr",
    "sell": "Retired Gunsmith",
    "illegal": "không",
    "alias": [
@@ -6338,7 +6364,7 @@ window.WIKI = {
     "Chip khung súng",
     "chip khung súng"
    ],
-   "detail": "<ul><li><strong>Chip khung súng:</strong> Nestfire Compact 350 cr, Ironcraft 10 450 cr, Stinger SMG 500 cr, Decker Heavy SMG 600 cr. Đều cần Metal Printer Module và CNC Module.</li><li><strong>Chip khác chung hình:</strong> Gun Part 300 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.</li><li><strong>Lưu ý:</strong> hình giống hệt nhau, phải đọc tên trong tooltip. Bản thân chip không phải hàng cấm.</li></ul>",
+   "detail": "<ul><li><strong>Chip khung súng:</strong> Nestfire Compact 350 cr, Ironcraft 10 450 cr, Stinger SMG 500 cr, Decker Heavy SMG 600 cr. Đều cần Metal Printer Module và CNC Module.</li><li><strong>Chip khác chung hình:</strong> Gun Part 300 cr, .22 Pistol 250 cr, x2 .22 Pistol 400 cr, Double Barrel Shotgun 400 cr.</li><li><strong>Lưu ý:</strong> hình giống hệt nhau, phải đọc tên trong tooltip. Bản thân chip không phải hàng cấm.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/ironcraft-10-frame-3d-printer-chip",
     "label": "wikily.gg: ironcraft 10 frame 3d printer chip"

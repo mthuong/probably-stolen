@@ -19,6 +19,7 @@ src: w:items/ironcraft-10-frame, w:items/ironcraft-10-frame-3d-printer-chip, w:i
 | Stinger SMG Frame | 500 | 1 Metal Ingot, 2 Scrap Metal | 1 khung |
 | Decker Heavy SMG Frame | 600 | 2 Metal Ingot, 1 Scrap Metal | 1 khung |
 | Gun Part | 300 | 1 Metal Ingot | 2–5 Gun Parts, thỏi Fair ra 3 |
+| .22 Pistol | 250 | 2 Nhựa In 3D | 1 Liberator nguyên khẩu |
 | x2 .22 Pistol | 400 | 3 Nhựa In 3D | 2 Liberator nguyên khẩu |
 | Double Barrel Shotgun | 400 | 1 Gun Parts, 3 Scrap Metal | 1 khẩu nguyên, chỉ cần Metal Printer Module |
 
