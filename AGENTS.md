@@ -68,9 +68,13 @@ Trả lời xong một câu mới thì:
 1. Thêm `wiki/qa/<ten-khong-dau>.md` theo mẫu các file có sẵn. Hỏi tiếp cùng chủ đề thì sửa file cũ, không tạo file mới.
    - `hoi`, `nhom`, `ngay`, `src` là bắt buộc. `nhom` phải nằm trong `GROUPS` của `tools/build.py`.
    - `hinh`: tên file trong `icons/items/`, nhân vật thì thêm `npc/` phía trước. Hình đầu tiên là hình đại diện.
-   - `sodo`: tên file trong `wiki/diagrams/`, không có đuôi. `ghichu_sodo` để đính chính chỗ sai trong sơ đồ.
+   - `sodo`: tên file trong `wiki/diagrams/`, không có đuôi. Có thể là sơ đồ chữ `.md` (ưu tiên) hoặc ảnh `.png` cũ. `ghichu_sodo` để đính chính chỗ sai trong sơ đồ.
    - `src`: ngăn cách bằng dấu phẩy, `w:` thay cho `https://wikily.gg/probably-stolen/`.
-2. Sơ đồ vẽ trong scratchpad mà dùng lại được thì chép vào `wiki/diagrams/`.
+2. Viết sơ đồ `wiki/diagrams/<ten>.md`, **không chép PNG vào trang**. Trang tự vẽ bằng icon thật, rê chuột vào là có tooltip. PNG chỉ để hiện trong chat.
+   - `# Tiêu đề`: dòng đầu, nên là kết luận.
+   - `## màu: Tên hàng`: một hàng ngang. Màu là `xanh` (nên), `vàng` (cẩn thận), `đỏ` (đừng), `lam` (thông tin). Viết `## lam, bước: 1. Xay` thì các bước liền nhau xếp cạnh nhau.
+   - `- ten-file-icon | chú thích ngắn | tên thay thế`: một món, hai phần sau bỏ được. Nhân vật thêm `npc/`. Món chưa có hình viết `- ? Tên món | chú thích`.
+   - `->`: mũi tên giữa hai món. `> câu`: lời giải thích của hàng, viết được `[tự tính]`, `[đoán]` như trong bài.
 3. Chạy `python3 tools/build.py`. Script báo lỗi nếu thiếu hình, thiếu sơ đồ hoặc `icons.md` lệch với file trên đĩa.
 
 Xem thử: `python3 -m http.server 8765 --bind 127.0.0.1` rồi mở `http://localhost:8765/`.

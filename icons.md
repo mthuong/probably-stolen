@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 146 hình vật phẩm và 144 chân dung.
+Hiện có 163 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -47,14 +47,23 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | bottle-of-water-large | Bottle of Water (Large) |  |
 | bottle-printer | Bottle Printer |  |
 | brass-casings | Brass Casings | hộp vỏ đạn, chung hình cho .22 SR và 10mm |
+| caffeine-pill | Caffeine Pill |  |
 | chem-finisher | Chem Finisher |  |
 | chemical-equipment-module | Chemical Equipment Module |  |
 | chemical-supplies-common | Chemical Supplies (Common) |  |
 | chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
 | cleaner-robot | Cleaner Robot |  |
+| coffee-beans | Coffee Beans | Hạt cà phê |
 | crowbar | Crowbar | Xà beng |
+| cryptographic-desequencer | Cryptographic Desequencer | Máy giải mã thẻ |
 | current-converter | Current Converter | Bộ chuyển đổi điện |
 | decker-heavy-smg | Decker Heavy SMG |  |
+| disposable-keycard-blank | Disposable Keycard (Blank) | Thẻ trắng |
+| disposable-keycard-command | Disposable Keycard (Command) |  |
+| disposable-keycard-engineering | Disposable Keycard (Engineering) |  |
+| disposable-keycard-medical | Disposable Keycard (Medical) |  |
+| disposable-keycard-security | Disposable Keycard (Security) |  |
+| disposable-keycard-service | Disposable Keycard (Service) |  |
 | disposable-turbo-booster | Disposable Turbo Booster |  |
 | double-barrel-shotgun | Double Barrel Shotgun |  |
 | dream-cap | Dream Cap |  |
@@ -69,6 +78,7 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | evaporator | Evaporator |  |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
+| fillerweed | Fillerweed |  |
 | fillerweed-production-hydroponic-module | Fillerweed Production Hydroponic Module |  |
 | fish-scrap | Fish Scrap |  |
 | flashlight | Flashlight | Đèn pin |
@@ -78,9 +88,12 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | furnace-module-junk-processing | Furnace Module (Junk Processing) |  |
 | glass-cullet | Glass Cullet |  |
 | glass-shard | Glass Shard |  |
+| graft-tilapia | Graft Tilapia |  |
 | gunpowder | Gunpowder | Thuốc súng |
 | gutterflow-pellet | Gutterflow Pellet |  |
 | gutterflow-press | Gutterflow Press |  |
+| hacked-blank-keycard | Hacked Blank Keycard |  |
+| gutter-tilapia | Gutter Tilapia |  |
 | hatchet | Hatchet | Rìu |
 | heating-plate | Heating Plate |  |
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
@@ -120,6 +133,7 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | peat | Peat | Thịt hộp |
 | performance-module | Performance Module |  |
+| pilk | Pilk |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |
 | primers | Primers | Hạt nổ |
 | quality-module | Quality Module |  |
@@ -141,9 +155,11 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | stinger-smg | Stinger SMG |  |
 | storage-bay-expansion-kit | Storage Bay Expansion Kit |  |
 | storage-bay-extended | Storage Bay (Extended) |  |
+| sturgeon | Sturgeon | Cá tầm |
 | super-yeast | Super Yeast | Siêu Men |
 | sync-self-refilling-neuroactive-perfume | SYNC Self-Refilling Neuroactive Perfume | Nước hoa SYNC |
 | synthetic-yeast | Synthetic Yeast | Men Nhân tạo |
+| tilapia | Tilapia | Cá rô phi |
 | toolbox | Toolbox | Hộp đồ nghề |
 | underground-exchange-directive | Underground Exchange Directive | Chỉ Thị Giao Dịch Ngầm |
 | used-10mm-casings | Used 10mm Casings |  |
@@ -152,6 +168,7 @@ Hiện có 146 hình vật phẩm và 144 chân dung.
 | vial-of-nightmare-dust | Vial of Nightmare Dust |  |
 | water-drain | Water Drain |  |
 | water-faucet | Water Faucet |  |
+| water-filter | Water Filter | Lõi lọc nước |
 | water-purification-tablet | Water Purification Tablet |  |
 | water-purifier | Water Purifier | Máy Lọc Nước |
 | water-tank | Water Tank | Bồn Nước |

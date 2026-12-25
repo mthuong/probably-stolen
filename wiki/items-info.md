@@ -38,14 +38,23 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
 | bottle-printer | Máy | - | 100 | 2x3 | In chai nước ngay lập tức, 4 kJ cho chai nhỏ | Dr. Jackson | không |
 | brass-casings | Đạn và nguyên liệu làm đạn | - | 80 | 4x3 | Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr | Retired Gunsmith | không |
+| caffeine-pill | Hóa chất và thuốc | viên caffeine | 10 | - | Tính là 1 món giúp tỉnh táo. Ép từ 5 ml bột Caffeine khô bằng Chem Finisher | Petty Thief, Lower Level Vendor | không |
 | chem-finisher | Máy | - | 300 | 3x3 | Ép hóa chất thành viên, lọ, ống tiêm hoặc thuốc súng ngay, không cần điện | Retired Chemist | không |
 | chemical-equipment-module | Module và nâng cấp máy | Chem Module | 250 | 2x2 | Module cho máy hóa chất. Heating Plate: 1 cái lên 160 °C, 2 cái chỉnh được nhiệt | Retired Chemist, Dr. Jackson | không |
 | chemical-supplies-common | Hóa chất và thuốc | - | 50 | 3x2 | Gói hóa chất: cồn, Lipobond, axit, bazơ, lưu huỳnh, men xúc tác | Thief, Revolution Raider, Retired Chemist, Scavenger | không |
 | chemical-supplies-restricted | Hóa chất và thuốc | - | 100 | 3x2 | Gói hóa chất: 1 Saltpeter, 1 Reducing Agent, 2 N-Methylol Base | Revolution Raider, Retired Chemist | có |
 | cleaner-robot | Máy | - | 250 | 3x2 | Đặt trong Animal Cage để tự nhặt phân, không tốn điện | Retired Rat Rancher | - |
+| coffee-beans | Trồng trọt và chăn nuôi | Hạt cà phê, hạt cà phê | 28 | - | Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill | Shady Farmer, Retired Farmer | không |
 | crowbar | Dụng cụ | Xà beng | 75 | 6x1 | Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến | Lower Level Citizen, Scavenger | không |
+| cryptographic-desequencer | Máy | Desequencer | 350 | 3x3 | Biến 1 thẻ bất kỳ thành thẻ theo chip đang gắn, chip không mất | Dr. Jackson | - |
 | current-converter | Điện và tăng tốc | Bộ chuyển đổi điện | 300 | 1x2 | Thay pin, lấy điện lưới 1,5 cr/kJ | Dr. Jackson | không |
 | decker-heavy-smg | Súng | - | 200 | 7x3 | Súng 10mm, sát thương 60, chính xác 45, tin cậy 40, 8 khe mod | Lower Level Gunsmith, Upper Level Citizen | có |
+| disposable-keycard-blank | Dụng cụ | thẻ trắng | 15 | - | Thẻ trắng, bỏ vào Cryptographic Desequencer để làm thẻ có quyền | Dr. Jackson | - |
+| disposable-keycard-command | Dụng cụ | - | 125 | - | Mở được mọi ổ khóa thẻ, dùng 1 lần là mất | Thief | có |
+| disposable-keycard-engineering | Dụng cụ | - | 75 | - | Mở Engineering Foundry Supply Crate, dùng 1 lần là mất | Thief | có |
+| disposable-keycard-medical | Dụng cụ | - | 75 | - | Mở Medical Bay Supply Crate, dùng 1 lần là mất | Thief | có |
+| disposable-keycard-security | Dụng cụ | - | 100 | - | Mở Security Department Supply Crate và Evidence Locker, dùng 1 lần là mất | Thief, Lower Level Citizen | có |
+| disposable-keycard-service | Dụng cụ | - | 40 | - | Mở Service Department Supply Crate, dùng 1 lần là mất | Thief | có |
 | disposable-turbo-booster | Điện và tăng tốc | - | 35 | 3x2 | Làm xong ngay 1 chu kỳ máy, dùng 1 lần | - | không |
 | double-barrel-shotgun | Súng | Double Barrel | 100 | 7x2 | Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60 | Lower Level Gunsmith, Lower Level Citizen, Mercenary | có |
 | dream-cap | Trồng trọt và chăn nuôi | - | 23 | 1x2 | Nấm, nguyên liệu hóa chất, 97 kcal | Shady Farmer | có |
@@ -60,6 +69,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
 | evaporator | Máy | - | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
 | evaporator-solvent-recovery-module | Module và nâng cấp máy | - | 275 | 1x4 | Evaporator thu lại cồn. Quality +50%, điện +25% | Retired Chemist | không |
+| fillerweed | Trồng trọt và chăn nuôi | - | 11 | 1x2 | Rau trồng 1 đêm là thu, 150 kcal, trả lại 1-2 hạt mỗi vụ | - | - |
 | fillerweed-production-hydroponic-module | Module và nâng cấp máy | - | 115 | 1x4 | +4 Fillerweed mỗi vụ nhưng không trả hạt. Điện +25% | Retired Farmer, Dr. Jackson | không |
 | fish-scrap | Trồng trọt và chăn nuôi | - | 4 | - | Vụn cá, 100 kcal. Người không ăn được, cá ăn thịt và cá ăn tạp ăn được | - | - |
 | flashlight | Dụng cụ | Đèn pin | 40 | 3x1 | Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu | Dr. Jackson | không |
@@ -69,9 +79,12 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | furnace-module-junk-processing | Module và nâng cấp máy | - | 120 | 1x4 | Lò biến 6 Junk thành 4 Sắt Vụn | Dr. Jackson | không |
 | glass-cullet | Kim loại, phế liệu, đồ in 3D | - | 15 | 2x2 | Nguyên liệu in chai thủy tinh | Scavenger | không |
 | glass-shard | Kim loại, phế liệu, đồ in 3D | - | 2 | 3x1 | Nhặt ở bãi phế liệu, Recycler đổi 10 mảnh ra 1 Glass Cullet | Eleanor | không |
+| graft-tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nhạy chất thải gấp đôi. Cần 750 ml nước, trưởng thành sau 8 ngày | - | - |
 | gunpowder | Đạn và nguyên liệu làm đạn | Thuốc súng, thuốc súng | 90 | 2x3 | 60 lần dùng. Mỗi viên .22 SR tốn 2, 10mm tốn 3, 12 gauge tốn 4 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
 | gutterflow-pellet | Trồng trọt và chăn nuôi | - | 40 | 2x2 | Thức ăn cho cá, 4.000 kcal. Quá 25% khẩu phần thì thịt cá mất 75% giá | Retired Aquafarmer | không |
 | gutterflow-press | Máy | - | 300 | 2x3 | Lắp vào Máy Lọc Nước, ép chất thải hữu cơ thành thức ăn cá | Retired Aquafarmer | không |
+| hacked-blank-keycard | Dụng cụ | - | 400 | 2x2 | Lưu lượt mở khóa: mỗi Disposable Keycard chép vào thành 1 lượt, mỗi lượt mở 1 ổ | Dr. Jackson | không |
+| gutter-tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá chịu nước bẩn, hút kim loại nặng và hóa chất khỏi bể. Cần 750 ml nước, trưởng thành sau 10 ngày | - | - |
 | hatchet | Dụng cụ | Rìu | 55 | 4x2 | Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến | Lower Level Weapon Trader, Scavenger, Retired Farmer | không |
 | heating-plate | Máy | - | 250 | 3x3 | Đun tới 99 °C. 1 Chemical Equipment Module lên 160 °C, 2 cái chỉnh được nhiệt | Retired Chemist | không |
 | hydratech-micro-water-purifier | Nước | HydraTech Micro, HydraTech | 325 | 2x2 | Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L | Upper Level Citizen, Thief, Dr. Jackson | không |
@@ -104,13 +117,14 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | neural-core-module-uncapped | Module và nâng cấp máy | Neural Core (Uncapped) | 1500 | 2x2 | Tốc độ +200%, Quality +100%, điện gấp đôi | Hypertech Smuggler | có |
 | nightmare-cap | Trồng trọt và chăn nuôi | Nấm ảo mộng cực độc | 26 | 1x2 | Nấm độc, nguyên liệu Nightmare Dust | Shady Farmer | có |
 | node-medium | Module và nâng cấp máy | - | 50 | 1x2 | Khung gắn thêm, tăng chỉ số module kề bên | Dr. Jackson | không |
-| nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal, chủ yếu là nước và tinh bột | Hydroponic Farmer, Scavenger, Food Thief | không |
+| nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal, chủ yếu là nước và tinh bột | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |
 | nutrifruit-hydroponic-module | Module và nâng cấp máy | - | 150 | 1x4 | +1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10% | Retired Farmer, Dr. Jackson | không |
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |
 | overclock-module | Module và nâng cấp máy | Overclock | 100 | 2x2 | Tốc độ +36%, điện +44% | Thief, Dr. Jackson, Revolution Raider | không |
 | peacemaker-heavy-smg | Súng | - | 280 | 7x3 | Súng 10mm, sát thương 65, chính xác 50, tin cậy 65 | Revolution Raider, Security Requisition Officer, Upper Level Citizen | có |
 | peat | Trồng trọt và chăn nuôi | - | 25 | 2x2 | Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn | Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief | không |
 | performance-module | Module và nâng cấp máy | - | 70 | 2x2 | Tốc độ +16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
+| pilk | Trồng trọt và chăn nuôi | - | 16 | 2x3 | Hộp sữa, 600 kcal, rẻ nhất tính theo kcal | Food Thief, Lower Level Laborer, Petty Thief, Lower Level Trader, Scavenger | - |
 | plasma-cutter | Dụng cụ | Máy cắt Plasma | 80 | 1x4 | Tháo máy hỏng ra 4 Sắt Vụn | Scavenger, Retired Junker | không |
 | primers | Đạn và nguyên liệu làm đạn | Hạt nổ, hạt nổ | 50 | 3x2 | 1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
 | quality-module | Module và nâng cấp máy | - | 70 | 2x2 | Quality +8%, không tốn tốc độ hay điện | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
@@ -132,9 +146,11 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | stinger-smg | Súng | - | 170 | 7x3 | Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod | Lower Level Gunsmith, Mercenary | có |
 | storage-bay-expansion-kit | Kho chứa | - | 1000 | 2x2 | +2 tab cho Storage Bay, +1 cho bản Extended, tối đa 5 tab | Dr. Jackson | không |
 | storage-bay-extended | Kho chứa | - | 850 | 3x3 | Kho 17×10 ô | Dr. Jackson | không |
+| sturgeon | Trồng trọt và chăn nuôi | Cá tầm | - | - | Cá ăn thịt, cần 3.000 ml nước, trưởng thành sau 18 ngày, già từ ngày 80, không sinh sản | - | - |
 | super-yeast | Rượu | Siêu Men | 20 | 1x2 | Rượu BloomBerry ủ 1 đêm thay vì 4 | Retired Winemaker, Thief | không |
 | sync-self-refilling-neuroactive-perfume | Giấy tờ, quest, đồ đặc biệt | Nước hoa SYNC | 1000 | 2x3 | +15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần | Eleanor | không |
 | synthetic-yeast | Rượu | Men Nhân tạo | 8 | 1x2 | Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry | Petty Thief, Thief | có |
+| tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27 | - | - |
 | toolbox | Dụng cụ | Hộp đồ nghề | 150 | 4x3 | 3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9 | Dr. Jackson, Retired Junker | không |
 | underground-exchange-directive | Giấy tờ, quest, đồ đặc biệt | Chỉ Thị Giao Dịch Ngầm | - | 2x3 | Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh | - | - |
 | used-10mm-casings | Đạn và nguyên liệu làm đạn | - | 22 | 2x2 | Vỏ 10mm đã bắn, máy nạp đạn làm sạch được | Mercenary, Upper Level Citizen | không |
@@ -143,6 +159,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | vial-of-nightmare-dust | Hóa chất và thuốc | Nightmare Dust | 36 | 1x1 | Chất độc, làm bằng Chem Finisher | - | có |
 | water-drain | Nước | - | - | 8x2 | Đổ bỏ nước trong bình, có sẵn trong cửa hàng | - | - |
 | water-faucet | Nước | - | - | 10x5 | Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày | - | - |
+| water-filter | Nước | - | 25 | 1x2 | Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral | Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger | - |
 | water-purification-tablet | Nước | - | 6 | 1x1 | Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước | - | không |
 | water-purifier | Máy | Máy lọc, máy lọc, Máy Lọc Nước, Máy lọc nước, máy lọc nước, Water Purifier | 250 | 3x4 | Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91% | Retired Water Merchant, Dr. Jackson | không |
 | water-tank | Nước | Bồn Nước, bồn nước | 350 | 4x4 | Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L | Retired Water Merchant, Dr. Jackson | không |

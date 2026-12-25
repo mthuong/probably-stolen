@@ -95,6 +95,10 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Chưa rõ có truyền sang hạt thu hoạch không.
 - Gene Scanner dùng cho động vật.
 
+**Hạt cà phê = Coffee Beans** (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.
+- **Caffeine Pill** (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên `[tự tính]`.
+- **Hạng theo độ tinh khiết:** 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.
+
 ## Chăn nuôi
 
 **Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)** `[game]` tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.
@@ -107,11 +111,20 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.
 - Chuột Cống `[game]` tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 `[game]`, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới `[đoán]`. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) `[tự tính]`.
 - Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.
+- **Chuột ăn gì:** món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.
+- Giá theo 100 kcal `[tự tính]`: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.
+- Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.
 - Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.
 
 **Thịt chuột:** bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.
 - Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.
 - Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 `[tự tính]`. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn `[tự tính]`, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.
+
+**Nước nuôi cá:** bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.
+- Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.
+- Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.
+- Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.
+- Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.
 
 **Lươn (Eel):** chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.
 - Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được `[đoán]`. Không bắt buộc trộn.
@@ -195,6 +208,12 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 **Cadet Serpico:** đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất `[đoán]`. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.
 
 **John Smith:** mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.
+
+## Thẻ khóa
+
+**Hacked Blank Keycard:** 400 cr `[game]`, Dr. Jackson, không phải hàng cấm. 1 Disposable Keycard chép vào = 1 lượt = mở 1 ổ cùng loại; lượt Command mở mọi ổ. Cryptographic Desequencer cũng ghi lượt vào được, tooltip ghi thẻ chuyển sang ô ra của máy `[game]`. Wiki không ghi giới hạn lượt và thẻ có mất sau khi dùng không.
+- Disposable Keycard dùng 1 lần là mất: Service 40 cr, Engineering 75, Medical 75, Security 100, Command 125. Supply 40 cr không mở được thùng nào.
+- Cryptographic Desequencer (350 cr): chip giữ lại, thẻ trắng (15 cr) hay thẻ đã dùng đều làm nguyên liệu. Service 3 đêm, Engineering, Medical và Security 4, Command 5.
 
 ## Khác
 

@@ -159,11 +159,44 @@ def check_content(items, pages):
             errors.append(f"items-detail.md: {f} chưa có nội dung và chưa bài nào nhắc tới")
 
 
+FLOW_HEAD = re.compile(r"^## (xanh|lam|vàng|đỏ)(, bước)?: (.+)$")
+
+
+def read_flow(p, items, npcs):
+    """Sơ đồ có icon và tooltip. Cách viết xem mục Sơ đồ trong AGENTS.md."""
+    out = {"title": "", "lanes": []}
+    for n, l in enumerate(p.read_text().split("\n"), 1):
+        l = l.strip()
+        if not l:
+            continue
+        if l.startswith("# "):
+            out["title"] = l[2:]
+        elif m := FLOW_HEAD.match(l):
+            out["lanes"].append({"color": m[1], "step": bool(m[2]), "name": m[3], "nodes": [], "say": ""})
+        elif not out["lanes"]:
+            errors.append(f"diagrams/{p.name}:{n}: chưa có dòng ## nào")
+        elif l == "->":
+            out["lanes"][-1]["nodes"].append("->")
+        elif l.startswith("- "):
+            ic, sub, label = ([x.strip() for x in l[2:].split("|")] + ["", ""])[:3]
+            if not ic.startswith("? ") and ic.removeprefix("npc/") not in (npcs if ic.startswith("npc/") else items):
+                errors.append(f"diagrams/{p.name}:{n}: không có hình {ic}")
+            out["lanes"][-1]["nodes"].append({"id": ic, "sub": sub, "label": label})
+        elif l.startswith("> "):
+            out["lanes"][-1]["say"] += f"<p>{inline(l[2:])}</p>"
+        else:
+            errors.append(f"diagrams/{p.name}:{n}: dòng lạ: {l}")
+    if not out["title"]:
+        errors.append(f"diagrams/{p.name}: thiếu tiêu đề (# ...)")
+    return out
+
+
 def main():
     items, npcs = read_icons()
     read_info(items, npcs)
     read_detail(items)
     qa, used = [], set()
+    flows = {p.stem: read_flow(p, items, npcs) for p in sorted((ROOT / "wiki/diagrams").glob("*.md"))}
     for p in sorted((ROOT / "wiki/qa").glob("*.md")):
         _, head, body = p.read_text().split("---\n", 2)
         f = dict(l.split(": ", 1) for l in head.strip().split("\n"))
@@ -178,13 +211,13 @@ def main():
                 errors.append(f"{p.name}: không có hình {ic}")
         dia = split(f.get("sodo", ""))
         for d in dia:
-            if not (ROOT / f"wiki/diagrams/{d}.png").exists():
+            if d not in flows and not (ROOT / f"wiki/diagrams/{d}.png").exists():
                 errors.append(f"{p.name}: không có sơ đồ {d}")
         used |= set(dia)
         qa.append({"id": p.stem, "q": f.get("hoi"), "group": f.get("nhom"), "date": f.get("ngay"),
                    "icons": icons, "dia": dia, "diaNote": f.get("ghichu_sodo", ""),
                    "src": [source(s) for s in split(f.get("src", ""))], "html": md(body)})
-    orphan = {p.stem for p in (ROOT / "wiki/diagrams").glob("*.png")} - used
+    orphan = {p.stem for p in (ROOT / "wiki/diagrams").glob("*.*")} - used
     if orphan:
         errors.append(f"sơ đồ không câu nào dùng: {sorted(orphan)}")
     notes = []
@@ -194,7 +227,7 @@ def main():
     check_content(items, [x["html"] for x in qa + notes])
     if errors:
         sys.exit("LỖI\n" + "\n".join(errors))
-    data = {"groups": GROUPS, "itemGroups": ITEM_GROUPS, "qa": qa, "notes": notes, "items": items, "npcs": npcs}
+    data = {"groups": GROUPS, "itemGroups": ITEM_GROUPS, "qa": qa, "flows": flows, "notes": notes, "items": items, "npcs": npcs}
     (ROOT / "wiki/data.js").write_text("window.WIKI = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
     # Gắn mã theo nội dung, để trình duyệt không dùng lại bản cũ sau khi đăng.
     page = ROOT / "index.html"

@@ -86,6 +86,44 @@ Nguồn mặc định là `w:items/<tên file>`. Trang khác thì thêm dòng `s
 - **Cách lấy khác:** bãi phế liệu 0,3% mỗi lần lục, thùng hàng Engineering Foundry 50%.
 - **Dùng để:** phá đống rác cần dụng cụ. Xà beng gãy và ra 3 Electronic Parts (Common). Sawyer có lần xin một cái.
 
+## cryptographic-desequencer
+- **Dùng để:** làm Disposable Keycard, hoặc ghi thêm lượt vào Hacked Blank Keycard.
+- **Cách chạy:** gắn chip và bỏ vào 1 thẻ, thẻ trắng hay đã dùng đều được. Mất 3–5 đêm tùy chip.
+src: w:machines/cryptographic-desequencer
+
+## disposable-keycard-blank
+- **Dùng để:** nguyên liệu cho Cryptographic Desequencer, làm xong thì mất thẻ trắng.
+
+## disposable-keycard-command
+- **Dùng để:** mở mọi loại ổ khóa thẻ. Mở ổ đầu tiên là mất thẻ.
+- **Tự làm:** Cryptographic Desequencer có chip Command, mất 5 đêm.
+- **Lưu ý:** dùng lên Hacked Blank Keycard thì thành 1 lượt Command.
+
+## disposable-keycard-engineering
+- **Dùng để:** mở Engineering Foundry Supply Crate. Mở ổ đầu tiên là mất thẻ.
+- **Tự làm:** Cryptographic Desequencer có chip Engineering, mất 4 đêm.
+- **Lưu ý:** dùng lên Hacked Blank Keycard thì thành 1 lượt Engineering.
+
+## disposable-keycard-medical
+- **Dùng để:** mở Medical Bay Supply Crate. Mở ổ đầu tiên là mất thẻ.
+- **Tự làm:** Cryptographic Desequencer có chip Medical, mất 4 đêm.
+- **Lưu ý:** dùng lên Hacked Blank Keycard thì thành 1 lượt Medical.
+
+## disposable-keycard-security
+- **Dùng để:** mở Security Department Supply Crate và Evidence Locker. Mở ổ đầu tiên là mất thẻ.
+- **Tự làm:** Cryptographic Desequencer có chip Security, mất 4 đêm.
+- **Lưu ý:** dùng lên Hacked Blank Keycard thì thành 1 lượt Security.
+
+## disposable-keycard-service
+- **Dùng để:** mở Service Department Supply Crate. Mở ổ đầu tiên là mất thẻ.
+- **Tự làm:** Cryptographic Desequencer có chip Service, mất 3 đêm.
+- **Lưu ý:** dùng lên Hacked Blank Keycard thì thành 1 lượt Service.
+
+## hacked-blank-keycard
+- **Dùng để:** gom lượt mở khóa. Mỗi lượt mở 1 ổ cùng loại, lượt Command mở mọi ổ.
+- **Nạp lượt:** dùng Disposable Keycard lên nó, hoặc ghi bằng Cryptographic Desequencer.
+- **Lưu ý:** dùng lên một Hacked Blank Keycard khác thì chuyển hết lượt sang.
+
 ## hatchet
 - **Tự làm:** 3D Printer, 4 Scrap Metal và 1 3D Printing Filament ra 4 cái, cần chip x4 Hatchet.
 - **Cách lấy khác:** tủ tang vật An Ninh 12%, thùng hàng Service Dept 25%.
@@ -268,6 +306,11 @@ src: w:machines/animal-cage
 ## evaporator-solvent-recovery-module
 - **Dùng để:** gắn vào Evaporator để chỉ thu lại cồn, chất lượng cao hơn 50%, tốn thêm 25% điện. Hợp khi pha chế nhiều và muốn dùng lại cồn.
 
+## fillerweed
+- **Cách lấy:** trồng trong Hydroponic System, 1 đêm ra 4 cây lớn và 1 cây nhỏ. Hạt có ở Retired Farmer, mỗi lần ghé 2 hạt.
+- **Dùng để:** cho Rat ăn, thả rời hoặc trộn qua Livestock Feed Dispenser.
+- **Lưu ý:** trả lại 1 hạt, 50% thêm hạt thứ hai. Tốn 451 ml nước mỗi đêm.
+
 ## fillerweed-production-hydroponic-module
 - **Cách lấy khác:** cửa hàng Dr. Jackson 25%.
 - **Dùng để:** gắn vào Hydroponic System, thêm 4 Fillerweed mỗi vụ.
@@ -368,6 +411,10 @@ src: -
 ## fish-scrap
 - **Cách lấy:** Auto Butcher mổ cá, phần lẻ từ 25 kcal trở lên thành Fish Scrap.
 - **Dùng để:** cho cá ăn thịt và cá ăn tạp ăn.
+
+## pilk
+- **Cách lấy khác:** Commissary, 16 phiếu, thêm 2 hộp mỗi ngày.
+- **Dùng để:** đồ uống có 600 kcal. Trộn qua Livestock Feed Dispenser cho Rat ăn được `[đoán]`.
 
 ## peat
 - **Dùng để:** đồ ăn cho người. Soup Kitchen Coordinator hỏi mua 5 hộp.

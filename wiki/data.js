@@ -142,6 +142,63 @@ window.WIKI = {
    "html": "<p><strong>Không có bồn 50 L bán sẵn.</strong> Mua Bồn Nước 20 L (350 cr) rồi nâng lên bằng 15 Sắt Vụn. Tổng khoảng <strong>500 cr</strong>.</p>\n<ul><li><strong>Mua bồn:</strong> Dr. Jackson (50% cơ hội mỗi lần ghé) hoặc Retired Water Merchant. Bồn chiếm 4×4 ô.</li><li><strong>Nâng cấp:</strong> cầm vật liệu dùng thẳng lên bồn, tối đa 50 L.<ul><li>Sắt Vụn: +2 L mỗi miếng, 10 cr. Rẻ và dễ nhất.</li><li>Thỏi Kim Loại: +3–14 L tùy độ tinh khiết, 50 cr.</li></ul></li></ul>\n<p><strong>Không cần vội.</strong> Sậy Nước lọc 28% mỗi đêm dù bồn to hay nhỏ. Bồn lớn chỉ cho nhiều nước hơn mỗi mẻ.</p>\n<p><strong>Nguồn mâu thuẫn:</strong> Noobfeed ghi +8 L mỗi lần nâng. Ở đây theo wiki vì mới hơn.</p>"
   },
   {
+   "id": "ca-phe",
+   "q": "Hạt cà phê xay bằng Blender xong thì làm gì tiếp?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-25",
+   "icons": [
+    "coffee-beans",
+    "caffeine-pill",
+    "blender",
+    "heating-plate",
+    "evaporator",
+    "chem-finisher",
+    "chemical-supplies-common",
+    "chemical-equipment-module",
+    "hydroponic-system",
+    "npc/retired-chemist"
+   ],
+   "dia": [
+    "ca-phe"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/coffee-beans",
+     "label": "wikily.gg: coffee beans"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/coffee",
+     "label": "wikily.gg: coffee"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/caffeine-pill",
+     "label": "wikily.gg: caffeine pill"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/blender",
+     "label": "wikily.gg: blender"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/heating-plate",
+     "label": "wikily.gg: heating plate"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/evaporator",
+     "label": "wikily.gg: evaporator"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/chem-finisher",
+     "label": "wikily.gg: chem finisher"
+    }
+   ],
+   "html": "<p><strong>Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).</strong> Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.</p>\n<ol><li><strong>Xay</strong> bằng Blender, ra Coffee Bean Mush và Caffeine. Hao 35% nếu không gắn module.</li><li><strong>Đun</strong> trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush, giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.</li><li><strong>Làm khô</strong> bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.</li><li><strong>Ép</strong> bằng Chem Finisher, 5 ml ra 1 viên.</li></ol>\n<ul><li><strong>Đừng để quá 78 °C khi đang phản ứng:</strong> cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.</li><li><strong>Cồn:</strong> Chemical Supplies (Common) 50 cr có 2 chai nhỏ. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.</li><li><strong>Hạng thuốc:</strong> 75% Caffeine, ép bằng Chem Finisher không module (thêm 12% tạp chất) còn khoảng 66%, bán đúng giá <span class=\"tag tag-1\">tự tính</span>. Dưới 60% thì mất 45% giá trở lên.</li><li><strong>Lời hay không:</strong> mỗi hạt phải ra từ 3 viên (15 ml bột khô) mới hơn bán hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trồng lời hơn:</strong> 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi hạt xay ra bao nhiêu ml.</p>"
+  },
+  {
    "id": "chai-u-ruou",
    "q": "Muốn làm chai ủ rượu thì cần gì?",
    "group": "Rượu",
@@ -225,6 +282,61 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Vỏ đạn bằng đồng cỡ .22 SR.</strong> Một lần in ra 1 hộp dùng 15 lần, đủ cho 15 viên.</p>\n<ul><li><strong>Cách in:</strong> cắm chip vào Máy in 3D, cho <strong>3 Sắt Vụn</strong>, chờ 1 đêm. Không cần module.</li><li><strong>Dùng để:</strong> nạp đạn .22 SR thường, xuyên giáp (AP) hoặc không sát thương.</li><li><strong>Có đáng không:</strong> 3 Sắt Vụn khoảng 30 cr, hộp vỏ khoảng 80 cr. Chip 150 cr, mua một lần in mãi.</li></ul>"
+  },
+  {
+   "id": "chuot-an-gi",
+   "q": "Nuôi Chuột thì lấy gì cho ăn?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-25",
+   "icons": [
+    "rat",
+    "nutrifruit",
+    "fillerweed",
+    "pilk",
+    "peat",
+    "livestock-feed-dispenser",
+    "animal-cage",
+    "raw-meat-standard",
+    "morsel",
+    "gutterflow-pellet",
+    "npc/retired-rat-rancher",
+    "npc/retired-farmer"
+   ],
+   "dia": [
+    "chuot-an-gi"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/animal-husbandry/food",
+     "label": "wikily.gg: food"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/livestock-feed-dispenser",
+     "label": "wikily.gg: livestock feed dispenser"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/nutrifruit",
+     "label": "wikily.gg: nutrifruit"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/fillerweed",
+     "label": "wikily.gg: fillerweed"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/peat",
+     "label": "wikily.gg: peat"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/pilk",
+     "label": "wikily.gg: pilk"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/commissary",
+     "label": "wikily.gg: commissary"
+    }
+   ],
+   "html": "<p><strong>Cho ăn Nutrifruit là dễ nhất. Có Livestock Feed Dispenser thì trộn Peat cho rẻ.</strong> Món nào có kcal đều trộn được, trừ thịt chuột thì nên tránh.</p>\n<div class=\"table\"><table><thead><tr><th>Thức ăn</th><th>kcal</th><th>Giá</th><th>cr cho 100 kcal <span class=\"tag tag-1\">tự tính</span></th><th>Thả rời</th></tr></thead><tbody><tr><td>Pilk</td><td>600</td><td>16 cr</td><td>2,7</td><td>được <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Peat</td><td>800</td><td>25 cr</td><td>3,1</td><td>không, phải qua máy</td></tr><tr><td>Nutrifruit</td><td>300</td><td>12 cr</td><td>4</td><td>được</td></tr><tr><td>Fillerweed</td><td>150</td><td>11 cr</td><td>7,3, tự trồng thì gần như miễn phí</td><td>được</td></tr></tbody></table></div>\n<ol><li>Gắn Livestock Feed Dispenser vào ô có sẵn trên Animal Cage.</li><li>Bỏ thức ăn vào máy, bấm Blend, hoặc bật Auto Blend để máy tự trộn mỗi đêm (mặc định tắt).</li><li>Chưa có máy thì thả thức ăn thẳng vào lồng. Chuột đói dưới 75% sẽ ăn nguyên 1 món.</li></ol>\n<ul><li><strong>Muốn khỏi mua:</strong> trồng Fillerweed, 1 đêm ra 4 cây và trả lại 1–2 hạt. Nutrifruit gần như không trả hạt.</li><li><strong>Đừng cho ăn thịt chuột:</strong> dễ nhiễm prion, giảm vĩnh viễn 20% Tốc độ lớn, Miễn dịch và Tuổi thọ.</li><li><strong>Thức ăn cá</strong> như Gutterflow Pellet thì chuột không ăn.</li><li><strong>Đừng để đói:</strong> mức đói về 0 mà đêm sau vẫn 0 là chết. Dưới 80% (400/500) đã lớn chậm lại.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi con ăn bao nhiêu kcal một đêm. Kcal của Fillerweed cũng mâu thuẫn: trang món ghi 150, trang cây ghi 87.</p>"
   },
   {
    "id": "dan-10mm-ap",
@@ -503,6 +615,55 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Lắp vào Máy Lọc Nước để biến chất thải hữu cơ lọc ra thành thức ăn cho cá.</strong> Nó không làm nước sạch hơn. <span class=\"tag tag-0\">thấy trong game</span></p>\n<ul><li><strong>Cách lắp:</strong> cầm máy ép dùng thẳng lên Máy Lọc Nước. Mỗi máy lắp 1 cái, có thêm khay ra 6×4.</li><li><strong>Sản phẩm:</strong> Gutterflow Pellet, 40 cr mỗi bao đầy (4.000 kcal). Mỗi ml chất thải ra 20 kcal, tức 200 ml được 1 bao.</li><li><strong>Hoàn vốn:</strong> 300 cr bằng 7,5 bao, tức lọc ra 1,5 lít chất thải hữu cơ <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Có nên mua không</strong> <span class=\"tag tag-2\">đoán</span></p>\n<ul><li><strong>Nên:</strong> thường xuyên lọc nhiều nước rất bẩn, hoặc có nuôi cá.</li><li><strong>Không nên:</strong> nước đã gần sạch, hoặc đã lọc trước bằng Sậy Nước. Khi đó còn rất ít chất thải để ép.</li></ul>\n<p><strong>Cẩn thận khi cho cá ăn:</strong> quá 25% khẩu phần là viên này thì thịt cá thành Trash Grade, mất 75% giá và không còn là đồ ăn.</p>\n<p><strong>Mua ở đâu:</strong> Retired Aquafarmer và Retired Water Merchant lần nào ghé cũng mang. Dr. Jackson bán khi có nâng cấp Water Trading. Viên ép thì wiki chỉ ghi Merchant mua lại.</p>\n<p><strong>Chưa rõ:</strong> lắp rồi có tháo ra được không, có tốn thêm điện không, và nguồn nước nào nhiều chất thải hữu cơ nhất.</p>"
+  },
+  {
+   "id": "hacked-keycard",
+   "q": "Hacked Blank Keycard chép thẻ xong có dùng được nhiều lần không?",
+   "group": "Máy và module",
+   "date": "2026-12-25",
+   "icons": [
+    "hacked-blank-keycard",
+    "cryptographic-desequencer",
+    "disposable-keycard-blank",
+    "disposable-keycard-service",
+    "disposable-keycard-engineering",
+    "disposable-keycard-medical",
+    "disposable-keycard-security",
+    "disposable-keycard-command",
+    "npc/dr-jackson",
+    "npc/thief"
+   ],
+   "dia": [
+    "hacked-keycard"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hacked-blank-keycard",
+     "label": "wikily.gg: hacked blank keycard"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/cryptographic-desequencer",
+     "label": "wikily.gg: cryptographic desequencer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/ruined-machines/parts",
+     "label": "wikily.gg: parts"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-security",
+     "label": "wikily.gg: disposable keycard security"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-command",
+     "label": "wikily.gg: disposable keycard command"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-blank",
+     "label": "wikily.gg: disposable keycard blank"
+    }
+   ],
+   "html": "<p><strong>Không. Chép 1 thẻ chỉ được 1 lượt, mở được 1 ổ khóa.</strong> Muốn mở thêm thì phải nạp thêm lượt. Hacked Blank Keycard có lẽ không mất sau khi dùng <span class=\"tag tag-2\">đoán</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Nạp lượt bằng</th><th>Kết quả</th></tr></thead><tbody><tr><td>Dùng 1 Disposable Keycard lên nó</td><td>thẻ kia thành 1 lượt cùng loại</td></tr><tr><td>Cryptographic Desequencer có chip</td><td>máy ghi thêm lượt, chip không mất</td></tr><tr><td>Dùng Hacked Blank Keycard này lên cái khác</td><td>chuyển hết lượt sang</td></tr></tbody></table></div>\n<ul><li><strong>Mỗi lượt mở 1 ổ đúng loại.</strong> Lượt Command mở được mọi ổ.</li><li><strong>Có nên mua (400 cr)?</strong> Chép thẻ mua sẵn không lời thêm lượt nào. Chỉ đáng khi đã có Cryptographic Desequencer và chip, hoặc muốn gom nhiều thẻ vào một chỗ: nó không phải hàng cấm, còn thẻ có quyền thì có.</li><li><strong>Nếu chỉ để đỡ tiền thẻ trắng</strong> (15 cr một cái) thì phải làm khoảng 27 lượt mới hòa vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trả hàng Underground Exchange:</strong> để trong thùng rác qua đêm, nó trả bằng lượt đúng loại.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi giới hạn số lượt và máy mất mấy đêm để ghi 1 lượt. Làm thẻ thường mất 3–5 đêm tùy chip.</p>"
   },
   {
    "id": "hidden-stash",
@@ -1001,6 +1162,59 @@ window.WIKI = {
    "html": "<p><strong>Được, cây không chết.</strong> Sậy Nước miễn nhiễm ô nhiễm và lọc nước ngay từ đêm đầu.</p>\n<ul><li>Gen <em>Thanh Lọc Nước IV</em> bỏ 28% mỗi loại chất bẩn mỗi đêm <span class=\"tag tag-0\">thấy trong game</span>, kể cả vi sinh và kim loại nặng. Từ khoảng 85% lên 98,85% sau 7–8 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li>Mỗi lần thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li></ul>\n<p><strong>Lưu ý</strong></p>\n<ol><li>Tối đa <strong>98,85%</strong> với hạt này <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki là 99%. Muốn cao hơn phải qua Máy Lọc Nước.</li><li><strong>Không lọc khoáng chất.</strong></li><li>Mỗi đêm cây uống 20 ml.</li><li>Một hướng dẫn cũ khuyên thêm viên lọc hoặc đèn UV để diệt vi sinh. Wiki mới hơn nói Sậy Nước lọc được vi sinh. Nên đo lại sau vài đêm.</li></ol>"
   },
   {
+   "id": "nuoc-nuoi-ca",
+   "q": "Nuôi cá thì nên dùng nước nào?",
+   "group": "Nước",
+   "date": "2026-12-25",
+   "icons": [
+    "recirculating-aquaculture-system",
+    "water-filter",
+    "water-purifier",
+    "hydratech-micro-water-purifier",
+    "aquascan",
+    "sealed-water-ration-standard",
+    "moisture-farm",
+    "water-faucet",
+    "tilapia",
+    "gutter-tilapia",
+    "graft-tilapia",
+    "eel",
+    "sturgeon",
+    "npc/retired-aquafarmer"
+   ],
+   "dia": [
+    "nuoc-nuoi-ca"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture",
+     "label": "wikily.gg: aquaculture"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/recirculating-aquaculture-system",
+     "label": "wikily.gg: recirculating aquaculture system"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
+     "label": "wikily.gg: water grades and purification"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/cleaning-tools",
+     "label": "wikily.gg: cleaning tools"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/water-filter",
+     "label": "wikily.gg: water filter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gutter-tilapia",
+     "label": "wikily.gg: gutter tilapia"
+    }
+   ],
+   "html": "<p><strong>Đổ nước Basewater (98–99%) rồi gắn Water Filter vào bể là đủ.</strong> Wiki không ghi nước Pure giúp cá lớn nhanh hay thịt đắt hơn. Thứ hại cá là Organic Waste (chất thải hữu cơ).</p>\n<div class=\"table\"><table><thead><tr><th>Nước</th><th>Cả bể 12 L trị giá <span class=\"tag tag-1\">tự tính</span></th><th>Dùng nuôi cá</th></tr></thead><tbody><tr><td>Pure, từ 99,9%</td><td>960 cr</td><td>được, nhưng phí</td></tr><tr><td>High-Quality, 99–99,9%</td><td>720 cr</td><td>được, hợp với Graft Tilapia</td></tr><tr><td><strong>Basewater, 98–99%</strong></td><td>480 cr</td><td><strong>nên dùng</strong></td></tr><tr><td>Ghostwater, 96–98%</td><td>322 cr</td><td>đo bằng AquaScan trước</td></tr><tr><td>Rustwater, Gutterflow, dưới 96%</td><td>48–120 cr</td><td>lọc đã, trừ khi nuôi Gutter Tilapia</td></tr></tbody></table></div>\n<ul><li><strong>Ngưỡng hại:</strong> Organic Waste từ 3% thể tích bể (360 ml <span class=\"tag tag-1\">tự tính</span>) thì cá mất máu, 8% (960 ml <span class=\"tag tag-1\">tự tính</span>) thì chết. Basewater có tối đa 2% tạp chất nên luôn an toàn lúc mới đổ.</li><li><strong>Giữ nước sạch:</strong> cá thải mỗi đêm. Bể có 4 ô cho Water Filter (25 cr, Retired Aquafarmer bán), chỉ lọc vào đêm có điện.</li><li><strong>Đừng để mất điện:</strong> mỗi đêm mất điện cá mất 34% máu tối đa.</li><li><strong>Đủ nước:</strong> Tilapia 750 ml mỗi con, Eel 1.200 ml, Sturgeon 3.000 ml. Bể đầy nuôi tối đa 16 Tilapia, 10 Eel hoặc 4 Sturgeon <span class=\"tag tag-1\">tự tính</span>. Dưới một nửa lượng cần là chết hết.</li><li><strong>Graft Tilapia</strong> nhạy chất thải gấp đôi, nên dùng từ 99% <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Gutter Tilapia</strong> không bị chất thải làm hại, còn hút kim loại nặng và hóa chất khỏi bể.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi con thải bao nhiêu và lõi lọc được bao nhiêu mỗi đêm, cũng không ghi chlorine từ Water Purification Tablet có hại cá không. Nên thỉnh thoảng đo lại bằng AquaScan.</p>"
+  },
+  {
    "id": "nuoc-tinh-khiet",
    "q": "Muốn lọc nước tinh khiết thì làm sao?",
    "group": "Nước",
@@ -1492,6 +1706,442 @@ window.WIKI = {
    "html": "<p><strong>Chờ Scavenger, Petty Thief hoặc Lower Level Trader ghé quầy.</strong> Tên đầy đủ là <strong>ZeroChew Tab</strong>, giá gốc 8 cr. Không phải lần nào họ cũng có hàng.</p>\n<div class=\"table\"><table><thead><tr><th>Người bán</th><th>Phe</th><th>Có hàng thế nào</th></tr></thead><tbody><tr><td>Scavenger</td><td>Lower Levels</td><td>Thỉnh thoảng. Gamewith ghi số lượng 5–7 nhưng không rõ là số viên hay tổng số món mang theo</td></tr><tr><td>Petty Thief</td><td>Black Market</td><td>Thỉnh thoảng, 1 viên</td></tr><tr><td>Lower Level Trader</td><td>Lower Levels</td><td>Chỉ wikily ghi, không nói số lượng</td></tr><tr><td>Scav Addict</td><td></td><td>Rất hiếm, chỉ đổi lấy chất gây nghiện. Chỉ gamewith ghi</td></tr><tr><td>Eleanor</td><td></td><td>Hiếm, sớm nhất từ ngày 35. Chỉ gamewith ghi</td></tr></tbody></table></div>\n<p><strong>Không mua thì tìm ở đâu</strong></p>\n<ul><li>Bãi phế liệu: 0,4% mỗi lần tìm thành công.</li><li>Service Department Supply Crate: có thể ra ZeroChew, ngẫu nhiên. Chưa có hình thùng này.</li></ul>\n<p><strong>Dùng để làm gì:</strong> viên giảm thèm ăn, không phải hàng cấm. Wikily ghi Lower Level Worker đôi khi hỏi mua 3 món giúp tỉnh táo, và ZeroChew được tính là một món.</p>"
   }
  ],
+ "flows": {
+  "ca-phe": {
+   "title": "Hạt cà phê: xay xong thì làm viên Caffeine Pill",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": true,
+     "name": "1. Xay",
+     "nodes": [
+      {
+       "id": "coffee-beans",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "blender",
+       "sub": "không cần điện",
+       "label": ""
+      }
+     ],
+     "say": "<p>Ra Coffee Bean Mush (bã cà phê) và Caffeine. Hao 35% nếu không gắn module.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "2. Đun với cồn",
+     "nodes": [
+      {
+       "id": "? Mini Alcohol Bottle",
+       "sub": "cồn",
+       "label": ""
+      },
+      {
+       "id": "heating-plate",
+       "sub": "giữ 50–78 °C",
+       "label": ""
+      }
+     ],
+     "say": "<p>3 phần cồn : 4 phần Coffee Bean Mush. Tối đa 75% thành Caffeine.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "3. Làm khô",
+     "nodes": [
+      {
+       "id": "evaporator",
+       "sub": "300 ml mỗi đêm",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml thì máy ép mới nhận.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "4. Ép viên",
+     "nodes": [
+      {
+       "id": "chem-finisher",
+       "sub": "xong ngay",
+       "label": ""
+      },
+      {
+       "id": "caffeine-pill",
+       "sub": "10 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>5 ml ra 1 viên.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Lời hơn: trồng hạt",
+     "nodes": [
+      {
+       "id": "coffee-beans",
+       "sub": "1 hạt, 28 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "3 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "coffee-beans",
+       "sub": "8 hạt, 224 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Hạt chưa xay thì trồng hoặc bán. Làm viên chỉ hơn khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cần mua",
+     "nodes": [
+      {
+       "id": "chemical-supplies-common",
+       "sub": "có 2 chai cồn nhỏ",
+       "label": ""
+      },
+      {
+       "id": "chemical-equipment-module",
+       "sub": "2 cái để chỉnh nhiệt",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-chemist",
+       "sub": "bán máy và hóa chất",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không chỉnh nhiệt thì Heating Plate đun tới 99 °C, mà cồn bay hơi từ 78,37 °C.</p>"
+    }
+   ]
+  },
+  "chuot-an-gi": {
+   "title": "Cho Chuột ăn Nutrifruit, có máy trộn thì thêm Peat",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Thả rời được",
+     "nodes": [
+      {
+       "id": "nutrifruit",
+       "sub": "300 kcal, 12 cr",
+       "label": ""
+      },
+      {
+       "id": "fillerweed",
+       "sub": "150 kcal, 11 cr",
+       "label": ""
+      },
+      {
+       "id": "pilk",
+       "sub": "600 kcal, 16 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đặt trong lồng. Chuột đói dưới 75% thì ăn nguyên 1 món. Thả rời Pilk thì <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Trộn qua máy",
+     "nodes": [
+      {
+       "id": "peat",
+       "sub": "800 kcal, 25 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "livestock-feed-dispenser",
+       "sub": "bấm Blend",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "animal-cage",
+       "sub": "có ô gắn máy",
+       "label": ""
+      }
+     ],
+     "say": "<p>Peat chỉ ăn được cách này. Món thả rời cũng trộn được.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng cho ăn",
+     "nodes": [
+      {
+       "id": "raw-meat-standard",
+       "sub": "mổ từ chuột",
+       "label": ""
+      },
+      {
+       "id": "morsel",
+       "sub": "mổ từ chuột",
+       "label": ""
+      },
+      {
+       "id": "gutterflow-pellet",
+       "sub": "chuột không ăn",
+       "label": ""
+      }
+     ],
+     "say": "<p>Ăn thịt chuột dễ nhiễm prion, giảm vĩnh viễn 20% Tốc độ lớn, Miễn dịch và Tuổi thọ.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Lấy ở đâu",
+     "nodes": [
+      {
+       "id": "npc/retired-rat-rancher",
+       "sub": "máy trộn, Nutrifruit",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-farmer",
+       "sub": "hạt Fillerweed",
+       "label": ""
+      },
+      {
+       "id": "rat",
+       "sub": "đói 2 đêm ở mức 0 là chết",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "hacked-keycard": {
+   "title": "Chép 1 thẻ chỉ mở được 1 ổ khóa",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Chép thẻ",
+     "nodes": [
+      {
+       "id": "disposable-keycard-security",
+       "sub": "1 thẻ bất kỳ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hacked-blank-keycard",
+       "sub": "thêm 1 lượt",
+       "label": ""
+      }
+     ],
+     "say": "<p>1 thẻ thành 1 lượt cùng loại. 1 lượt mở 1 ổ, lượt Command mở được mọi ổ.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Ghi bằng máy",
+     "nodes": [
+      {
+       "id": "cryptographic-desequencer",
+       "sub": "cần có chip",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hacked-blank-keycard",
+       "sub": "thêm lượt",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chip không mất. Wiki không ghi máy mất mấy đêm để ghi 1 lượt.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Thẻ dùng 1 lần",
+     "nodes": [
+      {
+       "id": "disposable-keycard-service",
+       "sub": "40 cr, làm 3 đêm",
+       "label": "Service"
+      },
+      {
+       "id": "disposable-keycard-engineering",
+       "sub": "75 cr, làm 4 đêm",
+       "label": "Engineering"
+      },
+      {
+       "id": "disposable-keycard-medical",
+       "sub": "75 cr, làm 4 đêm",
+       "label": "Medical"
+      },
+      {
+       "id": "disposable-keycard-security",
+       "sub": "100 cr, làm 4 đêm",
+       "label": "Security"
+      },
+      {
+       "id": "disposable-keycard-command",
+       "sub": "125 cr, làm 5 đêm",
+       "label": "Command"
+      },
+      {
+       "id": "disposable-keycard-blank",
+       "sub": "15 cr, để làm thẻ",
+       "label": "Thẻ trắng"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Mua ở đâu",
+     "nodes": [
+      {
+       "id": "npc/dr-jackson",
+       "sub": "thẻ hack, thẻ trắng, máy",
+       "label": ""
+      },
+      {
+       "id": "npc/thief",
+       "sub": "thẻ 5 loại",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "nuoc-nuoi-ca": {
+   "title": "Nuôi cá: nước từ 98% trở lên là đủ",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nên dùng Basewater, 98–99%",
+     "nodes": [
+      {
+       "id": "water-purifier",
+       "sub": "lọc nước vòi",
+       "label": ""
+      },
+      {
+       "id": "hydratech-micro-water-purifier",
+       "sub": "lên 98% ngay",
+       "label": ""
+      },
+      {
+       "id": "sealed-water-ration-standard",
+       "sub": "750 ml",
+       "label": ""
+      }
+     ],
+     "say": "<p>Tạp chất tối đa 2%, luôn dưới mức hại cá (3%). Sạch hơn nữa chỉ tốn thêm tiền.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Đo trước Ghostwater, 96–98%",
+     "nodes": [
+      {
+       "id": "moisture-farm",
+       "sub": "850 ml mỗi đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "aquascan",
+       "sub": "đo Organic Waste",
+       "label": ""
+      }
+     ],
+     "say": "<p>Có thể tới 4% tạp chất. Organic Waste dưới 3% mới đổ.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng đổ thẳng dưới 96%",
+     "nodes": [
+      {
+       "id": "water-faucet",
+       "sub": "80–91,5%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Organic Waste từ 3% cá mất máu, từ 8% cá chết. Chỉ Gutter Tilapia chịu được.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Giữ nước sạch",
+     "nodes": [
+      {
+       "id": "recirculating-aquaculture-system",
+       "sub": "12 L, 5 kJ mỗi đêm",
+       "label": "Bể cá"
+      },
+      {
+       "id": "water-filter",
+       "sub": "4 ô trong bể",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-aquafarmer",
+       "sub": "bán lõi lọc",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cá thải ra nước mỗi đêm. Mất điện 1 đêm thì cá mất 34% máu và lõi ngừng lọc.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mỗi con cần",
+     "nodes": [
+      {
+       "id": "tilapia",
+       "sub": "750 ml",
+       "label": ""
+      },
+      {
+       "id": "gutter-tilapia",
+       "sub": "750 ml, chịu bẩn",
+       "label": ""
+      },
+      {
+       "id": "graft-tilapia",
+       "sub": "750 ml, kỵ bẩn gấp đôi",
+       "label": ""
+      },
+      {
+       "id": "eel",
+       "sub": "1.200 ml",
+       "label": ""
+      },
+      {
+       "id": "sturgeon",
+       "sub": "3.000 ml",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  }
+ },
  "notes": [
   {
    "title": "Tên Việt – Anh",
@@ -1511,11 +2161,11 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
-   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
+   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li><strong>Chuột ăn gì:</strong> món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.</li><li>Giá theo 100 kcal <span class=\"tag tag-1\">tự tính</span>: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.</li><li>Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Nước nuôi cá:</strong> bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.</p>\n<ul><li>Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.</li><li>Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.</li><li>Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.</li><li>Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
   },
   {
    "title": "Lò Luyện Kim",
@@ -1532,6 +2182,10 @@ window.WIKI = {
   {
    "title": "Nhân vật và quest",
    "html": "<p><strong>Lou</strong> (lời nhất: 2.250 cr và 1 quà)</p>\n<ol><li>Bán đồ cho Lou, rồi Call Security khi cô ấy còn ở quầy: 1.500 cr, Security +5.</li><li>Cất Republic Transmitter, đừng để trên quầy khi Lou ghé.</li><li>Bom đầu tiên là bom giả, bán hoặc vứt được <span class=\"tag tag-2\">đoán</span>.</li><li>Giữ nguyên mọi món trong Box of Toys. Thiếu món là bom thật nổ, thua game.</li><li>Bỏ Transmitter <strong>vào trong hộp</strong> trước khi Lou quay lại. Chọn 1 quà: Advanced Turbo Booster, Smuggler's Bay, Backpack (Small) hoặc 2 Module Bay Expansion Kit. Hôm sau nhận 750 cr.</li></ol>\n<p>Muốn lấy <strong>Storage Bay Expansion Kit</strong> thì không bỏ Transmitter vào hộp. Khoảng 1 tuần sau Lou giả thanh tra đòi đồ (500–1.500 cr tùy độ khó); đưa ít nhất một nửa, 2 ngày sau có kit, nhưng mất 750 cr. Đưa dưới một nửa thì bom nổ.</p>\n<p><strong>Eleanor:</strong> [Nộp lại ổ cứng để cứu mẹ cô ấy] là kết tốt, +300 cr. Tuồn tin cho báo thì mẹ cô ấy chết, đổi lại hạt Nutrifruit hết vô sinh. Cách nào cũng được Nước hoa SYNC.</p>\n<p><strong>Cadet Serpico:</strong> đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất <span class=\"tag tag-2\">đoán</span>. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.</p>\n<p><strong>John Smith:</strong> mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.</p>"
+  },
+  {
+   "title": "Thẻ khóa",
+   "html": "<p><strong>Hacked Blank Keycard:</strong> 400 cr <span class=\"tag tag-0\">thấy trong game</span>, Dr. Jackson, không phải hàng cấm. 1 Disposable Keycard chép vào = 1 lượt = mở 1 ổ cùng loại; lượt Command mở mọi ổ. Cryptographic Desequencer cũng ghi lượt vào được, tooltip ghi thẻ chuyển sang ô ra của máy <span class=\"tag tag-0\">thấy trong game</span>. Wiki không ghi giới hạn lượt và thẻ có mất sau khi dùng không.</p>\n<ul><li>Disposable Keycard dùng 1 lần là mất: Service 40 cr, Engineering 75, Medical 75, Security 100, Command 125. Supply 40 cr không mở được thùng nào.</li><li>Cryptographic Desequencer (350 cr): chip giữ lại, thẻ trắng (15 cr) hay thẻ đã dùng đều làm nguyên liệu. Service 3 đêm, Engineering, Medical và Security 4, Command 5.</li></ul>"
   },
   {
    "title": "Khác",
@@ -2016,6 +2670,18 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "caffeine-pill": {
+   "name": "Caffeine Pill",
+   "note": "",
+   "group": "Hóa chất và thuốc",
+   "price": "10",
+   "use": "Tính là 1 món giúp tỉnh táo. Ép từ 5 ml bột Caffeine khô bằng Chem Finisher",
+   "sell": "Petty Thief, Lower Level Vendor",
+   "illegal": "không",
+   "alias": [
+    "viên caffeine"
+   ]
+  },
   "chem-finisher": {
    "name": "Chem Finisher",
    "note": "",
@@ -2082,6 +2748,19 @@ window.WIKI = {
    "sell": "Retired Rat Rancher",
    "alias": []
   },
+  "coffee-beans": {
+   "name": "Coffee Beans",
+   "note": "Hạt cà phê",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "28",
+   "use": "Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill",
+   "sell": "Shady Farmer, Retired Farmer",
+   "illegal": "không",
+   "alias": [
+    "Hạt cà phê",
+    "hạt cà phê"
+   ]
+  },
   "crowbar": {
    "name": "Crowbar",
    "note": "Xà beng",
@@ -2098,6 +2777,23 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/crowbar",
     "label": "wikily.gg: crowbar"
+   }
+  },
+  "cryptographic-desequencer": {
+   "name": "Cryptographic Desequencer",
+   "note": "Máy giải mã thẻ",
+   "group": "Máy",
+   "price": "350",
+   "size": "3x3",
+   "use": "Biến 1 thẻ bất kỳ thành thẻ theo chip đang gắn, chip không mất",
+   "sell": "Dr. Jackson",
+   "alias": [
+    "Desequencer"
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> làm Disposable Keycard, hoặc ghi thêm lượt vào Hacked Blank Keycard.</li><li><strong>Cách chạy:</strong> gắn chip và bỏ vào 1 thẻ, thẻ trắng hay đã dùng đều được. Mất 3–5 đêm tùy chip.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/machines/cryptographic-desequencer",
+    "label": "wikily.gg: cryptographic desequencer"
    }
   },
   "current-converter": {
@@ -2123,6 +2819,97 @@ window.WIKI = {
    "sell": "Lower Level Gunsmith, Upper Level Citizen",
    "illegal": "có",
    "alias": []
+  },
+  "disposable-keycard-blank": {
+   "name": "Disposable Keycard (Blank)",
+   "note": "Thẻ trắng",
+   "group": "Dụng cụ",
+   "price": "15",
+   "use": "Thẻ trắng, bỏ vào Cryptographic Desequencer để làm thẻ có quyền",
+   "sell": "Dr. Jackson",
+   "alias": [
+    "thẻ trắng"
+   ],
+   "detail": "<ul><li><strong>Dùng để:</strong> nguyên liệu cho Cryptographic Desequencer, làm xong thì mất thẻ trắng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-blank",
+    "label": "wikily.gg: disposable keycard blank"
+   }
+  },
+  "disposable-keycard-command": {
+   "name": "Disposable Keycard (Command)",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "125",
+   "use": "Mở được mọi ổ khóa thẻ, dùng 1 lần là mất",
+   "sell": "Thief",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> mở mọi loại ổ khóa thẻ. Mở ổ đầu tiên là mất thẻ.</li><li><strong>Tự làm:</strong> Cryptographic Desequencer có chip Command, mất 5 đêm.</li><li><strong>Lưu ý:</strong> dùng lên Hacked Blank Keycard thì thành 1 lượt Command.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-command",
+    "label": "wikily.gg: disposable keycard command"
+   }
+  },
+  "disposable-keycard-engineering": {
+   "name": "Disposable Keycard (Engineering)",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "75",
+   "use": "Mở Engineering Foundry Supply Crate, dùng 1 lần là mất",
+   "sell": "Thief",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> mở Engineering Foundry Supply Crate. Mở ổ đầu tiên là mất thẻ.</li><li><strong>Tự làm:</strong> Cryptographic Desequencer có chip Engineering, mất 4 đêm.</li><li><strong>Lưu ý:</strong> dùng lên Hacked Blank Keycard thì thành 1 lượt Engineering.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-engineering",
+    "label": "wikily.gg: disposable keycard engineering"
+   }
+  },
+  "disposable-keycard-medical": {
+   "name": "Disposable Keycard (Medical)",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "75",
+   "use": "Mở Medical Bay Supply Crate, dùng 1 lần là mất",
+   "sell": "Thief",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> mở Medical Bay Supply Crate. Mở ổ đầu tiên là mất thẻ.</li><li><strong>Tự làm:</strong> Cryptographic Desequencer có chip Medical, mất 4 đêm.</li><li><strong>Lưu ý:</strong> dùng lên Hacked Blank Keycard thì thành 1 lượt Medical.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-medical",
+    "label": "wikily.gg: disposable keycard medical"
+   }
+  },
+  "disposable-keycard-security": {
+   "name": "Disposable Keycard (Security)",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "100",
+   "use": "Mở Security Department Supply Crate và Evidence Locker, dùng 1 lần là mất",
+   "sell": "Thief, Lower Level Citizen",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> mở Security Department Supply Crate và Evidence Locker. Mở ổ đầu tiên là mất thẻ.</li><li><strong>Tự làm:</strong> Cryptographic Desequencer có chip Security, mất 4 đêm.</li><li><strong>Lưu ý:</strong> dùng lên Hacked Blank Keycard thì thành 1 lượt Security.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-security",
+    "label": "wikily.gg: disposable keycard security"
+   }
+  },
+  "disposable-keycard-service": {
+   "name": "Disposable Keycard (Service)",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "40",
+   "use": "Mở Service Department Supply Crate, dùng 1 lần là mất",
+   "sell": "Thief",
+   "illegal": "có",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> mở Service Department Supply Crate. Mở ổ đầu tiên là mất thẻ.</li><li><strong>Tự làm:</strong> Cryptographic Desequencer có chip Service, mất 3 đêm.</li><li><strong>Lưu ý:</strong> dùng lên Hacked Blank Keycard thì thành 1 lượt Service.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/disposable-keycard-service",
+    "label": "wikily.gg: disposable keycard service"
+   }
   },
   "disposable-turbo-booster": {
    "name": "Disposable Turbo Booster",
@@ -2309,6 +3096,20 @@ window.WIKI = {
     "label": "wikily.gg: evaporator solvent recovery module"
    }
   },
+  "fillerweed": {
+   "name": "Fillerweed",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "11",
+   "size": "1x2",
+   "use": "Rau trồng 1 đêm là thu, 150 kcal, trả lại 1-2 hạt mỗi vụ",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng trong Hydroponic System, 1 đêm ra 4 cây lớn và 1 cây nhỏ. Hạt có ở Retired Farmer, mỗi lần ghé 2 hạt.</li><li><strong>Dùng để:</strong> cho Rat ăn, thả rời hoặc trộn qua Livestock Feed Dispenser.</li><li><strong>Lưu ý:</strong> trả lại 1 hạt, 50% thêm hạt thứ hai. Tốn 451 ml nước mỗi đêm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/fillerweed",
+    "label": "wikily.gg: fillerweed"
+   }
+  },
   "fillerweed-production-hydroponic-module": {
    "name": "Fillerweed Production Hydroponic Module",
    "note": "",
@@ -2440,6 +3241,13 @@ window.WIKI = {
     "label": "wikily.gg: glass shard"
    }
   },
+  "graft-tilapia": {
+   "name": "Graft Tilapia",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "use": "Cá nhạy chất thải gấp đôi. Cần 750 ml nước, trưởng thành sau 8 ngày",
+   "alias": []
+  },
   "gunpowder": {
    "name": "Gunpowder",
    "note": "Thuốc súng",
@@ -2474,6 +3282,29 @@ window.WIKI = {
    "use": "Lắp vào Máy Lọc Nước, ép chất thải hữu cơ thành thức ăn cá",
    "sell": "Retired Aquafarmer",
    "illegal": "không",
+   "alias": []
+  },
+  "hacked-blank-keycard": {
+   "name": "Hacked Blank Keycard",
+   "note": "",
+   "group": "Dụng cụ",
+   "price": "400",
+   "size": "2x2",
+   "use": "Lưu lượt mở khóa: mỗi Disposable Keycard chép vào thành 1 lượt, mỗi lượt mở 1 ổ",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Dùng để:</strong> gom lượt mở khóa. Mỗi lượt mở 1 ổ cùng loại, lượt Command mở mọi ổ.</li><li><strong>Nạp lượt:</strong> dùng Disposable Keycard lên nó, hoặc ghi bằng Cryptographic Desequencer.</li><li><strong>Lưu ý:</strong> dùng lên một Hacked Blank Keycard khác thì chuyển hết lượt sang.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hacked-blank-keycard",
+    "label": "wikily.gg: hacked blank keycard"
+   }
+  },
+  "gutter-tilapia": {
+   "name": "Gutter Tilapia",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "use": "Cá chịu nước bẩn, hút kim loại nặng và hóa chất khỏi bể. Cần 750 ml nước, trưởng thành sau 10 ngày",
    "alias": []
   },
   "hatchet": {
@@ -2950,7 +3781,7 @@ window.WIKI = {
    "price": "12",
    "size": "2x2",
    "use": "300 kcal, chủ yếu là nước và tinh bột",
-   "sell": "Hydroponic Farmer, Scavenger, Food Thief",
+   "sell": "Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher",
    "illegal": "không",
    "alias": []
   },
@@ -3047,6 +3878,21 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/performance-module",
     "label": "wikily.gg: performance module"
+   }
+  },
+  "pilk": {
+   "name": "Pilk",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "16",
+   "size": "2x3",
+   "use": "Hộp sữa, 600 kcal, rẻ nhất tính theo kcal",
+   "sell": "Food Thief, Lower Level Laborer, Petty Thief, Lower Level Trader, Scavenger",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> Commissary, 16 phiếu, thêm 2 hộp mỗi ngày.</li><li><strong>Dùng để:</strong> đồ uống có 600 kcal. Trộn qua Livestock Feed Dispenser cho Rat ăn được <span class=\"tag tag-2\">đoán</span>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/pilk",
+    "label": "wikily.gg: pilk"
    }
   },
   "plasma-cutter": {
@@ -3328,6 +4174,15 @@ window.WIKI = {
    "alias": [],
    "detail": "<ul><li><strong>Dùng để:</strong> cất đồ, 17×10 ô.</li><li><strong>Nâng cấp:</strong> mỗi Storage Bay Expansion Kit thêm 1 tab (bản thường được 2), tối đa 5 tab.</li></ul>"
   },
+  "sturgeon": {
+   "name": "Sturgeon",
+   "note": "Cá tầm",
+   "group": "Trồng trọt và chăn nuôi",
+   "use": "Cá ăn thịt, cần 3.000 ml nước, trưởng thành sau 18 ngày, già từ ngày 80, không sinh sản",
+   "alias": [
+    "Cá tầm"
+   ]
+  },
   "super-yeast": {
    "name": "Super Yeast",
    "note": "Siêu Men",
@@ -3366,6 +4221,13 @@ window.WIKI = {
    "alias": [
     "Men Nhân tạo"
    ]
+  },
+  "tilapia": {
+   "name": "Tilapia",
+   "note": "Cá rô phi",
+   "group": "Trồng trọt và chăn nuôi",
+   "use": "Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27",
+   "alias": []
   },
   "toolbox": {
    "name": "Toolbox",
@@ -3480,6 +4342,16 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
     "label": "wikily.gg: water grades and purification"
    }
+  },
+  "water-filter": {
+   "name": "Water Filter",
+   "note": "Lõi lọc nước",
+   "group": "Nước",
+   "price": "25",
+   "size": "1x2",
+   "use": "Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral",
+   "sell": "Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger",
+   "alias": []
   },
   "water-purification-tablet": {
    "name": "Water Purification Tablet",

@@ -115,9 +115,28 @@
   document.addEventListener("focusin", e => { const a = tipOf(e); if (a && !touch) showTip(a); });
   document.addEventListener("focusout", () => { if (!touch) hideTip(); });
   // Màn hình cảm ứng: chạm lần đầu hiện tooltip, chạm lần nữa mới mở trang.
-  document.addEventListener("click", e => { const a = tipOf(e); if (a && touch && a.matches(".it") && a !== tipFor) { e.preventDefault(); showTip(a); } });
+  document.addEventListener("click", e => { const a = tipOf(e); if (a && touch && a.matches(".it,.node") && a !== tipFor) { e.preventDefault(); showTip(a); } });
   addEventListener("keydown", e => { if (e.key === "Escape") hideTip(); });
   addEventListener("scroll", hideTip, {passive: true});
+
+  // Sơ đồ vẽ bằng icon thật, rê chuột vào món nào thì hiện tooltip của món đó.
+  const COLOR = {"xanh": "green", "lam": "blue", "vàng": "gold", "đỏ": "red"};
+  function flowNode(n) {
+    if (n === "->") return '<span class="arrow" aria-hidden="true"></span>';
+    const sub = n.sub ? `<span class="dim">${esc(n.sub)}</span>` : "";
+    if (n.id.startsWith("? ")) return `<span class="node"><span class="pic none">chưa có hình</span><b>${esc(n.id.slice(2))}</b>${sub}</span>`;
+    const i = icon(n.id);
+    return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;
+  }
+  function flowHtml(f) {
+    const lane = l => `<section class="lane${l.step ? " step" : ""}" style="--c:var(--${COLOR[l.color]})"><h3>${esc(l.name.replace(/–/g, "\u2060–\u2060"))}</h3><div class="nodes">${l.nodes.map(flowNode).join("")}</div>${l.say ? `<div class="say">${l.say}</div>` : ""}</section>`;
+    let h = "", open = false;
+    for (const l of f.lanes) {
+      if (l.step !== open) { h += open ? "</div>" : '<div class="steps">'; open = l.step; }
+      h += lane(l);
+    }
+    return `<div class="flow"><h2>${esc(f.title)}</h2><p class="dim">Rê chuột hoặc chạm vào hình để xem thông tin, bấm để mở trang của món.</p>${h}${open ? "</div>" : ""}</div>`;
+  }
 
   const pages = {
     "": () => `<h1>Hỏi đáp</h1><p class="dim">${W.qa.length} câu đã tra. Gõ vào ô tìm kiếm, không cần dấu.</p>` +
@@ -125,15 +144,16 @@
     "hoi": id => {
       const x = W.qa.find(q => q.id === id);
       if (!x) return null;
+      const flows = x.dia.filter(d => W.flows[d]), pngs = x.dia.filter(d => !W.flows[d]);
       return `<p class="dim"><a href="#/">Hỏi đáp</a> · ${x.group} · tra ngày ${x.date.split("-").reverse().join("/")}</p><h1>${esc(x.q)}</h1>
-        <ul class="strip">${x.icons.map(icon).map(i => `<li><a href="${i.href}" data-tip="${i.id}">${pic(i)}${esc(i.name)}</a></li>`).join("")}</ul>
+        ${flows.length ? flows.map(d => flowHtml(W.flows[d])).join("") : `<ul class="strip">${x.icons.map(icon).map(i => `<li><a href="${i.href}" data-tip="${i.id}">${pic(i)}${esc(i.name)}</a></li>`).join("")}</ul>`}
         <div class="answer">${x.html}</div>
-        ${x.dia.length ? "<h2>Sơ đồ</h2>" : ""}${x.dia.map(d => `<figure><a href="wiki/diagrams/${d}.png"><img src="wiki/diagrams/${d}.png" alt="Sơ đồ: ${esc(x.q)}"></a></figure>`).join("")}
+        ${pngs.length ? "<h2>Sơ đồ</h2>" : ""}${pngs.map(d => `<figure><a href="wiki/diagrams/${d}.png"><img src="wiki/diagrams/${d}.png" alt="Sơ đồ: ${esc(x.q)}"></a></figure>`).join("")}
         ${x.diaNote ? `<p class="dim">${esc(x.diaNote)}</p>` : ""}
         <h2>Nguồn</h2><ul class="src">${x.src.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a></li>`).join("")}</ul>`;
     },
     "so-do": () => `<h1>Sơ đồ</h1><p class="dim">Bấm vào để xem sơ đồ đầy đủ kèm câu trả lời.</p><div class="gallery">` +
-      W.groups.flatMap(g => W.qa.filter(x => x.group === g)).flatMap(x => x.dia.map(d => `<a href="#/hoi/${x.id}"><img src="wiki/diagrams/${d}.png" alt="" loading="lazy">${esc(x.q)}</a>`)).join("") + "</div>",
+      W.groups.flatMap(g => W.qa.filter(x => x.group === g)).flatMap(x => x.dia.map(d => `<a href="#/hoi/${x.id}">${W.flows[d] ? `<span class="thumb">${W.flows[d].lanes.flatMap(l => l.nodes).filter(n => n.id && !n.id.startsWith("? ")).slice(0, 8).map(n => pic(icon(n.id))).join("")}</span>` : `<img src="wiki/diagrams/${d}.png" alt="" loading="lazy">`}${esc(x.q)}</a>`)).join("") + "</div>",
     "ghi-chu": n => `<h1>Ghi chú</h1><p class="dim">Tóm tắt mọi thứ đã tra. Mặc định theo wiki hoặc guide, trừ chỗ có nhãn.</p>` +
       W.notes.map((s, i) => `<section class="note" id="n${i}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join(""),
     "vat-pham": s => iconPage("Vật phẩm, máy, module", all.filter(i => !i.npc), s),
@@ -184,7 +204,7 @@
     const [page = "", arg] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     if (page === "tim") { if (document.activeElement !== box) box.value = arg || ""; main.innerHTML = search(arg || ""); }
     else { box.value = ""; main.innerHTML = (pages[page] && pages[page](arg)) || '<h1>Không có trang này</h1><p><a href="#/">Về trang hỏi đáp</a></p>'; }
-    main.querySelectorAll(".answer,.note,.facts").forEach(decorate);
+    main.querySelectorAll(".answer,.note,.facts,.say").forEach(decorate);
     const tab = page === "hoi" ? "" : page;
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
