@@ -2,7 +2,7 @@
 hoi: Có Đĩa Dữ Liệu ADN rồi thì làm gì? Bỏ gì vào ô Mục Tiêu?
 nhom: Trồng trọt và gen
 ngay: 2026-12-20
-hinh: dream-cap-spores, npc/retired-farmer
+hinh: dna-data-disk, dna-manipulator, gene-scanner, dream-cap-spores, npc/retired-farmer
 sodo: dna-flow
 src: https://wikily.gg/probably-stolen/items, w:crafting-recipes
 ---

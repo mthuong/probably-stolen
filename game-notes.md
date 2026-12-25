@@ -46,7 +46,7 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 - **Module Programmer** (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).
 - **9 trait của module** (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.
   - Xếp hạng `[tự tính]`: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.
-- **Phễu:** 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.
+- **Phễu:** 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.
 
 ## Nước
 
@@ -169,7 +169,7 @@ Chip in 3D dùng mãi không mất:
 
 **Thuốc súng (Gunpowder)** (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.
 - 1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng `[tự tính]`.
-- **Than:** Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt.
+- **Than:** Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.
 - Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.
 - Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.
 

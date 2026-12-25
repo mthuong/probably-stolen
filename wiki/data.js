@@ -427,7 +427,7 @@ window.WIKI = {
      "label": "wikily.gg: 12 gauge ammunition"
     }
    ],
-   "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu có trong sơ đồ.</li><li><strong>Liberator</strong> không bán ở đâu, chỉ có khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
+   "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu hiện khi rê chuột vào hình.</li><li><strong>Liberator</strong> không bán ở đâu, chỉ có khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
   },
   {
    "id": "den-uv",
@@ -461,6 +461,9 @@ window.WIKI = {
    "group": "Trồng trọt và gen",
    "date": "2026-12-20",
    "icons": [
+    "dna-data-disk",
+    "dna-manipulator",
+    "gene-scanner",
     "dream-cap-spores",
     "npc/retired-farmer"
    ],
@@ -527,10 +530,9 @@ window.WIKI = {
     "energy-cell"
    ],
    "dia": [
-    "exch-answer",
-    "trade"
+    "exch-answer"
    ],
-   "diaNote": "Hai sơ đồ thuộc hai tuần khác nhau, ưu đãi tuần đổi vào thứ Hai. \"Hạt giống loại nào cũng được\" là đoán.",
+   "diaNote": "",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/items/underground-exchange-directive",
@@ -834,6 +836,7 @@ window.WIKI = {
    "date": "2026-12-19",
    "icons": [
     "npc/lou",
+    "republic-transmitter",
     "advanced-turbo-booster",
     "smugglers-bay",
     "backpack-small",
@@ -876,7 +879,7 @@ window.WIKI = {
    "dia": [
     "storage-kit"
    ],
-   "diaNote": "Trong sơ đồ, \"Lou trả hộp\" phải hiểu là \"Lou quay lại lấy hộp\".",
+   "diaNote": "",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/storylines/lou",
@@ -909,10 +912,9 @@ window.WIKI = {
     "used-22-sr-casings"
    ],
    "dia": [
-    "press-answer",
-    "conv-answer"
+    "press-answer"
    ],
-   "diaNote": "Món ở ô nguồn trong sơ đồ đầu ghi \"pin\", thật ra là bộ chuyển đổi điện.",
+   "diaNote": "",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/machines/ammo-reloading-press",
@@ -1058,8 +1060,8 @@ window.WIKI = {
     "neural-core-module-uncapped"
    ],
    "dia": [
-    "moisture-grid",
-    "moisture-pure"
+    "moisture-pure",
+    "moisture-grid"
    ],
    "diaNote": "",
    "src": [
@@ -1134,6 +1136,7 @@ window.WIKI = {
     "water-purifier"
    ],
    "dia": [
+    "nuoc-cong",
     "answer"
    ],
    "diaNote": "",
@@ -1233,7 +1236,7 @@ window.WIKI = {
    "dia": [
     "water-purify"
    ],
-   "diaNote": "Sơ đồ ghi \"lưới module 3×4\" là sai. 3×4 là kích thước của máy, còn lưới module là 7×5, lúc đầu dùng được 26 ô.",
+   "diaNote": "",
    "src": [
     {
      "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
@@ -1363,6 +1366,8 @@ window.WIKI = {
    "group": "Máy và module",
    "date": "2026-12-19",
    "icons": [
+    "intake-hopper",
+    "outlet-hopper",
     "npc/dr-jackson"
    ],
    "dia": [],
@@ -1373,7 +1378,7 @@ window.WIKI = {
      "label": "bloxodes.com: machines"
     }
    ],
-   "html": "<p><strong>Chúng tự chuyển đồ từ máy hoặc thùng này sang máy hoặc thùng khác vào ban đêm.</strong> Hai phễu đi thành cặp và không tự chế ra gì.</p>\n<ul><li><strong>Phễu nạp (Intake Hopper):</strong> hút đồ từ chỗ nó gắn vào, lọc theo loại bạn chọn, rồi gửi sang phễu xả đã liên kết.</li><li><strong>Phễu xả (Outlet Hopper):</strong> nhận đồ và đưa vào máy hoặc thùng ở đầu bên kia.</li></ul>\n<p><strong>Thứ tự chạy trong đêm</strong></p>\n<ul><li>Đặt chạy sớm: chuyển <strong>trước</strong> khi máy làm. Hợp để nạp nguyên liệu.</li><li>Không đặt chạy sớm: chuyển <strong>sau</strong> khi máy làm xong. Hợp để dọn sản phẩm.</li></ul>\n<p><strong>Thông số:</strong> 2×2 ô, không tốn điện, 300 cr mỗi cái (600 cr một cặp), Dr. Jackson bán từ ngày 21.</p>\n<p>Furnace, 3D Printer và Cryptographic Desequencer vốn đã tự đẩy đồ thừa ra quầy sau, kho, tủ trưng bày rồi quầy trước. Chỉ cần phễu khi muốn đồ đi tới đúng một chỗ.</p>\n<p><strong>Chưa rõ:</strong> cách liên kết hai phễu và chỉnh bộ lọc. Tên Việt ứng với Intake/Outlet là <span class=\"tag tag-2\">đoán</span>. Chưa có hình hai phễu.</p>"
+   "html": "<p><strong>Chúng tự chuyển đồ từ máy hoặc thùng này sang máy hoặc thùng khác vào ban đêm.</strong> Hai phễu đi thành cặp và không tự chế ra gì.</p>\n<ul><li><strong>Phễu nạp (Intake Hopper):</strong> hút đồ từ chỗ nó gắn vào, lọc theo loại bạn chọn, rồi gửi sang phễu xả đã liên kết.</li><li><strong>Phễu xả (Outlet Hopper):</strong> nhận đồ và đưa vào máy hoặc thùng ở đầu bên kia.</li></ul>\n<p><strong>Thứ tự chạy trong đêm</strong></p>\n<ul><li>Đặt chạy sớm: chuyển <strong>trước</strong> khi máy làm. Hợp để nạp nguyên liệu.</li><li>Không đặt chạy sớm: chuyển <strong>sau</strong> khi máy làm xong. Hợp để dọn sản phẩm.</li></ul>\n<p><strong>Thông số:</strong> 2×2 ô, không tốn điện, Dr. Jackson bán từ ngày 21.</p>\n<p>Furnace, 3D Printer và Cryptographic Desequencer vốn đã tự đẩy đồ thừa ra quầy sau, kho, tủ trưng bày rồi quầy trước. Chỉ cần phễu khi muốn đồ đi tới đúng một chỗ.</p>\n<p><strong>Giá mâu thuẫn:</strong> trang món trên wikily ghi 100 cr mỗi cái, lần tra trước ghi 300 cr. Xem giá trong game.</p>\n<p><strong>Chưa rõ:</strong> cách liên kết hai phễu và chỉnh bộ lọc. Tên Việt ứng với Intake/Outlet là <span class=\"tag tag-2\">đoán</span>.</p>"
   },
   {
    "id": "purifier-hay-moisture",
@@ -1422,6 +1427,7 @@ window.WIKI = {
     "neural-core-module-capped"
    ],
    "dia": [
+    "loc-lien-tuc",
     "loc-nhieu-may"
    ],
    "diaNote": "",
@@ -1547,10 +1553,12 @@ window.WIKI = {
     "gunpowder",
     "bottle-of-saltpeter",
     "bottle-of-sulfur",
-    "nutrifruit",
     "meal-cap",
+    "nutrifruit",
     "blender",
     "evaporator",
+    "energy-cell",
+    "aquascan",
     "heating-plate",
     "chemical-equipment-module",
     "chem-finisher",
@@ -1568,20 +1576,24 @@ window.WIKI = {
    "diaNote": "",
    "src": [
     {
-     "url": "https://wikily.gg/probably-stolen/items/gunpowder",
-     "label": "wikily.gg: gunpowder"
-    },
-    {
      "url": "https://wikily.gg/probably-stolen/chemistry",
      "label": "wikily.gg: chemistry"
     },
     {
-     "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
-     "label": "wikily.gg: bottle of saltpeter"
+     "url": "https://wikily.gg/probably-stolen/items/gunpowder",
+     "label": "wikily.gg: gunpowder"
     },
     {
-     "url": "https://wikily.gg/probably-stolen/items/bottle-of-sulfur",
-     "label": "wikily.gg: bottle of sulfur"
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/advanced-chemistry-manual",
+     "label": "wikily.gg: advanced chemistry manual"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/blender",
+     "label": "wikily.gg: blender"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/evaporator",
+     "label": "wikily.gg: evaporator"
     },
     {
      "url": "https://wikily.gg/probably-stolen/machines/heating-plate",
@@ -1590,9 +1602,17 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/machines/chem-finisher",
      "label": "wikily.gg: chem finisher"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
+     "label": "wikily.gg: bottle of saltpeter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-sulfur",
+     "label": "wikily.gg: bottle of sulfur"
     }
    ],
-   "html": "<p><strong>Trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist. Chỉ cần ít đạn thì mua sẵn 90 cr một nắm 60 lần dùng nhanh hơn.</p>\n<ol><li><strong>Mua đồ:</strong> Chemical Supplies (Restricted) 100 cr có 150 ml Saltpeter, Chemical Supplies (Common) 50 cr có 250 ml Lưu huỳnh. Retired Chemist ghé thứ Ba hằng tuần.</li><li><strong>Làm than:</strong> nung Plant Matter, Starch hoặc Sugar trong bình khô ở 130–150 °C, còn lại nửa thể tích. Trên 150 °C than cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt; 1 module thì lên thẳng 160 °C.</li><li><strong>Trộn:</strong> 150 ml Saltpeter, 30 ml Than, 20 ml Lưu huỳnh, được 200 ml <span class=\"tag tag-1\">tự tính</span>. Không đun, không lọc.</li><li><strong>Ép:</strong> 50 ml mỗi lần, ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<ul><li><strong>Lấy than từ đâu:</strong> xay Nutrifruit (nhiều tinh bột) hoặc Meal Cap (ra chất thực vật), rồi làm khô bằng Evaporator <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Lời hay không:</strong> một mẻ 200 ml ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất <span class=\"tag tag-1\">tự tính</span>.</li><li>Advanced Chemistry Manual (100 cr, Dr. Jackson) có công thức này trong game. Wiki không nói bắt buộc phải có sách.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>"
+   "html": "<p><strong>Nấu than, trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Chỉ cần ít đạn thì mua sẵn nhanh hơn: 90 cr một nắm 60 lần dùng.</p>\n<p><strong>Cho một mẻ 200 ml</strong> <span class=\"tag tag-1\">tự tính</span></p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Cần</th><th>Lấy từ</th></tr></thead><tbody><tr><td>Saltpeter</td><td>150 ml</td><td>1 Chemical Supplies (Restricted), 100 cr</td></tr><tr><td>Lưu huỳnh</td><td>20 ml</td><td>1 Chemical Supplies (Common), 50 cr, có 250 ml nên dùng được nhiều mẻ</td></tr><tr><td>Than</td><td>30 ml</td><td>nung 60 ml Plant Matter hoặc Starch đã khô</td></tr></tbody></table></div>\n<p><strong>Các bước</strong></p>\n<ol><li><strong>Mua đồ.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc nghề Chemist mới mua bán được hóa chất.</li><li><strong>Xay.</strong> Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Xay tới khi có hơn 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.<ul><li>Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.</li><li>Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.</li></ul></li><li><strong>Làm khô.</strong> Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.</li><li><strong>Nung thành than.</strong> Đặt bình khô lên Heating Plate gắn <strong>2 Chemical Equipment Module</strong>, chỉnh khoảng 140 °C. Than hình thành từ 130 °C, thể tích còn một nửa. Có than rồi thì tắt bếp.</li><li><strong>Trộn.</strong> Đổ 150 ml Saltpeter, 30 ml Than và 20 ml Lưu huỳnh vào một bình. Không đun, không lọc. Pipette đong được lượng nhỏ tới 0,05 ml.</li><li><strong>Ép.</strong> Bỏ bình vào Chem Finisher, chọn Gunpowder. Mỗi lần dùng 50 ml, nên ép được 4 lần, mỗi lần ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<p><strong>Hay hỏng ở đâu</strong></p>\n<ul><li><strong>Bình còn nước:</strong> nung không ra than.</li><li><strong>Quá 150 °C:</strong> than cháy, chỉ còn một phần tư thành Mineral. Heating Plate gắn 1 module sẽ lên thẳng 160 °C, không gắn thì chỉ tới 99 °C, nên cần đúng 2 module.</li><li><strong>Dùng Nutrifruit:</strong> muốn bỏ Protein thì thêm Acidic Solution bằng lượng Protein rồi lọc bằng Water Filter. Bước này không bắt buộc, làm <strong>trước khi</strong> trộn.</li></ul>\n<p><strong>Có lời không:</strong> một mẻ ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất. 2 Chemical Equipment Module tốn thêm 500 cr, nên khoảng 3 mẻ mới hoàn vốn riêng phần module <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Chưa rõ</strong></p>\n<ul><li>Wiki không ghi mỗi Meal Cap hay Nutrifruit xay ra bao nhiêu ml. Cứ xay từng ít một rồi xem số ml trong bình.</li><li>Wiki không ghi nung mất bao lâu, chỉ ghi chất lỏng phản ứng thêm 6 phút khi qua đêm.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>\n<p>Advanced Chemistry Manual (100 cr, Dr. Jackson) có hướng dẫn nấu than ngay trong game. Wiki không nói bắt buộc phải có sách.</p>"
   },
   {
    "id": "trait-module",
@@ -1707,6 +1727,305 @@ window.WIKI = {
   }
  ],
  "flows": {
+  "ammo": {
+   "title": "Đạn 10mm AP: in đầu đạn trước, rồi ép thành viên",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "1. In đầu đạn",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "300 cr, dùng mãi",
+       "label": "Chip 10mm AP Projectiles"
+      },
+      "+",
+      {
+       "id": "metal-ingot",
+       "sub": "1 thỏi mỗi lần in",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "qua 1 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "10mm-projectiles-ap",
+       "sub": "10–32 lần ép",
+       "label": ""
+      }
+     ],
+     "say": "<p>Máy in phải gắn Metal Printer Module và CNC Module. Thỏi Fair ra 14 lần ép.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "2. Ép đạn",
+     "nodes": [
+      {
+       "id": "10mm-projectiles-ap",
+       "sub": "1",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "brass-casings",
+       "sub": "1, cỡ 10mm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gunpowder",
+       "sub": "3",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "primers",
+       "sub": "1",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "36 công, 6 kJ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "10mm-ammunition-ap",
+       "sub": "1 viên",
+       "label": ""
+      }
+     ],
+     "say": "<p>Vừa một đêm.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Mua chip ở đâu",
+     "nodes": [
+      {
+       "id": "npc/retired-gunsmith",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cần nâng cấp Ammo Reloading và Giấy phép vũ khí II. Khách đặt súng đôi khi trả công bằng chip này.</p>"
+    }
+   ]
+  },
+  "animal-feces": {
+   "title": "Phân Động Vật: gần như là rác, nên dọn khỏi lồng",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Ba loại, đều 0 cr",
+     "nodes": [
+      {
+       "id": "animal-feces-small",
+       "sub": "chuột dưới 600 g",
+       "label": ""
+      },
+      {
+       "id": "animal-feces",
+       "sub": "600 g đến dưới 1 kg",
+       "label": ""
+      },
+      {
+       "id": "animal-feces-large",
+       "sub": "từ 1 kg",
+       "label": ""
+      }
+     ],
+     "say": "<p>Tan ra 10, 20 và 40 ml Organic Waste.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Dọn lồng",
+     "nodes": [
+      {
+       "id": "rat",
+       "sub": "thải phân ban đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "animal-cage",
+       "sub": "bẩn từ 1/4 là dễ bệnh",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "cleaner-robot",
+       "sub": "tự nhặt phân",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "electronic-parts-common",
+       "sub": "gắn vào để đốt phân",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-rat-rancher",
+       "sub": "bán Cleaner Robot",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Tận dụng, không đáng công",
+     "nodes": [
+      {
+       "id": "? Organic Waste",
+       "sub": "từ phân",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "? Mineral",
+       "sub": "1:40",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "chemical-supplies-common",
+       "sub": "có Catalytic Culture, 1:20",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bottle-of-saltpeter",
+       "sub": "1/4 lượng Organic Waste",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "gunpowder",
+       "sub": "thêm than, lưu huỳnh",
+       "label": ""
+      }
+     ],
+     "say": "<p>Ủ ở 20–40 °C. Một bãi nhỏ chỉ ra khoảng 2,5 ml Saltpeter <span class=\"tag tag-1\">tự tính</span>.</p>"
+    }
+   ]
+  },
+  "bloomberry": {
+   "title": "BloomBerry: ủ rượu là lời nhất",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1. Ủ rượu",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "1 quả",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "wine-bottle",
+       "sub": "750 ml nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "khoảng 100 cr",
+       "label": "BloomBerry Wine"
+      }
+     ],
+     "say": "<p>Để lâu thêm 3 cr mỗi đêm.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "2. Bán hoặc tự ăn",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "14 cr, 150 kcal",
+       "label": ""
+      },
+      {
+       "id": "npc/merchant",
+       "sub": "có mua lại",
+       "label": ""
+      }
+     ],
+     "say": "<p>Tự ăn không có buff. Wiki không ghi công dụng nào khác.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Tự trồng",
+     "nodes": [
+      {
+       "id": "bloomberry-seed",
+       "sub": "40 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "3 đêm, sau đó cứ 2 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bloomberry",
+       "sub": "6 quả",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng một nửa số lần thu hoạch trả lại hạt.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua ở đâu",
+     "nodes": [
+      {
+       "id": "npc/hydroponic-farmer",
+       "sub": "bán quả",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-winemaker",
+       "sub": "bán quả, ghé thứ Sáu",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-farmer",
+       "sub": "bán hạt",
+       "label": ""
+      },
+      {
+       "id": "npc/scavenger",
+       "sub": "bán hạt",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
   "ca-phe": {
    "title": "Hạt cà phê: xay xong thì làm viên Caffeine Pill",
    "lanes": [
@@ -1827,6 +2146,224 @@ window.WIKI = {
     }
    ]
   },
+  "casing": {
+   "title": "Vỏ đạn 10mm: in bằng Máy in 3D là rẻ nhất",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1. In, khoảng 40 cr",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "200 cr, dùng mãi",
+       "label": "Chip x14 10mm Brass Casings"
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "4 miếng",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "1 đêm, không cần module",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "14 lần ép",
+       "label": "Vỏ đạn 10mm"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "2. Rửa vỏ đã bắn",
+     "nodes": [
+      {
+       "id": "used-10mm-casings",
+       "sub": "22 cr mỗi nắm 10 vỏ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "80 công, 2 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "10–15 vỏ sạch",
+       "label": "Vỏ đạn 10mm"
+      }
+     ],
+     "say": "<p>Mua vỏ đã bắn của Mercenary hoặc Upper Level Citizen.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "3. Mua sẵn, đắt nhất",
+     "nodes": [
+      {
+       "id": "npc/retired-gunsmith",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "110 cr",
+       "label": "Vỏ đạn 10mm"
+      }
+     ],
+     "say": "<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>"
+    }
+   ]
+  },
+  "chip-answer": {
+   "title": "Chip này in ra vỏ đạn đồng .22 SR",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cách in",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "150 cr, dùng mãi",
+       "label": "Chip x15 .22 SR Brass Casings"
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "3 miếng, khoảng 30 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "1 đêm, không cần module",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "15 lần dùng, khoảng 80 cr",
+       "label": "Vỏ đạn .22 SR"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Dùng để nạp",
+     "nodes": [
+      {
+       "id": "22-sr-ammunition",
+       "sub": "thường",
+       "label": ""
+      },
+      {
+       "id": "22-sr-ammunition-ap",
+       "sub": "xuyên giáp",
+       "label": ""
+      },
+      {
+       "id": "22-sr-ammunition-non-lethal",
+       "sub": "không sát thương",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi viên cần 1 vỏ.</p>"
+    }
+   ]
+  },
+  "chip2-answer": {
+   "title": "Chip này in ra đầu đạn .22 SR không sát thương",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "1. In đầu đạn",
+     "nodes": [
+      {
+       "id": "3d-printer-chip-ammo",
+       "sub": "150 cr, dùng mãi",
+       "label": "Chip x80 .22 SR Non-Lethal"
+      },
+      "+",
+      {
+       "id": "3d-printing-filament",
+       "sub": "1 cuộn, khoảng 12 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "1 đêm, không cần module",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "22-sr-projectiles-non-lethal",
+       "sub": "đủ 80 viên",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "2. Ép đạn",
+     "nodes": [
+      {
+       "id": "22-sr-projectiles-non-lethal",
+       "sub": "1",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "brass-casings",
+       "sub": "1, cỡ .22 SR",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gunpowder",
+       "sub": "2",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "primers",
+       "sub": "1",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "22-sr-ammunition-non-lethal",
+       "sub": "1 viên",
+       "label": ""
+      }
+     ],
+     "say": "<p>Vỏ đạn in bằng chip .22 SR Brass Casings.</p>"
+    }
+   ]
+  },
   "chuot-an-gi": {
    "title": "Cho Chuột ăn Nutrifruit, có máy trộn thì thêm Peat",
    "lanes": [
@@ -1926,6 +2463,947 @@ window.WIKI = {
     }
    ]
   },
+  "dna-flow": {
+   "title": "Cài đặc tính trên đĩa vào hạt giống",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cách cài",
+     "nodes": [
+      {
+       "id": "dna-data-disk",
+       "sub": "ô Đĩa Đặc Tính",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "dream-cap-spores",
+       "sub": "ô Mục Tiêu",
+       "label": "Hạt giống cần chỉnh"
+      },
+      "->",
+      {
+       "id": "dna-manipulator",
+       "sub": "cần pin",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "dream-cap-spores",
+       "sub": "ô Đầu Ra",
+       "label": "Hạt đã có đặc tính"
+      }
+     ],
+     "say": "<p>Cài có thể thất bại, rê chuột lên hạt để xem. Tên các ô là <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Chưa có máy",
+     "nodes": [
+      {
+       "id": "npc/retired-farmer",
+       "sub": "mở khóa Plant Genetics",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "dna-manipulator",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gene-scanner",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "dna-data-disk",
+       "sub": "vài đĩa trắng",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mở khóa tốn 1.250 cr. Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
+    }
+   ]
+  },
+  "dreamcap-chain": {
+   "title": "Bào Tử Nấm Mộng Ảo ra nấm nào là tùy module",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Không gắn module",
+     "nodes": [
+      {
+       "id": "dream-cap-spores",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "dream-cap",
+       "sub": "23 cr, hàng cấm",
+       "label": ""
+      }
+     ],
+     "say": "<p>8 cây, khoảng 184 cr.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Gắn Nightmare",
+     "nodes": [
+      {
+       "id": "dream-cap-spores",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "dream-cap-nightmare-hydroponic-module",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "nightmare-cap",
+       "sub": "26 cr, hàng cấm nặng",
+       "label": ""
+      }
+     ],
+     "say": "<p>8 cây, khoảng 208 cr. Máy chậm 33%, tốn điện thêm 50%.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Gắn Neutralizer",
+     "nodes": [
+      {
+       "id": "dream-cap-spores",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "dream-cap-neutralizer-hydroponic-module",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "meal-cap",
+       "sub": "19 cr, hợp pháp",
+       "label": ""
+      }
+     ],
+     "say": "<p>8 cây, khoảng 152 cr. Mỗi module thêm 2 nấm. Gắn cả hai loại thì vẫn ra Meal Cap.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua ở đâu",
+     "nodes": [
+      {
+       "id": "npc/retired-farmer",
+       "sub": "3 bào tử mỗi lần ghé",
+       "label": ""
+      },
+      {
+       "id": "npc/shady-farmer",
+       "sub": "bán sẵn nấm",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "eleanor": {
+   "title": "Eleanor: nộp lại ổ cứng để cứu mẹ",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nộp lại ổ cứng",
+     "nodes": [
+      {
+       "id": "npc/eleanor",
+       "sub": "chào tạm biệt rồi đi hẳn",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mẹ Eleanor được thả, còn sống. Bạn được 300 cr.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Tuồn tin cho báo",
+     "nodes": [
+      {
+       "id": "npc/eleanor",
+       "sub": "vào Kháng chiến",
+       "label": ""
+      },
+      {
+       "id": "nutrifruit-seed",
+       "sub": "hết vô sinh",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mẹ Eleanor chết. Sau này Eleanor quay lại mua vũ khí.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Chọn gì cũng được",
+     "nodes": [
+      {
+       "id": "sync-self-refilling-neuroactive-perfume",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "exch-answer": {
+   "title": "Giao Dịch Ngầm: nhiều dòng đổi được trong cùng một đêm",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Luôn có: module",
+     "nodes": [
+      {
+       "id": "performance-module",
+       "sub": "2 module bất kỳ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "quality-module",
+       "sub": "1 cái ngẫu nhiên",
+       "label": "Module khác loại"
+      }
+     ],
+     "say": "<p>Không trùng loại đã bỏ vào.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Luôn có: đạn",
+     "nodes": [
+      {
+       "id": "22-sr-ammunition-non-lethal",
+       "sub": "2 nắm đạn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "peat",
+       "sub": "ít nhất 2 món",
+       "label": "Đồ ăn"
+      }
+     ],
+     "say": "<p>Đạn cấm thì được thêm.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Ưu đãi tuần: hạt giống",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "5 hạt",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "energy-cell",
+       "sub": "đầy điện",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đổi vào thứ Hai. Hạt loại nào cũng được là <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Ưu đãi tuần: ống tiêm",
+     "nodes": [
+      {
+       "id": "? Oxymore",
+       "sub": "2 ống",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Immunivax",
+       "sub": "1 ống",
+       "label": ""
+      }
+     ],
+     "say": "<p>Thấy ở một tuần khác với ưu đãi hạt giống.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Bắt buộc",
+     "nodes": [
+      {
+       "id": "underground-exchange-directive",
+       "sub": "xem các dòng đổi",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bỏ đồ vào Thùng Rác trước khi ngủ, trả Dịch vụ Vệ sinh và chừa chỗ trống. Đồ thừa bị dọn như rác.</p>"
+    }
+   ]
+  },
+  "furnace-purity": {
+   "title": "Thỏi Perfect: 2 Quặng và +200% Quality",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cần +200%",
+     "nodes": [
+      {
+       "id": "metal-ore",
+       "sub": "2 quặng, bậc gốc High",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "furnace",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "metal-ingot",
+       "sub": "1 thỏi Perfect",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cách rẻ nhất. Mỗi +100% Quality nâng 1 bậc.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cần +300%",
+     "nodes": [
+      {
+       "id": "metal-ore",
+       "sub": "1 quặng",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "1 miếng",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "furnace",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "metal-ingot",
+       "sub": "1 thỏi Perfect",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bậc gốc Fair.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cần +300%, module Blast",
+     "nodes": [
+      {
+       "id": "metal-ore",
+       "sub": "3 quặng, bậc gốc Fair",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "furnace",
+       "sub": "gắn Blast",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "metal-ingot",
+       "sub": "2 thỏi Perfect",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Cần +400%",
+     "nodes": [
+      {
+       "id": "scrap-metal",
+       "sub": "2 miếng, bậc gốc Low",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "furnace",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "metal-ingot",
+       "sub": "1 thỏi Perfect",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Flux",
+     "nodes": [
+      {
+       "id": "flux-smelting-agent-basic",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "flux-smelting-agent-advanced",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chỉ nâng thêm 1 bậc, không thay được Quality để lên Perfect. Thang bậc: Very Low, Low, Fair, High, Very High, Perfect.</p>"
+    }
+   ]
+  },
+  "glass-cullet": {
+   "title": "Glass Cullet: mua của Scavenger là nhanh và rẻ nhất",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mua thẳng",
+     "nodes": [
+      {
+       "id": "npc/scavenger",
+       "sub": "Lower Levels",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "glass-cullet",
+       "sub": "15 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Tái chế",
+     "nodes": [
+      {
+       "id": "junk",
+       "sub": "12–13 cái, khoảng 37 cr",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "glass-shard",
+       "sub": "wiki không ghi tỉ lệ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Recycler",
+       "sub": "225 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "glass-cullet",
+       "sub": "mỗi Junk khoảng 8%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Trung bình mất 3 đêm mới ra 1 cái <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua Recycler",
+     "nodes": [
+      {
+       "id": "npc/retired-junker",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Dùng để in 3D",
+     "nodes": [
+      {
+       "id": "glass-cullet",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "3d-printer-chip-x3-wine-bottle",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "3 chai",
+       "label": ""
+      }
+     ],
+     "say": "<p>Còn in được chai bia, ống ngắm và kính ngắm.</p>"
+    }
+   ]
+  },
+  "gunpowder": {
+   "title": "Thuốc súng: 15 Saltpeter, 3 Than, 2 Lưu huỳnh",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "1. Mua đồ",
+     "nodes": [
+      {
+       "id": "npc/retired-chemist",
+       "sub": "nâng cấp 1.000 cr",
+       "label": ""
+      },
+      {
+       "id": "chemical-supplies-restricted",
+       "sub": "có 150 ml Saltpeter",
+       "label": ""
+      },
+      {
+       "id": "chemical-supplies-common",
+       "sub": "có 250 ml Lưu huỳnh",
+       "label": ""
+      },
+      {
+       "id": "nutrifruit",
+       "sub": "12 cr, để nấu than",
+       "label": ""
+      }
+     ],
+     "say": "<p>Retired Chemist ghé thứ Ba hằng tuần.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "2. Xay",
+     "nodes": [
+      {
+       "id": "meal-cap",
+       "sub": "ra thẳng Plant Matter",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "nutrifruit",
+       "sub": "ra nước và tinh bột",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blender",
+       "sub": "gắn 1 bình chứa",
+       "label": ""
+      }
+     ],
+     "say": "<p>Xay tới khi có hơn 60 ml Plant Matter hoặc Starch, không tính nước. Không gắn module thì hao 35%.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "3. Làm khô",
+     "nodes": [
+      {
+       "id": "evaporator",
+       "sub": "bỏ bình vào, qua 1 đêm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "energy-cell",
+       "sub": "6 kJ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "aquascan",
+       "sub": "xem còn nước không",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi đêm bay tối đa 300 ml. Còn nước thì chạy thêm đêm nữa, vì bình phải khô hẳn mới ra than.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "4. Nung thành than",
+     "nodes": [
+      {
+       "id": "heating-plate",
+       "sub": "đặt 140 °C",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "chemical-equipment-module",
+       "sub": "2 cái để chỉnh nhiệt",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Than (Charcoal)",
+       "sub": "60 ml ra 30 ml",
+       "label": ""
+      }
+     ],
+     "say": "<p>Than hình thành từ 130 °C và cháy mất khi quá 150 °C. Có than rồi thì tắt bếp.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "5. Trộn nguội",
+     "nodes": [
+      {
+       "id": "bottle-of-saltpeter",
+       "sub": "150 ml, cả chai",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "? Than (Charcoal)",
+       "sub": "30 ml",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-sulfur",
+       "sub": "20 ml",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đổ chung một bình, được 200 ml <span class=\"tag tag-1\">tự tính</span>. Không đun, không lọc. Dùng Pipette để đong lượng nhỏ.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "6. Ép",
+     "nodes": [
+      {
+       "id": "chem-finisher",
+       "sub": "chọn Gunpowder, 50 ml mỗi lần",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "gunpowder",
+       "sub": "10–60 lần dùng",
+       "label": ""
+      }
+     ],
+     "say": "<p>200 ml ép được 4 lần. Càng tinh khiết càng nhiều lần dùng, dưới 45% thì máy từ chối.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "7. Dùng",
+     "nodes": [
+      {
+       "id": "gunpowder",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi viên .22 SR tốn 2 lần dùng, 10mm tốn 3, 12 gauge tốn 4.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Chỉ cần ít đạn",
+     "nodes": [
+      {
+       "id": "npc/retired-gunsmith",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "gunpowder",
+       "sub": "90 cr, 60 lần dùng",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mua sẵn nhanh hơn, không cần máy nào.</p>"
+    }
+   ]
+  },
+  "guns": {
+   "title": "Súng: Decker Heavy SMG đáng tiền nhất",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đạn .22 SR",
+     "nodes": [
+      {
+       "id": "liberator-3d-printed-pistol",
+       "sub": "40 cr, sát thương 15",
+       "label": ""
+      },
+      {
+       "id": "nestfire-compact",
+       "sub": "120 cr, sát thương 20",
+       "label": ""
+      },
+      {
+       "id": "stinger-smg",
+       "sub": "170 cr, sát thương 30",
+       "label": ""
+      }
+     ],
+     "say": "<p>Liberator không bán, chỉ có khi bắt đầu bằng nghề Gunsmith.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Đạn 10mm",
+     "nodes": [
+      {
+       "id": "ironcraft-10",
+       "sub": "160 cr, sát thương 30",
+       "label": ""
+      },
+      {
+       "id": "sentinel-mk-iii",
+       "sub": "200 cr, sát thương 30",
+       "label": ""
+      },
+      {
+       "id": "decker-heavy-smg",
+       "sub": "200 cr, sát thương 60",
+       "label": ""
+      },
+      {
+       "id": "peacemaker-heavy-smg",
+       "sub": "280 cr, sát thương 65",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đạn 12 gauge",
+     "nodes": [
+      {
+       "id": "double-barrel-shotgun",
+       "sub": "100 cr, sát thương 28",
+       "label": ""
+      },
+      {
+       "id": "rampart-dual-action-shotgun",
+       "sub": "310 cr, sát thương 85",
+       "label": ""
+      }
+     ],
+     "say": "<p>Rampart mạnh nhất. Double Barrel rẻ nhất trong các khẩu có bán.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đạn .45 AFP",
+     "nodes": [
+      {
+       "id": "lancewell-revolver",
+       "sub": "240 cr, sát thương 36",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không gắn được mod. Wiki chưa có trang cho đạn này.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Giá đạn",
+     "nodes": [
+      {
+       "id": "22-sr-ammunition",
+       "sub": "20 cr",
+       "label": ""
+      },
+      {
+       "id": "22-sr-ammunition-ap",
+       "sub": "26 cr",
+       "label": ""
+      },
+      {
+       "id": "22-sr-ammunition-non-lethal",
+       "sub": "14 cr",
+       "label": ""
+      },
+      {
+       "id": "10mm-ammunition",
+       "sub": "30 cr",
+       "label": ""
+      },
+      {
+       "id": "10mm-ammunition-ap",
+       "sub": "36 cr",
+       "label": ""
+      },
+      {
+       "id": "12-gauge-ammunition",
+       "sub": "40 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "gutterflow-press": {
+   "title": "Gutterflow Press: biến chất bẩn lọc ra thành thức ăn cho cá",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cách dùng",
+     "nodes": [
+      {
+       "id": "gutterflow-press",
+       "sub": "dùng thẳng lên máy",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "water-purifier",
+       "sub": "mỗi máy lắp 1 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "gutterflow-pellet",
+       "sub": "200 ml chất thải ra 1 bao",
+       "label": ""
+      }
+     ],
+     "say": "<p>Hoàn vốn sau khi lọc ra 1,5 lít chất thải hữu cơ <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua máy ép",
+     "nodes": [
+      {
+       "id": "npc/retired-aquafarmer",
+       "sub": "lần nào cũng mang",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-water-merchant",
+       "sub": "lần nào cũng mang",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "cần nâng cấp Water Trading",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Bán viên ép",
+     "nodes": [
+      {
+       "id": "npc/merchant",
+       "sub": "mua lại viên ép",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Cẩn thận",
+     "nodes": [],
+     "say": "<p>Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá. Nước đã gần sạch thì gần như không có gì để ép.</p>"
+    }
+   ]
+  },
   "hacked-keycard": {
    "title": "Chép 1 thẻ chỉ mở được 1 ổ khóa",
    "lanes": [
@@ -2022,6 +3500,759 @@ window.WIKI = {
       }
      ],
      "say": ""
+    }
+   ]
+  },
+  "john": {
+   "title": "John Smith: nên báo tiếp, được thêm khoảng 250 cr",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": true,
+     "name": "Lần 1",
+     "nodes": [
+      {
+       "id": "npc/john-smith",
+       "sub": "bị giữ 2 ngày",
+       "label": ""
+      },
+      {
+       "id": "security-wanted-list",
+       "sub": "125 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Sau đó quay lại mua đồ ăn ít hơn.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "Lần 2",
+     "nodes": [
+      {
+       "id": "npc/john-smith",
+       "sub": "bị báo lần nữa",
+       "label": ""
+      },
+      {
+       "id": "security-wanted-list",
+       "sub": "125 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đêm đó cửa hàng bị xịt sơn chữ \"JOHN SMITH\".</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "Sáng hôm sau",
+     "nodes": [
+      {
+       "id": "npc/john-smith",
+       "sub": "đứng đầu hàng khoe",
+       "label": ""
+      },
+      {
+       "id": "npc/security-officer",
+       "sub": "báo tội phá hoại, 125 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoản này chỉ có sau lần báo thứ 2.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mỗi lần báo đúng",
+     "nodes": [
+      {
+       "id": "incident-slip",
+       "sub": "nhận khi báo đúng",
+       "label": ""
+      }
+     ],
+     "say": "<p>Security +5. Báo John Smith không bao giờ bị tính là báo sai.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Dừng ở lần 1 nếu",
+     "nodes": [],
+     "say": "<p>Bạn cần uy tín Lower Levels, hoặc muốn giữ một khách mua đồ ăn.</p>"
+    }
+   ]
+  },
+  "loc-lien-tuc": {
+   "title": "Ra nước tinh khiết nhanh nhất: đừng để máy lọc nào trống",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": true,
+     "name": "1. Rút 5 L mỗi máy",
+     "nodes": [
+      {
+       "id": "water-tank",
+       "sub": "trồng Sậy Nước",
+       "label": ""
+      },
+      {
+       "id": "hydroreed-seed",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Làm ngay đêm đầu, không chờ cây lọc xong.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "2. Lọc tới 99,91%",
+     "nodes": [
+      {
+       "id": "water-purifier",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "refinement-module",
+       "sub": "4 cái là đủ 100 Quality",
+       "label": ""
+      },
+      {
+       "id": "overclock-module",
+       "sub": "thêm nếu còn chỗ",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "3. Xong thì rút tiếp",
+     "nodes": [
+      {
+       "id": "jug-of-water",
+       "sub": "lấy nước sạch đi",
+       "label": ""
+      },
+      {
+       "id": "water-tank",
+       "sub": "đổ bù nước bẩn",
+       "label": ""
+      }
+     ],
+     "say": "<p>Rút bao nhiêu thì đổ bù bấy nhiêu.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Nhanh nhất, là hàng cấm",
+     "nodes": [
+      {
+       "id": "neural-core-module-uncapped",
+       "sub": "1 cái mỗi máy",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "neural-core-module-capped",
+       "sub": "2 cái mỗi máy",
+       "label": ""
+      }
+     ],
+     "say": "<p>4 máy gắn Uncapped ra 10 L mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    }
+   ]
+  },
+  "lou-gifts": {
+   "title": "Lou: báo An ninh, rồi giấu máy phát vào hộp đồ chơi",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": true,
+     "name": "1. Báo An ninh",
+     "nodes": [
+      {
+       "id": "npc/lou",
+       "sub": "còn ở quầy",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bán đồ cho Lou rồi bấm Call Security. Được 1.500 cr và Security +5.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "2. Cất máy phát",
+     "nodes": [
+      {
+       "id": "republic-transmitter",
+       "sub": "Operative đưa hôm sau",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đừng để trên quầy khi Lou ghé.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "3. Giấu vào hộp",
+     "nodes": [
+      {
+       "id": "? Box of Toys",
+       "sub": "giữ đủ mọi món",
+       "label": ""
+      },
+      {
+       "id": "republic-transmitter",
+       "sub": "bỏ vào trong hộp",
+       "label": ""
+      }
+     ],
+     "say": "<p>Thiếu món là bom thật nổ, thua game.</p>"
+    },
+    {
+     "color": "lam",
+     "step": true,
+     "name": "4. Lou lấy hộp",
+     "nodes": [
+      {
+       "id": "npc/lou",
+       "sub": "bị bắt",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bạn chọn 1 quà. Hôm sau Operative trả 750 cr.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Chọn 1 quà",
+     "nodes": [
+      {
+       "id": "advanced-turbo-booster",
+       "sub": "chạy nhiều máy",
+       "label": ""
+      },
+      {
+       "id": "smugglers-bay",
+       "sub": "hay thiếu tiền",
+       "label": ""
+      },
+      {
+       "id": "backpack-small",
+       "sub": "6×6 ô",
+       "label": ""
+      },
+      {
+       "id": "module-bay-expansion-kit",
+       "sub": "được 2 cái",
+       "label": ""
+      }
+     ],
+     "say": "<p>Gợi ý riêng, nguồn không xếp hạng.</p>"
+    }
+   ]
+  },
+  "lou": {
+   "title": "Bom giả của Lou: bán đi cho trống chỗ",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Bán hoặc vứt đều được",
+     "nodes": [
+      {
+       "id": "npc/lou",
+       "sub": "lén đặt trong thùng đồ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "armed-plastic-explosive",
+       "sub": "rỗng, chiếm 3×3 ô",
+       "label": ""
+      }
+     ],
+     "say": "<p>Có nhãn \"Giảm giá xả hàng tồn\" nên rao bán được <span class=\"tag tag-0\">thấy trong game</span>. Bỏ đi có an toàn không thì chưa nguồn nào xác nhận <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng nhầm",
+     "nodes": [
+      {
+       "id": "? Box of Toys",
+       "sub": "giữ nguyên mọi món",
+       "label": ""
+      }
+     ],
+     "say": "<p>Hộp này phải giữ cho tới khi Lou quay lại.</p>"
+    }
+   ]
+  },
+  "mo-thit-chuot": {
+   "title": "Máy Mổ Thịt Tự Động: để từ 400 g",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cách cài",
+     "nodes": [
+      {
+       "id": "auto-butcher",
+       "sub": "chọn Cân nặng, từ 400 g",
+       "label": ""
+      },
+      {
+       "id": "animal-cage",
+       "sub": "có ô gắn máy",
+       "label": ""
+      },
+      {
+       "id": "rat",
+       "sub": "giữ 2 cái 1 đực",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bật cả ba nút: chừa con mang thai, tiêu hủy con ốm, tiêu hủy con nhiễm prion.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Mổ ở 200 g, 65 cr",
+     "nodes": [
+      {
+       "id": "raw-meat-small",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Mổ ở 350 g, 110 cr",
+     "nodes": [
+      {
+       "id": "raw-meat-small",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "morsel",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "small-morsel",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mổ ở 400 g, 159 cr",
+     "nodes": [
+      {
+       "id": "raw-meat-standard",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Hợp khi lồng chật. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mổ ở 600 g, 224 cr",
+     "nodes": [
+      {
+       "id": "raw-meat-standard",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "raw-meat-small",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Hợp khi lồng còn trống nhiều. Phải đạt trước ngày 9 mới lời hơn <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua máy",
+     "nodes": [
+      {
+       "id": "npc/retired-rat-rancher",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "module-programmer": {
+   "title": "Module Programmer: đổi trait của module, ra ngẫu nhiên",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cách dùng",
+     "nodes": [
+      {
+       "id": "energy-cell",
+       "sub": "ô trái, 24 kJ mỗi đêm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "performance-module",
+       "sub": "ô giữa",
+       "label": "Module cần đổi"
+      },
+      "->",
+      {
+       "id": "module-programmer",
+       "sub": "1 charge mỗi đêm, tối đa 6",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bấm Rewrite Module Trait tốn 1 charge. Slot NONE thì được thêm một trait mới.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Trait tốt",
+     "nodes": [],
+     "say": "<p>Premium (chỉ số ×1,2), Top Mount (+20% khi chạm mép trên), Side Mount (+20% khi chạm mép trái), Receiver (+10% mỗi Node kề bên), Support Node (chỉ Node có, lấy 20% chỉ số module bên cạnh).</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Có đánh đổi",
+     "nodes": [],
+     "say": "<p>Learning Algorithm (từ 0, mỗi lần chạy +1, tối đa ×2), Negative Feedback (×1,25, nhận 25% chỉ số âm kề bên), Degrading (×2, mỗi lần chạy trừ 1), Overcharged (×2, mỗi lần chạy 10% hỏng).</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Trait xấu",
+     "nodes": [],
+     "say": "<p>Inferior (chỉ số ×0,8).</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua ở đâu",
+     "nodes": [
+      {
+       "id": "npc/dr-jackson",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/rare-merchant",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/thief",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "moisture-pure": {
+   "title": "Moisture Farm ra thẳng Pure: cần đủ 150 Quality",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Không gắn module",
+     "nodes": [
+      {
+       "id": "moisture-farm",
+       "sub": "850 ml, 6 kJ mỗi đêm",
+       "label": ""
+      }
+     ],
+     "say": "<p>Ra Ghostwater, khoảng 23 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "6 Refinement, 600 cr",
+     "nodes": [
+      {
+       "id": "refinement-module",
+       "sub": "6 cái",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "module-bay-expansion-kit",
+       "sub": "ít nhất 1 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "moisture-farm",
+       "sub": "442 ml, 11,4 kJ",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 35 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Hàng cấm, 1.700 cr",
+     "nodes": [
+      {
+       "id": "refinement-module",
+       "sub": "2 cái",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "neural-core-module-uncapped",
+       "sub": "1 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "moisture-farm",
+       "sub": "2.414 ml, 13,8 kJ",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 193 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Hàng cấm, 1.750 cr",
+     "nodes": [
+      {
+       "id": "neural-core-module-capped",
+       "sub": "1 cái",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "neural-core-module-uncapped",
+       "sub": "1 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "moisture-farm",
+       "sub": "3.400 ml, 18 kJ",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 272 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Hàng cấm, 750 cr",
+     "nodes": [
+      {
+       "id": "neural-core-module-capped",
+       "sub": "3 cái, hiếm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "moisture-farm",
+       "sub": "3.400 ml, 24 kJ",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 272 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+    }
+   ]
+  },
+  "nightmare-cap": {
+   "title": "Nightmare Cap: bán thẳng, hoặc chế thành Nightmare Dust",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Bán thẳng, 26 cr",
+     "nodes": [
+      {
+       "id": "nightmare-cap",
+       "sub": "hàng cấm cấp cao",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/lower-level-chemist",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/pharmacist",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/ashish",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/shady-merchant",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/odin-haraldsson",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Chế thành chất độc",
+     "nodes": [
+      {
+       "id": "nightmare-cap",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blender",
+       "sub": "xay",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "ngâm 5 Alcohol, từ 40 °C",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "chem-finisher",
+       "sub": "4 ml mỗi lọ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "vial-of-nightmare-dust",
+       "sub": "36 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chưa rõ một cây ra bao nhiêu ml, nên chưa biết có lời hơn bán thô không.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Có thêm nấm",
+     "nodes": [
+      {
+       "id": "npc/shady-farmer",
+       "sub": "bán sẵn",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "dream-cap-spores",
+       "sub": "trồng",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "dream-cap-nightmare-hydroponic-module",
+       "sub": "không gắn Neutralizer",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cất ở đâu",
+     "nodes": [
+      {
+       "id": "smugglers-bay",
+       "sub": "kiểm tra không thấy",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "nuoc-cong": {
+   "title": "Nước cống trồng Sậy Nước được, cây không chết",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Lọc bằng cây",
+     "nodes": [
+      {
+       "id": "? Nước cống",
+       "sub": "khoảng 85%",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "hydroreed-seed",
+       "sub": "trả lại hạt khi thu",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "bỏ 28% chất bẩn mỗi đêm",
+       "label": ""
+      }
+     ],
+     "say": "<p>Lên 98,85% sau 7–8 đêm <span class=\"tag tag-1\">tự tính</span>, đó cũng là mức tối đa của hạt này.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Muốn sạch hơn",
+     "nodes": [
+      {
+       "id": "water-purifier",
+       "sub": "lọc tiếp phần còn lại",
+       "label": ""
+      }
+     ],
+     "say": "<p>Sậy Nước không lọc khoáng chất, muốn trên 98,85% phải qua máy.</p>"
     }
    ]
   },
@@ -2140,6 +4371,1250 @@ window.WIKI = {
      "say": ""
     }
    ]
+  },
+  "nuoi-luon": {
+   "title": "Nuôi Lươn: thả thịt sống thẳng vào bể",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Thả rời được",
+     "nodes": [
+      {
+       "id": "raw-meat-small",
+       "sub": "550 kcal",
+       "label": ""
+      },
+      {
+       "id": "raw-meat-standard",
+       "sub": "1.200 kcal",
+       "label": ""
+      },
+      {
+       "id": "morsel",
+       "sub": "275 kcal",
+       "label": ""
+      },
+      {
+       "id": "small-morsel",
+       "sub": "140 kcal",
+       "label": ""
+      },
+      {
+       "id": "fish-scrap",
+       "sub": "100 kcal",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không cần trộn. Raw Meat (Standard) là <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Trộn, không bắt buộc",
+     "nodes": [
+      {
+       "id": "raw-meat-small",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "livestock-feed-dispenser",
+       "sub": "tự cho ăn mỗi đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "recirculating-aquaculture-system",
+       "sub": "bể cá",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đáng mua khi nuôi nhiều.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng thả Peat",
+     "nodes": [
+      {
+       "id": "peat",
+       "sub": "đồ hộp",
+       "label": ""
+      }
+     ],
+     "say": "<p>Thả rời thì cá không ăn. Trộn qua máy có tính là thịt không thì chưa rõ, nên thử 1 hộp.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cần có",
+     "nodes": [
+      {
+       "id": "eel",
+       "sub": "chỉ ăn thịt",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-aquafarmer",
+       "sub": "bán máy trộn, lươn non",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "bán bể và máy trộn",
+       "label": ""
+      }
+     ],
+     "say": "<p>2 đêm ở mức đói 0 là chết.</p>"
+    }
+   ]
+  },
+  "press-answer": {
+   "title": "Máy Nạp Đạn chỉ chạy qua đêm",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mỗi viên .22 SR không sát thương",
+     "nodes": [
+      {
+       "id": "22-sr-projectiles-non-lethal",
+       "sub": "1",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "brass-casings",
+       "sub": "1, cùng cỡ đạn",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gunpowder",
+       "sub": "2",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "primers",
+       "sub": "1",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "14 công",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi đêm máy có 40 công, làm được khoảng 2–3 viên. Món ghi \"(Chưa sở hữu)\" thì máy bỏ qua.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cleaning Input",
+     "nodes": [
+      {
+       "id": "used-22-sr-casings",
+       "sub": "10 vỏ đã bắn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "ammo-reloading-press",
+       "sub": "50 công, khoảng 2 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "brass-casings",
+       "sub": "vỏ sạch, dùng lại được",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Nguồn điện, 6 kJ mỗi đêm",
+     "nodes": [
+      {
+       "id": "current-converter",
+       "sub": "khoảng 9 cr mỗi đêm",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "energy-cell",
+       "sub": "thay vào để thử nhanh",
+       "label": ""
+      }
+     ],
+     "say": "<p>Dùng Current Converter thì phải trả dịch vụ ban đêm cùng tên, bộ chuyển đổi đang bật, đêm đó không mất điện và nó không nằm trong thùng hàng đang khóa.</p>"
+    }
+   ]
+  },
+  "purifier-vs-farm": {
+   "title": "Để Moisture Farm trống, lọc bằng Máy Lọc Nước",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nên làm: 850 ml Pure mỗi đêm",
+     "nodes": [
+      {
+       "id": "moisture-farm",
+       "sub": "không module",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-tank",
+       "sub": "bình nước",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "energy-cell",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-purifier",
+       "sub": "250 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "4 cái, 400 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 68 cr mỗi đêm, tốn chừng 12,4 kJ, chi phí khoảng 1.000 cr <span class=\"tag tag-1\">tự tính</span>. Lọc được mọi nguồn nước.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Kém hơn: 442 ml Pure mỗi đêm",
+     "nodes": [
+      {
+       "id": "moisture-farm",
+       "sub": "ra thẳng Pure",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "6 cái, 600 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "module-bay-expansion-kit",
+       "sub": "từ 1 cái",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khoảng 35 cr mỗi đêm, tốn 11,4 kJ, chi phí khoảng 950 cr và 1 kit <span class=\"tag tag-1\">tự tính</span>.</p>"
+    }
+   ]
+  },
+  "serpico-endings": {
+   "title": "Serpico: trao tài liệu cho Sĩ Quan An Ninh",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Sĩ Quan An Ninh",
+     "nodes": [
+      {
+       "id": "npc/cadet-serpico",
+       "sub": "có lẽ hết bị truy nã",
+       "label": ""
+      }
+     ],
+     "say": "<p>Cần 50 danh tiếng An Ninh. Ngày 55 có tin cáo buộc tham nhũng lên tới lãnh đạo. Xếp hạng các kết là <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Quân Cách Mạng",
+     "nodes": [
+      {
+       "id": "npc/cadet-serpico",
+       "sub": "bị truy nã lại ngày 57",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bê bối công khai nhưng chỉ cấp dưới bị xử.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Chợ Đen",
+     "nodes": [
+      {
+       "id": "npc/cadet-serpico",
+       "sub": "vẫn bị truy nã",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không có tin tức. Serpico bán tài liệu rồi trốn.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Quà ngày 57, chọn 1",
+     "nodes": [
+      {
+       "id": "storage-bay-extended",
+       "sub": "1 cái",
+       "label": ""
+      },
+      {
+       "id": "module-bay-expansion-kit",
+       "sub": "4 cái",
+       "label": ""
+      },
+      {
+       "id": "current-converter",
+       "sub": "2 cái",
+       "label": ""
+      }
+     ],
+     "say": "<p>Ba kết quà như nhau, đều +12 danh tiếng với phe đã chọn. Đừng báo hoặc bắn Serpico.</p>"
+    }
+   ]
+  },
+  "storage-kit": {
+   "title": "Muốn có Storage Bay Expansion Kit thì đừng để Lou bị bắt",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cách A: không bỏ máy phát vào hộp",
+     "nodes": [
+      {
+       "id": "npc/lou",
+       "sub": "lấy hộp, bạn chọn 1 quà",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/lou",
+       "sub": "1 tuần sau giả thanh tra",
+       "label": "Lou đòi đồ"
+      },
+      "->",
+      {
+       "id": "storage-bay-expansion-kit",
+       "sub": "2 ngày sau có thư kèm kit",
+       "label": ""
+      }
+     ],
+     "say": "<p>Lou đòi vũ khí, đạn, thuốc trị giá 500–1.500 cr tùy độ khó. Đưa đủ, hoặc ít nhất một nửa rồi bấm \"That's All I Have\". Dưới một nửa là bom nổ.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cách B: để lộ máy phát",
+     "nodes": [
+      {
+       "id": "republic-transmitter",
+       "sub": "trên quầy khi Lou ghé",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/lou",
+       "sub": "đòi đồ trị giá 500 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "storage-bay-expansion-kit",
+       "sub": "có thư kèm kit",
+       "label": ""
+      }
+     ],
+     "say": "<p>Từ chối thì Operative bắt Lou, bạn có 750 cr nhưng Security −12 và không có kit.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Kit dùng để",
+     "nodes": [
+      {
+       "id": "storage-bay-expansion-kit",
+       "sub": "giá gốc 1.063 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "storage-bay-extended",
+       "sub": "thêm 1 tab",
+       "label": ""
+      }
+     ],
+     "say": "<p>Storage Bay thường thêm 2 tab, tối đa 5 tab. Cả hai cách đều mất khoản 750 cr của Operative.</p>"
+    }
+   ]
+  },
+  "tank": {
+   "title": "Không bán bồn 50 L: mua bồn 20 L rồi nâng cấp",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Rẻ nhất, khoảng 500 cr",
+     "nodes": [
+      {
+       "id": "water-tank",
+       "sub": "20 L, 350 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "15 miếng, 150 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-tank",
+       "sub": "50 L",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi miếng +2 L. Cầm Sắt Vụn dùng thẳng lên bồn.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Đắt hơn",
+     "nodes": [
+      {
+       "id": "water-tank",
+       "sub": "20 L, 350 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "metal-ingot",
+       "sub": "50 cr mỗi thỏi",
+       "label": ""
+      }
+     ],
+     "say": "<p>Mỗi thỏi +3–14 L tùy độ tinh khiết.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua bồn ở đâu",
+     "nodes": [
+      {
+       "id": "npc/dr-jackson",
+       "sub": "50% mỗi lần ghé",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-water-merchant",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Dùng để trồng",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "hydroponic-system",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Sậy Nước lọc 28% mỗi đêm dù bồn to hay nhỏ. Bồn lớn chỉ cho nhiều nước hơn mỗi mẻ.</p>"
+    }
+   ]
+  },
+  "thit-chuot": {
+   "title": "Thịt chuột: bán miếng to, thử nuôi Lươn bằng miếng vụn",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Bán miếng to",
+     "nodes": [
+      {
+       "id": "raw-meat-standard",
+       "sub": "159 cr, hàng xa xỉ",
+       "label": ""
+      },
+      {
+       "id": "raw-meat-small",
+       "sub": "65 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/upper-level-visitor",
+       "sub": "tới 1.000 cr, chỉ Standard",
+       "label": ""
+      },
+      {
+       "id": "npc/foodie-tourist",
+       "sub": "750 cr",
+       "label": ""
+      },
+      {
+       "id": "npc/upper-level-private-chef",
+       "sub": "400–500 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Giữ lại vài miếng",
+     "nodes": [
+      {
+       "id": "raw-meat-standard",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/officer-lun",
+       "sub": "xin 1 miếng",
+       "label": ""
+      },
+      {
+       "id": "npc/cadet-serpico",
+       "sub": "cần đủ 2.000 kcal đồ ăn",
+       "label": ""
+      }
+     ],
+     "say": "<p>Thịt không bao giờ hỏng.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Nuôi Lươn bằng miếng vụn",
+     "nodes": [
+      {
+       "id": "morsel",
+       "sub": "30 cr, 275 kcal",
+       "label": ""
+      },
+      {
+       "id": "small-morsel",
+       "sub": "15 cr, 140 kcal",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "eel",
+       "sub": "con non 100 cr, Retired Aquafarmer bán",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "auto-butcher",
+       "sub": "cắt phi lê",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "eel-fillet",
+       "sub": "136 cr, khoảng 3 miếng",
+       "label": ""
+      },
+      {
+       "id": "small-eel-fillet",
+       "sub": "68 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Phải giữ được khoảng 40% kcal đã ăn mới hòa vốn <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi tỷ lệ này, nên thử 1 con trước.</p>"
+    }
+   ]
+  },
+  "tools": {
+   "title": "Hộp đồ nghề: để món phải cầm lên tay thường xuyên",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Ô 1–5, dùng hằng ngày",
+     "nodes": [
+      {
+       "id": "hatchet",
+       "sub": "1. Dọn cây, mổ thịt",
+       "label": "Rìu"
+      },
+      {
+       "id": "plasma-cutter",
+       "sub": "2. Phá máy hỏng",
+       "label": "Máy cắt Plasma"
+      },
+      {
+       "id": "screwdriver",
+       "sub": "3. Lấy ốc, tháo súng",
+       "label": "Tua vít"
+      },
+      {
+       "id": "wire-cutter",
+       "sub": "4. Cắt dây máy hỏng",
+       "label": "Kìm cắt dây"
+      },
+      {
+       "id": "crowbar",
+       "sub": "5. Cạy đống rác",
+       "label": "Xà beng"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Ô 6–9, tùy cách chơi",
+     "nodes": [
+      {
+       "id": "aquascan",
+       "sub": "6. Đo nước",
+       "label": ""
+      },
+      {
+       "id": "magnifying-glass",
+       "sub": "7. Xem chất lượng quả",
+       "label": "Kính lúp"
+      },
+      {
+       "id": "advanced-turbo-booster",
+       "sub": "8. Xong ngay 1 chu kỳ máy",
+       "label": ""
+      },
+      {
+       "id": "flashlight",
+       "sub": "9. Giảm nửa nguy cơ bị thương",
+       "label": "Đèn pin"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Không nên chiếm ô",
+     "nodes": [
+      {
+       "id": "labeler",
+       "sub": "cất vào Hồ sơ được",
+       "label": ""
+      },
+      {
+       "id": "blue-labeler",
+       "sub": "cất vào Hồ sơ được",
+       "label": ""
+      },
+      {
+       "id": "disposable-turbo-booster",
+       "sub": "dùng 1 lần là mất",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Hộp",
+     "nodes": [
+      {
+       "id": "toolbox",
+       "sub": "bấm phím 1–9 để cầm nhanh",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "6 miếng, mở từ 3 lên 9 ô",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "trait-module": {
+   "title": "Premium tốt cho cả ba màu module",
+   "lanes": [
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Module đỏ, tốc độ",
+     "nodes": [
+      {
+       "id": "performance-module",
+       "sub": "+16%",
+       "label": ""
+      },
+      {
+       "id": "overclock-module",
+       "sub": "+36%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Nên ghép Premium + Top Mount hoặc Side Mount. Negative Feedback tốt, nhưng tránh đặt kề Eco Module.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Module xanh, tiết kiệm điện",
+     "nodes": [
+      {
+       "id": "efficiency-module",
+       "sub": "+16%",
+       "label": ""
+      },
+      {
+       "id": "eco-module",
+       "sub": "+32%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Nên ghép Premium + Top Mount hoặc Side Mount. Negative Feedback chỉ tạm, vì kỵ đứng cạnh Overclock Module.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Module vàng, chất lượng",
+     "nodes": [
+      {
+       "id": "quality-module",
+       "sub": "+8%",
+       "label": ""
+      },
+      {
+       "id": "refinement-module",
+       "sub": "+25%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Nên ghép Premium + Negative Feedback. Máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Trait nên tránh",
+     "nodes": [],
+     "say": "<p>Inferior: đổi ngay. Overcharged: sau 10 lần chạy chỉ còn 35% khả năng chưa hỏng <span class=\"tag tag-1\">tự tính</span>. Degrading: tránh với module vàng, tạm với đỏ và xanh.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Đổi trait bằng",
+     "nodes": [
+      {
+       "id": "module-programmer",
+       "sub": "ra ngẫu nhiên",
+       "label": ""
+      },
+      {
+       "id": "node-medium",
+       "sub": "cần 2 cái kề bên thì Receiver mới được +20%",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "uv-answer": {
+   "title": "Đèn UV dùng lên bình nước, không chiếu vào máy",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Được",
+     "nodes": [
+      {
+       "id": "uv-lamp",
+       "sub": "không hao mòn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-tank",
+       "sub": "dùng thẳng lên bình",
+       "label": "Bình chứa nước"
+      },
+      "->",
+      {
+       "id": "water-purifier",
+       "sub": "lọc chất bẩn khác",
+       "label": ""
+      }
+     ],
+     "say": "<p>Diệt hết vi sinh vật trong bình. Chiếu trước, rồi mới bỏ bình vào máy.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Không",
+     "nodes": [
+      {
+       "id": "water-purifier",
+       "sub": "không chiếu vào máy",
+       "label": ""
+      },
+      {
+       "id": "hydroponic-system",
+       "sub": "không chiếu vào máy",
+       "label": ""
+      },
+      {
+       "id": "water-pitcher",
+       "sub": "không vừa ô lọc",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "water-purify": {
+   "title": "Nước tinh khiết: Máy Lọc Nước gắn 4 Refinement Module",
+   "lanes": [
+    {
+     "color": "lam",
+     "step": false,
+     "name": "1. Lấy nước thô",
+     "nodes": [
+      {
+       "id": "water-faucet",
+       "sub": "cần nâng cấp vòi",
+       "label": ""
+      },
+      {
+       "id": "moisture-farm",
+       "sub": "850 ml mỗi đêm",
+       "label": ""
+      },
+      {
+       "id": "sealed-water-ration-standard",
+       "sub": "750 ml",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-tank",
+       "sub": "hoặc bình bất kỳ",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bẩn cỡ nào cũng được.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "2. Lọc qua đêm",
+     "nodes": [
+      {
+       "id": "water-tank",
+       "sub": "để bình trong máy",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "energy-cell",
+       "sub": "đã sạc",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "4 cái, đủ 100 Quality",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-purifier",
+       "sub": "ra 99,91%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bán 80 cr mỗi lít. Không gắn module chỉ tới 99,01%, bán 60 cr mỗi lít.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cách khác để đủ 100 Quality",
+     "nodes": [
+      {
+       "id": "neural-core-module-capped",
+       "sub": "1 cái, hàng cấm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "2 cái",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "neural-core-module-uncapped",
+       "sub": "1 cái, hàng cấm nặng",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua ở đâu",
+     "nodes": [
+      {
+       "id": "npc/retired-water-merchant",
+       "sub": "luôn mang máy lọc",
+       "label": ""
+      },
+      {
+       "id": "npc/dr-jackson",
+       "sub": "cần nâng cấp Water Trading",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "wine-bottle": {
+   "title": "Wine Bottle chính là bình ủ, không cần máy riêng",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1. Mua chai, khoảng 12 cr",
+     "nodes": [
+      {
+       "id": "npc/scavenger",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/junker",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/retired-winemaker",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/supplier",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/supply-runner",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Hoặc tự in, khoảng 5 cr",
+     "nodes": [
+      {
+       "id": "glass-cullet",
+       "sub": "1 cái",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "3d-printer-chip-x3-wine-bottle",
+       "sub": "60 cr, dùng mãi",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "3d-printer",
+       "sub": "350 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "3 chai",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đã có máy thì hoàn vốn chip sau khoảng 9 chai <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "2. Ủ, 4 đêm nếu không men",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "1 quả",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "wine-bottle",
+       "sub": "750 ml nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "giá gốc 100 cr",
+       "label": "BloomBerry Wine"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Thêm men cho nhanh",
+     "nodes": [
+      {
+       "id": "yeast",
+       "sub": "2 đêm",
+       "label": ""
+      },
+      {
+       "id": "super-yeast",
+       "sub": "1 đêm",
+       "label": ""
+      },
+      {
+       "id": "yeast-bioreactor",
+       "sub": "2 đêm, dùng mãi",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "3. Để lâu, tùy chọn",
+     "nodes": [
+      {
+       "id": "agewell",
+       "sub": "350 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>+3 cr mỗi đêm, AgeWell giúp già nhanh hơn.</p>"
+    }
+   ]
+  },
+  "wine": {
+   "title": "Men Nhân tạo chỉ làm được rượu giả 44 cr",
+   "lanes": [
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Rượu GloomBerry",
+     "nodes": [
+      {
+       "id": "synthetic-yeast",
+       "sub": "hàng cấm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "wine-bottle",
+       "sub": "12 cr, chỉ cần nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "cố định 44 cr",
+       "label": "GloomBerry"
+      }
+     ],
+     "say": "<p>Lời khoảng 24 cr mỗi chai. Ủ lâu cũng không tăng giá.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Rượu BloomBerry",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "từ 2 quả thì +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "yeast",
+       "sub": "có men thì +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "wine-bottle",
+       "sub": "nước từ 99% thì +1 điểm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "giá gốc 100 cr",
+       "label": "BloomBerry Wine"
+      }
+     ],
+     "say": "<p>+3 cr mỗi đêm, rồi nhân theo hạng. Master Vintage ủ 10 đêm được khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Men thay thế",
+     "nodes": [
+      {
+       "id": "super-yeast",
+       "sub": "ủ 1 đêm",
+       "label": ""
+      },
+      {
+       "id": "yeast-bioreactor",
+       "sub": "dùng mãi",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Để điểm cao hơn",
+     "nodes": [
+      {
+       "id": "hydroponic-system",
+       "sub": "cây khỏe thì quả tốt",
+       "label": ""
+      },
+      {
+       "id": "water-purifier",
+       "sub": "đưa nước lên 99,01%",
+       "label": ""
+      },
+      {
+       "id": "agewell",
+       "sub": "ủ thêm tuổi mỗi đêm",
+       "label": ""
+      }
+     ],
+     "say": "<p>Nước Sậy Nước chỉ 98,85% nên được 0 điểm, qua Máy Lọc Nước thì được +1.</p>"
+    }
+   ]
+  },
+  "zerochew": {
+   "title": "ZeroChew: chờ ba khách này ghé quầy",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Hay gặp",
+     "nodes": [
+      {
+       "id": "npc/scavenger",
+       "sub": "thỉnh thoảng có",
+       "label": ""
+      },
+      {
+       "id": "npc/petty-thief",
+       "sub": "thỉnh thoảng, 1 viên",
+       "label": ""
+      },
+      {
+       "id": "npc/lower-level-trader",
+       "sub": "chỉ wikily ghi",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "zerochew-tab",
+       "sub": "8 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Hiếm, chỉ gamewith ghi",
+     "nodes": [
+      {
+       "id": "npc/scav-addict",
+       "sub": "đổi lấy chất gây nghiện",
+       "label": ""
+      },
+      {
+       "id": "npc/eleanor",
+       "sub": "sớm nhất từ ngày 35",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Tự tìm",
+     "nodes": [
+      {
+       "id": "? Service Department Supply Crate",
+       "sub": "ngẫu nhiên",
+       "label": ""
+      }
+     ],
+     "say": "<p>Bới bãi phế liệu: 0,4% mỗi lần tìm thành công.</p>"
+    }
+   ]
   }
  },
  "notes": [
@@ -2149,7 +5624,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái, 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
@@ -2173,7 +5648,7 @@ window.WIKI = {
   },
   {
    "title": "Đạn",
-   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
   },
   {
    "title": "Súng",
@@ -2926,6 +6401,32 @@ window.WIKI = {
     "label": "wikily.gg: disposable turbo booster"
    }
   },
+  "dna-data-disk": {
+   "name": "DNA Data Disk",
+   "note": "Đĩa Dữ Liệu ADN",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "140",
+   "size": "2x1",
+   "use": "Đĩa chứa 1 đặc tính của hạt, dùng trong DNA Manipulator để cài sang hạt khác",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Đĩa Dữ Liệu ADN"
+   ]
+  },
+  "dna-manipulator": {
+   "name": "DNA Manipulator",
+   "note": "Máy Chỉnh Sửa ADN",
+   "group": "Máy",
+   "price": "1000",
+   "size": "3x3",
+   "use": "Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Máy Chỉnh Sửa ADN"
+   ]
+  },
   "double-barrel-shotgun": {
    "name": "Double Barrel Shotgun",
    "note": "",
@@ -3038,6 +6539,17 @@ window.WIKI = {
    "size": "2x2",
    "use": "Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng",
    "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": []
+  },
+  "electronic-parts-common": {
+   "name": "Electronic Parts (Common)",
+   "note": "",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "33",
+   "size": "3x2",
+   "use": "Nâng cấp hoặc sửa nhiều loại máy",
+   "sell": "Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger",
    "illegal": "không",
    "alias": []
   },
@@ -3213,6 +6725,19 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/furnace-module-junk-processing",
     "label": "wikily.gg: furnace module junk processing"
    }
+  },
+  "gene-scanner": {
+   "name": "Gene Scanner",
+   "note": "Máy Quét Gen",
+   "group": "Dụng cụ",
+   "price": "500",
+   "size": "2x3",
+   "use": "Đang bật thì xem được toàn bộ gen của con vật",
+   "sell": "Dr. Jackson, Retired Rat Rancher",
+   "illegal": "không",
+   "alias": [
+    "Máy Quét Gen"
+   ]
   },
   "glass-cullet": {
    "name": "Glass Cullet",
@@ -3441,6 +6966,18 @@ window.WIKI = {
     "url": "https://wikily.gg/probably-stolen/items/incident-slip",
     "label": "wikily.gg: incident slip"
    }
+  },
+  "intake-hopper": {
+   "name": "Intake Hopper",
+   "note": "Phễu nạp",
+   "group": "Máy",
+   "size": "2x2",
+   "use": "Mỗi đêm hút đồ theo loại đã chọn rồi gửi sang Outlet Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Phễu nạp"
+   ]
   },
   "ironcraft-10": {
    "name": "Ironcraft 10",
@@ -3819,6 +7356,18 @@ window.WIKI = {
     "label": "wikily.gg: nutrifruit seed"
    }
   },
+  "outlet-hopper": {
+   "name": "Outlet Hopper",
+   "note": "Phễu xả",
+   "group": "Máy",
+   "size": "2x2",
+   "use": "Nhận đồ từ mọi Intake Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Phễu xả"
+   ]
+  },
   "overclock-module": {
    "name": "Overclock Module",
    "note": "",
@@ -4020,6 +7569,14 @@ window.WIKI = {
    "alias": [
     "Refinement"
    ]
+  },
+  "republic-transmitter": {
+   "name": "Republic Transmitter",
+   "note": "Máy phát trong cốt truyện Lou",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
+   "size": "1x1",
+   "use": "Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện",
+   "alias": []
   },
   "scrap-metal": {
    "name": "Scrap Metal",
@@ -4352,6 +7909,19 @@ window.WIKI = {
    "use": "Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral",
    "sell": "Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger",
    "alias": []
+  },
+  "water-pitcher": {
+   "name": "Water Pitcher",
+   "note": "Bình Rót Nước",
+   "group": "Nước",
+   "price": "25",
+   "size": "3x4",
+   "use": "Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp",
+   "sell": "Retired Farmer, Retired Water Merchant, Retired Chemist, Supplier, Supply Runner, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Bình Rót Nước"
+   ]
   },
   "water-purification-tablet": {
    "name": "Water Purification Tablet",

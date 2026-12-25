@@ -2,7 +2,7 @@
 hoi: Lou: làm sao để lời nhất?
 nhom: Nhân vật và quest
 ngay: 2026-12-19
-hinh: npc/lou, advanced-turbo-booster, smugglers-bay, backpack-small, module-bay-expansion-kit
+hinh: npc/lou, republic-transmitter, advanced-turbo-booster, smugglers-bay, backpack-small, module-bay-expansion-kit
 sodo: lou-gifts
 src: w:storylines/lou, https://www.noobfeed.com/articles/probably-stolen-decide-report-lou, https://gameshorizon.com/guides/probably-stolen-should-you-report-lou-answered/, https://tposegaming.com/probably-stolen-lou/
 ---

@@ -4,7 +4,6 @@ nhom: Nhân vật và quest
 ngay: 2026-12-19
 hinh: npc/lou, storage-bay-expansion-kit, storage-bay-extended
 sodo: storage-kit
-ghichu_sodo: Trong sơ đồ, "Lou trả hộp" phải hiểu là "Lou quay lại lấy hộp".
 src: w:storylines/lou, w:items/storage-bay-expansion-kit, https://www.noobfeed.com/articles/probably-stolen-decide-report-lou
 ---
 **Đừng để Lou bị bắt.** Đổi lại bạn mất khoản 750 cr của Operative. Kit thêm 2 tab cho Storage Bay thường, 1 tab cho bản Extended, tối đa 5 tab.

@@ -3,8 +3,7 @@ hoi: Giao Dịch Ngầm: bỏ nhiều loại đồ vào thùng rác cùng một 
 nhom: Kho và trao đổi
 ngay: 2026-12-22
 hinh: underground-exchange-directive, performance-module, 22-sr-ammunition-non-lethal, hydroreed-seed, energy-cell
-sodo: exch-answer, trade
-ghichu_sodo: Hai sơ đồ thuộc hai tuần khác nhau, ưu đãi tuần đổi vào thứ Hai. "Hạt giống loại nào cũng được" là đoán.
+sodo: exch-answer
 src: w:items/underground-exchange-directive, w:nightly-services/janitorial, https://allthings.how/probably-stolen-underground-exchange/, https://gamewith.ai/probably-stolen/en/items/immunivax-injector
 ---
 **Được.** Mỗi dòng đổi được 1 lần mỗi đêm và tính riêng, nên nhiều dòng chạy cùng lúc.

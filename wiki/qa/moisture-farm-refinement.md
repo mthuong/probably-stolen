@@ -3,7 +3,7 @@ hoi: Moisture Farm cần mấy Refinement Module để ra thẳng Pure Water?
 nhom: Nước
 ngay: 2026-12-19
 hinh: moisture-farm, refinement-module, module-bay-expansion-kit, neural-core-module-capped, neural-core-module-uncapped
-sodo: moisture-grid, moisture-pure
+sodo: moisture-pure, moisture-grid
 src: w:modules, w:machines/moisture-farm, w:items/refinement-module, w:items/module-bay-expansion-kit, w:items/neural-core-module-capped, w:items/neural-core-module-uncapped
 ---
 **6 cái** (6 × 25 = 150 Quality), và phải có ít nhất **1 Module Bay Expansion Kit** mới xếp vừa. Mỗi module chiếm 2×2 ô `[game]`.

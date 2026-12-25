@@ -56,6 +56,8 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | disposable-keycard-security | Dụng cụ | - | 100 | - | Mở Security Department Supply Crate và Evidence Locker, dùng 1 lần là mất | Thief, Lower Level Citizen | có |
 | disposable-keycard-service | Dụng cụ | - | 40 | - | Mở Service Department Supply Crate, dùng 1 lần là mất | Thief | có |
 | disposable-turbo-booster | Điện và tăng tốc | - | 35 | 3x2 | Làm xong ngay 1 chu kỳ máy, dùng 1 lần | - | không |
+| dna-data-disk | Trồng trọt và chăn nuôi | Đĩa Dữ Liệu ADN | 140 | 2x1 | Đĩa chứa 1 đặc tính của hạt, dùng trong DNA Manipulator để cài sang hạt khác | Dr. Jackson | không |
+| dna-manipulator | Máy | Máy Chỉnh Sửa ADN | 1000 | 3x3 | Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại | Dr. Jackson | không |
 | double-barrel-shotgun | Súng | Double Barrel | 100 | 7x2 | Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60 | Lower Level Gunsmith, Lower Level Citizen, Mercenary | có |
 | dream-cap | Trồng trọt và chăn nuôi | - | 23 | 1x2 | Nấm, nguyên liệu hóa chất, 97 kcal | Shady Farmer | có |
 | dream-cap-neutralizer-hydroponic-module | Module và nâng cấp máy | Dream Cap Neutralizer, Module Neutralizer | 150 | 1x4 | Dream Cap thành Meal Cap, +2 nấm. Máy nhanh hơn 15%, bớt 15% điện | Retired Farmer, Dr. Jackson | không |
@@ -65,6 +67,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | eel | Trồng trọt và chăn nuôi | Lươn | - | 3x2 | Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước | Retired Aquafarmer | - |
 | eel-fillet | Trồng trọt và chăn nuôi | Phi lê lươn | 136 | - | Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel | - | - |
 | efficiency-module | Module và nâng cấp máy | - | 70 | 2x2 | Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng | Dr. Jackson | không |
+| electronic-parts-common | Kim loại, phế liệu, đồ in 3D | - | 33 | 3x2 | Nâng cấp hoặc sửa nhiều loại máy | Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
 | evaporator | Máy | - | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
@@ -77,6 +80,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | flux-smelting-agent-basic | Kim loại, phế liệu, đồ in 3D | - | 4 | 1x1 | Nâng thỏi kim loại 1 bậc tinh khiết, dùng 1 lần | Dr. Jackson, Supplier, Supply Runner, Eleanor, Scavenger | không |
 | furnace | Máy | Lò Luyện Kim, Lò Nung | 200 | 3x3 | Mỗi đêm nấu 2 quặng hoặc sắt vụn thành 1 thỏi kim loại | Dr. Jackson | không |
 | furnace-module-junk-processing | Module và nâng cấp máy | - | 120 | 1x4 | Lò biến 6 Junk thành 4 Sắt Vụn | Dr. Jackson | không |
+| gene-scanner | Dụng cụ | Máy Quét Gen | 500 | 2x3 | Đang bật thì xem được toàn bộ gen của con vật | Dr. Jackson, Retired Rat Rancher | không |
 | glass-cullet | Kim loại, phế liệu, đồ in 3D | - | 15 | 2x2 | Nguyên liệu in chai thủy tinh | Scavenger | không |
 | glass-shard | Kim loại, phế liệu, đồ in 3D | - | 2 | 3x1 | Nhặt ở bãi phế liệu, Recycler đổi 10 mảnh ra 1 Glass Cullet | Eleanor | không |
 | graft-tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nhạy chất thải gấp đôi. Cần 750 ml nước, trưởng thành sau 8 ngày | - | - |
@@ -94,6 +98,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | hydroreed-seed | Trồng trọt và chăn nuôi | Sậy Nước, Hydroreed | 20 | 1x1 | Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai | Retired Farmer | không |
 | hypertech-turbo-booster | Điện và tăng tốc | - | 15000 | 3x3 | Mỗi chu kỳ nạp 5, tốn 15 cho 1 lần tăng tốc, phần dư giữ lại | Hypertech Smuggler | không |
 | incident-slip | Giấy tờ, quest, đồ đặc biệt | - | - | 2x1 | Giấy An Ninh cấp khi báo cáo tội phạm | - | - |
+| intake-hopper | Máy | Phễu nạp | - | 2x2 | Mỗi đêm hút đồ theo loại đã chọn rồi gửi sang Outlet Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn | Dr. Jackson | không |
 | ironcraft-10 | Súng | - | 160 | 4x3 | Súng 10mm, sát thương 30, chính xác 40, tin cậy 34 | Old Scav, Lower Level Gunsmith, Mercenary | có |
 | jug-of-water | Nước | - | 15 | 4x4 | Bình chứa 6 L | Water Stockpiler, Water Trader, Spacer, Lower Level Citizen, Corporate Representative | không |
 | junk | Kim loại, phế liệu, đồ in 3D | - | 3 | 3x2 | 6 Junk ra 4 Sắt Vụn trong lò có module Junk Processing | Eleanor | không |
@@ -120,6 +125,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal, chủ yếu là nước và tinh bột | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |
 | nutrifruit-hydroponic-module | Module và nâng cấp máy | - | 150 | 1x4 | +1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10% | Retired Farmer, Dr. Jackson | không |
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |
+| outlet-hopper | Máy | Phễu xả | - | 2x2 | Nhận đồ từ mọi Intake Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn | Dr. Jackson | không |
 | overclock-module | Module và nâng cấp máy | Overclock | 100 | 2x2 | Tốc độ +36%, điện +44% | Thief, Dr. Jackson, Revolution Raider | không |
 | peacemaker-heavy-smg | Súng | - | 280 | 7x3 | Súng 10mm, sát thương 65, chính xác 50, tin cậy 65 | Revolution Raider, Security Requisition Officer, Upper Level Citizen | có |
 | peat | Trồng trọt và chăn nuôi | - | 25 | 2x2 | Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn | Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief | không |
@@ -134,6 +140,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
 | recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
+| republic-transmitter | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện | - | - |
 | scrap-metal | Kim loại, phế liệu, đồ in 3D | Sắt Vụn | 10 | 3x2 | Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi | Junker, Scav, Scavenger | không |
 | screwdriver | Dụng cụ | Tua vít | 25 | 1x3 | Tháo ốc từ máy hỏng | Retired Gunsmith, Scavenger, Retired Junker | không |
 | sealed-water-ration-small | Nước | - | 15 | 1x2 | 375 ml nước Basewater | Water Trader, Scavenger | không |
@@ -160,6 +167,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | water-drain | Nước | - | - | 8x2 | Đổ bỏ nước trong bình, có sẵn trong cửa hàng | - | - |
 | water-faucet | Nước | - | - | 10x5 | Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày | - | - |
 | water-filter | Nước | - | 25 | 1x2 | Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral | Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger | - |
+| water-pitcher | Nước | Bình Rót Nước | 25 | 3x4 | Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp | Retired Farmer, Retired Water Merchant, Retired Chemist, Supplier, Supply Runner, Scavenger | không |
 | water-purification-tablet | Nước | - | 6 | 1x1 | Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước | - | không |
 | water-purifier | Máy | Máy lọc, máy lọc, Máy Lọc Nước, Máy lọc nước, máy lọc nước, Water Purifier | 250 | 3x4 | Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91% | Retired Water Merchant, Dr. Jackson | không |
 | water-tank | Nước | Bồn Nước, bồn nước | 350 | 4x4 | Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L | Retired Water Merchant, Dr. Jackson | không |

@@ -3,7 +3,7 @@ hoi: Có dùng nước cống trồng Sậy Nước được không?
 nhom: Nước
 ngay: 2026-12-22
 hinh: hydroreed-seed, hydroponic-system, water-purifier
-sodo: answer
+sodo: nuoc-cong, answer
 src: w:plants/hydroreed, w:water-grades-and-purification/contaminants, w:manuals-and-guides/hydroponic-farming-manual, https://www.noobfeed.com/articles/probably-stolen-water-purifier-hydroreed, https://kosgames.com/probably-stolen-early-game-high-quality-water-farming-58020/
 ---
 **Được, cây không chết.** Sậy Nước miễn nhiễm ô nhiễm và lọc nước ngay từ đêm đầu.

@@ -21,7 +21,7 @@ src: w:gun-mods, w:items/decker-heavy-smg, w:items/rampart-dual-action-shotgun, 
 | Peacemaker Heavy SMG | 10mm | 280 | 65 |
 | Rampart Dual-Action Shotgun | 12 gauge | 310 | 85 |
 
-- Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu có trong sơ đồ.
+- Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu hiện khi rê chuột vào hình.
 - **Liberator** không bán ở đâu, chỉ có khi bắt đầu bằng nghề Gunsmith.
 - **Lancewell Revolver** không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.
 - **Double Barrel** mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.

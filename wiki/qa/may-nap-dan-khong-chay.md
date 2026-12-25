@@ -3,8 +3,7 @@ hoi: Máy Nạp Đạn lắp đủ đồ rồi sao không chạy? Cleaning Input
 nhom: Đạn và súng
 ngay: 2026-12-21
 hinh: ammo-reloading-press, 22-sr-projectiles-non-lethal, brass-casings, gunpowder, primers, current-converter, energy-cell, used-22-sr-casings
-sodo: press-answer, conv-answer
-ghichu_sodo: Món ở ô nguồn trong sơ đồ đầu ghi "pin", thật ra là bộ chuyển đổi điện.
+sodo: press-answer
 src: w:machines/ammo-reloading-press, w:items/current-converter
 ---
 **Máy chỉ chạy qua đêm.** Trong ngày khay ra trống là bình thường. Ngủ một đêm rồi kiểm tra lại.

@@ -4,11 +4,12 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 163 hình vật phẩm và 144 chân dung.
+Hiện có 171 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
-- Recycler: https://media.wikily.gg/f477a390-9dcf-45fe-8797-39de55a4db4e/2026-12-11/4b8af106-0f3e-46a0-b3a0-2c59dfefa9e7-icon-items_tool2-recycler.webp
+- Recycler: link icon trên wikily báo Not Found, gamewith không có hình.
+- Oxymore, Immunivax, Mini Alcohol Bottle: wikily chưa có trang riêng.
 
 ## Vật phẩm, máy, module
 
@@ -65,6 +66,8 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | disposable-keycard-security | Disposable Keycard (Security) |  |
 | disposable-keycard-service | Disposable Keycard (Service) |  |
 | disposable-turbo-booster | Disposable Turbo Booster |  |
+| dna-data-disk | DNA Data Disk | Đĩa Dữ Liệu ADN |
+| dna-manipulator | DNA Manipulator | Máy Chỉnh Sửa ADN |
 | double-barrel-shotgun | Double Barrel Shotgun |  |
 | dream-cap | Dream Cap |  |
 | dream-cap-neutralizer-hydroponic-module | Dream Cap Neutralizer Hydroponic Module |  |
@@ -74,6 +77,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | eel | Eel | Lươn |
 | eel-fillet | Eel Fillet | Phi lê lươn |
 | efficiency-module | Efficiency Module |  |
+| electronic-parts-common | Electronic Parts (Common) |  |
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | evaporator | Evaporator |  |
@@ -86,6 +90,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | flux-smelting-agent-basic | Flux Smelting Agent (Basic) |  |
 | furnace | Furnace | Lò Luyện Kim |
 | furnace-module-junk-processing | Furnace Module (Junk Processing) |  |
+| gene-scanner | Gene Scanner | Máy Quét Gen |
 | glass-cullet | Glass Cullet |  |
 | glass-shard | Glass Shard |  |
 | graft-tilapia | Graft Tilapia |  |
@@ -103,6 +108,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | hydroreed-seed | Hydroreed Seed | Hạt Sậy Nước |
 | hypertech-turbo-booster | Hypertech Turbo Booster |  |
 | incident-slip | Incident Slip |  |
+| intake-hopper | Intake Hopper | Phễu nạp |
 | ironcraft-10 | Ironcraft 10 |  |
 | jug-of-water | Jug of Water |  |
 | junk | Junk |  |
@@ -129,6 +135,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | nutrifruit | Nutrifruit |  |
 | nutrifruit-hydroponic-module | Nutrifruit Hydroponic Module |  |
 | nutrifruit-seed | Nutrifruit Seed |  |
+| outlet-hopper | Outlet Hopper | Phễu xả |
 | overclock-module | Overclock Module |  |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | peat | Peat | Thịt hộp |
@@ -143,6 +150,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
 | recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
 | refinement-module | Refinement Module |  |
+| republic-transmitter | Republic Transmitter | Máy phát trong cốt truyện Lou |
 | scrap-metal | Scrap Metal | Sắt Vụn |
 | screwdriver | Screwdriver | Tua vít |
 | sealed-water-ration-small | Sealed Water Ration (Small) |  |
@@ -169,6 +177,7 @@ Hiện có 163 hình vật phẩm và 144 chân dung.
 | water-drain | Water Drain |  |
 | water-faucet | Water Faucet |  |
 | water-filter | Water Filter | Lõi lọc nước |
+| water-pitcher | Water Pitcher | Bình Rót Nước |
 | water-purification-tablet | Water Purification Tablet |  |
 | water-purifier | Water Purifier | Máy Lọc Nước |
 | water-tank | Water Tank | Bồn Nước |

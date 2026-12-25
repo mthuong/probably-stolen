@@ -123,13 +123,14 @@
   const COLOR = {"xanh": "green", "lam": "blue", "vàng": "gold", "đỏ": "red"};
   function flowNode(n) {
     if (n === "->") return '<span class="arrow" aria-hidden="true"></span>';
+    if (typeof n === "string") return `<span class="op">${n}</span>`;
     const sub = n.sub ? `<span class="dim">${esc(n.sub)}</span>` : "";
     if (n.id.startsWith("? ")) return `<span class="node"><span class="pic none">chưa có hình</span><b>${esc(n.id.slice(2))}</b>${sub}</span>`;
     const i = icon(n.id);
     return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;
   }
   function flowHtml(f) {
-    const lane = l => `<section class="lane${l.step ? " step" : ""}" style="--c:var(--${COLOR[l.color]})"><h3>${esc(l.name.replace(/–/g, "\u2060–\u2060"))}</h3><div class="nodes">${l.nodes.map(flowNode).join("")}</div>${l.say ? `<div class="say">${l.say}</div>` : ""}</section>`;
+    const lane = l => `<section class="lane${l.step ? " step" : ""}" style="--c:var(--${COLOR[l.color]})"><h3>${esc(l.name.replace(/–/g, "\u2060–\u2060"))}</h3>${l.nodes.length ? `<div class="nodes">${l.nodes.map(flowNode).join("")}</div>` : ""}${l.say ? `<div class="say">${l.say}</div>` : ""}</section>`;
     let h = "", open = false;
     for (const l of f.lanes) {
       if (l.step !== open) { h += open ? "</div>" : '<div class="steps">'; open = l.step; }

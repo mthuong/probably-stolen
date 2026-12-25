@@ -3,7 +3,7 @@ hoi: Bồn Sậy Nước 50 L và 3–4 máy lọc: ra nước tinh khiết nhan
 nhom: Nước
 ngay: 2026-12-24
 hinh: water-purifier, hydroreed-seed, water-tank, jug-of-water, overclock-module, refinement-module, neural-core-module-uncapped, neural-core-module-capped
-sodo: loc-nhieu-may
+sodo: loc-lien-tuc, loc-nhieu-may
 src: w:machines/water-purifier, w:plants/hydroreed, w:items/overclock-module, w:items/neural-core-module-uncapped, w:items/neural-core-module-capped
 ---
 **Cho mọi máy lọc chạy ngay từ đêm đầu và đừng để máy nào trống.** Không cần chờ cây lọc xong.

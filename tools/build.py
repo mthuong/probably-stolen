@@ -175,8 +175,8 @@ def read_flow(p, items, npcs):
             out["lanes"].append({"color": m[1], "step": bool(m[2]), "name": m[3], "nodes": [], "say": ""})
         elif not out["lanes"]:
             errors.append(f"diagrams/{p.name}:{n}: chưa có dòng ## nào")
-        elif l == "->":
-            out["lanes"][-1]["nodes"].append("->")
+        elif l in ("->", "+", "hoặc"):
+            out["lanes"][-1]["nodes"].append(l)
         elif l.startswith("- "):
             ic, sub, label = ([x.strip() for x in l[2:].split("|")] + ["", ""])[:3]
             if not ic.startswith("? ") and ic.removeprefix("npc/") not in (npcs if ic.startswith("npc/") else items):
