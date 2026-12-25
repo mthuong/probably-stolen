@@ -24,5 +24,6 @@ src: w:items/ironcraft-10-frame, w:items/ironcraft-10-frame-3d-printer-chip, w:i
 
 - **Có đáng làm không:** chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn `[tự tính]`.
 - **Mua chip:** Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.
+- **Súng không tự làm được:** Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.
 - **Hàng cấm:** chip, module và Gun Parts thì không, nhưng khung và súng thì có.
 - Ngoài ra còn chip in mod súng như ống ngắm, giảm thanh, nòng nối dài. Bài này chưa liệt kê.

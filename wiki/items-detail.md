@@ -64,7 +64,9 @@ Nguồn mặc định là `w:items/<tên file>`. Trang khác thì thêm dòng `s
 - **Lưu ý:** rẻ nhất trong bốn súng 10mm. Hàng cấm mức trung.
 
 ## sentinel-mk-iii
-- **Cách lấy khác:** thùng hàng An Ninh 20%.
+- **Tự làm:** không được. Wiki không có chip, khung hay công thức nào cho súng này, và Gun Parts chỉ ráp được khung Nestfire Compact, Ironcraft 10, Stinger SMG, Decker Heavy SMG.
+- **Mua:** Security Requisition Officer hay có hàng nhất, ghé thứ Tư, cần Security Surplus và giấy phép vũ khí II. Revolution Raider ghé thứ Sáu, thỉnh thoảng có.
+- **Cách lấy khác:** thùng hàng An Ninh 20%. Giao dịch với Officer Lun ngày 20 thì chắc chắn được 1 khẩu.
 - **Dùng để:** bắn đạn 10mm. Tin cậy 42, dễ cầm hơn Ironcraft 10.
 - **Lưu ý:** hàng cấm mức trung. Có liên quan tới chuỗi truyện của Officer Lun.
 
