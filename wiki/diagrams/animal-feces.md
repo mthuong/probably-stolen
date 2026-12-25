@@ -1,29 +1,42 @@
-# Phân Động Vật: gần như là rác, nên dọn khỏi lồng
+# Phân chuột: xay ra, ủ thành Saltpeter, làm thuốc súng
 
-## lam: Ba loại, đều 0 cr
-- animal-feces-small | chuột dưới 600 g
-- animal-feces | 600 g đến dưới 1 kg
-- animal-feces-large | từ 1 kg
-> Tan ra 10, 20 và 40 ml Organic Waste.
+## xanh, bước: 1. Xay
+- animal-feces | phân chuột
+->
+- blender | ra Organic Waste, Microbes, cặn
+> Không gắn module thì hao 35%.
 
-## xanh: Dọn lồng
-- rat | thải phân ban đêm
-->
-- animal-cage | bẩn từ 1/4 là dễ bệnh
-->
-- cleaner-robot | tự nhặt phân
+## xanh, bước: 2. Ủ
+- hydroponic-nutrient-tablet | 1 phần Mineral : 40 Organic Waste
 +
-- electronic-parts-common | gắn vào để đốt phân
-- npc/retired-rat-rancher | bán Cleaner Robot
+- bottle-of-catalytic-culture | 1 phần : 20 Organic Waste
+> Để ở 20–40 °C, nhiệt độ phòng là được. Từ 70 °C men chết.
 
-## vàng: Tận dụng, không đáng công
-- ? Organic Waste | từ phân
+## xanh, bước: 3. Lọc sạch
+- water-pitcher | rót qua
 +
-- ? Mineral | 1:40
-+
-- chemical-supplies-common | có Catalytic Culture, 1:20
+- water-filter | giữ cặn
 ->
+- uv-lamp | diệt Microbes
+->
+- evaporator | bay nước
+> Chỉ chiếu đèn sau khi ủ xong, vì đèn giết cả men.
+
+## xanh, bước: 4. Thành phẩm
 - bottle-of-saltpeter | 1/4 lượng Organic Waste
 ->
 - gunpowder | thêm than, lưu huỳnh
-> Ủ ở 20–40 °C. Một bãi nhỏ chỉ ra khoảng 2,5 ml Saltpeter `[tự tính]`.
+> 232 ml Organic Waste ra khoảng 58 ml Saltpeter `[tự tính]`.
+
+## vàng: Cách khác, chưa chắc
+- water-purifier
++
+- gutterflow-press
+->
+- gutterflow-pellet | 200 ml ra 1 bao, 40 cr
+> Wiki không ghi bình không có nước thì máy có nhận không.
+
+## lam: Không làm thì dọn
+- animal-cage | bẩn từ 1/4 là dễ bệnh
+->
+- cleaner-robot | tự nhặt phân

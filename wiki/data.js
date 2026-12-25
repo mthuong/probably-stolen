@@ -1347,18 +1347,25 @@ window.WIKI = {
   },
   {
    "id": "phan-dong-vat",
-   "q": "Phân Động Vật dùng làm gì?",
+   "q": "Phân Động Vật (phân chuột) xay ra thì dùng làm gì?",
    "group": "Trồng trọt và gen",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "icons": [
-    "animal-feces-small",
     "animal-feces",
+    "animal-feces-small",
     "animal-feces-large",
-    "rat",
-    "animal-cage",
-    "cleaner-robot",
+    "blender",
+    "hydroponic-nutrient-tablet",
+    "bottle-of-catalytic-culture",
+    "water-pitcher",
+    "water-filter",
+    "uv-lamp",
+    "evaporator",
     "bottle-of-saltpeter",
     "gunpowder",
+    "gutterflow-press",
+    "water-purifier",
+    "cleaner-robot",
     "chemical-supplies-common",
     "npc/retired-rat-rancher"
    ],
@@ -1368,16 +1375,36 @@ window.WIKI = {
    "diaNote": "",
    "src": [
     {
-     "url": "https://wikily.gg/probably-stolen/items/animal-feces-small",
-     "label": "wikily.gg: animal feces small"
-    },
-    {
      "url": "https://wikily.gg/probably-stolen/items/animal-feces",
      "label": "wikily.gg: animal feces"
     },
     {
-     "url": "https://wikily.gg/probably-stolen/items/animal-feces-large",
-     "label": "wikily.gg: animal feces large"
+     "url": "https://wikily.gg/probably-stolen/machines/blender",
+     "label": "wikily.gg: blender"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
+     "label": "wikily.gg: bottle of saltpeter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hydroponic-nutrient-tablet",
+     "label": "wikily.gg: hydroponic nutrient tablet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bottle-of-catalytic-culture",
+     "label": "wikily.gg: bottle of catalytic culture"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/water-grades-and-purification/cleaning-tools",
+     "label": "wikily.gg: cleaning tools"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/gutterflow-press",
+     "label": "wikily.gg: gutterflow press"
     },
     {
      "url": "https://wikily.gg/probably-stolen/animal-husbandry/health",
@@ -1386,13 +1413,9 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/machines/cleaner-robot",
      "label": "wikily.gg: cleaner robot"
-    },
-    {
-     "url": "https://wikily.gg/probably-stolen/chemistry",
-     "label": "wikily.gg: chemistry"
     }
    ],
-   "html": "<p><strong>Gần như là rác: giá 0 cr, nên dọn khỏi Animal Cage.</strong> Công dụng duy nhất là lấy Organic Waste để làm Saltpeter, nguyên liệu của Gunpowder.</p>\n<div class=\"table\"><table><thead><tr><th>Loại</th><th>Chuột nặng</th><th>Tan ra</th></tr></thead><tbody><tr><td>Animal Feces (Small)</td><td>dưới 600 g</td><td>10 ml Organic Waste, 4 ml Microbes</td></tr><tr><td>Animal Feces</td><td>600 g đến dưới 1 kg</td><td>20 ml Organic Waste, 8 ml Microbes</td></tr><tr><td>Animal Feces (Large)</td><td>từ 1 kg</td><td>40 ml Organic Waste, 16 ml Microbes</td></tr></tbody></table></div>\n<ul><li><strong>Vì sao phải dọn:</strong> phân và xác chuột phủ từ 1/4 lồng thì chuột dễ bệnh hơn.</li><li><strong>Dọn tự động:</strong> đặt Cleaner Robot (250 cr, Retired Rat Rancher) vào lồng.</li><li><strong>Làm Saltpeter:</strong> Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Một bãi nhỏ chỉ ra khoảng 2,5 ml <span class=\"tag tag-1\">tự tính</span>, nên mua Saltpeter tiện hơn.</li><li>Wiki không ghi hòa tan phân bằng máy nào, cũng không ghi nguồn Mineral. Không thấy công thức phân bón.</li></ul>"
+   "html": "<p><strong>Làm Saltpeter, nguyên liệu chính của Gunpowder.</strong> Chỉ Organic Waste là có ích, Microbes và cặn thì lọc bỏ. Phân để nguyên giá 0 cr, không ai mua.</p>\n<div class=\"table\"><table><thead><tr><th>Phân</th><th>Chuột nặng</th><th>Organic Waste</th><th>Microbes</th></tr></thead><tbody><tr><td>Animal Feces (Small)</td><td>dưới 600 g</td><td>10 ml</td><td>4 ml</td></tr><tr><td>Animal Feces</td><td>600 g đến dưới 1 kg</td><td>20 ml</td><td>8 ml</td></tr><tr><td>Animal Feces (Large)</td><td>từ 1 kg</td><td>40 ml</td><td>16 ml</td></tr></tbody></table></div>\n<p>Xay bằng Blender còn ra thêm ít cặn không tan <span class=\"tag tag-0\">thấy trong game</span>, và hao 35% nếu không gắn module.</p>\n<p><strong>Các bước, tính cho 232 ml Organic Waste:</strong></p>\n<ol><li><strong>Thêm Mineral:</strong> cần khoảng 6 ml, 1 viên Hydroponic Nutrient Tablet (15 ml) là đủ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thêm Bottle of Catalytic Culture:</strong> khoảng 12 ml <span class=\"tag tag-1\">tự tính</span>. Men không mất đi.</li><li><strong>Để ở 20–40 °C.</strong> Nhiệt độ phòng 26 °C là được, không cần đun. Từ 70 °C thì men chết.</li><li><strong>Lọc cặn:</strong> rót qua Water Pitcher có gắn Water Filter. Một phần tư Organic Waste thành Saltpeter, khoảng 58 ml <span class=\"tag tag-1\">tự tính</span>, còn lại thành cặn.</li><li><strong>Diệt khuẩn bằng UV Lamp</strong>, rồi bỏ vào Evaporator cho bay nước. Đừng chiếu đèn trước bước 3, vì đèn giết luôn men.</li><li><strong>Làm Gunpowder:</strong> 15 Saltpeter : 3 Than : 2 Lưu huỳnh. 58 ml Saltpeter pha được khoảng 77 ml, đủ ép 1 lần 50 ml <span class=\"tag tag-1\">tự tính</span>.</li></ol>\n<ul><li><strong>Có đáng không:</strong> gom khoảng 600 ml Organic Waste mới bằng 1 Bottle of Saltpeter mua sẵn (trong gói 100 cr) <span class=\"tag tag-1\">tự tính</span>. Có sẵn đồ lọc thì tận dụng, chưa có thì mua gói cho nhanh.</li><li><strong>Cách khác, chưa chắc:</strong> Water Purifier gắn Gutterflow Press ép Organic Waste thành thức ăn cá, 200 ml ra 1 bao 40 cr. Wiki không ghi bình không có nước thì máy có nhận không.</li><li><strong>Đừng:</strong> đổ vào bể cá, Organic Waste làm cá mất máu. Đừng đun tới 80 °C, Organic Waste sẽ phân hủy.</li><li><strong>Không muốn làm:</strong> dọn phân đi, vì phủ từ 1/4 lồng thì chuột dễ bệnh. Cleaner Robot (250 cr, Retired Rat Rancher) tự dọn.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi phản ứng mất bao lâu, có cần nước không, và Saltpeter có lọt qua lõi lọc không. Nên thử với lượng nhỏ trước.</p>"
   },
   {
    "id": "pheu-nap-xa",
@@ -1907,90 +1930,82 @@ window.WIKI = {
    ]
   },
   "animal-feces": {
-   "title": "Phân Động Vật: gần như là rác, nên dọn khỏi lồng",
+   "title": "Phân chuột: xay ra, ủ thành Saltpeter, làm thuốc súng",
    "lanes": [
     {
-     "color": "lam",
-     "step": false,
-     "name": "Ba loại, đều 0 cr",
+     "color": "xanh",
+     "step": true,
+     "name": "1. Xay",
      "nodes": [
       {
-       "id": "animal-feces-small",
-       "sub": "chuột dưới 600 g",
-       "label": ""
-      },
-      {
        "id": "animal-feces",
-       "sub": "600 g đến dưới 1 kg",
+       "sub": "phân chuột",
        "label": ""
       },
+      "->",
       {
-       "id": "animal-feces-large",
-       "sub": "từ 1 kg",
+       "id": "blender",
+       "sub": "ra Organic Waste, Microbes, cặn",
        "label": ""
       }
      ],
-     "say": "<p>Tan ra 10, 20 và 40 ml Organic Waste.</p>"
+     "say": "<p>Không gắn module thì hao 35%.</p>"
     },
     {
      "color": "xanh",
-     "step": false,
-     "name": "Dọn lồng",
+     "step": true,
+     "name": "2. Ủ",
      "nodes": [
       {
-       "id": "rat",
-       "sub": "thải phân ban đêm",
-       "label": ""
-      },
-      "->",
-      {
-       "id": "animal-cage",
-       "sub": "bẩn từ 1/4 là dễ bệnh",
-       "label": ""
-      },
-      "->",
-      {
-       "id": "cleaner-robot",
-       "sub": "tự nhặt phân",
+       "id": "hydroponic-nutrient-tablet",
+       "sub": "1 phần Mineral : 40 Organic Waste",
        "label": ""
       },
       "+",
       {
-       "id": "electronic-parts-common",
-       "sub": "gắn vào để đốt phân",
-       "label": ""
-      },
-      {
-       "id": "npc/retired-rat-rancher",
-       "sub": "bán Cleaner Robot",
+       "id": "bottle-of-catalytic-culture",
+       "sub": "1 phần : 20 Organic Waste",
        "label": ""
       }
      ],
-     "say": ""
+     "say": "<p>Để ở 20–40 °C, nhiệt độ phòng là được. Từ 70 °C men chết.</p>"
     },
     {
-     "color": "vàng",
-     "step": false,
-     "name": "Tận dụng, không đáng công",
+     "color": "xanh",
+     "step": true,
+     "name": "3. Lọc sạch",
      "nodes": [
       {
-       "id": "? Organic Waste",
-       "sub": "từ phân",
+       "id": "water-pitcher",
+       "sub": "rót qua",
        "label": ""
       },
       "+",
       {
-       "id": "? Mineral",
-       "sub": "1:40",
-       "label": ""
-      },
-      "+",
-      {
-       "id": "chemical-supplies-common",
-       "sub": "có Catalytic Culture, 1:20",
+       "id": "water-filter",
+       "sub": "giữ cặn",
        "label": ""
       },
       "->",
+      {
+       "id": "uv-lamp",
+       "sub": "diệt Microbes",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "bay nước",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chỉ chiếu đèn sau khi ủ xong, vì đèn giết cả men.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": true,
+     "name": "4. Thành phẩm",
+     "nodes": [
       {
        "id": "bottle-of-saltpeter",
        "sub": "1/4 lượng Organic Waste",
@@ -2003,7 +2018,51 @@ window.WIKI = {
        "label": ""
       }
      ],
-     "say": "<p>Ủ ở 20–40 °C. Một bãi nhỏ chỉ ra khoảng 2,5 ml Saltpeter <span class=\"tag tag-1\">tự tính</span>.</p>"
+     "say": "<p>232 ml Organic Waste ra khoảng 58 ml Saltpeter <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Cách khác, chưa chắc",
+     "nodes": [
+      {
+       "id": "water-purifier",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "gutterflow-press",
+       "sub": "",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "gutterflow-pellet",
+       "sub": "200 ml ra 1 bao, 40 cr",
+       "label": ""
+      }
+     ],
+     "say": "<p>Wiki không ghi bình không có nước thì máy có nhận không.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Không làm thì dọn",
+     "nodes": [
+      {
+       "id": "animal-cage",
+       "sub": "bẩn từ 1/4 là dễ bệnh",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "cleaner-robot",
+       "sub": "tự nhặt phân",
+       "label": ""
+      }
+     ],
+     "say": ""
     }
    ]
   },
@@ -5852,7 +5911,7 @@ window.WIKI = {
   },
   {
    "title": "Chăn nuôi",
-   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.</li><li>Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li><strong>Chuột ăn gì:</strong> món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.</li><li>Giá theo 100 kcal <span class=\"tag tag-1\">tự tính</span>: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.</li><li>Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Nước nuôi cá:</strong> bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.</p>\n<ul><li>Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.</li><li>Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.</li><li>Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.</li><li><strong>Trứng cá:</strong> Gutter Tilapia Roe 15 cr, Tilapia Roe 30, Graft Tilapia Roe 60. Retired Aquafarmer ghé thứ Ba, bán loại đã thụ tinh, nở sau 1 đêm ra 6 cá con. Đồ ăn không hỏng; cá con ngoài bể thì mất, cá lớn ngoài bể qua đêm thì chết. Wiki không ghi trứng ngoài bể có nở không, cần thử 1 cái trong game.</li><li>Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
+   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Xay bằng Blender <span class=\"tag tag-0\">thấy trong game</span>, ra thêm cặn không tan bằng 1/10 lượng Organic Waste.</li><li>Tên Việt trên AquaScan <span class=\"tag tag-0\">thấy trong game</span>: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Cặn bẩn không tan = Insoluble Debris <span class=\"tag tag-2\">đoán</span>, Nước Rãnh cống = Gutterflow <span class=\"tag tag-2\">đoán</span>.</li><li>40 Organic Waste + 1 Mineral + 2 Catalytic Culture ở 20–40 °C (phòng 26 °C) → 1/4 thành Saltpeter, còn lại là cặn. Mineral lấy từ Hydroponic Nutrient Tablet (5 cr, 15 ml). Sau đó lọc cặn bằng Water Filter, chiếu UV Lamp (giết cả men), bay nước bằng Evaporator <span class=\"tag tag-2\">đoán</span>. Wiki không ghi thời gian, máy, và Saltpeter có lọt lõi lọc không.</li><li>Organic Waste phân hủy từ 80 °C, 1/3 thành Physical Contaminant. Microbes chết từ 70 °C.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li><strong>Chuột ăn gì:</strong> món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.</li><li>Giá theo 100 kcal <span class=\"tag tag-1\">tự tính</span>: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.</li><li>Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Nước nuôi cá:</strong> bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.</p>\n<ul><li>Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.</li><li>Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.</li><li>Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.</li><li><strong>Trứng cá:</strong> Gutter Tilapia Roe 15 cr, Tilapia Roe 30, Graft Tilapia Roe 60. Retired Aquafarmer ghé thứ Ba, bán loại đã thụ tinh, nở sau 1 đêm ra 6 cá con. Đồ ăn không hỏng; cá con ngoài bể thì mất, cá lớn ngoài bể qua đêm thì chết. Wiki không ghi trứng ngoài bể có nở không, cần thử 1 cái trong game.</li><li>Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
   },
   {
    "title": "Lò Luyện Kim",
@@ -6143,7 +6202,7 @@ window.WIKI = {
    "alias": [
     "Phân Động Vật"
    ],
-   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 600 g đến dưới 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> gần như là rác. Chỉ có ích khi lấy Organic Waste làm Saltpeter.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 600 g đến dưới 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> xay bằng Blender lấy Organic Waste làm Saltpeter. Không bán được.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/animal-feces",
     "label": "wikily.gg: animal feces"
@@ -6158,7 +6217,7 @@ window.WIKI = {
    "use": "Phân của chuột từ 1 kg. Tan ra 40 ml Organic Waste và 16 ml Microbes. Không bán được",
    "illegal": "không",
    "alias": [],
-   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> gần như là rác. Loại này cho nhiều Organic Waste nhất để làm Saltpeter.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy:</strong> Rat nặng từ 1 kg thải ra trong Animal Cage.</li><li><strong>Dùng để:</strong> xay bằng Blender lấy Organic Waste làm Saltpeter, loại này cho nhiều nhất. Không bán được.</li><li><strong>Lưu ý:</strong> nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/animal-feces-large",
     "label": "wikily.gg: animal feces large"
@@ -6280,6 +6339,23 @@ window.WIKI = {
     "label": "wikily.gg: blue labeler"
    }
   },
+  "bottle-of-catalytic-culture": {
+   "name": "Bottle of Catalytic Culture",
+   "note": "",
+   "group": "Hóa chất và thuốc",
+   "price": "3",
+   "size": "1x2",
+   "use": "Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men",
+   "illegal": "không",
+   "alias": [
+    "Catalytic Culture"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở Chemical Supplies (Common), mỗi gói 1 chai.</li><li><strong>Dùng để:</strong> làm Saltpeter, 1 phần cho 20 phần Organic Waste. Men còn nguyên sau phản ứng.</li><li><strong>Lưu ý:</strong> men chết từ 70 °C, và chết khi gặp chlorine hoặc UV Lamp.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bottle-of-catalytic-culture",
+    "label": "wikily.gg: bottle of catalytic culture"
+   }
+  },
   "bottle-of-saltpeter": {
    "name": "Bottle of Saltpeter",
    "note": "",
@@ -6291,7 +6367,7 @@ window.WIKI = {
    "alias": [
     "Saltpeter"
    ],
-   "detail": "<ul><li><strong>Cách lấy:</strong> mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.</li><li><strong>Tự làm:</strong> trộn Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Tốn công, mua tiện hơn.</li><li><strong>Dùng để:</strong> làm Gunpowder, chiếm 15 trong 20 phần: 15 Saltpeter, 3 Than, 2 Lưu huỳnh. Một chai 150 ml pha được 200 ml, ép bằng Chem Finisher 4 lần <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lưu ý:</strong> bản thân chai không phải hàng cấm, chỉ gói chứa nó mới bị cấm.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.</li><li><strong>Tự làm:</strong> xay Animal Feces lấy Organic Waste, cứ 40 phần thêm 1 phần Mineral và 2 phần Catalytic Culture, để ở 20–40 °C. Một phần tư thành Saltpeter, còn lại là cặn, phải lọc bỏ.</li><li><strong>Dùng để:</strong> làm Gunpowder, chiếm 15 trong 20 phần: 15 Saltpeter, 3 Than, 2 Lưu huỳnh. Một chai 150 ml pha được 200 ml, ép bằng Chem Finisher 4 lần <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lưu ý:</strong> bản thân chai không phải hàng cấm, chỉ gói chứa nó mới bị cấm.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/bottle-of-saltpeter",
     "label": "wikily.gg: bottle of saltpeter"
@@ -7157,6 +7233,37 @@ window.WIKI = {
     "HydraTech"
    ],
    "detail": "<ul><li><strong>Dùng để:</strong> đưa nước bẩn lên 98% ngay, không phải chờ qua đêm. Sau đó cho qua Water Purifier để lên Pure.</li><li><strong>Lưu ý:</strong> hết độ bền sau 30 L.</li></ul>"
+  },
+  "hydroponic-nutrient-tablet": {
+   "name": "Hydroponic Nutrient Tablet",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "5",
+   "size": "1x1",
+   "use": "Hòa tan ra 15 ml Mineral cho cây thủy canh, cũng dùng làm Saltpeter",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mua Hydroponic Nutrient Tablet Bottle, mỗi lọ có 9 viên. Service Department Supply Crate có thể ra tới 3 viên.</li><li><strong>Dùng để:</strong> hòa vào bình nước, thêm 15 ml Mineral cho cây thủy canh. Cũng là nguồn Mineral để làm Saltpeter.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hydroponic-nutrient-tablet",
+    "label": "wikily.gg: hydroponic nutrient tablet"
+   }
+  },
+  "hydroponic-nutrient-tablet-bottle": {
+   "name": "Hydroponic Nutrient Tablet Bottle",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "1",
+   "size": "1x2",
+   "use": "Lọ đựng tối đa 9 viên Hydroponic Nutrient Tablet, mua thì có sẵn 9 viên. Giá ghi là của lọ",
+   "sell": "Supplier, Supply Runner, Retired Farmer",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> khởi đầu Hydroponic Farmer có sẵn 1 lọ.</li><li><strong>Dùng để:</strong> chỉ đựng Hydroponic Nutrient Tablet, đầy là 9 viên.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/hydroponic-nutrient-tablet-bottle",
+    "label": "wikily.gg: hydroponic nutrient tablet bottle"
+   }
   },
   "hydroponic-system": {
    "name": "Hydroponic System",

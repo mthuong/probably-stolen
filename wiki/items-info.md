@@ -33,6 +33,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bloomberry | Trồng trọt và chăn nuôi | - | 14 | 2x2 | Quả làm rượu, 150 kcal | Hydroponic Farmer, Retired Winemaker | không |
 | bloomberry-seed | Trồng trọt và chăn nuôi | Hạt BloomBerry | 40 | 1x1 | Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch | Retired Farmer, Scavenger | không |
 | blue-labeler | Dụng cụ | Máy dán nhãn xanh | 50 | 2x3 | Đổi tên món bạn sở hữu, cất trong Hồ sơ được | Dr. Jackson, Retired Rat Rancher | không |
+| bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
 | bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
@@ -96,6 +97,8 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | hatchet | Dụng cụ | Rìu | 55 | 4x2 | Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến | Lower Level Weapon Trader, Scavenger, Retired Farmer | không |
 | heating-plate | Máy | - | 250 | 3x3 | Đun tới 99 °C. 1 Chemical Equipment Module lên 160 °C, 2 cái chỉnh được nhiệt | Retired Chemist | không |
 | hydratech-micro-water-purifier | Nước | HydraTech Micro, HydraTech | 325 | 2x2 | Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L | Upper Level Citizen, Thief, Dr. Jackson | không |
+| hydroponic-nutrient-tablet | Trồng trọt và chăn nuôi | - | 5 | 1x1 | Hòa tan ra 15 ml Mineral cho cây thủy canh, cũng dùng làm Saltpeter | - | không |
+| hydroponic-nutrient-tablet-bottle | Trồng trọt và chăn nuôi | - | 1 | 1x2 | Lọ đựng tối đa 9 viên Hydroponic Nutrient Tablet, mua thì có sẵn 9 viên. Giá ghi là của lọ | Supplier, Supply Runner, Retired Farmer | không |
 | hydroponic-system | Máy | Máy Thủy Canh, máy thủy canh, Giàn Thủy Canh | 300 | 3x4 | Trồng 1 hạt trong bình nước, 8 kJ mỗi đêm | Dr. Jackson, Retired Farmer | không |
 | hydroreed-filter | Nước | - | 20 | 1x2 | Lõi lọc nước, độ bền 200 | - | không |
 | hydroreed-filter-hydroponic-module | Module và nâng cấp máy | Hydroreed Filter Module | 105 | 1x4 | Mỗi lần thu hoạch Sậy Nước thêm 1 Hydroreed Filter. Điện +15% | Retired Farmer, Dr. Jackson | không |

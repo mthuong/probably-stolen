@@ -102,8 +102,10 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 ## Chăn nuôi
 
 **Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)** `[game]` tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.
-- Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Wiki không ghi tan bằng máy nào.
-- Organic Waste + Mineral (1:40) + Catalytic Culture (1:20) ở 20–40 °C → 1/4 thành Saltpeter. Wiki không ghi máy và nguồn Mineral.
+- Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Xay bằng Blender `[game]`, ra thêm cặn không tan bằng 1/10 lượng Organic Waste.
+- Tên Việt trên AquaScan `[game]`: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Cặn bẩn không tan = Insoluble Debris `[đoán]`, Nước Rãnh cống = Gutterflow `[đoán]`.
+- 40 Organic Waste + 1 Mineral + 2 Catalytic Culture ở 20–40 °C (phòng 26 °C) → 1/4 thành Saltpeter, còn lại là cặn. Mineral lấy từ Hydroponic Nutrient Tablet (5 cr, 15 ml). Sau đó lọc cặn bằng Water Filter, chiếu UV Lamp (giết cả men), bay nước bằng Evaporator `[đoán]`. Wiki không ghi thời gian, máy, và Saltpeter có lọt lõi lọc không.
+- Organic Waste phân hủy từ 80 °C, 1/3 thành Physical Contaminant. Microbes chết từ 70 °C.
 - Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.
 
 **Máy Mổ Thịt Tự Động = Auto Butcher** `[game]` tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.

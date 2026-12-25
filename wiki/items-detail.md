@@ -152,7 +152,7 @@ src: w:machines/cryptographic-desequencer
 
 ## bottle-of-saltpeter
 - **Cách lấy:** mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.
-- **Tự làm:** trộn Organic Waste với Mineral (1:40) và Catalytic Culture (1:20) ở 20–40 °C, một phần tư thành Saltpeter. Tốn công, mua tiện hơn.
+- **Tự làm:** xay Animal Feces lấy Organic Waste, cứ 40 phần thêm 1 phần Mineral và 2 phần Catalytic Culture, để ở 20–40 °C. Một phần tư thành Saltpeter, còn lại là cặn, phải lọc bỏ.
 - **Dùng để:** làm Gunpowder, chiếm 15 trong 20 phần: 15 Saltpeter, 3 Than, 2 Lưu huỳnh. Một chai 150 ml pha được 200 ml, ép bằng Chem Finisher 4 lần `[tự tính]`.
 - **Lưu ý:** bản thân chai không phải hàng cấm, chỉ gói chứa nó mới bị cấm.
 
@@ -375,12 +375,12 @@ src: w:storylines/lou
 
 ## animal-feces
 - **Cách lấy:** Rat nặng từ 600 g đến dưới 1 kg thải ra trong Animal Cage.
-- **Dùng để:** gần như là rác. Chỉ có ích khi lấy Organic Waste làm Saltpeter.
+- **Dùng để:** xay bằng Blender lấy Organic Waste làm Saltpeter. Không bán được.
 - **Lưu ý:** nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.
 
 ## animal-feces-large
 - **Cách lấy:** Rat nặng từ 1 kg thải ra trong Animal Cage.
-- **Dùng để:** gần như là rác. Loại này cho nhiều Organic Waste nhất để làm Saltpeter.
+- **Dùng để:** xay bằng Blender lấy Organic Waste làm Saltpeter, loại này cho nhiều nhất. Không bán được.
 - **Lưu ý:** nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.
 
 ## evaporator
@@ -455,3 +455,16 @@ src: -
 ## graft-tilapia-roe
 - **Dùng để:** trứng chưa thụ tinh cầm máu và giảm vết thương 3 bậc.
 - **Lưu ý:** trang nơi mua cá ghi trứng bán ra đã thụ tinh, nên xem tooltip trước khi mua để băng bó.
+
+## hydroponic-nutrient-tablet
+- **Cách lấy:** mua Hydroponic Nutrient Tablet Bottle, mỗi lọ có 9 viên. Service Department Supply Crate có thể ra tới 3 viên.
+- **Dùng để:** hòa vào bình nước, thêm 15 ml Mineral cho cây thủy canh. Cũng là nguồn Mineral để làm Saltpeter.
+
+## bottle-of-catalytic-culture
+- **Cách lấy:** mở Chemical Supplies (Common), mỗi gói 1 chai.
+- **Dùng để:** làm Saltpeter, 1 phần cho 20 phần Organic Waste. Men còn nguyên sau phản ứng.
+- **Lưu ý:** men chết từ 70 °C, và chết khi gặp chlorine hoặc UV Lamp.
+
+## hydroponic-nutrient-tablet-bottle
+- **Cách lấy khác:** khởi đầu Hydroponic Farmer có sẵn 1 lọ.
+- **Dùng để:** chỉ đựng Hydroponic Nutrient Tablet, đầy là 9 viên.

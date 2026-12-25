@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 177 hình vật phẩm và 144 chân dung.
+Hiện có 180 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -43,6 +43,7 @@ Hiện có 177 hình vật phẩm và 144 chân dung.
 | bloomberry | BloomBerry |  |
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
+| bottle-of-catalytic-culture | Bottle of Catalytic Culture |  |
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) |  |
@@ -106,6 +107,8 @@ Hiện có 177 hình vật phẩm và 144 chân dung.
 | hatchet | Hatchet | Rìu |
 | heating-plate | Heating Plate |  |
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
+| hydroponic-nutrient-tablet | Hydroponic Nutrient Tablet |  |
+| hydroponic-nutrient-tablet-bottle | Hydroponic Nutrient Tablet Bottle |  |
 | hydroponic-system | Hydroponic System | Máy Thủy Canh |
 | hydroreed-filter | Hydroreed Filter |  |
 | hydroreed-filter-hydroponic-module | Hydroreed Filter Hydroponic Module |  |
