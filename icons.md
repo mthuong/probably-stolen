@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 174 hình vật phẩm và 144 chân dung.
+Hiện có 177 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -96,7 +96,9 @@ Hiện có 174 hình vật phẩm và 144 chân dung.
 | glass-cullet | Glass Cullet |  |
 | glass-shard | Glass Shard |  |
 | graft-tilapia | Graft Tilapia |  |
+| graft-tilapia-roe | Graft Tilapia Roe |  |
 | gunpowder | Gunpowder | Thuốc súng |
+| gutter-tilapia-roe | Gutter Tilapia Roe |  |
 | gutterflow-pellet | Gutterflow Pellet |  |
 | gutterflow-press | Gutterflow Press |  |
 | hacked-blank-keycard | Hacked Blank Keycard |  |
@@ -171,6 +173,7 @@ Hiện có 174 hình vật phẩm và 144 chân dung.
 | sync-self-refilling-neuroactive-perfume | SYNC Self-Refilling Neuroactive Perfume | Nước hoa SYNC |
 | synthetic-yeast | Synthetic Yeast | Men Nhân tạo |
 | tilapia | Tilapia | Cá rô phi |
+| tilapia-roe | Tilapia Roe |  |
 | toolbox | Toolbox | Hộp đồ nghề |
 | underground-exchange-directive | Underground Exchange Directive | Chỉ Thị Giao Dịch Ngầm |
 | used-10mm-casings | Used 10mm Casings |  |

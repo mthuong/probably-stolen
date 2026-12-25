@@ -86,7 +86,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | glass-cullet | Kim loại, phế liệu, đồ in 3D | - | 15 | 2x2 | Nguyên liệu in chai thủy tinh | Scavenger | không |
 | glass-shard | Kim loại, phế liệu, đồ in 3D | - | 2 | 3x1 | Nhặt ở bãi phế liệu, Recycler đổi 10 mảnh ra 1 Glass Cullet | Eleanor | không |
 | graft-tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nhạy chất thải gấp đôi. Cần 750 ml nước, trưởng thành sau 8 ngày | - | - |
+| graft-tilapia-roe | Trồng trọt và chăn nuôi | - | 60 | 1x1 | Trứng Graft Tilapia, 60 kcal. Chưa thụ tinh thì băng được vết thương đang chảy máu | Retired Aquafarmer | không |
 | gunpowder | Đạn và nguyên liệu làm đạn | Thuốc súng, thuốc súng | 90 | 2x3 | 60 lần dùng. Mỗi viên .22 SR tốn 2, 10mm tốn 3, 12 gauge tốn 4 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
+| gutter-tilapia-roe | Trồng trọt và chăn nuôi | - | 15 | 1x1 | Trứng Gutter Tilapia. Đã thụ tinh thì sau 1 đêm nở 6 cá con. 60 kcal | Retired Aquafarmer | không |
 | gutterflow-pellet | Trồng trọt và chăn nuôi | - | 40 | 2x2 | Thức ăn cho cá, 4.000 kcal. Quá 25% khẩu phần thì thịt cá mất 75% giá | Retired Aquafarmer | không |
 | gutterflow-press | Máy | - | 300 | 2x3 | Lắp vào Máy Lọc Nước, ép chất thải hữu cơ thành thức ăn cá | Retired Aquafarmer | không |
 | hacked-blank-keycard | Dụng cụ | - | 400 | 2x2 | Lưu lượt mở khóa: mỗi Disposable Keycard chép vào thành 1 lượt, mỗi lượt mở 1 ổ | Dr. Jackson | không |
@@ -161,6 +163,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | sync-self-refilling-neuroactive-perfume | Giấy tờ, quest, đồ đặc biệt | Nước hoa SYNC | 1000 | 2x3 | +15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần | Eleanor | không |
 | synthetic-yeast | Rượu | Men Nhân tạo | 8 | 1x2 | Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry | Petty Thief, Thief | có |
 | tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27 | - | - |
+| tilapia-roe | Trồng trọt và chăn nuôi | - | 30 | 1x1 | Trứng Tilapia. Đã thụ tinh thì sau 1 đêm nở 6 cá con. 60 kcal | Retired Aquafarmer | không |
 | toolbox | Dụng cụ | Hộp đồ nghề | 150 | 4x3 | 3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9 | Dr. Jackson, Retired Junker | không |
 | underground-exchange-directive | Giấy tờ, quest, đồ đặc biệt | Chỉ Thị Giao Dịch Ngầm | - | 2x3 | Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh | - | - |
 | used-10mm-casings | Đạn và nguyên liệu làm đạn | - | 22 | 2x2 | Vỏ 10mm đã bắn, máy nạp đạn làm sạch được | Mercenary, Upper Level Citizen | không |

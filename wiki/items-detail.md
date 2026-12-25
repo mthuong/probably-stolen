@@ -442,3 +442,16 @@ src: -
 ## small-eel-fillet
 - **Cách lấy:** Auto Butcher cắt từ Eel hoặc Electric Eel, phần lẻ cứ đủ 250 kcal ra 1 miếng.
 - **Dùng để:** bán. Giá bằng nửa Eel Fillet, là hàng xa xỉ nên Upper Level Visitor cũng mua.
+
+## tilapia-roe
+- **Cách lấy khác:** nâng cấp Aquaculture (400 cr) và khởi đầu Aquafarmer tặng 1 cái đã thụ tinh. Tilapia cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm.
+- **Dùng để:** nở 6 cá con, hoặc bán cho khách mua đồ ăn.
+- **Lưu ý:** không hỏng. Để ngoài bể có nở hay không thì wiki không ghi.
+
+## gutter-tilapia-roe
+- **Dùng để:** nở 6 cá con, hoặc bán cho khách mua đồ ăn. Giá bằng nửa Tilapia Roe.
+- **Lưu ý:** không hỏng. Để ngoài bể có nở hay không thì wiki không ghi.
+
+## graft-tilapia-roe
+- **Dùng để:** trứng chưa thụ tinh cầm máu và giảm vết thương 3 bậc.
+- **Lưu ý:** trang nơi mua cá ghi trứng bán ra đã thụ tinh, nên xem tooltip trước khi mua để băng bó.
