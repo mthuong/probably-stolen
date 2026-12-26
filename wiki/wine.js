@@ -171,10 +171,10 @@
     <p class="dim">Giá theo cr, đã cộng ${s.markup}% của độ khó. Mỗi đêm được ${agePerNight(s)} ngày tuổi, mỗi ngày tuổi thêm 3 cr vào giá gốc 100 cr. Hạng chốt lúc bắt đầu ủ, để lâu không lên hạng.</p>`;
   const prices = () => `<div class="inputs wide">${sell(false)}</div><div id="wine-out">${priceOut()}</div>`;
 
-  const TABS = [["Chia mẻ lời nhất", batch, batchOut], ["Thử 1 chai", one, oneOut], ["Giá theo tuổi", prices, priceOut]];
+  const TABS = [["Chia mẻ lời nhất", batch, batchOut, "bloomberry"], ["Thử 1 chai", one, oneOut, "wine-bottle"], ["Giá theo tuổi", prices, priceOut, "agewell"]];
   const html = () => `<div id="wine"><h1>Máy tính pha rượu</h1>
     <fieldset class="bare"><legend>Độ khó, quyết định phần cộng vào giá bán</legend><div class="chips">${MARKUP.map(([n, m], i) => chip("mode", i, !s.custom && s.mode === i, `${n} <b>${m}%</b>`)).join("")}${chip("mode", "x", s.custom, "Tự đặt")}${s.custom ? step("markup", s.markup, 30, "phần trăm cộng thêm") : ""}</div></fieldset>
-    <div class="tabs" role="tablist">${TABS.map(([n], i) => `<button type="button" role="tab" id="wt${i}" data-do="tab" data-v="${i}" aria-selected="${s.tab === i}" aria-controls="wine-pane" tabindex="${s.tab === i ? 0 : -1}">${n}</button>`).join("")}</div>
+    <div class="tabs" role="tablist">${TABS.map(([n, , , pic], i) => `<button type="button" role="tab" id="wt${i}" data-do="tab" data-v="${i}" aria-selected="${s.tab === i}" aria-controls="wine-pane" tabindex="${s.tab === i ? 0 : -1}"><img src="${item(pic)}" alt="">${n}</button>`).join("")}</div>
     <div role="tabpanel" id="wine-pane" aria-labelledby="wt${s.tab}">${TABS[s.tab][1]()}</div>
     <dialog id="nho"><form method="dialog"><h2>So sánh hình quả</h2><button class="chip">Đóng</button></form><div class="berries">${BERRIES.map(b => `<figure><img src="${nho(b.id)}" alt="" loading="lazy"><figcaption><b>${full(b)} ${sign(b.p)}</b><br>${b.say}</figcaption></figure>`).join("")}</div></dialog>
     <h2>Nguồn</h2><ul class="src"><li><a href="https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/" rel="noopener">Recreational Suffering: Wine Calculator</a>, bản game 102-Rev2, có hình quả Small</li><li><a href="https://wikily.gg/probably-stolen/wine" rel="noopener">wikily: Wine</a></li><li><a href="https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide" rel="noopener">wikily: sách hướng dẫn ủ rượu trong game</a></li><li><a href="#/hoi/ruou-ngon-nhat">Bài: pha rượu thế nào để ra hạng cao nhất</a></li></ul></div>`;
