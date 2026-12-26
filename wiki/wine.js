@@ -93,10 +93,29 @@
     return {score, tier, cr: price(tier, days, markup), berries: b, yeasts: y.length, mixed: new Set(y.map(i => YEAST[i].nights)).size > 1, nights: y.length ? YEAST[y.at(-1)].nights : 4};
   }
 
-  if (typeof module !== "undefined") { module.exports = {plan, bottle, price, agePerNight, scoreOf, tierOf}; return; }
+  // Mọi công thức ra đúng một hạng. mix: số quả +2, +1, 0, −1 điểm; quả 0 điểm gộp chung vì tác dụng như nhau.
+  // Các loại nước cùng ra hạng đó thì gộp thành một công thức (từ waters[0], tốt nhất, tới waters.at(-1)).
+  function recipes(tier) {
+    const out = [], pts = m => m.flatMap((n, i) => Array(n).fill(2 - i));
+    const run = (m, y) => WATER.map((w, i) => i).filter(i => tierOf(scoreOf(pts(m), y, WATER[i].p)) === tier);
+    for (const y of [1, 0]) for (let a = 0; a <= 3; a++) for (let b = 0; a + b <= 3; b++) for (let c = 0; a + b + c <= 3; c++) for (let d = 0; a + b + c + d <= 3; d++) {
+      const mix = [a, b, c, d], n = a + b + c + d;
+      if (!n || (y && n > 2)) continue;
+      const waters = run(mix, y);
+      if (!waters.length) continue;
+      const scores = waters.map(i => scoreOf(pts(mix), y, WATER[i].p));
+      // Thừa quả: bỏ bớt 1 quả mà với các loại nước đó vẫn không tụt hạng.
+      const spare = n > 1 && mix.some((k, i) => k && waters.every(w => tierOf(scoreOf(pts(mix.map((x, j) => x - (i === j))), y, WATER[w].p)) >= tier));
+      out.push({mix, yeast: y, waters, min: Math.min(...scores), max: Math.max(...scores), spare});
+    }
+    const cost = x => x.mix[0] * 100 + x.mix[1] * 10 + x.mix[2] + x.mix[3];
+    return out.sort((p, q) => q.yeast - p.yeast || p.spare - q.spare || cost(p) - cost(q));
+  }
+
+  if (typeof module !== "undefined") { module.exports = {plan, bottle, price, agePerNight, scoreOf, tierOf, recipes}; return; }
 
   /* ---------- Trang ---------- */
-  const KEY = "ps-pha-ruou-2", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: []};
+  const KEY = "ps-pha-ruou-2", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: [], want: 5};
   let s = {...FRESH};
   try { s = {...s, ...JSON.parse(localStorage.getItem(KEY))}; } catch { /* không lưu được thì dùng mặc định */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* bỏ qua */ } };
@@ -168,11 +187,31 @@
     <div class="out" id="wine-out" aria-live="polite">${oneOut()}</div></div>`;
 
   const priceOut = () => `<div class="table"><table><thead><tr><th>Hạng</th><th>Điểm</th>${[0, 7, 14, 21, 28].map(n => `<th>${n ? n + " đêm" : "Mới xong"}</th>`).join("")}</tr></thead><tbody>
-    ${TIERS.map((t, i) => `<tr><td>${t.name}</td><td>${["0 trở xuống", "1", "2", "3–4", "5", "từ 6"][i]}</td>${[0, 7, 14, 21, 28].map(n => `<td>${price(i, n * agePerNight(s), s.markup).toLocaleString("vi")}</td>`).join("")}</tr>`).reverse().join("")}</tbody></table></div>
+    ${TIERS.map((t, i) => `<tr><td>${t.name}</td><td>${RANGE[i]}</td>${[0, 7, 14, 21, 28].map(n => `<td>${price(i, n * agePerNight(s), s.markup).toLocaleString("vi")}</td>`).join("")}</tr>`).reverse().join("")}</tbody></table></div>
     <p class="dim">Giá theo cr, đã cộng ${s.markup}% của độ khó. Mỗi đêm được ${agePerNight(s)} ngày tuổi, mỗi ngày tuổi thêm 3 cr vào giá gốc 100 cr. Hạng chốt lúc bắt đầu ủ, để lâu không lên hạng.</p>`;
   const prices = () => `<div class="inputs wide">${sell(false)}</div><div id="wine-out">${priceOut()}</div>`;
 
-  const TABS = [["Chia mẻ lời nhất", batch, batchOut, "bloomberry"], ["Thử 1 chai", one, oneOut, "wine-bottle"], ["Giá theo tuổi", prices, priceOut, "agewell"]];
+  const RANGE = ["0 trở xuống", "1", "2", "3–4", "5", "từ 6"];
+  const PURE = [99.9, 99, 98, 96, 90, 0];
+  function waterNode(ws) {
+    const top = ws[0], low = ws.at(-1), names = ws.map(i => WATER[i].name), p = [...new Set([WATER[low].p, WATER[top].p])];
+    const name = !top ? (PURE[low] ? `Nước từ ${PURE[low]}%` : "Nước nào cũng được") : PURE[low] ? `Nước ${PURE[low]}–${PURE[top - 1]}%` : `Nước dưới ${PURE[top - 1]}%`;
+    return node(item("bottle-of-water-large"), name, `${names.length > 2 ? `${names.at(-1)} tới ${names[0]}` : names.reverse().join(", ")}, ${p.map(sign).join(" tới ")}`);
+  }
+  const zeroNode = `<span class="node"><span class="pic many">${["under-red", "under-orange", "over"].map(i => `<img src="${nho(i)}" alt="">`).join("")}</span><b>Underripe</b><span class="dim">hoặc Overripe, 0</span></span>`;
+  const MIX_NODE = [0, 1, null, 5].map(i => i === null ? zeroNode : node(nho(BERRIES[i].id), BERRIES[i].name, `${BERRIES[i].vi}, ${sign(BERRIES[i].p)}`));
+  function wantOut() {
+    const t = s.want, all = recipes(t), cost = cr(price(t, 0, s.markup));
+    const pic = id => `<img src="${item(id)}" alt="" data-tip="${id}">`;
+    const card = x => `<section class="brew t${t}">${x.spare ? '<h3><span class="dim">Thừa 1 quả, bỏ bớt không tụt hạng</span></h3>' : ""}<div class="nodes">${[...x.mix.flatMap((n, i) => Array(n).fill(MIX_NODE[i])), waterNode(x.waters), ...(x.yeast ? [node(item("yeast"), "Men", "+1", "yeast")] : [])].join(plus)}${arrow}${node(item("wine-bottle"), cost, `${x.min === x.max ? x.min : `${x.min < 0 ? sign(x.min) : x.min} tới ${x.max < 0 ? sign(x.max) : x.max}`} điểm`)}</div></section>`;
+    const part = (y, title, note) => { const l = all.filter(x => x.yeast === y); return `<h2>${title} <span class="dim">${l.length} công thức</span></h2><p class="men dim">${note}</p>${l.length ? `<div class="ways">${l.map(card).join("")}</div>` : "<p>Không có cách nào ra đúng hạng này.</p>"}`; };
+    return `<div class="t${t}">${part(0, "Không men", "Ủ 4 đêm, bỏ được tối đa 3 quả.")}${part(1, "Có men", `${pic("yeast")}Yeast 2 đêm ${pic("super-yeast")}Super Yeast 1 đêm ${pic("yeast-bioreactor")}Yeast Bioreactor 2 đêm. Loại nào cũng +1, bỏ được tối đa 2 quả.`)}</div>
+      <p class="dim">Công thức tốn ít quả Normal xếp trước. Từ 2 quả trở lên được thêm +1 điểm. Giá là lúc mới ủ xong, đã cộng ${s.markup}% của độ khó.</p>
+      <p class="men hint">${pic("synthetic-yeast")}Men Nhân tạo luôn ra GloomBerry Wine nên không có trong danh sách.</p>`;
+  }
+  const wants = () => `<div class="tiers" role="group" aria-label="Chọn hạng rượu">${TIERS.map((t, i) => `<button type="button" class="tier t${i}" data-do="want" data-v="${i}" aria-pressed="${s.want === i}"><b>${t.name}</b><span>${i ? RANGE[i] + " điểm" : "0 điểm trở xuống"}</span><span>${sign(t.pct)}%, ${cr(price(i, 0, s.markup))}</span></button>`).reverse().join("")}</div><div id="wine-out" aria-live="polite">${wantOut()}</div>`;
+
+  const TABS = [["Chia mẻ lời nhất", batch, batchOut, "bloomberry"], ["Thử 1 chai", one, oneOut, "wine-bottle"], ["Giá theo tuổi", prices, priceOut, "agewell"], ["Công thức theo hạng", wants, wantOut, "yeast"]];
   const html = () => `<div id="wine"><h1>Máy tính pha rượu</h1>
     <fieldset class="bare"><legend>Độ khó, quyết định phần cộng vào giá bán</legend><div class="chips">${MARKUP.map(([n, m], i) => chip("mode", i, !s.custom && s.mode === i, `${n} <b>${m}%</b>`)).join("")}${chip("mode", "x", s.custom, "Tự đặt")}${s.custom ? step("markup", s.markup, 30, "phần trăm cộng thêm") : ""}</div></fieldset>
     <div class="tabs" role="tablist">${TABS.map(([n, , , pic], i) => `<button type="button" role="tab" id="wt${i}" data-do="tab" data-v="${i}" aria-selected="${s.tab === i}" aria-controls="wine-pane" tabindex="${s.tab === i ? 0 : -1}"><img src="${item(pic)}" alt="">${n}</button>`).join("")}</div>
@@ -193,10 +232,10 @@
     const get = k => { const [a, i] = k.split("."); return i ? s.berries[i] : s[a]; };
     const act = {
       add: d => set(d.k, Math.max(0, Math.min(+d.max, get(d.k) + +d.d * (d.k === "quality" ? 25 : 1)))),
-      water: d => { s.water = +d.v; }, tab: d => { s.tab = +d.v; },
+      water: d => { s.water = +d.v; }, tab: d => { s.tab = +d.v; }, want: d => { s.want = +d.v; },
       mode: d => { s.custom = d.v === "x"; if (!s.custom) { s.mode = +d.v; s.markup = MARKUP[s.mode][1]; } },
       put: d => { if (room() >= width(d.v)) s.items = [...s.items, d.v]; }, drop: d => { s.items = s.items.filter((_, n) => n !== +d.v); }, clear: () => { s.items = []; },
-      reset: () => { s = {...FRESH, tab: s.tab, mode: s.mode, markup: s.markup, custom: s.custom, items: s.items}; },
+      reset: () => { s = {...FRESH, tab: s.tab, mode: s.mode, markup: s.markup, custom: s.custom, items: s.items, want: s.want}; },
     };
     root.addEventListener("click", e => {
       const b = e.target.closest("[data-do]"); if (!b) return;
@@ -212,7 +251,7 @@
     root.addEventListener("change", e => { if (e.target.dataset.c) s[e.target.dataset.c] = e.target.checked; if (e.target.dataset.c || e.target.dataset.k) draw(); });
     root.addEventListener("keydown", e => {
       const n = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (!n || e.target.getAttribute("role") !== "tab") return;
-      s.tab = (s.tab + n + 3) % 3; draw(); root.querySelector("#wt" + s.tab).focus();
+      s.tab = (s.tab + n + TABS.length) % TABS.length; draw(); root.querySelector("#wt" + s.tab).focus();
     });
   }
   window.WINE = {html, mount};

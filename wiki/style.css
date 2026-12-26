@@ -134,6 +134,14 @@ legend+.line{border-top:0}
 .brew h3{display:flex;justify-content:space-between;gap:10px;margin:0 0 6px}
 .t5 h3{color:var(--gold)}.t4 h3{color:var(--green)}.t3 h3{color:var(--blue)}
 .brew .nodes{gap:2px}.brew .node{width:92px;padding:4px 2px}.brew .node .pic{width:60px;height:60px}.brew .node .pic img{width:56px;height:56px;border-radius:6px}
+.tiers{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.tier{--c:var(--dim);display:flex;flex-direction:column;padding:8px 10px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;text-align:left;line-height:1.4}
+.tier b{color:var(--c)}.tier span{color:var(--dim);font-size:13px}
+.tier.t5{--c:var(--gold)}.tier.t4{--c:var(--green)}.tier.t3{--c:var(--blue)}.tier.t0{--c:var(--red)}
+.tier:hover{background:var(--card2)}.tier[aria-pressed=true]{background:var(--card2);border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.ways{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:10px}.ways .brew{margin:0}.ways .brew .node{width:78px}
+.pic.many{display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:2px}.brew .node .pic.many img{width:28px;height:28px;border-radius:4px}
+.men{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}.men img{width:32px;height:32px;object-fit:contain;image-rendering:pixelated}
 .hint{margin:8px 0;padding-left:12px;border-left:3px solid var(--gold);font-size:15px}
 .grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
 .grid6 button,.grid6 span{height:84px;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:6px}
@@ -143,4 +151,4 @@ legend+.line{border-top:0}
 #nho::backdrop{background:#000b}#nho form{display:flex;justify-content:space-between;align-items:center}#nho h2{margin:0}
 .berries{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin-top:12px}.berries figure{margin:0}.berries figure img{width:100%}
 @media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.out{position:static}}
-@media(max-width:600px){.tabs button{flex:1;flex-direction:column;gap:4px;padding:8px 4px;font-size:14px;line-height:1.3}.brew .node{width:80px}}
+@media(max-width:600px){.tiers{grid-template-columns:repeat(3,1fr)}.tabs button{flex:1;flex-direction:column;justify-content:flex-start;gap:4px;padding:8px 4px;font-size:14px;line-height:1.3}.brew .node{width:80px}}
