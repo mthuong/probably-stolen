@@ -1006,6 +1006,7 @@ window.WIKI = {
    "date": "2026-12-22",
    "icons": [
     "synthetic-yeast",
+    "wine-gloomberry",
     "wine-bottle",
     "yeast",
     "super-yeast",
@@ -1606,6 +1607,10 @@ window.WIKI = {
    "group": "Rượu",
    "date": "2026-12-26",
    "icons": [
+    "wine-master-vintage",
+    "wine-reserve",
+    "wine-production",
+    "wine-homebrew",
     "wine-bottle",
     "bloomberry",
     "bottle-of-water-large",
@@ -2261,7 +2266,7 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-homebrew",
        "sub": "khoảng 100 cr",
        "label": "BloomBerry Wine"
       }
@@ -5610,9 +5615,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-master-vintage",
        "sub": "6 điểm",
-       "label": "Master Vintage"
+       "label": ""
       }
      ],
      "say": "<p>Từ 2 quả trở lên được thêm +1 điểm.</p>"
@@ -5641,9 +5646,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-master-vintage",
        "sub": "6 điểm",
-       "label": "Master Vintage"
+       "label": ""
       }
      ],
      "say": "<p>Thay 1 quả Normal bằng 2 quả Small cũng đủ 6 điểm. 3 quả thì vừa kín chai.</p>"
@@ -5672,9 +5677,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-reserve",
        "sub": "5 điểm",
-       "label": "Reserve"
+       "label": ""
       }
      ],
      "say": ""
@@ -5703,9 +5708,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-production",
        "sub": "4 điểm",
-       "label": "Production Wine"
+       "label": ""
       }
      ],
      "say": ""
@@ -5728,9 +5733,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-gloomberry",
        "sub": "cố định 44 cr",
-       "label": "GloomBerry"
+       "label": ""
       }
      ],
      "say": ""
@@ -6579,7 +6584,7 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-homebrew",
        "sub": "giá gốc 100 cr",
        "label": "BloomBerry Wine"
       }
@@ -6645,9 +6650,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-gloomberry",
        "sub": "cố định 44 cr",
-       "label": "GloomBerry"
+       "label": ""
       }
      ],
      "say": "<p>Lời khoảng 24 cr mỗi chai. Ủ lâu cũng không tăng giá.</p>"
@@ -6676,7 +6681,7 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "wine-bottle",
+       "id": "wine-homebrew",
        "sub": "giá gốc 100 cr",
        "label": "BloomBerry Wine"
       }
@@ -6807,7 +6812,7 @@ window.WIKI = {
   },
   {
    "title": "Rượu",
-   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Mỗi hạng rượu có hình chai riêng</strong> <span class=\"tag tag-0\">thấy trong game</span>, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt tự dịch <span class=\"tag tag-2\">đoán</span>: Master Vintage = Rượu thượng hạng, Reserve = Rượu tuyển chọn, Production Wine = Rượu đại trà, Homebrew = Rượu nhà nấu, Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
   },
   {
    "title": "Trồng nấm và chỉnh gen",
@@ -9930,7 +9935,7 @@ window.WIKI = {
   },
   "wine-bottle": {
    "name": "Wine Bottle",
-   "note": "chung hình cho BloomBerry Wine",
+   "note": "chai rỗng, rượu ủ xong có hình riêng theo hạng",
    "group": "Rượu",
    "price": "12",
    "size": "1x4",
@@ -9938,6 +9943,114 @@ window.WIKI = {
    "sell": "Junker, Retired Winemaker, Supplier",
    "illegal": "không",
    "alias": []
+  },
+  "wine-bucket-brew": {
+   "name": "Bucket Brew",
+   "note": "Rượu ủ xô, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "85",
+   "size": "1x4",
+   "use": "1 điểm, giá −15%",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> 1 quả Small với nước 98–99%, không men.</li><li><strong>Dùng để:</strong> Bán. Mới ủ xong giá 85 cr khi chưa cộng độ khó, để càng lâu càng có giá.</li><li><strong>Lưu ý:</strong> Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-gloomberry": {
+   "name": "GloomBerry Wine",
+   "note": "Rượu GloomBerry, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "44",
+   "size": "1x4",
+   "use": "Rượu giả ủ bằng Men Nhân tạo, giá cố định",
+   "illegal": "có",
+   "alias": [
+    "GloomBerry",
+    "rượu GloomBerry"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Bỏ Men Nhân tạo vào Wine Bottle có nước, ủ 2 đêm. Quả trong chai mất hết.</li><li><strong>Dùng để:</strong> Bán. Giá cố định 44 cr, để lâu không tăng.</li><li><strong>Lưu ý:</strong> Hàng cấm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-homebrew": {
+   "name": "Homebrew",
+   "note": "Rượu nhà nấu, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "100",
+   "size": "1x4",
+   "use": "2 điểm, đúng giá gốc",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> 1 quả Small với nước từ 99%, không men.</li><li><strong>Dùng để:</strong> Bán. Mới ủ xong giá 100 cr khi chưa cộng độ khó, để càng lâu càng có giá.</li><li><strong>Lưu ý:</strong> Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-master-vintage": {
+   "name": "Master Vintage",
+   "note": "Rượu thượng hạng, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "175",
+   "size": "1x4",
+   "use": "Từ 6 điểm, giá +75%",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Có men thì 1 quả Normal và 1 quả Small với nước từ 99%. Không men thì 2 quả Normal.</li><li><strong>Dùng để:</strong> Bán. Mới ủ xong giá 175 cr khi chưa cộng độ khó, để càng lâu càng có giá.</li><li><strong>Lưu ý:</strong> Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-production": {
+   "name": "Production Wine",
+   "note": "Rượu đại trà, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "125",
+   "size": "1x4",
+   "use": "3–4 điểm, giá +25%",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> 1 quả Normal với nước từ 99%, không cần men.</li><li><strong>Dùng để:</strong> Bán. Mới ủ xong giá 125 cr khi chưa cộng độ khó, để càng lâu càng có giá.</li><li><strong>Lưu ý:</strong> Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-reserve": {
+   "name": "Reserve",
+   "note": "Rượu tuyển chọn, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "150",
+   "size": "1x4",
+   "use": "5 điểm, giá +50%",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Không men thì 1 quả Normal và 1 quả Small với nước từ 99%.</li><li><strong>Dùng để:</strong> Bán. Mới ủ xong giá 150 cr khi chưa cộng độ khó, để càng lâu càng có giá.</li><li><strong>Lưu ý:</strong> Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
+  },
+  "wine-undrinkable": {
+   "name": "Undrinkable",
+   "note": "Không uống nổi, chai đã ủ xong",
+   "group": "Rượu",
+   "price": "0",
+   "size": "1x4",
+   "use": "Từ 0 điểm trở xuống, không bán được tiền",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Ra khi quả mốc hoặc nước bẩn kéo điểm xuống từ 0.</li><li><strong>Dùng để:</strong> Bán. Không bán được tiền, nên đổi nước hoặc bỏ quả mốc trước khi ủ.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/wine",
+    "label": "wikily.gg: wine"
+   }
   },
   "wire-cutter": {
    "name": "Wire Cutter",

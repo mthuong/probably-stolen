@@ -14,8 +14,8 @@
     {name: "Ghostwater", say: "96–98%", p: -1}, {name: "Rustwater", say: "90–96%", p: -2}, {name: "Gutterflow", say: "dưới 90%", p: -3},
   ];
   const TIERS = [
-    {name: "Undrinkable", min: -99, pct: -100}, {name: "Bucket Brew", min: 1, pct: -15}, {name: "Homebrew", min: 2, pct: 0},
-    {name: "Production Wine", min: 3, pct: 25}, {name: "Reserve", min: 5, pct: 50}, {name: "Master Vintage", min: 6, pct: 75},
+    {name: "Undrinkable", id: "wine-undrinkable", vi: "Không uống nổi", min: -99, pct: -100}, {name: "Bucket Brew", id: "wine-bucket-brew", vi: "Rượu ủ xô", min: 1, pct: -15}, {name: "Homebrew", id: "wine-homebrew", vi: "Rượu nhà nấu", min: 2, pct: 0},
+    {name: "Production Wine", id: "wine-production", vi: "Rượu đại trà", min: 3, pct: 25}, {name: "Reserve", id: "wine-reserve", vi: "Rượu tuyển chọn", min: 5, pct: 50}, {name: "Master Vintage", id: "wine-master-vintage", vi: "Rượu thượng hạng", min: 6, pct: 75},
   ];
   const YEAST = {
     "yeast": {name: "Yeast", w: 1, nights: 2}, "super-yeast": {name: "Super Yeast", w: 1, nights: 1},
@@ -145,10 +145,10 @@
     const left = BERRIES.map((b, i) => r.left[i] ? `${r.left[i]} ${full(b)}` : "").filter(Boolean);
     const better = WATER[s.water].p < 1 ? plan({...arg, water: 1}).total - r.total : 0;
     return `<div class="sum"><strong>${cr(r.total)}</strong><span>${r.bottles.length} chai: ${count.map(([n, c]) => `${c} ${n}`).join(", ")}</span><span class="dim">Xong sau ${r.nights} đêm${s.age ? `, để thêm ${s.age} đêm` : ""}${r.bioRuns > 1 ? `. Yeast Bioreactor ủ lần lượt ${r.bioRuns} chai` : ""}</span></div>
-      ${[...groups.values()].map(({b, n}) => `<section class="brew t${b.tier}"><h3>${n > 1 ? n + " chai " : ""}${TIERS[b.tier].name}<span class="dim">${b.nights} đêm${b.yeast === "yeast-bioreactor" && n > 1 ? " mỗi chai" : ""}</span></h3><div class="nodes">
+      ${[...groups.values()].map(({b, n}) => `<section class="brew t${b.tier}"><h3><span>${n > 1 ? n + " chai " : ""}${TIERS[b.tier].name} <small class="dim">${TIERS[b.tier].vi}</small></span><span class="dim">${b.nights} đêm${b.yeast === "yeast-bioreactor" && n > 1 ? " mỗi chai" : ""}</span></h3><div class="nodes">
         ${[...b.use.flatMap((u, i) => Array(u).fill(node(nho(BERRIES[i].id), BERRIES[i].name, `${BERRIES[i].vi}, ${sign(BERRIES[i].p)}`))),
           node(item("bottle-of-water-large"), WATER[s.water].name, `750 ml, ${sign(WATER[s.water].p)}`), ...(b.yeast ? [node(item(b.yeast), YEAST[b.yeast].name, "+1", b.yeast)] : [])].join(plus)}
-        ${arrow}${node(item("wine-bottle"), cr(b.cr), `${b.score} điểm`)}</div></section>`).join("")}
+        ${arrow}${node(item(TIERS[b.tier].id), cr(b.cr), `${b.score} điểm`, TIERS[b.tier].id)}</div></section>`).join("")}
       <p class="dim">Mỗi chai từ 2 quả trở lên được thêm +1 điểm.</p>
       ${better > 0 ? `<p class="hint">Dùng nước từ 99% thì cùng số quả này được thêm ${cr(better)}.</p>` : ""}
       ${left.length ? `<p class="hint">Còn dư: ${left.join(", ")}. Quả dư bán 14 cr hoặc để dành cho mẻ sau.</p>` : ""}
@@ -171,9 +171,9 @@
     const r = bottle(s.items, s.water, days(), s.markup);
     if (!r) return `<div class="empty"><h2>Chưa có quả nào</h2><p>Cần ít nhất 1 quả BloomBerry mới ủ được.</p></div>`;
     const warn = r.yeasts > 1 ? `<p class="hint">Có ${r.yeasts} men trong chai. Chai dùng hết cả, nhưng chỉ được +1 điểm một lần.</p>` : "";
-    if (r.gloom) return `<div class="sum bad-sum"><strong>44 cr</strong><span>GloomBerry Wine, hàng cấm</span><span class="dim">Xong sau 2 đêm. Để lâu không tăng giá.</span></div><p class="hint">Men Nhân tạo làm mất hết quả trong chai. Bỏ nó ra thì có rượu BloomBerry.</p>${warn}`;
+    if (r.gloom) return `<div class="sum bad-sum pick"><img src="${item("wine-gloomberry")}" alt=""><strong>44 cr</strong><span>GloomBerry Wine, hàng cấm</span><span class="dim">Xong sau 2 đêm. Để lâu không tăng giá.</span></div><p class="hint">Men Nhân tạo làm mất hết quả trong chai. Bỏ nó ra thì có rượu BloomBerry.</p>${warn}`;
     const w = WATER[s.water], up = r.tier < 5 ? TIERS[r.tier + 1] : null;
-    return `<div class="sum t${r.tier}"><strong>${cr(r.cr)}</strong><span>${TIERS[r.tier].name}, ${r.score} điểm</span><span class="dim">Xong sau ${r.nights} đêm${s.age ? `, để thêm ${s.age} đêm` : ""}</span></div>
+    return `<div class="sum pick t${r.tier}"><img src="${item(TIERS[r.tier].id)}" alt=""><strong>${cr(r.cr)}</strong><span>${TIERS[r.tier].name} (${TIERS[r.tier].vi}), ${r.score} điểm</span><span class="dim">Xong sau ${r.nights} đêm${s.age ? `, để thêm ${s.age} đêm` : ""}</span></div>
       <div class="table"><table><tbody>${r.berries.map(b => `<tr><td>${full(b)}</td><td>${sign(b.p)}</td></tr>`).join("")}
         <tr><td>Từ 2 quả trở lên</td><td>${sign(r.berries.length > 1 ? 1 : 0)}</td></tr><tr><td>Có men</td><td>${sign(r.yeasts ? 1 : 0)}</td></tr><tr><td>Nước ${w.name}</td><td>${sign(w.p)}</td></tr><tr><th>Tổng</th><th>${sign(r.score).replace("+", "")}</th></tr></tbody></table></div>
       ${up ? `<p class="hint">Thiếu ${up.min - r.score} điểm nữa là lên ${up.name}.</p>` : ""}${warn}${r.mixed ? '<p class="hint">Trộn nhiều loại men thì tốc độ theo gói mà game đọc sau cùng, nên số đêm có thể khác.</p>' : ""}`;
@@ -187,7 +187,7 @@
     <div class="out" id="wine-out" aria-live="polite">${oneOut()}</div></div>`;
 
   const priceOut = () => `<div class="table"><table><thead><tr><th>Hạng</th><th>Điểm</th>${[0, 7, 14, 21, 28].map(n => `<th>${n ? n + " đêm" : "Mới xong"}</th>`).join("")}</tr></thead><tbody>
-    ${TIERS.map((t, i) => `<tr><td>${t.name}</td><td>${RANGE[i]}</td>${[0, 7, 14, 21, 28].map(n => `<td>${price(i, n * agePerNight(s), s.markup).toLocaleString("vi")}</td>`).join("")}</tr>`).reverse().join("")}</tbody></table></div>
+    ${TIERS.map((t, i) => `<tr><td><span class="hang"><img src="${item(t.id)}" alt="" data-tip="${t.id}"><span>${t.name}<br><span class="dim">${t.vi}</span></span></span></td><td>${RANGE[i]}</td>${[0, 7, 14, 21, 28].map(n => `<td>${price(i, n * agePerNight(s), s.markup).toLocaleString("vi")}</td>`).join("")}</tr>`).reverse().join("")}</tbody></table></div>
     <p class="dim">Giá theo cr, đã cộng ${s.markup}% của độ khó. Mỗi đêm được ${agePerNight(s)} ngày tuổi, mỗi ngày tuổi thêm 3 cr vào giá gốc 100 cr. Hạng chốt lúc bắt đầu ủ, để lâu không lên hạng.</p>`;
   const prices = () => `<div class="inputs wide">${sell(false)}</div><div id="wine-out">${priceOut()}</div>`;
 
@@ -203,13 +203,14 @@
   function wantOut() {
     const t = s.want, all = recipes(t), cost = cr(price(t, 0, s.markup));
     const pic = id => `<img src="${item(id)}" alt="" data-tip="${id}">`;
-    const card = x => `<section class="brew t${t}">${x.spare ? '<h3><span class="dim">Thừa 1 quả, bỏ bớt không tụt hạng</span></h3>' : ""}<div class="nodes">${[...x.mix.flatMap((n, i) => Array(n).fill(MIX_NODE[i])), waterNode(x.waters), ...(x.yeast ? [node(item("yeast"), "Men", "+1", "yeast")] : [])].join(plus)}${arrow}${node(item("wine-bottle"), cost, `${x.min === x.max ? x.min : `${x.min < 0 ? sign(x.min) : x.min} tới ${x.max < 0 ? sign(x.max) : x.max}`} điểm`)}</div></section>`;
+    const card = x => `<section class="brew t${t}">${x.spare ? '<h3><span class="dim">Thừa 1 quả, bỏ bớt không tụt hạng</span></h3>' : ""}<div class="nodes">${[...x.mix.flatMap((n, i) => Array(n).fill(MIX_NODE[i])), waterNode(x.waters), ...(x.yeast ? [node(item("yeast"), "Men", "+1", "yeast")] : [])].join(plus)}${arrow}${node(item(TIERS[t].id), cost, `${x.min === x.max ? x.min : `${x.min < 0 ? sign(x.min) : x.min} tới ${x.max < 0 ? sign(x.max) : x.max}`} điểm`)}</div></section>`;
     const part = (y, title, note) => { const l = all.filter(x => x.yeast === y); return `<h2>${title} <span class="dim">${l.length} công thức</span></h2><p class="men dim">${note}</p>${l.length ? `<div class="ways">${l.map(card).join("")}</div>` : "<p>Không có cách nào ra đúng hạng này.</p>"}`; };
     return `<div class="t${t}">${part(0, "Không men", "Ủ 4 đêm, bỏ được tối đa 3 quả.")}${part(1, "Có men", `${pic("yeast")}Yeast 2 đêm ${pic("super-yeast")}Super Yeast 1 đêm ${pic("yeast-bioreactor")}Yeast Bioreactor 2 đêm. Loại nào cũng +1, bỏ được tối đa 2 quả.`)}</div>
       <p class="dim">Công thức tốn ít quả Normal xếp trước. Từ 2 quả trở lên được thêm +1 điểm. Giá là lúc mới ủ xong, đã cộng ${s.markup}% của độ khó.</p>
-      <p class="men hint">${pic("synthetic-yeast")}Men Nhân tạo luôn ra GloomBerry Wine nên không có trong danh sách.</p>`;
+      <p class="men hint">${pic("synthetic-yeast")}Men Nhân tạo luôn ra ${pic("wine-gloomberry")}GloomBerry Wine nên không có trong danh sách.</p>
+      <p class="dim">Tên tiếng Việt của các hạng do trang này tự dịch, có thể khác chữ trong game.</p>`;
   }
-  const wants = () => `<div class="tiers" role="group" aria-label="Chọn hạng rượu">${TIERS.map((t, i) => `<button type="button" class="tier t${i}" data-do="want" data-v="${i}" aria-pressed="${s.want === i}"><b>${t.name}</b><span>${i ? RANGE[i] + " điểm" : "0 điểm trở xuống"}</span><span>${sign(t.pct)}%, ${cr(price(i, 0, s.markup))}</span></button>`).reverse().join("")}</div><div id="wine-out" aria-live="polite">${wantOut()}</div>`;
+  const wants = () => `<div class="tiers" role="group" aria-label="Chọn hạng rượu">${TIERS.map((t, i) => `<button type="button" class="tier t${i}" data-do="want" data-v="${i}" aria-pressed="${s.want === i}"><img src="${item(t.id)}" alt=""><b>${t.name}</b><span class="vi">${t.vi}</span><span>${i ? RANGE[i] + " điểm" : "0 điểm trở xuống"}</span><span>${sign(t.pct)}%, ${cr(price(i, 0, s.markup))}</span></button>`).reverse().join("")}</div><div id="wine-out" aria-live="polite">${wantOut()}</div>`;
 
   const TABS = [["Chia mẻ lời nhất", batch, batchOut, "bloomberry"], ["Thử 1 chai", one, oneOut, "wine-bottle"], ["Giá theo tuổi", prices, priceOut, "agewell"], ["Công thức theo hạng", wants, wantOut, "yeast"]];
   const html = () => `<div id="wine"><h1>Máy tính pha rượu</h1>
@@ -217,7 +218,7 @@
     <div class="tabs" role="tablist">${TABS.map(([n, , , pic], i) => `<button type="button" role="tab" id="wt${i}" data-do="tab" data-v="${i}" aria-selected="${s.tab === i}" aria-controls="wine-pane" tabindex="${s.tab === i ? 0 : -1}"><img src="${item(pic)}" alt="">${n}</button>`).join("")}</div>
     <div role="tabpanel" id="wine-pane" aria-labelledby="wt${s.tab}">${TABS[s.tab][1]()}</div>
     <dialog id="nho"><form method="dialog"><h2>So sánh hình quả</h2><button class="chip">Đóng</button></form><div class="berries">${BERRIES.map(b => `<figure><img src="${nho(b.id)}" alt="" loading="lazy"><figcaption><b>${full(b)} ${sign(b.p)}</b><br>${b.say}</figcaption></figure>`).join("")}</div></dialog>
-    <h2>Nguồn</h2><ul class="src"><li><a href="https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/" rel="noopener">Recreational Suffering: Wine Calculator</a>, bản game 102-Rev2, có hình quả Small. Trang này ghi Small +2, Normal +1; ở đây tính ngược lại theo người chơi</li><li><a href="https://wikily.gg/probably-stolen/wine" rel="noopener">wikily: Wine</a></li><li><a href="https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide" rel="noopener">wikily: sách hướng dẫn ủ rượu trong game</a></li><li><a href="#/hoi/ruou-ngon-nhat">Bài: pha rượu thế nào để ra hạng cao nhất</a></li></ul></div>`;
+    <h2>Nguồn</h2><ul class="src"><li><a href="https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/" rel="noopener">Recreational Suffering: Wine Calculator</a>, bản game 102-Rev2, có hình quả Small và hình chai của từng hạng. Trang này ghi Small +2, Normal +1; ở đây tính ngược lại theo người chơi</li><li><a href="https://wikily.gg/probably-stolen/wine" rel="noopener">wikily: Wine</a></li><li><a href="https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide" rel="noopener">wikily: sách hướng dẫn ủ rượu trong game</a></li><li><a href="#/hoi/ruou-ngon-nhat">Bài: pha rượu thế nào để ra hạng cao nhất</a></li></ul></div>`;
 
   function mount(main) {
     const root = main.querySelector("#wine");

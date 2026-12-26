@@ -2,7 +2,7 @@
 hoi: Men Nhân tạo dùng làm gì, sao rượu làm ra rẻ vậy?
 nhom: Rượu
 ngay: 2026-12-22
-hinh: synthetic-yeast, wine-bottle, yeast, super-yeast, yeast-bioreactor, bloomberry, agewell, water-purifier
+hinh: synthetic-yeast, wine-gloomberry, wine-bottle, yeast, super-yeast, yeast-bioreactor, bloomberry, agewell, water-purifier
 sodo: wine
 src: w:items/synthetic-yeast, w:wine, w:items/wine-bottle, w:items/yeast
 ---

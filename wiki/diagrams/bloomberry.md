@@ -5,7 +5,7 @@
 +
 - wine-bottle | 750 ml nước
 ->
-- wine-bottle | khoảng 100 cr | BloomBerry Wine
+- wine-homebrew | khoảng 100 cr | BloomBerry Wine
 > Để lâu thêm 3 cr mỗi đêm.
 
 ## vàng: 2. Bán hoặc tự ăn

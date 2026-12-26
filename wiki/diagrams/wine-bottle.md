@@ -24,7 +24,7 @@
 +
 - wine-bottle | 750 ml nước
 ->
-- wine-bottle | giá gốc 100 cr | BloomBerry Wine
+- wine-homebrew | giá gốc 100 cr | BloomBerry Wine
 
 ## lam: Thêm men cho nhanh
 - yeast | 2 đêm

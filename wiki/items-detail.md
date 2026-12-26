@@ -522,3 +522,58 @@ src: w:crafting-recipes/3d-printer
 - **Cách dùng:** dùng nó lên một chip bạn có để chép công thức, chip gốc vẫn còn. Bật lên rồi chọn công thức muốn in.
 - **Cách lấy khác:** thùng hàng Engineering Foundry 8%.
 - **Lưu ý:** vẫn cần đúng nguyên liệu và module của chip gốc.
+
+## wine-master-vintage
+
+- **Cách lấy:** Có men thì 1 quả Normal và 1 quả Small với nước từ 99%. Không men thì 2 quả Normal.
+- **Dùng để:** Bán. Mới ủ xong giá 175 cr khi chưa cộng độ khó, để càng lâu càng có giá.
+- **Lưu ý:** Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở [Máy tính pha rượu](#/pha-ruou).
+
+src: w:wine
+
+## wine-reserve
+
+- **Cách lấy:** Không men thì 1 quả Normal và 1 quả Small với nước từ 99%.
+- **Dùng để:** Bán. Mới ủ xong giá 150 cr khi chưa cộng độ khó, để càng lâu càng có giá.
+- **Lưu ý:** Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở [Máy tính pha rượu](#/pha-ruou).
+
+src: w:wine
+
+## wine-production
+
+- **Cách lấy:** 1 quả Normal với nước từ 99%, không cần men.
+- **Dùng để:** Bán. Mới ủ xong giá 125 cr khi chưa cộng độ khó, để càng lâu càng có giá.
+- **Lưu ý:** Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở [Máy tính pha rượu](#/pha-ruou).
+
+src: w:wine
+
+## wine-homebrew
+
+- **Cách lấy:** 1 quả Small với nước từ 99%, không men.
+- **Dùng để:** Bán. Mới ủ xong giá 100 cr khi chưa cộng độ khó, để càng lâu càng có giá.
+- **Lưu ý:** Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở [Máy tính pha rượu](#/pha-ruou).
+
+src: w:wine
+
+## wine-bucket-brew
+
+- **Cách lấy:** 1 quả Small với nước 98–99%, không men.
+- **Dùng để:** Bán. Mới ủ xong giá 85 cr khi chưa cộng độ khó, để càng lâu càng có giá.
+- **Lưu ý:** Hạng chốt lúc bắt đầu ủ. Xem đủ công thức ở [Máy tính pha rượu](#/pha-ruou).
+
+src: w:wine
+
+## wine-undrinkable
+
+- **Cách lấy:** Ra khi quả mốc hoặc nước bẩn kéo điểm xuống từ 0.
+- **Dùng để:** Bán. Không bán được tiền, nên đổi nước hoặc bỏ quả mốc trước khi ủ.
+
+src: w:wine
+
+## wine-gloomberry
+
+- **Cách lấy:** Bỏ Men Nhân tạo vào Wine Bottle có nước, ủ 2 đêm. Quả trong chai mất hết.
+- **Dùng để:** Bán. Giá cố định 44 cr, để lâu không tăng.
+- **Lưu ý:** Hàng cấm.
+
+src: w:wine

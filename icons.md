@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 230 hình vật phẩm và 144 chân dung.
+Hiện có 237 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -240,7 +240,14 @@ Hiện có 230 hình vật phẩm và 144 chân dung.
 | water-purification-tablet | Water Purification Tablet |  |
 | water-purifier | Water Purifier | Máy Lọc Nước |
 | water-tank | Water Tank | Bồn Nước |
-| wine-bottle | Wine Bottle | chung hình cho BloomBerry Wine |
+| wine-bottle | Wine Bottle | chai rỗng, rượu ủ xong có hình riêng theo hạng |
+| wine-bucket-brew | Bucket Brew | Rượu ủ xô, chai đã ủ xong |
+| wine-gloomberry | GloomBerry Wine | Rượu GloomBerry, chai đã ủ xong |
+| wine-homebrew | Homebrew | Rượu nhà nấu, chai đã ủ xong |
+| wine-master-vintage | Master Vintage | Rượu thượng hạng, chai đã ủ xong |
+| wine-production | Production Wine | Rượu đại trà, chai đã ủ xong |
+| wine-reserve | Reserve | Rượu tuyển chọn, chai đã ủ xong |
+| wine-undrinkable | Undrinkable | Không uống nổi, chai đã ủ xong |
 | wire-cutter | Wire Cutter | Kìm cắt dây |
 | yeast | Yeast | Men |
 | yeast-bioreactor | Yeast Bioreactor | Máy nuôi Men |

@@ -231,6 +231,13 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | water-purifier | Máy | Máy lọc, máy lọc, Máy Lọc Nước, Máy lọc nước, máy lọc nước, Water Purifier | 250 | 3x4 | Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91% | Retired Water Merchant, Dr. Jackson | không |
 | water-tank | Nước | Bồn Nước, bồn nước | 350 | 4x4 | Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L | Retired Water Merchant, Dr. Jackson | không |
 | wine-bottle | Rượu | - | 12 | 1x4 | 750 ml, bỏ nước và quả vào là ủ rượu, 4 đêm | Junker, Retired Winemaker, Supplier | không |
+| wine-bucket-brew | Rượu | - | 85 | 1x4 | 1 điểm, giá −15% | - | không |
+| wine-gloomberry | Rượu | GloomBerry, rượu GloomBerry | 44 | 1x4 | Rượu giả ủ bằng Men Nhân tạo, giá cố định | - | có |
+| wine-homebrew | Rượu | - | 100 | 1x4 | 2 điểm, đúng giá gốc | - | không |
+| wine-master-vintage | Rượu | - | 175 | 1x4 | Từ 6 điểm, giá +75% | - | không |
+| wine-production | Rượu | - | 125 | 1x4 | 3–4 điểm, giá +25% | - | không |
+| wine-reserve | Rượu | - | 150 | 1x4 | 5 điểm, giá +50% | - | không |
+| wine-undrinkable | Rượu | - | 0 | 1x4 | Từ 0 điểm trở xuống, không bán được tiền | - | không |
 | wire-cutter | Dụng cụ | Kìm cắt dây | 40 | 1x3 | Cắt dây từ máy hỏng, 35% ra dây mỗi lần | Retired Rat Rancher, Scavenger, Retired Junker | không |
 | yeast | Rượu | - | 10 | 1x2 | Rượu BloomBerry ủ 2 đêm thay vì 4 | Retired Winemaker, Supplier, Supply Runner | không |
 | yeast-bioreactor | Máy | - | 250 | 2x2 | Men dùng mãi, ủ 2 đêm | Retired Winemaker, Dr. Jackson | không |

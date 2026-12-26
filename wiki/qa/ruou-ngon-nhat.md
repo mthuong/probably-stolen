@@ -2,7 +2,7 @@
 hoi: Pha rượu thế nào để ra hạng cao nhất, không có men thì có được không?
 nhom: Rượu
 ngay: 2026-12-26
-hinh: wine-bottle, bloomberry, bottle-of-water-large, yeast, synthetic-yeast, magnifying-glass, water-purifier
+hinh: wine-master-vintage, wine-reserve, wine-production, wine-homebrew, wine-bottle, bloomberry, bottle-of-water-large, yeast, synthetic-yeast, magnifying-glass, water-purifier
 sodo: ruou-ngon-nhat
 src: w:wine, w:manuals-and-guides/bloomberry-wine-fermenting-guide, https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/, w:items/bloomberry, w:items/synthetic-yeast
 ---
