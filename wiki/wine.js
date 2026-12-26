@@ -14,8 +14,8 @@
     {name: "Ghostwater", say: "96–98%", p: -1}, {name: "Rustwater", say: "90–96%", p: -2}, {name: "Gutterflow", say: "dưới 90%", p: -3},
   ];
   const TIERS = [
-    {name: "Undrinkable", id: "wine-undrinkable", vi: "Không uống nổi", min: -99, pct: -100}, {name: "Bucket Brew", id: "wine-bucket-brew", vi: "Rượu ủ xô", min: 1, pct: -15}, {name: "Homebrew", id: "wine-homebrew", vi: "Rượu nhà nấu", min: 2, pct: 0},
-    {name: "Production Wine", id: "wine-production", vi: "Rượu đại trà", min: 3, pct: 25}, {name: "Reserve", id: "wine-reserve", vi: "Rượu tuyển chọn", min: 5, pct: 50}, {name: "Master Vintage", id: "wine-master-vintage", vi: "Rượu thượng hạng", min: 6, pct: 75},
+    {name: "Undrinkable", id: "wine-undrinkable", vi: "Không uống nổi", min: -99, pct: -100}, {name: "Bucket Brew", id: "wine-bucket-brew", vi: "Rượu ủ xô", min: 1, pct: -15}, {name: "Homebrew", id: "wine-homebrew", vi: "Rượu vang Tự nấu ở nhà", min: 2, pct: 0},
+    {name: "Production Wine", id: "wine-production", vi: "Rượu vang Đóng chai Tiêu chuẩn", min: 3, pct: 25}, {name: "Reserve", id: "wine-reserve", vi: "Rượu vang Thượng hạng", min: 5, pct: 50}, {name: "Master Vintage", id: "wine-master-vintage", vi: "Rượu vang Kiệt tác Đỉnh cao", min: 6, pct: 75},
   ];
   const YEAST = {
     "yeast": {name: "Yeast", w: 1, nights: 2}, "super-yeast": {name: "Super Yeast", w: 1, nights: 1},

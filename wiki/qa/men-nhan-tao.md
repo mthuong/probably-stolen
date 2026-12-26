@@ -12,10 +12,10 @@ src: w:items/synthetic-yeast, w:wine, w:items/wine-bottle, w:items/yeast
 
 | Điểm | Hạng | Giá |
 |---|---|---|
-| 6 trở lên | Master Vintage | +75% |
-| 5 | Reserve | +50% |
-| 3–4 | Production Wine | +25% |
-| 2 | Homebrew | ±0 |
+| 6 trở lên | Master Vintage (Rượu vang Kiệt tác Đỉnh cao) | +75% |
+| 5 | Reserve (Rượu vang Thượng hạng) | +50% |
+| 3–4 | Production Wine (Rượu vang Đóng chai Tiêu chuẩn) | +25% |
+| 2 | Homebrew (Rượu vang Tự nấu ở nhà) | ±0 |
 | 1 | Bucket Brew | −15% |
 | 0 trở xuống | Undrinkable | −100% |
 

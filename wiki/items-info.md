@@ -237,10 +237,10 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | wine-bottle | Rượu | - | 12 | 1x4 | 750 ml, bỏ nước và quả vào là ủ rượu, 4 đêm | Junker, Retired Winemaker, Supplier | không |
 | wine-bucket-brew | Rượu | - | 85 | 1x4 | 1 điểm, giá −15% | - | không |
 | wine-gloomberry | Rượu | GloomBerry, rượu GloomBerry | 44 | 1x4 | Rượu giả ủ bằng Men Nhân tạo, giá cố định | - | có |
-| wine-homebrew | Rượu | - | 100 | 1x4 | 2 điểm, đúng giá gốc | - | không |
-| wine-master-vintage | Rượu | - | 175 | 1x4 | Từ 6 điểm, giá +75% | - | không |
-| wine-production | Rượu | - | 125 | 1x4 | 3–4 điểm, giá +25% | - | không |
-| wine-reserve | Rượu | - | 150 | 1x4 | 5 điểm, giá +50% | - | không |
+| wine-homebrew | Rượu | Rượu vang Tự nấu ở nhà | 100 | 1x4 | 2 điểm, đúng giá gốc | - | không |
+| wine-master-vintage | Rượu | Rượu vang Kiệt tác Đỉnh cao | 175 | 1x4 | Từ 6 điểm, giá +75% | - | không |
+| wine-production | Rượu | Rượu vang Đóng chai Tiêu chuẩn | 125 | 1x4 | 3–4 điểm, giá +25% | - | không |
+| wine-reserve | Rượu | Rượu vang Thượng hạng | 150 | 1x4 | 5 điểm, giá +50% | - | không |
 | wine-undrinkable | Rượu | - | 0 | 1x4 | Từ 0 điểm trở xuống, không bán được tiền | - | không |
 | wire-cutter | Dụng cụ | Kìm cắt dây | 40 | 1x3 | Cắt dây từ máy hỏng, 35% ra dây mỗi lần | Retired Rat Rancher, Scavenger, Retired Junker | không |
 | yeast | Rượu | - | 10 | 1x2 | Rượu BloomBerry ủ 2 đêm thay vì 4 | Retired Winemaker, Supplier, Supply Runner | không |

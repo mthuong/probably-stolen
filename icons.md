@@ -247,10 +247,10 @@ Hiện có 241 hình vật phẩm và 144 chân dung.
 | wine-bottle | Wine Bottle | chai rỗng, rượu ủ xong có hình riêng theo hạng |
 | wine-bucket-brew | Bucket Brew | Rượu ủ xô, chai đã ủ xong |
 | wine-gloomberry | GloomBerry Wine | Rượu GloomBerry, chai đã ủ xong |
-| wine-homebrew | Homebrew | Rượu nhà nấu, chai đã ủ xong |
-| wine-master-vintage | Master Vintage | Rượu thượng hạng, chai đã ủ xong |
-| wine-production | Production Wine | Rượu đại trà, chai đã ủ xong |
-| wine-reserve | Reserve | Rượu tuyển chọn, chai đã ủ xong |
+| wine-homebrew | Homebrew | Rượu vang Tự nấu ở nhà, chai đã ủ xong |
+| wine-master-vintage | Master Vintage | Rượu vang Kiệt tác Đỉnh cao, chai đã ủ xong |
+| wine-production | Production Wine | Rượu vang Đóng chai Tiêu chuẩn, chai đã ủ xong |
+| wine-reserve | Reserve | Rượu vang Thượng hạng, chai đã ủ xong |
 | wine-undrinkable | Undrinkable | Không uống nổi, chai đã ủ xong |
 | wire-cutter | Wire Cutter | Kìm cắt dây |
 | yeast | Yeast | Men |
