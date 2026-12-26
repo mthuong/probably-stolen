@@ -1601,6 +1601,40 @@ window.WIKI = {
    "html": "<p><strong>In khung súng, rồi gắn 1 Gun Parts vào khung là xong.</strong> Không có nòng, cò hay băng đạn riêng phải ráp; mấy món đó là mod gắn thêm.</p>\n<ol><li><strong>Gắn module:</strong> Máy in 3D cần cả Metal Printer Module và CNC Module.</li><li><strong>In khung:</strong> chip Ironcraft 10, 1 Thỏi Kim Loại và 1 Sắt Vụn ra 1 Ironcraft 10 Frame. Tốn 70 công <span class=\"tag tag-0\">thấy trong game</span>. Máy làm 24 công mỗi đêm, CNC Module làm chậm 25% nên khoảng 4 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Ráp:</strong> dùng 1 Gun Parts lên khung, ra Ironcraft 10 tình trạng New. Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Mỗi lần in cần</th><th>Ra</th></tr></thead><tbody><tr><td>Nestfire Compact Frame</td><td>350</td><td>1 Metal Ingot</td><td>1 khung</td></tr><tr><td><strong>Ironcraft 10 Frame</strong></td><td>450</td><td>1 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Stinger SMG Frame</td><td>500</td><td>1 Metal Ingot, 2 Scrap Metal</td><td>1 khung</td></tr><tr><td>Decker Heavy SMG Frame</td><td>600</td><td>2 Metal Ingot, 1 Scrap Metal</td><td>1 khung</td></tr><tr><td>Gun Part</td><td>300</td><td>1 Metal Ingot</td><td>2–5 Gun Parts, thỏi Fair ra 3</td></tr><tr><td>.22 Pistol</td><td>250</td><td>2 Nhựa In 3D</td><td>1 Liberator nguyên khẩu</td></tr><tr><td>x2 .22 Pistol</td><td>400</td><td>3 Nhựa In 3D</td><td>2 Liberator nguyên khẩu</td></tr><tr><td>Double Barrel Shotgun</td><td>400</td><td>1 Gun Parts, 3 Scrap Metal</td><td>1 khẩu nguyên, chỉ cần Metal Printer Module</td></tr></tbody></table></div>\n<ul><li><strong>Có đáng làm không:</strong> chỉ cần một khẩu thì mua súng 160 cr cho nhanh. Nguyên liệu tự ráp khoảng 85 cr, rẻ hơn 75 cr mỗi khẩu, nên chip và hai module (1.150 cr) phải khoảng 16 khẩu mới hoàn vốn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua chip:</strong> Retired Gunsmith. Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào. Chưa có giấy phép thì 15%.</li><li><strong>Súng không tự làm được:</strong> Sentinel Mk. III, Lancewell Revolver, Peacemaker Heavy SMG và Rampart không thấy có chip hay khung trên wiki, phải mua.</li><li><strong>Hàng cấm:</strong> chip, module và Gun Parts thì không, nhưng khung và súng thì có.</li><li>Chip in mod súng, băng đạn, dao, đạn: xem <a href=\"#/hoi/chip-may-in-3d\">tất cả chip Máy in 3D</a>.</li></ul>"
   },
   {
+   "id": "ruou-ngon-nhat",
+   "q": "Pha rượu thế nào để ra hạng cao nhất, không có men thì có được không?",
+   "group": "Rượu",
+   "date": "2026-12-26",
+   "icons": [
+    "wine-bottle",
+    "bloomberry",
+    "bottle-of-water-large",
+    "yeast",
+    "synthetic-yeast",
+    "magnifying-glass",
+    "water-purifier"
+   ],
+   "dia": [
+    "ruou-ngon-nhat"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/wine",
+     "label": "wikily.gg: wine"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bloomberry",
+     "label": "wikily.gg: bloomberry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/synthetic-yeast",
+     "label": "wikily.gg: synthetic yeast"
+    }
+   ],
+   "html": "<p><strong>Được. Không men vẫn lên Master Vintage</strong> nếu dùng 2 quả BloomBerry loại Normal (chín, to) và nước từ 99% <span class=\"tag tag-1\">tự tính</span>. Chỉ khác là ủ 4 đêm thay vì 2.</p>\n<div class=\"table\"><table><thead><tr><th>Công thức (nước từ 99%)</th><th>Có Yeast</th><th>Không men</th></tr></thead><tbody><tr><td>2 Normal</td><td>7, Master Vintage</td><td>6, Master Vintage</td></tr><tr><td>1 Normal + 2 Small</td><td>7, Master Vintage</td><td>6, Master Vintage</td></tr><tr><td>1 Normal + 1 Small</td><td>6, Master Vintage</td><td>5, Reserve</td></tr><tr><td>3 Small</td><td>6, Master Vintage</td><td>5, Reserve</td></tr><tr><td>2 Small</td><td>5, Reserve</td><td>4, Production Wine</td></tr><tr><td>1 Normal</td><td>4, Production Wine</td><td>3, Production Wine</td></tr><tr><td>1 Small</td><td>3, Production Wine</td><td>2, Homebrew</td></tr></tbody></table></div>\n<p><strong>Điểm mỗi quả:</strong> Normal (chín, to) +2, Small (chín, nhỏ) +1 <span class=\"tag tag-0\">thấy trong game</span>. Overripe hoặc Underripe 0 <span class=\"tag tag-1\">tự tính</span>. Wiki chỉ ghi từ −1 tới +2. Xem loại quả bằng Magnifying Glass.</p>\n<ul><li><strong>Công thức 3 quả:</strong> ô nguyên liệu 6x2, mỗi quả 2x2 nên 3 quả là kín ô, có thể không còn chỗ cho men <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng chốt lúc bắt đầu ủ.</strong> Để lâu chỉ thêm 3 cr mỗi đêm, không lên hạng.</li><li><strong>Chỉ có Men Nhân tạo thì đừng bỏ vào.</strong> Nó ra GloomBerry, cố định 44 cr. Ủ không men lời hơn.</li></ul>"
+  },
+  {
    "id": "say-nuoc-hay-may-loc",
    "q": "Bồn Sậy Nước 50 L và 3–4 máy lọc: ra nước tinh khiết nhanh nhất thế nào?",
    "group": "Nước",
@@ -5535,6 +5569,166 @@ window.WIKI = {
     }
    ]
   },
+  "ruou-ngon-nhat": {
+   "title": "Không có men vẫn ra Master Vintage",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Có men, 2 đêm",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "Normal, +2 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bloomberry",
+       "sub": "Small, +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "nước từ 99%, +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "yeast",
+       "sub": "+1 điểm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "6 điểm",
+       "label": "Master Vintage"
+      }
+     ],
+     "say": "<p>Từ 2 quả trở lên được thêm +1 điểm.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Không men, 4 đêm",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "Normal, +2 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bloomberry",
+       "sub": "Normal, +2 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "nước từ 99%, +1 điểm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "6 điểm",
+       "label": "Master Vintage"
+      }
+     ],
+     "say": "<p>Thay 1 quả Normal bằng 2 quả Small cũng đủ 6 điểm, nếu xếp vừa 3 quả <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Không men, 1 Normal và 1 Small",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "Normal, +2 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bloomberry",
+       "sub": "Small, +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "nước từ 99%, +1 điểm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "5 điểm",
+       "label": "Reserve"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Không men, không có quả Normal",
+     "nodes": [
+      {
+       "id": "bloomberry",
+       "sub": "Small, +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bloomberry",
+       "sub": "Small, +1 điểm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "nước từ 99%, +1 điểm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "4 điểm",
+       "label": "Production Wine"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng dùng Men Nhân tạo",
+     "nodes": [
+      {
+       "id": "synthetic-yeast",
+       "sub": "hàng cấm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "wine-bottle",
+       "sub": "cố định 44 cr",
+       "label": "GloomBerry"
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
   "serpico-endings": {
    "title": "Serpico: trao tài liệu cho Sĩ Quan An Ninh",
    "lanes": [
@@ -6605,7 +6799,7 @@ window.WIKI = {
   },
   {
    "title": "Rượu",
-   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> từ 2 quả chất lượng tốt, có men, nước từ 99%. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal + nước từ 99% <span class=\"tag tag-1\">tự tính</span>. Điểm quả: Normal (chín, to) +2, Small (chín, nhỏ) +1 <span class=\"tag tag-0\">thấy trong game</span>; Overripe/Underripe 0 <span class=\"tag tag-1\">tự tính</span>. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
   },
   {
    "title": "Trồng nấm và chỉnh gen",

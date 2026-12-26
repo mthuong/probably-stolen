@@ -80,7 +80,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Glass Cullet:** mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.
 - **BloomBerry Wine:** 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr `[tự tính]`.
 - **Thời gian ủ:** không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).
-- **Lên Master Vintage (6 điểm):** từ 2 quả chất lượng tốt, có men, nước từ 99%. Nước 98,85% được 0 điểm, nước cống trừ 3.
+- **Lên Master Vintage (6 điểm):** Normal + Small + men + nước từ 99%. Không men thì 2 Normal + nước từ 99% `[tự tính]`. Điểm quả: Normal (chín, to) +2, Small (chín, nhỏ) +1 `[game]`; Overripe/Underripe 0 `[tự tính]`. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.
 - **Men Nhân tạo** chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.
 - BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.
 

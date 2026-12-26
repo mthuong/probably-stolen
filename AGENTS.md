@@ -24,6 +24,11 @@ Các file này là ghi chú tra cứu, không phải nguồn gốc. Nếu ảnh 
 
 Vẽ một ảnh PNG bằng PIL vào thư mục scratchpad, rồi mở ảnh bằng tool Read. Dev Hub (extension VS Code) sẽ hiện ảnh trong chat. Ảnh markdown trỏ tới link https không hiện được.
 
+- **Kiểu vẽ mặc định là bảng công thức**, người dùng đã chọn kiểu này. Áp dụng cho pha chế, chế tạo và mọi câu có nguyên liệu ra thành phẩm:
+  - Nền kem, tiêu đề to là kết luận, dưới là một dòng quy tắc chung (ví dụ "Luôn dùng nước từ 99%").
+  - Mỗi công thức một hàng ngang. Mỗi món một thẻ: hình to ở giữa, tên in đậm bên dưới. Giữa các thẻ là dấu +, trước thành phẩm là mũi tên.
+  - Thẻ cuối là thành phẩm, ghi kèm hạng và điểm hoặc giá. Xếp công thức tốt nhất lên đầu, thêm hàng cho trường hợp thiếu nguyên liệu.
+  - Ít chữ, không viết đoạn văn trong ảnh.
 - Font có dấu tiếng Việt: `/System/Library/Fonts/Supplemental/Arial.ttf` và `Arial Bold.ttf`.
 - Font này thiếu ký tự ✓ ✗ ★ và số trong vòng tròn. Hãy vẽ bằng hình hoặc viết chữ.
 - **Lấy hình trong `icons/items/` và `icons/npc/` trước.** Thiếu mới lên wiki tải, tải xong thì lưu vào đó và thêm vào `icons.md`.
