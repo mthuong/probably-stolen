@@ -4,7 +4,7 @@ nhom: Kho và trao đổi
 ngay: 2026-12-22
 hinh: toolbox, hatchet, plasma-cutter, screwdriver, wire-cutter, crowbar, aquascan, magnifying-glass, advanced-turbo-booster, flashlight, labeler, blue-labeler, disposable-turbo-booster
 sodo: tools
-src: w:items/toolbox, w:items/hatchet, w:items/plasma-cutter, https://gamewith.ai/probably-stolen/en/perks/handy
+src: w:items/toolbox, w:dumping-ground, w:items/hatchet, w:items/plasma-cutter, https://gamewith.ai/probably-stolen/en/perks/handy
 ---
 **Để những món phải cầm lên tay thường xuyên**, vì phím 1–9 cầm nhanh món trong hộp. Đây là gợi ý riêng, không phải xếp hạng của wiki.
 
@@ -22,6 +22,6 @@ src: w:items/toolbox, w:items/hatchet, w:items/plasma-cutter, https://gamewith.a
 
 **Không nên chiếm ô:** Máy dán nhãn (cất vào Hồ sơ được) và Turbo Booster dùng 1 lần.
 
-**Chưa rõ**
-- AquaScan là đồ gia dụng, có thể không bỏ vào được.
-- Đồ trong hộp có tính là "mang theo" khi bới rác không. Nếu không thì cầm Đèn pin ra ngoài.
+**Khi đi bới rác:** đồ trong hộp vẫn tính là mang theo, miễn là hộp nằm trong ba lô.
+
+**Chưa rõ:** AquaScan là đồ gia dụng, có thể không bỏ vào được.

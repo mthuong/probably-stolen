@@ -234,6 +234,7 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 - **ZeroChew Tab** (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.
 - **Energy Drink** (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.
 - **Hidden Stash:** hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.
+- **Bới rác, nguy cơ bị thương:** lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn `[đoán]`, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.
 - **Smuggler's Bay:** 5×5, Loan Shark không tịch thu được, Security không thấy.
 - **Storage Bay Expansion Kit:** +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.
 - **Hộp đồ nghề:** phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.

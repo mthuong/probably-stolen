@@ -502,6 +502,37 @@ window.WIKI = {
    "html": "<p><strong>Đáng tiền nhất là Decker Heavy SMG:</strong> 200 cr, sát thương 60. Mạnh nhất là Rampart, rẻ nhất trong các khẩu có bán là Double Barrel.</p>\n<div class=\"table\"><table><thead><tr><th>Súng</th><th>Đạn</th><th>Giá</th><th>Sát thương</th><th>Tự chế (giá chip)</th></tr></thead><tbody><tr><td>Liberator 3D Printed Pistol</td><td>.22 SR</td><td>40</td><td>15</td><td><span class=\"tag tag-3\">tự chế được</span> chip 250</td></tr><tr><td>Double Barrel Shotgun</td><td>12 gauge</td><td>100</td><td>28</td><td><span class=\"tag tag-3\">tự chế được</span> chip 400</td></tr><tr><td>Nestfire Compact</td><td>.22 SR</td><td>120</td><td>20</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 350</td></tr><tr><td>Ironcraft 10</td><td>10mm</td><td>160</td><td>30</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 450</td></tr><tr><td>Stinger SMG</td><td>.22 SR</td><td>170</td><td>30</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 500</td></tr><tr><td>Sentinel Mk. III</td><td>10mm</td><td>200</td><td>30</td><td>Không</td></tr><tr><td><strong>Decker Heavy SMG</strong></td><td>10mm</td><td>200</td><td>60</td><td><span class=\"tag tag-3\">tự chế được</span> khung, chip 600</td></tr><tr><td>Lancewell Revolver</td><td>.45 AFP</td><td>240</td><td>36</td><td>Không</td></tr><tr><td>Peacemaker Heavy SMG</td><td>10mm</td><td>280</td><td>65</td><td>Không</td></tr><tr><td>Rampart Dual-Action Shotgun</td><td>12 gauge</td><td>310</td><td>85</td><td>Không</td></tr></tbody></table></div>\n<ul><li>Đây là giá gốc trên wiki, người bán có thể bán đắt hơn. Nơi bán từng khẩu hiện khi rê chuột vào hình.</li><li><strong>Tự chế</strong> bằng Máy in 3D và chip mua của Retired Gunsmith. Bốn súng ghi \"khung\" thì in khung rồi gắn 1 Gun Parts, xem <a href=\"#/hoi/rap-sung-ironcraft\">cách ráp</a>. Bốn súng ghi \"Không\" thì wiki không có chip hay công thức, phải mua.</li><li><strong>Liberator</strong> không ai bán: tự in, hoặc có sẵn khi bắt đầu bằng nghề Gunsmith.</li><li><strong>Lancewell Revolver</strong> không gắn được mod. Wiki chưa có trang cho đạn .45 AFP.</li><li><strong>Double Barrel</strong> mua của Citizen hoặc Mercenary thì cần giấy phép vũ khí II.</li></ul>"
   },
   {
+   "id": "den-pin-boi-rac",
+   "q": "Đi bới rác mang 2 đèn pin có giảm nguy cơ bị thương gấp đôi không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-27",
+   "icons": [
+    "flashlight",
+    "npc/georgio",
+    "toolbox",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "den-pin"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/dumping-ground",
+     "label": "wikily.gg: dumping ground"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/flashlight",
+     "label": "wikily.gg: flashlight"
+    },
+    {
+     "url": "https://allthings.how/probably-stolen-dumping-ground/",
+     "label": "allthings.how: probably stolen dumping ground"
+    }
+   ],
+   "html": "<p><strong>Nhiều khả năng là không, mang 1 cái là đủ</strong> <span class=\"tag tag-2\">đoán</span>. Wiki chỉ ghi nguy cơ giảm một nửa khi bạn mang <strong>một</strong> Đèn pin, không nói gì về cái thứ hai. Các dụng cụ khác dùng khi bới rác thì wiki ghi rõ là hai cái cùng tác dụng không cộng dồn.</p>\n<div class=\"table\"><table><thead><tr><th>Nguy cơ</th><th>Lượt 1, nhẹ / nặng</th><th>Bị thương ít nhất 1 lần trong 5 lượt <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Không mang gì</td><td>5% / 1%</td><td>36%</td></tr><tr><td>1 Đèn pin</td><td>2,5% / 0,5%</td><td>20%</td></tr><tr><td>Nhờ Georgio</td><td>0% / 0%</td><td>0%</td></tr></tbody></table></div>\n<p><strong>Tự kiểm trong game:</strong> bảng bới rác hiện sẵn Minor và Major Wound Chance. Xem số trước lượt đầu khi mang 1 cái, rồi khi mang 2 cái. Vẫn 2,5% là không cộng dồn, còn 1,25% là có.</p>\n<p><strong>Lưu ý</strong></p>\n<ul><li>Mỗi lượt bới, nguy cơ nhẹ tăng thêm 1%, nặng thêm 0,25% (chưa tính Đèn pin). Bị thương là hết bới đêm đó.</li><li>Đèn pin để trong Hộp đồ nghề vẫn tính, miễn là hộp nằm trong ba lô mang theo.</li><li>Georgio lấy 50 cr cho 3 đêm: không bị thương và thêm 5 lượt bới. Gặp từ ngày 15, vào các ngày Fresh Dump (thứ Tư).</li><li>Ngày Fresh Dump, nguy cơ bị thương cao hơn 25%.</li></ul>"
+  },
+  {
    "id": "den-uv",
    "q": "Đèn khử UV chiếu vào máy lọc nước hay máy thủy canh được không?",
    "group": "Nước",
@@ -799,6 +830,10 @@ window.WIKI = {
      "label": "wikily.gg: toolbox"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/dumping-ground",
+     "label": "wikily.gg: dumping ground"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/items/hatchet",
      "label": "wikily.gg: hatchet"
     },
@@ -811,7 +846,7 @@ window.WIKI = {
      "label": "gamewith.ai: handy"
     }
    ],
-   "html": "<p><strong>Để những món phải cầm lên tay thường xuyên</strong>, vì phím 1–9 cầm nhanh món trong hộp. Đây là gợi ý riêng, không phải xếp hạng của wiki.</p>\n<div class=\"table\"><table><thead><tr><th>Ô</th><th>Món</th><th>Để làm gì</th></tr></thead><tbody><tr><td>1</td><td>Rìu</td><td>Dọn cây, mổ thịt, làm vũ khí</td></tr><tr><td>2</td><td>Máy cắt Plasma</td><td>Phá máy hỏng lấy 4 Sắt Vụn</td></tr><tr><td>3</td><td>Tua vít</td><td>Lấy ốc, tháo súng, rã module</td></tr><tr><td>4</td><td>Kìm cắt dây</td><td>Cắt dây máy hỏng, dọn đống rác</td></tr><tr><td>5</td><td>Xà beng</td><td>Cạy đống rác lấy 3 linh kiện</td></tr><tr><td>6</td><td>AquaScan</td><td>Đo nước</td></tr><tr><td>7</td><td>Kính lúp</td><td>Xem chất lượng quả BloomBerry</td></tr><tr><td>8</td><td>Advanced Turbo Booster</td><td>Làm xong ngay một chu kỳ máy</td></tr><tr><td>9</td><td>Đèn pin</td><td>Giảm nửa nguy cơ bị thương khi bới rác</td></tr></tbody></table></div>\n<p><strong>Không nên chiếm ô:</strong> Máy dán nhãn (cất vào Hồ sơ được) và Turbo Booster dùng 1 lần.</p>\n<p><strong>Chưa rõ</strong></p>\n<ul><li>AquaScan là đồ gia dụng, có thể không bỏ vào được.</li><li>Đồ trong hộp có tính là \"mang theo\" khi bới rác không. Nếu không thì cầm Đèn pin ra ngoài.</li></ul>"
+   "html": "<p><strong>Để những món phải cầm lên tay thường xuyên</strong>, vì phím 1–9 cầm nhanh món trong hộp. Đây là gợi ý riêng, không phải xếp hạng của wiki.</p>\n<div class=\"table\"><table><thead><tr><th>Ô</th><th>Món</th><th>Để làm gì</th></tr></thead><tbody><tr><td>1</td><td>Rìu</td><td>Dọn cây, mổ thịt, làm vũ khí</td></tr><tr><td>2</td><td>Máy cắt Plasma</td><td>Phá máy hỏng lấy 4 Sắt Vụn</td></tr><tr><td>3</td><td>Tua vít</td><td>Lấy ốc, tháo súng, rã module</td></tr><tr><td>4</td><td>Kìm cắt dây</td><td>Cắt dây máy hỏng, dọn đống rác</td></tr><tr><td>5</td><td>Xà beng</td><td>Cạy đống rác lấy 3 linh kiện</td></tr><tr><td>6</td><td>AquaScan</td><td>Đo nước</td></tr><tr><td>7</td><td>Kính lúp</td><td>Xem chất lượng quả BloomBerry</td></tr><tr><td>8</td><td>Advanced Turbo Booster</td><td>Làm xong ngay một chu kỳ máy</td></tr><tr><td>9</td><td>Đèn pin</td><td>Giảm nửa nguy cơ bị thương khi bới rác</td></tr></tbody></table></div>\n<p><strong>Không nên chiếm ô:</strong> Máy dán nhãn (cất vào Hồ sơ được) và Turbo Booster dùng 1 lần.</p>\n<p><strong>Khi đi bới rác:</strong> đồ trong hộp vẫn tính là mang theo, miễn là hộp nằm trong ba lô.</p>\n<p><strong>Chưa rõ:</strong> AquaScan là đồ gia dụng, có thể không bỏ vào được.</p>"
   },
   {
    "id": "john-smith",
@@ -3290,6 +3325,56 @@ window.WIKI = {
       {
        "id": "rat",
        "sub": "đói 2 đêm ở mức 0 là chết",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "den-pin": {
+   "title": "Bới rác: mang 1 đèn pin là đủ",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1 đèn pin",
+     "nodes": [
+      {
+       "id": "flashlight",
+       "sub": "còn một nửa: nhẹ 2,5%, nặng 0,5%",
+       "label": "Đèn pin"
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "2 đèn pin",
+     "nodes": [
+      {
+       "id": "flashlight",
+       "sub": "cái đầu giảm một nửa",
+       "label": "Đèn pin"
+      },
+      "+",
+      {
+       "id": "flashlight",
+       "sub": "cái thứ hai chỉ tốn 3 ô ba lô",
+       "label": "Đèn pin"
+      }
+     ],
+     "say": "<p>Nhiều khả năng vẫn chỉ giảm một nửa <span class=\"tag tag-2\">đoán</span>. Bảng bới rác hiện sẵn %, so số là biết.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Không bị thương luôn",
+     "nodes": [
+      {
+       "id": "npc/georgio",
+       "sub": "50 cr cho 3 đêm, thêm 5 lượt bới",
        "label": ""
       }
      ],
@@ -7149,7 +7234,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
