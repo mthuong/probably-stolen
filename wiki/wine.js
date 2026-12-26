@@ -1,8 +1,9 @@
 // Máy tính pha rượu. Phần tính không đụng tới trang, chạy được bằng node để kiểm tra.
 (() => {
   const BERRIES = [
-    {id: "small", name: "Small", vi: "nhỏ", p: 2, say: "Nhiều quả nhỏ, xếp khít. Tốt nhất để làm rượu."},
-    {id: "normal", name: "Normal", vi: "thường", p: 1, say: "Ít quả hơn, quả to, tím đậm, lá xanh."},
+    // plan() dựa vào thứ tự này: ô đầu +2, ô thứ hai +1.
+    {id: "normal", name: "Normal", vi: "chín, to", p: 2, say: "Quả to, tím đậm, lá xanh. Tốt nhất để làm rượu."},
+    {id: "small", name: "Small", vi: "chín, nhỏ", p: 1, say: "Nhiều quả nhỏ, xếp khít."},
     {id: "under-red", name: "Underripe", vi: "chưa chín, đỏ", p: 0, say: "Giống Normal nhưng ngả hồng."},
     {id: "under-orange", name: "Underripe", vi: "chưa chín, cam", p: 0, say: "Giống Normal nhưng màu cam."},
     {id: "over", name: "Overripe", vi: "quá chín", p: 0, say: "Quả nhăn, không bóng, lá xám."},
@@ -95,7 +96,7 @@
   if (typeof module !== "undefined") { module.exports = {plan, bottle, price, agePerNight, scoreOf, tierOf}; return; }
 
   /* ---------- Trang ---------- */
-  const KEY = "ps-pha-ruou", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: []};
+  const KEY = "ps-pha-ruou-2", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: []};
   let s = {...FRESH};
   try { s = {...s, ...JSON.parse(localStorage.getItem(KEY))}; } catch { /* không lưu được thì dùng mặc định */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* bỏ qua */ } };
@@ -177,7 +178,7 @@
     <div class="tabs" role="tablist">${TABS.map(([n, , , pic], i) => `<button type="button" role="tab" id="wt${i}" data-do="tab" data-v="${i}" aria-selected="${s.tab === i}" aria-controls="wine-pane" tabindex="${s.tab === i ? 0 : -1}"><img src="${item(pic)}" alt="">${n}</button>`).join("")}</div>
     <div role="tabpanel" id="wine-pane" aria-labelledby="wt${s.tab}">${TABS[s.tab][1]()}</div>
     <dialog id="nho"><form method="dialog"><h2>So sánh hình quả</h2><button class="chip">Đóng</button></form><div class="berries">${BERRIES.map(b => `<figure><img src="${nho(b.id)}" alt="" loading="lazy"><figcaption><b>${full(b)} ${sign(b.p)}</b><br>${b.say}</figcaption></figure>`).join("")}</div></dialog>
-    <h2>Nguồn</h2><ul class="src"><li><a href="https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/" rel="noopener">Recreational Suffering: Wine Calculator</a>, bản game 102-Rev2, có hình quả Small</li><li><a href="https://wikily.gg/probably-stolen/wine" rel="noopener">wikily: Wine</a></li><li><a href="https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide" rel="noopener">wikily: sách hướng dẫn ủ rượu trong game</a></li><li><a href="#/hoi/ruou-ngon-nhat">Bài: pha rượu thế nào để ra hạng cao nhất</a></li></ul></div>`;
+    <h2>Nguồn</h2><ul class="src"><li><a href="https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/" rel="noopener">Recreational Suffering: Wine Calculator</a>, bản game 102-Rev2, có hình quả Small. Trang này ghi Small +2, Normal +1; ở đây tính ngược lại theo người chơi</li><li><a href="https://wikily.gg/probably-stolen/wine" rel="noopener">wikily: Wine</a></li><li><a href="https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide" rel="noopener">wikily: sách hướng dẫn ủ rượu trong game</a></li><li><a href="#/hoi/ruou-ngon-nhat">Bài: pha rượu thế nào để ra hạng cao nhất</a></li></ul></div>`;
 
   function mount(main) {
     const root = main.querySelector("#wine");

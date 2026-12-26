@@ -80,8 +80,8 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Glass Cullet:** mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.
 - **BloomBerry Wine:** 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr `[tự tính]`.
 - **Thời gian ủ:** không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).
-- **Lên Master Vintage (6 điểm):** Small + Normal + men + nước từ 99%. Không men thì 2 Small, hoặc 1 Small + 2 Normal, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.
-- **Điểm quả BloomBerry:** Small +2, Normal +1, Underripe và Overripe 0, Moldy −1 (recreationalsuffering.com, bản 102-Rev2). Sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Người chơi từng đoán Normal +2 vì quả to; chưa thử trong game.
+- **Lên Master Vintage (6 điểm):** Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.
+- **Điểm quả BloomBerry:** Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa `BERRIES` trong `wiki/wine.js`.
 - **Chai rượu có 6 cột:** quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.
 - **Men Nhân tạo** chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.
 - BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.
