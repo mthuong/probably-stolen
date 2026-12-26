@@ -16,6 +16,7 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Máy Lọc Nước | Water Purifier |
 | Máy Nạp Đạn, Máy ép đạn | Ammo Reloading Press |
 | Máy in 3D | 3D Printer |
+| Rựa Chiến | Combat Machete `[game]` |
 | Lò Luyện Kim, Lò Nung | Furnace |
 | Máy Chỉnh Sửa ADN | DNA Manipulator |
 | Máy Quét Gen | Gene Scanner |

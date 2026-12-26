@@ -81,7 +81,7 @@ Hiện có 241 hình vật phẩm và 144 chân dung.
 | cleaner-robot | Cleaner Robot |  |
 | coffee-beans | Coffee Beans | Hạt cà phê |
 | combat-knife | Combat Knife |  |
-| combat-machete | Combat Machete |  |
+| combat-machete | Combat Machete | Rựa Chiến |
 | compact-scope | Compact Scope |  |
 | computer-numerical-control-module | Computer Numerical Control Module | CNC Module, Mô-Đun Điều Khiển Số - CNC |
 | crowbar | Crowbar | Xà beng |

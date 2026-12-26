@@ -9,13 +9,13 @@ src: w:crafting-recipes/3d-printer, w:machines/3d-printer, w:customers/retired-g
 **Có 55 chip, và màu chip cho biết nó in nhóm gì:** cam là đạn, xanh lõi đỏ là mod súng, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh. Trong một nhóm thì hình giống hệt nhau, phải đọc tên.
 
 - **Nên mua đầu tiên:** chip Improved Internal Springs, 150 cr. Mỗi đêm lời khoảng 60 cr, không cần module, 3 lần in là hoàn vốn `[tự tính]`.
-- **Lời nhất mỗi đêm:** Combat Machete, khoảng 81 cr mỗi đêm, nhưng chip 480 cr và cần Metal Printer Module `[tự tính]`.
+- **Lời nhất mỗi đêm:** Combat Machete (Rựa Chiến), khoảng 81 cr mỗi đêm, nhưng chip 480 cr và cần Metal Printer Module `[tự tính]`.
 - Tiền lời tính theo giá gốc, chưa tính tiền điện và chuyện có khách mua hay không.
 
 **Cách đọc bảng**
 
 - Chip dùng mãi, không mất. Giá là giá gốc, người bán cộng thêm tùy độ khó. Ví dụ chip 450 cr bán 518 cr `[game]`.
-- **Đêm** là thời gian ở tốc độ gốc. Món cần CNC Module in chậm hơn 25%, nên có thể lâu thêm một đêm `[tự tính]`.
+- **Đêm** là thời gian ở tốc độ gốc. Tooltip chip ghi "Công việc yêu cầu", ví dụ Rựa Chiến 120 `[game]` là 5 đêm. Món cần CNC Module in chậm hơn 25%, nên có thể lâu thêm một đêm `[tự tính]`.
 - **Số ra dạng 14–45** là tùy độ tinh khiết của Metal Ingot. "Lần" là số viên đạn nạp được.
 - **Có bán:** ở Retired Gunsmith, trừ khi ghi khác. "Giấy phép" là giấy phép vũ khí: có thì lần nào ghé cũng bán, miễn là bạn chưa có chip đó. "Ammo Reloading" là luôn có, sau khi mua nâng cấp này. Dấu `*` là thêm 10% ở giấy phép II và thêm 10% ở III.
 - Dr. Jackson cũng bán chip đạn, và một phần chip dao, băng đạn, khung súng.

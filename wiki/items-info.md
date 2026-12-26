@@ -71,7 +71,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | cleaner-robot | Máy | - | 250 | 3x2 | Đặt trong Animal Cage để tự nhặt phân, không tốn điện | Retired Rat Rancher | - |
 | coffee-beans | Trồng trọt và chăn nuôi | Hạt cà phê, hạt cà phê | 28 | - | Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill | Shady Farmer, Retired Farmer | không |
 | combat-knife | Dụng cụ | - | 75 | 5x1 | Dao chiến đấu | Scav Addict, Scavenger | không |
-| combat-machete | Dụng cụ | - | 185 | 9x1 | Mã tấu, đáng giá nhất trong các loại dao in được | - | không |
+| combat-machete | Dụng cụ | Rựa Chiến | 185 | 9x1 | Mã tấu, đáng giá nhất trong các loại dao in được | - | không |
 | compact-scope | Súng | - | 80 | 2x1 | Mod gắn ray, chính xác +30%. Hợp mọi súng gắn được mod | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
 | computer-numerical-control-module | Module và nâng cấp máy | CNC Module, Mô-Đun Điều Khiển Số | 400 | 1x4 | Gắn vào 3D Printer để in khung súng, Gun Parts, đầu đạn AP. In chậm 25%, điện +25% | Retired Gunsmith | không |
 | crowbar | Dụng cụ | Xà beng | 75 | 6x1 | Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến | Lower Level Citizen, Scavenger | không |
