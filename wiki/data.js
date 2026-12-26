@@ -849,6 +849,10 @@ window.WIKI = {
     "metal-ore",
     "scrap-metal",
     "metal-ingot",
+    "neural-core-module-capped",
+    "neural-core-module-uncapped",
+    "refinement-module",
+    "module-bay-expansion-kit",
     "flux-smelting-agent-basic",
     "flux-smelting-agent-advanced"
    ],
@@ -870,7 +874,7 @@ window.WIKI = {
      "label": "wikily.gg: metallurgy manual"
     }
    ],
-   "html": "<p><strong>+200% Quality, nếu bỏ vào 2 Quặng Kim loại.</strong> Đây là cách rẻ nhất để ra thỏi Perfect.</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Quặng</td><td>High</td><td><strong>+200%</strong></td></tr><tr><td>1 Quặng + 1 Sắt Vụn</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Sắt Vụn</td><td>Low</td><td>+400%</td></tr><tr><td>3 Quặng + module Blast, ra 2 thỏi</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<ul><li>Mỗi +100% Quality nâng 1 bậc. Quá mức cần thì phí.</li><li><strong>Flux</strong> chỉ nâng thêm 1 bậc, không thay được Quality để lên Perfect.</li><li>Module Efficiency chỉ giảm điện, không ảnh hưởng độ tinh khiết.</li></ul>\n<p>Số liệu từ hướng dẫn của người chơi, hai nguồn khớp nhau.</p>"
+   "html": "<p><strong>+200% Quality, nếu bỏ vào 2 Quặng Kim loại.</strong> Đây là cách rẻ nhất để ra thỏi Perfect.</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Quặng</td><td>High</td><td><strong>+200%</strong></td></tr><tr><td>1 Quặng + 1 Sắt Vụn</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Sắt Vụn</td><td>Low</td><td>+400%</td></tr><tr><td>3 Quặng + module Blast, ra 2 thỏi</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<p><strong>Nhìn nhãn trên thỏi:</strong> \"Độ tinh khiết cực cao\" giá 75 cr <span class=\"tag tag-0\">thấy trong game</span> là Very High, còn 1 bậc nữa mới tới Perfect (150 cr).</p>\n<div class=\"table\"><table><thead><tr><th>Bộ module đủ +200%</th><th>Số ô 2×2</th><th>Giá gốc</th></tr></thead><tbody><tr><td>4 Neural Core (Capped)</td><td>4</td><td>1.000 cr</td></tr><tr><td>2 Neural Core (Capped) + 4 Refinement</td><td>6, cần Module Bay Expansion Kit</td><td>1.050 cr gồm kit</td></tr><tr><td>1 Neural Core (Uncapped) + 4 Refinement</td><td>5, cần Module Bay Expansion Kit</td><td>2.050 cr gồm kit</td></tr><tr><td>2 Neural Core (Uncapped)</td><td>2</td><td>3.000 cr</td></tr></tbody></table></div>\n<p>Bảng này là <span class=\"tag tag-1\">tự tính</span>, giả định lưới module của lò giống máy chuẩn. Neural Core là hàng cấm. Chỉ dùng Refinement thường thì tối đa 6 cái, mới được +150%.</p>\n<ul><li>Mỗi +100% Quality nâng 1 bậc. Quá mức cần thì phí.</li><li><strong>Flux</strong> chỉ nâng thêm 1 bậc, không thay được Quality để lên Perfect.</li><li>Module Efficiency chỉ giảm điện, không ảnh hưởng độ tinh khiết.</li></ul>\n<p>Số liệu từ hướng dẫn của người chơi, hai nguồn khớp nhau.</p>"
   },
   {
    "id": "loc-bon-50l",
@@ -7105,7 +7109,7 @@ window.WIKI = {
   },
   {
    "title": "Lò Luyện Kim",
-   "html": "<p>Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Metal Ore</td><td>High</td><td><strong>+200%</strong> (rẻ nhất)</td></tr><tr><td>1 Ore + 1 Scrap</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Scrap Metal</td><td>Low</td><td>+400%</td></tr><tr><td>3 Ore + module Blast (2 thỏi)</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<p>Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.</p>"
+   "html": "<p>Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → … → Perfect. Mức cần để đạt Perfect:</p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Bậc gốc</th><th>Quality cần</th></tr></thead><tbody><tr><td>2 Metal Ore</td><td>High</td><td><strong>+200%</strong> (rẻ nhất)</td></tr><tr><td>1 Ore + 1 Scrap</td><td>Fair</td><td>+300%</td></tr><tr><td>2 Scrap Metal</td><td>Low</td><td>+400%</td></tr><tr><td>3 Ore + module Blast (2 thỏi)</td><td>Fair</td><td>+300%</td></tr></tbody></table></div>\n<p>Nhãn \"Độ tinh khiết cực cao\" giá 75 cr <span class=\"tag tag-0\">thấy trong game</span> là Very High, còn 1 bậc nữa tới Perfect (150 cr). Đủ +200%: 4 Neural Core (Capped), hoặc 2 cái cùng 4 Refinement và 1 Module Bay Expansion Kit <span class=\"tag tag-1\">tự tính</span>.</p>\n<p>Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.</p>"
   },
   {
    "title": "Đạn",
