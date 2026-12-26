@@ -153,6 +153,7 @@
         ${x.diaNote ? `<p class="dim">${esc(x.diaNote)}</p>` : ""}
         <h2>Nguồn</h2><ul class="src">${x.src.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.label)}</a></li>`).join("")}</ul>`;
     },
+    "pha-ruou": () => WINE.html(),
     "so-do": () => `<h1>Sơ đồ</h1><p class="dim">Bấm vào để xem sơ đồ đầy đủ kèm câu trả lời.</p><div class="gallery">` +
       W.groups.flatMap(g => W.qa.filter(x => x.group === g)).flatMap(x => x.dia.map(d => `<a href="#/hoi/${x.id}">${W.flows[d] ? `<span class="thumb">${W.flows[d].lanes.flatMap(l => l.nodes).filter(n => n.id && !n.id.startsWith("? ")).slice(0, 8).map(n => pic(icon(n.id))).join("")}</span>` : `<img src="wiki/diagrams/${d}.png" alt="" loading="lazy">`}${esc(x.q)}</a>`)).join("") + "</div>",
     "ghi-chu": n => `<h1>Ghi chú</h1><p class="dim">Tóm tắt mọi thứ đã tra. Mặc định theo wiki hoặc guide, trừ chỗ có nhãn.</p>` +
@@ -194,10 +195,12 @@
     const qa = idx.qa.filter(r => has(`${r.t} ${r.k} ${r.b}`)).map(r => ({x: r.x, s: has(r.t) ? 0 : has(`${r.t} ${r.k}`) ? 1 : 2})).sort((a, b) => a.s - b.s).map(r => r.x);
     const notes = idx.notes.filter(r => has(`${r.t} ${r.b}`)), icons = idx.icons.filter(r => has(r.t)).map(r => r.x);
     let h = `<h1>Kết quả cho “${esc(raw)}”</h1>`;
+    const wine = has(norm("máy tính pha rượu ủ nho men bloomberry wine yeast"));
+    if (wine) h += `<h2>Công cụ</h2><div class="cards"><a class="card" href="#/pha-ruou">${pic(icon("wine-bottle"))}<span>Máy tính pha rượu</span></a></div>`;
     if (qa.length) h += `<h2>Hỏi đáp (${qa.length})</h2>${cards(qa)}`;
     if (icons.length) h += `<h2>Vật phẩm và nhân vật (${icons.length})</h2><div class="icons">${icons.map(iconCard).join("")}</div>`;
     if (notes.length) h += `<h2>Ghi chú (${notes.length})</h2><div class="cards">${notes.map(r => `<a class="card" href="#/ghi-chu/${r.n}">${esc(r.x.title)}</a>`).join("")}</div>`;
-    return qa.length || icons.length || notes.length ? h : h + "<p>Không tìm thấy. Thử ít chữ hơn, hoặc dùng tên tiếng Anh.</p>";
+    return wine || qa.length || icons.length || notes.length ? h : h + "<p>Không tìm thấy. Thử ít chữ hơn, hoặc dùng tên tiếng Anh.</p>";
   }
 
   function render() {
@@ -205,6 +208,7 @@
     const [page = "", arg] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
     if (page === "tim") { if (document.activeElement !== box) box.value = arg || ""; main.innerHTML = search(arg || ""); }
     else { box.value = ""; main.innerHTML = (pages[page] && pages[page](arg)) || '<h1>Không có trang này</h1><p><a href="#/">Về trang hỏi đáp</a></p>'; }
+    if (page === "pha-ruou") WINE.mount(main);
     main.querySelectorAll(".answer,.note,.facts,.say").forEach(decorate);
     const tab = page === "hoi" ? "" : page;
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));

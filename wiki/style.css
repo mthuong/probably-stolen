@@ -90,4 +90,56 @@ a.node:hover,a.node:focus-visible{background:var(--card2);border-color:var(--gol
 summary{cursor:pointer;color:var(--blue)}
 .src{font-size:14px;padding-left:20px}
 @media(max-width:760px){.lane{display:flex;flex-direction:column;align-items:stretch}.nodes{justify-content:center}.node{width:112px}}
-@media(max-width:600px){h1{font-size:22px}nav{flex-wrap:nowrap;gap:0;justify-content:space-between}nav a{padding:5px 7px;font-size:14px;white-space:nowrap}}
+@media(max-width:600px){h1{font-size:22px}nav{flex-wrap:nowrap;gap:0;justify-content:space-between;overflow-x:auto}nav a{padding:5px 4px;font-size:13px;white-space:nowrap}}
+/* Máy tính pha rượu */
+#wine fieldset{min-width:0;margin:0 0 12px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+#wine fieldset.bare{padding:0;background:none;border:0}
+#wine legend{float:left;width:100%;margin-bottom:8px;color:var(--gold);font-weight:600}#wine legend+*{clear:both}
+#wine .bare legend{color:var(--dim);font-weight:400;font-size:14px}
+#wine button,#wine input{font:inherit;color:var(--text)}
+#wine button{cursor:pointer}#wine button:disabled{opacity:.4;cursor:default}
+.calc{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:24px;align-items:start}
+.inputs.wide{max-width:520px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{display:inline-flex;flex-wrap:wrap;gap:0 6px;align-items:center;min-height:40px;padding:5px 12px;background:var(--card2);border:1px solid var(--line);border-radius:8px;line-height:1.3;text-align:left}
+.inputs .chips{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.inputs .chip{align-content:center}.inputs .chip small{flex-basis:100%}
+.chip:hover:enabled,.chip[aria-pressed=true]{border-color:var(--gold)}
+.chip[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--gold)}
+.chip b,.line b{color:var(--gold)}
+.chip small,.line small{display:block;color:var(--dim);font-size:13px;line-height:1.35}
+.chip img{width:32px;height:32px;object-fit:contain;border-radius:4px;image-rendering:pixelated}
+.tabs{display:flex;gap:4px;margin:16px 0;border-bottom:1px solid var(--line)}
+.tabs button{padding:10px 14px;background:none;border:0;border-bottom:3px solid transparent}
+.tabs [aria-selected=true]{color:var(--gold);border-color:var(--gold)}
+.line{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line);line-height:1.35}
+legend+.line{border-top:0}
+.line>span:first-child{flex:1;min-width:0}
+.line>span:first-child:has(img){display:grid;grid-template-columns:48px 1fr;column-gap:12px;align-items:center}
+.line>span:first-child:has(>img) small{grid-column:2}
+.line>span>img{grid-row:span 2;justify-self:center;width:36px;height:36px;object-fit:contain;image-rendering:pixelated}
+.line input[type=checkbox]{width:24px;height:24px;accent-color:var(--gold)}
+.zoom{padding:0;background:none;border:0}.zoom img{display:block;width:48px;height:48px;border-radius:6px}
+.link{padding:4px 0;background:none;border:0;text-decoration:underline}#wine .link{color:var(--blue)}
+.step-in{display:inline-flex;flex:none}
+.step-in button{width:38px;height:38px;background:var(--card2);border:1px solid var(--line)}
+.step-in button:first-child{border-radius:8px 0 0 8px}.step-in button:last-child{border-radius:0 8px 8px 0}
+.step-in input{width:50px;height:38px;padding:0;text-align:center;background:var(--bg);border:1px solid var(--line);border-width:1px 0;border-radius:0;appearance:textfield}
+.step-in input::-webkit-inner-spin-button{appearance:none}
+.out{position:sticky;top:112px}
+.empty{padding:28px 20px;border:1px dashed var(--line);border-radius:10px;text-align:center}.empty h2{margin:0 0 6px}
+.sum{display:flex;flex-direction:column;margin-bottom:14px}
+.sum strong{color:var(--green);font-size:34px;line-height:1.2}.bad-sum strong,.sum.t0 strong{color:var(--red)}
+.brew{margin:0 0 10px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.brew h3{display:flex;justify-content:space-between;gap:10px;margin:0 0 6px}
+.t5 h3{color:var(--gold)}.t4 h3{color:var(--green)}.t3 h3{color:var(--blue)}
+.brew .nodes{gap:2px}.brew .node{width:92px;padding:4px 2px}.brew .node .pic{width:60px;height:60px}.brew .node .pic img{width:56px;height:56px;border-radius:6px}
+.hint{margin:8px 0;padding-left:12px;border-left:3px solid var(--gold);font-size:15px}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.grid6 button,.grid6 span{height:84px;padding:4px;background:var(--bg);border:1px solid var(--line);border-radius:6px}
+.grid6 button{border-color:var(--gold)}.grid6 span{border-style:dashed}
+.grid6 img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+#nho{width:min(900px,calc(100vw - 24px));padding:16px 20px;color:var(--text);background:var(--card);border:1px solid var(--gold);border-radius:12px}
+#nho::backdrop{background:#000b}#nho form{display:flex;justify-content:space-between;align-items:center}#nho h2{margin:0}
+.berries{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin-top:12px}.berries figure{margin:0}.berries figure img{width:100%}
+@media(max-width:860px){.calc{grid-template-columns:minmax(0,1fr)}.out{position:static}}
+@media(max-width:600px){.tabs button{flex:1;padding:10px 4px;font-size:15px}.brew .node{width:80px}}

@@ -56,6 +56,8 @@ Tra được điều mới, hoặc người dùng xác nhận trong game, thì s
 
 ## Trang wiki
 
+`wiki/wine.js` là máy tính pha rượu (`#/pha-ruou`). Phần tính nằm ở đầu file và chạy được bằng node. Hình quả soi kính ở `icons/nho/`, không nằm trong `icons.md`.
+
 `index.html` là trang tra cứu, đọc `wiki/data.js`. **Đừng sửa `data.js` bằng tay**, nó được sinh ra từ `wiki/qa/`, `wiki/items-info.md`, `wiki/items-detail.md`, `game-notes.md` và `icons.md`.
 
 **Món nào nhắc tới trong bài cũng phải có icon ngay trong câu và tooltip khi rê chuột** (công dụng, giá, cỡ, nơi bán). Trang tự làm việc này dựa vào tên, nên:

@@ -1624,6 +1624,14 @@ window.WIKI = {
      "label": "wikily.gg: wine"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/bloomberry-wine-fermenting-guide",
+     "label": "wikily.gg: bloomberry wine fermenting guide"
+    },
+    {
+     "url": "https://recreationalsuffering.com/probably-stolen/tools/wine-calculator/",
+     "label": "recreationalsuffering.com: wine calculator"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/items/bloomberry",
      "label": "wikily.gg: bloomberry"
     },
@@ -1632,7 +1640,7 @@ window.WIKI = {
      "label": "wikily.gg: synthetic yeast"
     }
    ],
-   "html": "<p><strong>Được. Không men vẫn lên Master Vintage</strong> nếu dùng 2 quả BloomBerry loại Normal (chín, to) và nước từ 99% <span class=\"tag tag-1\">tự tính</span>. Chỉ khác là ủ 4 đêm thay vì 2.</p>\n<div class=\"table\"><table><thead><tr><th>Công thức (nước từ 99%)</th><th>Có Yeast</th><th>Không men</th></tr></thead><tbody><tr><td>2 Normal</td><td>7, Master Vintage</td><td>6, Master Vintage</td></tr><tr><td>1 Normal + 2 Small</td><td>7, Master Vintage</td><td>6, Master Vintage</td></tr><tr><td>1 Normal + 1 Small</td><td>6, Master Vintage</td><td>5, Reserve</td></tr><tr><td>3 Small</td><td>6, Master Vintage</td><td>5, Reserve</td></tr><tr><td>2 Small</td><td>5, Reserve</td><td>4, Production Wine</td></tr><tr><td>1 Normal</td><td>4, Production Wine</td><td>3, Production Wine</td></tr><tr><td>1 Small</td><td>3, Production Wine</td><td>2, Homebrew</td></tr></tbody></table></div>\n<p><strong>Điểm mỗi quả:</strong> Normal (chín, to) +2, Small (chín, nhỏ) +1 <span class=\"tag tag-0\">thấy trong game</span>. Overripe hoặc Underripe 0 <span class=\"tag tag-1\">tự tính</span>. Wiki chỉ ghi từ −1 tới +2. Xem loại quả bằng Magnifying Glass.</p>\n<ul><li><strong>Công thức 3 quả:</strong> ô nguyên liệu 6x2, mỗi quả 2x2 nên 3 quả là kín ô, có thể không còn chỗ cho men <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng chốt lúc bắt đầu ủ.</strong> Để lâu chỉ thêm 3 cr mỗi đêm, không lên hạng.</li><li><strong>Chỉ có Men Nhân tạo thì đừng bỏ vào.</strong> Nó ra GloomBerry, cố định 44 cr. Ủ không men lời hơn.</li></ul>"
+   "html": "<p><strong>Được. Không men vẫn lên Master Vintage</strong> nếu dùng 2 quả BloomBerry loại Small và nước từ 99%. Chỉ khác là ủ 4 đêm thay vì 2. Muốn chia nhiều chai thì dùng <a href=\"#/pha-ruou\">Máy tính pha rượu</a>.</p>\n<div class=\"table\"><table><thead><tr><th>Quả (nước từ 99%)</th><th>Có Yeast</th><th>Không men</th></tr></thead><tbody><tr><td>2 Small</td><td>7, Master Vintage</td><td>6, Master Vintage</td></tr><tr><td>1 Small + 2 Normal</td><td>không vừa chỗ cho men</td><td>6, Master Vintage</td></tr><tr><td>1 Small + 1 Normal</td><td>6, Master Vintage</td><td>5, Reserve</td></tr><tr><td>3 Normal</td><td>không vừa chỗ cho men</td><td>5, Reserve</td></tr><tr><td>2 Normal</td><td>5, Reserve</td><td>4, Production Wine</td></tr><tr><td>1 Small</td><td>4, Production Wine</td><td>3, Production Wine</td></tr><tr><td>1 Normal</td><td>3, Production Wine</td><td>2, Homebrew</td></tr></tbody></table></div>\n<p><strong>Điểm mỗi quả:</strong> Small +2, Normal +1, Underripe và Overripe 0, Moldy −1. Sách hướng dẫn trong game cũng ghi quả ngon nhất để làm rượu thường nhỏ hơn quả thường. Xem loại quả bằng Magnifying Glass.</p>\n<ul><li><strong>Chỗ trong chai:</strong> 6 cột. Quả chiếm 2, gói men 1, Yeast Bioreactor 2. Bỏ 3 quả thì hết chỗ cho men.</li><li><strong>Hạng chốt lúc bắt đầu ủ.</strong> Để lâu chỉ thêm 3 cr mỗi đêm, không lên hạng.</li><li><strong>Chỉ có Men Nhân tạo thì đừng bỏ vào.</strong> Nó ra GloomBerry, cố định 44 cr, và mất hết quả trong chai.</li></ul>"
   },
   {
    "id": "say-nuoc-hay-may-loc",
@@ -5579,13 +5587,13 @@ window.WIKI = {
      "nodes": [
       {
        "id": "bloomberry",
-       "sub": "Normal, +2 điểm",
+       "sub": "Small, +2 điểm",
        "label": ""
       },
       "+",
       {
        "id": "bloomberry",
-       "sub": "Small, +1 điểm",
+       "sub": "Normal, +1 điểm",
        "label": ""
       },
       "+",
@@ -5616,13 +5624,13 @@ window.WIKI = {
      "nodes": [
       {
        "id": "bloomberry",
-       "sub": "Normal, +2 điểm",
+       "sub": "Small, +2 điểm",
        "label": ""
       },
       "+",
       {
        "id": "bloomberry",
-       "sub": "Normal, +2 điểm",
+       "sub": "Small, +2 điểm",
        "label": ""
       },
       "+",
@@ -5638,22 +5646,22 @@ window.WIKI = {
        "label": "Master Vintage"
       }
      ],
-     "say": "<p>Thay 1 quả Normal bằng 2 quả Small cũng đủ 6 điểm, nếu xếp vừa 3 quả <span class=\"tag tag-1\">tự tính</span>.</p>"
+     "say": "<p>Thay 1 quả Small bằng 2 quả Normal cũng đủ 6 điểm. 3 quả thì vừa kín chai.</p>"
     },
     {
      "color": "vàng",
      "step": false,
-     "name": "Không men, 1 Normal và 1 Small",
+     "name": "Không men, 1 Small và 1 Normal",
      "nodes": [
       {
        "id": "bloomberry",
-       "sub": "Normal, +2 điểm",
+       "sub": "Small, +2 điểm",
        "label": ""
       },
       "+",
       {
        "id": "bloomberry",
-       "sub": "Small, +1 điểm",
+       "sub": "Normal, +1 điểm",
        "label": ""
       },
       "+",
@@ -5674,17 +5682,17 @@ window.WIKI = {
     {
      "color": "vàng",
      "step": false,
-     "name": "Không men, không có quả Normal",
+     "name": "Không men, không có quả Small",
      "nodes": [
       {
        "id": "bloomberry",
-       "sub": "Small, +1 điểm",
+       "sub": "Normal, +1 điểm",
        "label": ""
       },
       "+",
       {
        "id": "bloomberry",
-       "sub": "Small, +1 điểm",
+       "sub": "Normal, +1 điểm",
        "label": ""
       },
       "+",
@@ -6799,7 +6807,7 @@ window.WIKI = {
   },
   {
    "title": "Rượu",
-   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal + nước từ 99% <span class=\"tag tag-1\">tự tính</span>. Điểm quả: Normal (chín, to) +2, Small (chín, nhỏ) +1 <span class=\"tag tag-0\">thấy trong game</span>; Overripe/Underripe 0 <span class=\"tag tag-1\">tự tính</span>. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%. Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Small + Normal + men + nước từ 99%. Không men thì 2 Small, hoặc 1 Small + 2 Normal, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Small +2, Normal +1, Underripe và Overripe 0, Moldy −1 (recreationalsuffering.com, bản 102-Rev2). Sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Người chơi từng đoán Normal +2 vì quả to; chưa thử trong game.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li></ul>"
   },
   {
    "title": "Trồng nấm và chỉnh gen",
