@@ -39,7 +39,7 @@
 
   // Gắn hình và tooltip vào mọi tên vật phẩm, nhân vật có trong bài viết.
   const byName = new Map();
-  all.forEach(i => [i.name, ...(i.d.alias || [])].forEach(n => byName.set(n, i)));
+  all.forEach(i => [i.name, ...(i.d.alias || [])].forEach(n => byName.set(esc(n), i)));  // decorate() dò trên chữ đã esc, tên có dấu " mới khớp
   const PLAIN = ["Model Citizen"];  // cụm từ chứa tên nhân vật nhưng không phải nhân vật
   const nameRe = new RegExp("(?<![\\p{L}\\p{N}.])(" + [...byName.keys(), ...PLAIN].sort((a, b) => b.length - a.length)
     .map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")(?![\\p{L}\\p{N}])", "gu");

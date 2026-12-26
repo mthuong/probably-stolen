@@ -577,3 +577,25 @@ src: w:wine
 - **Lưu ý:** Hàng cấm.
 
 src: w:wine
+
+## bag-of-blue-blood
+
+- **Cách lấy:** mở Medical Bay Supply Crate, 25% mỗi thùng. Hoặc mua của Revolution Raider (22,5% mỗi thứ Sáu, cần perk Raid Loot) và Upper Level Citizen (thỉnh thoảng có 1 túi).
+- **Dùng để:** bán. Upper Level Hospital Supplier và Upper Level Visitor có túi tiền lớn nhất, 750–1000 cr.
+- **Lưu ý:** không có công thức chế. Không phải hàng cấm.
+
+## blood-bag
+
+- **Cách lấy:** Pale Scav bán chắc chắn từ 2 túi mỗi lần ghé. Medical Bay Supply Crate có 50%.
+- **Dùng để:** bán cho khách mua đồ y tế.
+
+## medical-bay-supply-crate
+
+- **Cách lấy:** mua của Thief, hoặc đổi 4 Disposable Keycard (Medical) với Underground Exchange trong tuần có món này.
+- **Mở bằng:** Disposable Keycard (Medical) hoặc Disposable Keycard (Command), hoặc 1 lượt cùng loại của Hacked Blank Keycard.
+
+## security-department-evidence-locker
+
+- **Cách lấy:** mua của Thief, Georgio, Lower Level Citizen.
+- **Mở bằng:** Disposable Keycard (Security) hoặc Disposable Keycard (Command), hoặc 1 lượt cùng loại của Hacked Blank Keycard.
+- **Lưu ý:** hàng cấm mức vừa.

@@ -1939,6 +1939,56 @@ window.WIKI = {
    "html": "<p><strong>Không hư, nhưng có thể nở rồi mất, nên đừng trữ nhiều khi chưa thử.</strong> Wiki ghi đồ ăn không bao giờ hỏng, và trứng cá là đồ ăn. Chỗ đáng lo là trứng Retired Aquafarmer bán đã thụ tinh sẵn.</p>\n<div class=\"table\"><table><thead><tr><th>Trứng</th><th>Giá</th></tr></thead><tbody><tr><td>Gutter Tilapia Roe</td><td>15 cr</td></tr><tr><td>Tilapia Roe</td><td>30 cr</td></tr><tr><td>Graft Tilapia Roe</td><td>60 cr</td></tr></tbody></table></div>\n<ul><li><strong>Nguồn ghi:</strong> trứng đã thụ tinh nở sau 1 đêm, ra 6 cá con. Cá con ở ngoài bể thì mất, cá lớn ở ngoài bể qua đêm thì chết.</li><li><strong>Chưa rõ:</strong> wiki không ghi trứng để ngoài bể có nở hay không.</li><li><strong>Thử cho chắc:</strong> mua 1 Gutter Tilapia Roe, để trong kho qua 1–2 đêm. Còn nguyên thì trữ được.</li><li><strong>Không cần vội trữ:</strong> Retired Aquafarmer ghé mỗi thứ Ba, nếu bạn có nâng cấp Aquaculture hoặc khởi đầu Aquafarmer. Có bể rồi hãy mua.</li></ul>\n<p><strong>Mâu thuẫn:</strong> wiki ghi Graft Tilapia Roe bán ra đã thụ tinh, nhưng trang món lại nói trứng chưa thụ tinh mới dùng băng vết thương được. Mua để băng bó thì xem tooltip trước.</p>"
   },
   {
+   "id": "tui-mau-xanh",
+   "q": "Túi máu màu xanh tìm ở đâu, có chế được không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-26",
+   "icons": [
+    "bag-of-blue-blood",
+    "blood-bag",
+    "medical-bay-supply-crate",
+    "disposable-keycard-medical",
+    "hacked-blank-keycard",
+    "security-department-evidence-locker",
+    "npc/thief",
+    "npc/revolution-raider",
+    "npc/upper-level-citizen",
+    "npc/upper-level-hospital-supplier",
+    "npc/sawyer"
+   ],
+   "dia": [
+    "tui-mau-xanh"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/bag-of-blue-blood",
+     "label": "wikily.gg: bag of blue blood"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/medical-bay-supply-crate",
+     "label": "wikily.gg: medical bay supply crate"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/thief",
+     "label": "wikily.gg: thief"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/revolution-raider",
+     "label": "wikily.gg: revolution raider"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/upper-level-citizen",
+     "label": "wikily.gg: upper level citizen"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/bag-of-blue-blood",
+     "label": "gamewith.ai: bag of blue blood"
+    }
+   ],
+   "html": "<p><strong>Không thấy nguồn nào ghi cách chế. Cách chủ động nhất là mở Medical Bay Supply Crate, mỗi thùng 25% có Bag of \"Blue Blood\".</strong></p>\n<div class=\"table\"><table><thead><tr><th>Nguồn</th><th>Tỉ lệ</th><th>Điều kiện</th></tr></thead><tbody><tr><td>Medical Bay Supply Crate</td><td>25%</td><td>thùng 200 cr, thẻ 75 cr</td></tr><tr><td>Revolution Raider</td><td>22,5%</td><td>thứ Sáu, có perk Raid Loot</td></tr><tr><td>Upper Level Citizen</td><td>không ghi số</td><td>hên xui, 1 túi</td></tr><tr><td>Security Department Evidence Locker</td><td>6%</td><td>hàng cấm, thẻ 100 cr</td></tr></tbody></table></div>\n<ol><li>Chờ Thief ghé, mua Medical Bay Supply Crate và Disposable Keycard (Medical). Thẻ có 15% mỗi lần ghé.</li><li>Dùng thẻ mở thùng. Lượt Medical của Hacked Blank Keycard cũng mở được.</li></ol>\n<ul><li><strong>Trung bình khoảng 4 thùng ra 1 túi</strong> <span class=\"tag tag-1\">tự tính</span>, mỗi thùng tốn khoảng 275 cr giá gốc nhưng còn đồ khác bên trong.</li><li><strong>Gọi Thief:</strong> để Medical Neon Sign trong tủ trưng bày, hoặc chỉnh Black Lamp báo cho trộm, 10% mỗi đèn mỗi ngày.</li><li><strong>Đổi qua Underground Exchange của Sawyer:</strong> 4 lọ Dream Dust từ 60%, chỉ trong tuần có món này.</li><li><strong>Đừng tìm ở bãi phế liệu</strong>, bảng đồ ở đó không có túi này.</li><li><strong>Bán lại:</strong> giá gốc 250 cr. Upper Level Hospital Supplier trả được nhiều nhất.</li></ul>"
+  },
+  {
    "id": "vo-dan-10mm",
    "q": "Vỏ đạn 10mm chế sao?",
    "group": "Đạn và súng",
@@ -6332,6 +6382,111 @@ window.WIKI = {
     }
    ]
   },
+  "tui-mau-xanh": {
+   "title": "Túi máu xanh không có công thức chế, mở thùng y tế là chủ động nhất",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mở thùng y tế",
+     "nodes": [
+      {
+       "id": "npc/thief",
+       "sub": "bán cả hai món",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "medical-bay-supply-crate",
+       "sub": "200 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "disposable-keycard-medical",
+       "sub": "75 cr, mất khi mở",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bag-of-blue-blood",
+       "sub": "25% mỗi thùng",
+       "label": ""
+      }
+     ],
+     "say": "<p>Trung bình khoảng 4 thùng ra 1 túi <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Mua ở quầy",
+     "nodes": [
+      {
+       "id": "npc/revolution-raider",
+       "sub": "thứ Sáu, 22,5%, cần perk Raid Loot",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/upper-level-citizen",
+       "sub": "thỉnh thoảng có",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bag-of-blue-blood",
+       "sub": "giá gốc 250 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Không đáng",
+     "nodes": [
+      {
+       "id": "security-department-evidence-locker",
+       "sub": "200 cr, hàng cấm",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "disposable-keycard-security",
+       "sub": "100 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bag-of-blue-blood",
+       "sub": "chỉ 6%",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Đừng nhầm với túi đỏ",
+     "nodes": [
+      {
+       "id": "npc/pale-scav",
+       "sub": "bán từ 2 túi mỗi lần",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blood-bag",
+       "sub": "33 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
   "uv-answer": {
    "title": "Đèn UV dùng lên bình nước, không chiếu vào máy",
    "lanes": [
@@ -6844,7 +6999,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
@@ -7446,6 +7601,25 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "bag-of-blue-blood": {
+   "name": "Bag of \"Blue Blood\"",
+   "note": "Túi máu màu xanh",
+   "group": "Hóa chất và thuốc",
+   "price": "250",
+   "size": "2x3",
+   "use": "Gel sinh học tiêm vào để tan cục máu, không phải máu thật. Bán cho khách mua đồ y tế và đồ xa xỉ",
+   "sell": "Upper Level Citizen, Revolution Raider",
+   "illegal": "không",
+   "alias": [
+    "Túi máu xanh",
+    "túi máu màu xanh"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mở Medical Bay Supply Crate, 25% mỗi thùng. Hoặc mua của Revolution Raider (22,5% mỗi thứ Sáu, cần perk Raid Loot) và Upper Level Citizen (thỉnh thoảng có 1 túi).</li><li><strong>Dùng để:</strong> bán. Upper Level Hospital Supplier và Upper Level Visitor có túi tiền lớn nhất, 750–1000 cr.</li><li><strong>Lưu ý:</strong> không có công thức chế. Không phải hàng cấm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/bag-of-blue-blood",
+    "label": "wikily.gg: bag of blue blood"
+   }
+  },
   "blender": {
    "name": "Blender",
    "note": "",
@@ -7456,6 +7630,25 @@ window.WIKI = {
    "sell": "Retired Chemist",
    "illegal": "không",
    "alias": []
+  },
+  "blood-bag": {
+   "name": "Blood Bag",
+   "note": "Túi máu màu đỏ",
+   "group": "Hóa chất và thuốc",
+   "price": "33",
+   "size": "2x3",
+   "use": "Túi máu truyền 500 ml. Bán cho khách mua đồ y tế",
+   "sell": "Pale Scav, Thief",
+   "illegal": "không",
+   "alias": [
+    "Túi máu đỏ",
+    "túi máu màu đỏ"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Pale Scav bán chắc chắn từ 2 túi mỗi lần ghé. Medical Bay Supply Crate có 50%.</li><li><strong>Dùng để:</strong> bán cho khách mua đồ y tế.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/blood-bag",
+    "label": "wikily.gg: blood bag"
+   }
   },
   "bloomberry": {
    "name": "BloomBerry",
@@ -8968,6 +9161,24 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "medical-bay-supply-crate": {
+   "name": "Medical Bay Supply Crate",
+   "note": "Thùng y tế, có khóa",
+   "group": "Kho chứa",
+   "price": "200",
+   "size": "6x4",
+   "use": "Mở bằng thẻ Medical hoặc Command, 25% có túi máu xanh, 50% có túi máu đỏ",
+   "sell": "Thief",
+   "illegal": "không",
+   "alias": [
+    "thùng y tế"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mua của Thief, hoặc đổi 4 Disposable Keycard (Medical) với Underground Exchange trong tuần có món này.</li><li><strong>Mở bằng:</strong> Disposable Keycard (Medical) hoặc Disposable Keycard (Command), hoặc 1 lượt cùng loại của Hacked Blank Keycard.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/medical-bay-supply-crate",
+    "label": "wikily.gg: medical bay supply crate"
+   }
+  },
   "metal-ingot": {
    "name": "Metal Ingot",
    "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình",
@@ -9524,6 +9735,25 @@ window.WIKI = {
    "alias": [
     "Sealed Water Ration"
    ]
+  },
+  "security-department-evidence-locker": {
+   "name": "Security Department Evidence Locker",
+   "note": "Tủ tang vật, có khóa",
+   "group": "Kho chứa",
+   "price": "200",
+   "size": "6x4",
+   "use": "Mở bằng thẻ Security hoặc Command, 6% có túi máu xanh",
+   "sell": "Thief, Georgio, Lower Level Citizen",
+   "illegal": "có",
+   "alias": [
+    "Evidence Locker",
+    "tủ tang vật"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> mua của Thief, Georgio, Lower Level Citizen.</li><li><strong>Mở bằng:</strong> Disposable Keycard (Security) hoặc Disposable Keycard (Command), hoặc 1 lượt cùng loại của Hacked Blank Keycard.</li><li><strong>Lưu ý:</strong> hàng cấm mức vừa.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/security-department-evidence-locker",
+    "label": "wikily.gg: security department evidence locker"
+   }
   },
   "security-wanted-list": {
    "name": "Security Wanted List",

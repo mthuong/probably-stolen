@@ -49,7 +49,9 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | attachable-extended-barrel | Súng | nòng nối dài | 60 | 2x1 | Nòng nối dài, tăng tốc độ đạn và độ chính xác. Không hợp Rampart, Double Barrel | - | không |
 | auto-butcher | Máy | Máy Mổ Thịt Tự Động | 400 | - | Tự mổ chuột trong lồng hoặc cá trong bể mỗi đêm. Khay ra 10x10, đầy thì mất thịt. Không tốn điện | Dr. Jackson, Retired Rat Rancher, Retired Aquafarmer | - |
 | backpack-small | Kho chứa | - | 300 | 3x4 | Ba lô nhỏ, chứa 6×6 ô | Dr. Jackson | không |
+| bag-of-blue-blood | Hóa chất và thuốc | Túi máu xanh, túi máu màu xanh | 250 | 2x3 | Gel sinh học tiêm vào để tan cục máu, không phải máu thật. Bán cho khách mua đồ y tế và đồ xa xỉ | Upper Level Citizen, Revolution Raider | không |
 | blender | Máy | - | 200 | 3x3 | Xay nguyên liệu, mất 35% lượng. Gắn 1–4 Chemical Equipment Module còn mất 20/10/5/0% | Retired Chemist | không |
+| blood-bag | Hóa chất và thuốc | Túi máu đỏ, túi máu màu đỏ | 33 | 2x3 | Túi máu truyền 500 ml. Bán cho khách mua đồ y tế | Pale Scav, Thief | không |
 | bloomberry | Trồng trọt và chăn nuôi | - | 14 | 2x2 | Quả làm rượu, 150 kcal | Hydroponic Farmer, Retired Winemaker | không |
 | bloomberry-seed | Trồng trọt và chăn nuôi | Hạt BloomBerry | 40 | 1x1 | Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch | Retired Farmer, Scavenger | không |
 | blue-labeler | Dụng cụ | Máy dán nhãn xanh | 50 | 2x3 | Đổi tên món bạn sở hữu, cất trong Hồ sơ được | Dr. Jackson, Retired Rat Rancher | không |
@@ -159,6 +161,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | makeshift-red-dot-sight | Súng | - | 25 | 1x1 | Kính chấm đỏ in 3D, kém tin cậy hơn loại thật | Lower Level Citizen | không |
 | meal-cap | Trồng trọt và chăn nuôi | - | 19 | 1x2 | Nấm ăn hợp pháp, 195 kcal | - | không |
 | meat-cleaver | Dụng cụ | - | 65 | 5x2 | Dao chặt thịt | Retired Rat Rancher, Scavenger, Retired Aquafarmer, Thief | không |
+| medical-bay-supply-crate | Kho chứa | thùng y tế | 200 | 6x4 | Mở bằng thẻ Medical hoặc Command, 25% có túi máu xanh, 50% có túi máu đỏ | Thief | không |
 | metal-ingot | Kim loại, phế liệu, đồ in 3D | Thỏi Kim Loại | 50 | 3x2 | Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr | - | không |
 | metal-ore | Kim loại, phế liệu, đồ in 3D | Quặng Kim loại, Quặng Kim Loại | 15 | 3x2 | 2 quặng nấu ra 1 thỏi, tinh khiết hơn dùng Sắt Vụn | Miner, Revolution Quartermaster, GP Mining Courier | không |
 | metal-printer-module | Module và nâng cấp máy | Mô-Đun In Kim Loại | 300 | 1x4 | Gắn vào 3D Printer để in đồ kim loại. Điện +50% | Retired Gunsmith | không |
@@ -199,6 +202,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | screwdriver | Dụng cụ | Tua vít | 25 | 1x3 | Tháo ốc từ máy hỏng | Retired Gunsmith, Scavenger, Retired Junker | không |
 | sealed-water-ration-small | Nước | - | 15 | 1x2 | 375 ml nước Basewater | Water Trader, Scavenger | không |
 | sealed-water-ration-standard | Nước | Sealed Water Ration | 30 | 2x2 | 750 ml nước Basewater | Retired Winemaker, Water Trader, Scav | không |
+| security-department-evidence-locker | Kho chứa | Evidence Locker, tủ tang vật | 200 | 6x4 | Mở bằng thẻ Security hoặc Command, 6% có túi máu xanh | Thief, Georgio, Lower Level Citizen | có |
 | security-wanted-list | Giấy tờ, quest, đồ đặc biệt | - | - | 2x3 | Danh sách truy nã, báo cáo đúng người thì có thưởng | Officer Lun | - |
 | sentinel-mk-iii | Súng | - | 200 | 4x3 | Súng 10mm, sát thương 30, chính xác 45, tin cậy 42 | Revolution Raider, Security Requisition Officer, Officer Lun, Upper Level Citizen, Lower Level Citizen | có |
 | small-eel-fillet | Trồng trọt và chăn nuôi | - | 68 | - | Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ | - | - |

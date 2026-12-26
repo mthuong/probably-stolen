@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 237 hình vật phẩm và 144 chân dung.
+Hiện có 241 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -59,7 +59,9 @@ Hiện có 237 hình vật phẩm và 144 chân dung.
 | attachable-extended-barrel | Attachable Extended Barrel | nòng nối dài |
 | auto-butcher | Auto Butcher | Máy Mổ Thịt Tự Động |
 | backpack-small | Backpack (Small) |  |
+| bag-of-blue-blood | Bag of "Blue Blood" | Túi máu màu xanh |
 | blender | Blender |  |
+| blood-bag | Blood Bag | Túi máu màu đỏ |
 | bloomberry | BloomBerry |  |
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
@@ -169,6 +171,7 @@ Hiện có 237 hình vật phẩm và 144 chân dung.
 | makeshift-red-dot-sight | Makeshift Red Dot Sight |  |
 | meal-cap | Meal Cap |  |
 | meat-cleaver | Meat Cleaver |  |
+| medical-bay-supply-crate | Medical Bay Supply Crate | Thùng y tế, có khóa |
 | metal-ingot | Metal Ingot | Thỏi Kim Loại, mọi độ tinh khiết chung hình |
 | metal-ore | Metal Ore | Quặng Kim loại |
 | metal-printer-module | Metal Printer Module | Mô-Đun In Kim Loại |
@@ -209,6 +212,7 @@ Hiện có 237 hình vật phẩm và 144 chân dung.
 | screwdriver | Screwdriver | Tua vít |
 | sealed-water-ration-small | Sealed Water Ration (Small) |  |
 | sealed-water-ration-standard | Sealed Water Ration (Standard) |  |
+| security-department-evidence-locker | Security Department Evidence Locker | Tủ tang vật, có khóa |
 | security-wanted-list | Security Wanted List |  |
 | sentinel-mk-iii | Sentinel Mk. III |  |
 | small-eel-fillet | Small Eel Fillet |  |

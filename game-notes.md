@@ -234,3 +234,5 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 - **Smuggler's Bay:** 5×5, Loan Shark không tịch thu được, Security không thấy.
 - **Storage Bay Expansion Kit:** +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.
 - **Hộp đồ nghề:** phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.
+- **Bag of "Blue Blood"** (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).
+- **Medical Bay Supply Crate** (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.
