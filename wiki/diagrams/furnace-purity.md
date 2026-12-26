@@ -35,4 +35,4 @@
 ## lam: Flux
 - flux-smelting-agent-basic
 - flux-smelting-agent-advanced
-> Chỉ nâng thêm 1 bậc, không thay được Quality để lên Perfect. Thang bậc: Very Low, Low, Fair, High, Very High, Perfect.
+> Bảo đảm +1 bậc khi module chưa đủ +100%, không cộng thêm với Quality nên không lên Perfect được. Thang bậc: Very Low, Low, Fair, High, Very High, Perfect.

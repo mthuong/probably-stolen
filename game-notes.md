@@ -150,9 +150,9 @@ Mỗi +100% Quality nâng độ tinh khiết 1 bậc: Low → Fair → High → 
 | 2 Scrap Metal | Low | +400% |
 | 3 Ore + module Blast (2 thỏi) | Fair | +300% |
 
-Nhãn "Độ tinh khiết cực cao" giá 75 cr `[game]` là Very High, còn 1 bậc nữa tới Perfect (150 cr). Đủ +200%: 4 Neural Core (Capped), hoặc 2 cái cùng 4 Refinement và 1 Module Bay Expansion Kit `[tự tính]`.
+Nhãn "Độ tinh khiết cực cao" giá 75 cr `[game]` là Very High, còn 1 bậc nữa tới Perfect (150 cr). Đủ +200%: 1 Neural Core (Uncapped), 4 Refinement và 1 Module Bay Expansion Kit; hoặc 4 Neural Core (Capped) `[tự tính]`. Capped không ai bán: thùng Engineering Foundry 4%, Scav Addict 1%, Underground Exchange 1%.
 
-Flux chỉ nâng thêm 1 bậc. Nguồn: NoobFeed và Whisper of the House.
+Flux không cộng thêm với Quality, chỉ bảo đảm +1 bậc khi module chưa đủ +100%: 2 Quặng và Flux ra Very High. Nguồn: wikily, NoobFeed và Whisper of the House.
 
 ## Đạn
 
