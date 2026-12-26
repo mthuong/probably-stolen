@@ -143,6 +143,9 @@ legend+.line{border-top:0}
 .hang{display:flex;gap:10px;align-items:center}.hang img{height:48px;image-rendering:pixelated}
 .tier:hover{background:var(--card2)}.tier[aria-pressed=true]{background:var(--card2);border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
 .ways{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,480px),1fr));gap:10px}.ways .brew{margin:0}.ways .brew .node{width:78px}
+.fold{margin:18px 0}.fold summary{display:flex;gap:10px;align-items:center;min-height:44px;padding:6px 14px;background:var(--card2);border:1px solid var(--line);border-radius:8px;list-style:none}
+.fold summary::-webkit-details-marker{display:none}.fold summary:hover{border-color:var(--gold)}.fold summary h2{margin:0}
+.fold summary::before{content:"";flex:none;width:9px;height:9px;margin:0 4px 0 2px;border:solid var(--gold);border-width:0 2px 2px 0;transform:rotate(-45deg)}.fold[open] summary::before{transform:rotate(45deg)}
 .pic.many{display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:2px}.brew .node .pic.many img{width:28px;height:28px;border-radius:4px}
 .men{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}.men img{width:32px;height:32px;object-fit:contain;image-rendering:pixelated}
 .hint{margin:8px 0;padding-left:12px;border-left:3px solid var(--gold);font-size:15px}

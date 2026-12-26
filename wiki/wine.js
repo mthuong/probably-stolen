@@ -115,7 +115,7 @@
   if (typeof module !== "undefined") { module.exports = {plan, bottle, price, agePerNight, scoreOf, tierOf, recipes}; return; }
 
   /* ---------- Trang ---------- */
-  const KEY = "ps-pha-ruou-2", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: [], want: 5};
+  const KEY = "ps-pha-ruou-2", FRESH = {tab: 0, mode: 1, markup: 15, custom: false, berries: [0, 0, 0, 0, 0, 0], water: 1, yeast: 0, superYeast: 0, bio: false, bottles: 0, age: 0, agewell: false, quality: 0, items: [], want: 5, shut: [false, false]};
   let s = {...FRESH};
   try { s = {...s, ...JSON.parse(localStorage.getItem(KEY))}; } catch { /* không lưu được thì dùng mặc định */ }
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* bỏ qua */ } };
@@ -204,7 +204,7 @@
     const t = s.want, all = recipes(t), cost = cr(price(t, 0, s.markup));
     const pic = id => `<img src="${item(id)}" alt="" data-tip="${id}">`;
     const card = x => `<section class="brew t${t}">${x.spare ? '<h3><span class="dim">Thừa 1 quả, bỏ bớt không tụt hạng</span></h3>' : ""}<div class="nodes">${[...x.mix.flatMap((n, i) => Array(n).fill(MIX_NODE[i])), waterNode(x.waters), ...(x.yeast ? [node(item("yeast"), "Men", "+1", "yeast")] : [])].join(plus)}${arrow}${node(item(TIERS[t].id), cost, `${x.min === x.max ? x.min : `${x.min < 0 ? sign(x.min) : x.min} tới ${x.max < 0 ? sign(x.max) : x.max}`} điểm`)}</div></section>`;
-    const part = (y, title, note) => { const l = all.filter(x => x.yeast === y); return `<h2>${title} <span class="dim">${l.length} công thức</span></h2><p class="men dim">${note}</p>${l.length ? `<div class="ways">${l.map(card).join("")}</div>` : "<p>Không có cách nào ra đúng hạng này.</p>"}`; };
+    const part = (y, title, note) => { const l = all.filter(x => x.yeast === y); return `<details class="fold" data-fold="${y}"${s.shut[y] ? "" : " open"}><summary><h2>${title} <span class="dim">${l.length} công thức</span></h2></summary><p class="men dim">${note}</p>${l.length ? `<div class="ways">${l.map(card).join("")}</div>` : "<p>Không có cách nào ra đúng hạng này.</p>"}</details>`; };
     return `<div class="t${t}">${part(0, "Không men", "Ủ 4 đêm, bỏ được tối đa 3 quả.")}${part(1, "Có men", `${pic("yeast")}Yeast 2 đêm ${pic("super-yeast")}Super Yeast 1 đêm ${pic("yeast-bioreactor")}Yeast Bioreactor 2 đêm. Loại nào cũng +1, bỏ được tối đa 2 quả.`)}</div>
       <p class="dim">Công thức tốn ít quả Normal xếp trước. Từ 2 quả trở lên được thêm +1 điểm. Giá là lúc mới ủ xong, đã cộng ${s.markup}% của độ khó.</p>
       <p class="men hint">${pic("synthetic-yeast")}Men Nhân tạo luôn ra ${pic("wine-gloomberry")}GloomBerry Wine nên không có trong danh sách.</p>
@@ -236,7 +236,7 @@
       water: d => { s.water = +d.v; }, tab: d => { s.tab = +d.v; }, want: d => { s.want = +d.v; },
       mode: d => { s.custom = d.v === "x"; if (!s.custom) { s.mode = +d.v; s.markup = MARKUP[s.mode][1]; } },
       put: d => { if (room() >= width(d.v)) s.items = [...s.items, d.v]; }, drop: d => { s.items = s.items.filter((_, n) => n !== +d.v); }, clear: () => { s.items = []; },
-      reset: () => { s = {...FRESH, tab: s.tab, mode: s.mode, markup: s.markup, custom: s.custom, items: s.items, want: s.want}; },
+      reset: () => { s = {...FRESH, tab: s.tab, mode: s.mode, markup: s.markup, custom: s.custom, items: s.items, want: s.want, shut: s.shut}; },
     };
     root.addEventListener("click", e => {
       const b = e.target.closest("[data-do]"); if (!b) return;
@@ -250,6 +250,11 @@
       root.querySelector("#wine-out").innerHTML = TABS[s.tab][2]();
     });
     root.addEventListener("change", e => { if (e.target.dataset.c) s[e.target.dataset.c] = e.target.checked; if (e.target.dataset.c || e.target.dataset.k) draw(); });
+    // Nhớ phần nào đang thu gọn, để đổi hạng hay mở lại trang vẫn giữ nguyên. Sự kiện toggle không nổi bọt nên phải bắt ở pha capture.
+    root.addEventListener("toggle", e => {
+      const y = e.target.dataset.fold; if (y === undefined || s.shut[y] === !e.target.open) return;
+      s.shut = s.shut.slice(); s.shut[y] = !e.target.open; save();
+    }, true);
     root.addEventListener("keydown", e => {
       const n = {ArrowRight: 1, ArrowLeft: -1}[e.key]; if (!n || e.target.getAttribute("role") !== "tab") return;
       s.tab = (s.tab + n + TABS.length) % TABS.length; draw(); root.querySelector("#wt" + s.tab).focus();
