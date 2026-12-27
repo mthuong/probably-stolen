@@ -211,9 +211,25 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/machines/chem-finisher",
      "label": "wikily.gg: chem finisher"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/chemistry-manual/caffeine-pill",
+     "label": "wikily.gg: caffeine pill"
+    },
+    {
+     "url": "https://powerupgaming.co.uk/2026/11/03/probably-stolen-chemistry-guide-recipes-max-purity/",
+     "label": "powerupgaming.co.uk: probably stolen chemistry guide recipes max purity"
+    },
+    {
+     "url": "https://prodigygamers.com/2026/11/02/probably-stolen-how-to-make-caffeine-pills-step-by-step-chemistry-101-guide/",
+     "label": "prodigygamers.com: probably stolen how to make caffeine pills step by step chemistry 101 guide"
+    },
+    {
+     "url": "https://allthings.how/?p=374198",
+     "label": "allthings.how: ?p=374198"
     }
    ],
-   "html": "<p><strong>Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).</strong> Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.</p>\n<ol><li><strong>Xay</strong> bằng Blender, ra cà phê xay gồm 56% Coffee Bean Mush, 10% Caffeine, còn lại là tạp chất <span class=\"tag tag-0\">thấy trong game</span>. Hao 35% nếu không gắn module.</li><li><strong>Đun</strong> trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush. Tính nhanh: số ml đổ từ chai cồn = 0,6 × số ml cà phê vừa xay <span class=\"tag tag-1\">tự tính</span>. Giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.</li><li><strong>Lọc tạp chất</strong>, nếu muốn bán đúng giá (xem bảng dưới).</li><li><strong>Làm khô</strong> bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.</li><li><strong>Ép</strong> bằng Chem Finisher, 5 ml ra 1 viên.</li></ol>\n<p>384 ml cà phê xay ra được gì, ép bằng Chem Finisher không module <span class=\"tag tag-1\">tự tính</span>:</p>\n<div class=\"table\"><table><thead><tr><th>Lọc bỏ</th><th>Độ tinh khiết</th><th>Số viên</th><th>Tổng tiền</th></tr></thead><tbody><tr><td>Không lọc</td><td>48%, mất 45% giá</td><td>73</td><td>khoảng 400 cr</td></tr><tr><td>Cặn bẩn, chất béo, Plant Matter</td><td>73%, đúng giá</td><td>47</td><td>khoảng 470 cr</td></tr><tr><td>Thêm cả Protein</td><td>87%, giá +40%</td><td>40</td><td>khoảng 560 cr</td></tr><tr><td>Thêm cả Protein, gắn 1 Chemical Equipment Module</td><td>93%, giá +85%</td><td>40</td><td>khoảng 740 cr</td></tr></tbody></table></div>\n<ul><li><strong>Cách lọc:</strong> đun xong, thêm Bottle of Lipobond Agent rồi rót qua Water Pitcher có gắn Water Filter. Cặn bẩn, chất béo và Plant Matter hết sạch, Caffeine và cồn còn nguyên <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Bỏ Protein:</strong> Protein lọt qua Water Filter <span class=\"tag tag-0\">thấy trong game</span>. Thêm Acidic Solution bằng lượng Protein (mẻ 384 ml là khoảng 38 ml), rồi lọc lần nữa. Đổ dư thì axit nằm lại trong thuốc <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Đừng để quá 78 °C khi đang phản ứng:</strong> cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.</li><li><strong>Cồn:</strong> Chemical Supplies (Common) 50 cr có 2 Mini Alcohol Bottle. Mỗi chai 250 ml chỉ có 175 ml cồn, 30% còn lại là nước <span class=\"tag tag-0\">thấy trong game</span>. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.</li><li><strong>Đừng bớt cồn vì thấy còn dư:</strong> phản ứng không tiêu hao cồn, đo trước và sau đều là 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>. Bớt cồn thì phần bã thừa có lẽ không thành Caffeine <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Muốn tiết kiệm cồn</strong> <span class=\"tag tag-2\">đoán</span>: mẻ đầu đun xong, đổ thêm cà phê vừa xay vào chính chai đó rồi đun tiếp, không thêm cồn.</li><li><strong>Mẻ vừa đẹp:</strong> 1 Mini Alcohol Bottle đủ cho 416 ml cà phê vừa xay, Evaporator vẫn làm khô trong 1 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lời hay không:</strong> 384 ml cà phê xay bán được khoảng 560 cr khi máy không có module, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trồng lời hơn:</strong> 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Kiểm tra bằng máy phân tích:</strong> cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Biết khi nào đun xong:</strong> dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Đun thêm không ra thêm.</li><li><strong>Lipobond Agent đừng quá 50 ml</strong> cho mẻ 384 ml, để Evaporator vẫn làm khô xong trong 1 đêm <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi hạt xay ra bao nhiêu ml, cũng không ghi thời gian phản ứng.</p>"
+   "html": "<p><strong>Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).</strong> Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.</p>\n<ol><li><strong>Xay</strong> bằng Blender, ra cà phê xay gồm 56% Coffee Bean Mush, 10% Caffeine, còn lại là tạp chất <span class=\"tag tag-0\">thấy trong game</span>. Hao 35% nếu không gắn module.</li><li><strong>Đun</strong> trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush. Tính nhanh: số ml đổ từ chai cồn = 0,6 × số ml cà phê vừa xay <span class=\"tag tag-1\">tự tính</span>. Giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.</li><li><strong>Lọc tạp chất</strong>, nếu muốn bán đúng giá (xem bảng dưới).</li><li><strong>Làm khô</strong> bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.</li><li><strong>Ép</strong> bằng Chem Finisher, 5 ml ra 1 viên.</li></ol>\n<p>384 ml cà phê xay ra được gì, ép bằng Chem Finisher không module <span class=\"tag tag-1\">tự tính</span>:</p>\n<div class=\"table\"><table><thead><tr><th>Lọc bỏ</th><th>Độ tinh khiết</th><th>Số viên</th><th>Tổng tiền</th></tr></thead><tbody><tr><td>Không lọc</td><td>48%, mất 45% giá</td><td>73</td><td>khoảng 400 cr</td></tr><tr><td>Cặn bẩn, chất béo, Plant Matter</td><td>73%, đúng giá</td><td>47</td><td>khoảng 470 cr</td></tr><tr><td>Thêm cả Protein</td><td>87%, giá +40%</td><td>40</td><td>khoảng 560 cr</td></tr><tr><td>Thêm cả Protein, gắn 1 Chemical Equipment Module</td><td>93%, giá +85%</td><td>40</td><td>khoảng 740 cr</td></tr></tbody></table></div>\n<ul><li><strong>Chất béo:</strong> thêm Bottle of Lipobond Agent bằng 1/8 lượng chất béo <strong>trước khi đun</strong>, vì chất này bay hơi từ 55 °C. Mẻ 384 ml có 38 ml chất béo, cần khoảng 5 ml <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lọc:</strong> đun xong thì rót qua Water Pitcher có gắn Water Filter. Cặn bẩn, chất béo và Plant Matter hết sạch, Caffeine và cồn còn nguyên <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Bỏ Protein:</strong> Protein lọt qua Water Filter <span class=\"tag tag-0\">thấy trong game</span>. Sau khi đun, thêm Acidic Solution bằng lượng Protein (mẻ 384 ml là khoảng 38 ml) rồi lọc lần nữa. Đổ từ từ, hết Protein thì dừng. Bài thử của allthings.how cho thấy Caffeine không hụt.</li><li><strong>Đừng để quá 78 °C khi đang phản ứng:</strong> cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.</li><li><strong>Cồn:</strong> Chemical Supplies (Common) 50 cr có 2 Mini Alcohol Bottle. Mỗi chai 250 ml chỉ có 175 ml cồn, 30% còn lại là nước <span class=\"tag tag-0\">thấy trong game</span>. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.</li><li><strong>Muốn tốn ít cồn thì chia nhỏ cà phê:</strong> cồn không bị tiêu hao, đo trước và sau đều là 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>. Đổ cồn một lần, thêm từng phần cà phê, hết bã mới thêm phần tiếp. Mẻ 384 ml chia 4 lần chỉ cần 58 ml từ chai cồn thay vì 231 ml <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Đừng đổ hết cà phê vào một ít cồn:</strong> với Dream Cap, bài thử của allthings.how cho thấy thiếu cồn thì ra ít thuốc hơn và nhiều Plant Matter hơn. Cà phê có lẽ cũng vậy <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Mẻ vừa đẹp:</strong> 1 Mini Alcohol Bottle đủ cho 416 ml cà phê vừa xay, Evaporator vẫn làm khô trong 1 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lời hay không:</strong> 384 ml cà phê xay bán được khoảng 560 cr khi máy không có module, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trồng lời hơn:</strong> 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Kiểm tra bằng máy phân tích:</strong> cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Biết khi nào đun xong:</strong> dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Đun thêm không ra thêm.</li></ul>\n<p><strong>Mâu thuẫn:</strong> sách trong game khuyên cồn gấp 3–6 lần bã và đun từ 80 °C. Trang hóa chất của wikily và powerupgaming ghi 0,75 lần, 50–78 °C. Số đo trong game cho thấy 0,75 lần là đủ đạt 75% <span class=\"tag tag-0\">thấy trong game</span>.</p>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi hạt xay ra bao nhiêu ml, cũng không ghi thời gian phản ứng.</p>"
   },
   {
    "id": "chai-u-ruou",
@@ -2710,19 +2726,50 @@ window.WIKI = {
      "say": "<p>5 ml ra 1 viên.</p>"
     },
     {
+     "color": "xanh",
+     "step": false,
+     "name": "Tiết kiệm cồn: chia cà phê làm 4 lần đun",
+     "nodes": [
+      {
+       "id": "mini-alcohol-bottle",
+       "sub": "mẻ 384 ml: đổ 58 ml, một lần duy nhất",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "coffee-beans",
+       "sub": "mỗi lần 96 ml cà phê xay",
+       "label": "Một phần cà phê"
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "đun tới khi hết bã",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "coffee-beans",
+       "sub": "lặp lại đủ 4 lần",
+       "label": "Đổ phần tiếp"
+      }
+     ],
+     "say": "<p>Cồn không bị tiêu hao <span class=\"tag tag-0\">thấy trong game</span> nên dùng lại được. Đổ hết cà phê vào một lần thì cần 231 ml.</p>"
+    },
+    {
      "color": "vàng",
      "step": false,
-     "name": "Sau khi đun: lọc cặn và chất béo",
+     "name": "Lọc cặn và chất béo",
      "nodes": [
       {
        "id": "bottle-of-lipobond-agent",
-       "sub": "dưới 50 ml, vón chất béo",
+       "sub": "trước khi đun, 5 ml cho mẻ 384 ml",
        "label": ""
       },
       "->",
       {
        "id": "water-pitcher",
-       "sub": "rót qua",
+       "sub": "đun xong thì rót qua",
        "label": ""
       },
       "+",
@@ -2763,7 +2810,7 @@ window.WIKI = {
        "label": ""
       }
      ],
-     "say": "<p>Chưa thử axit với Caffeine trong game, nên thử 50 ml thuốc với 4 ml axit trước <span class=\"tag tag-2\">đoán</span>.</p>"
+     "say": "<p>Đổ từ từ, hết Protein thì dừng. Axit không làm hụt Caffeine.</p>"
     },
     {
      "color": "xanh",
@@ -7713,7 +7760,7 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 48%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 40 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đừng bớt cồn; có thể đổ mẻ xay thứ hai vào chai cũ để dùng lại cồn <span class=\"tag tag-2\">đoán</span>. Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. 384 ml ra khoảng 560 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 48%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 40 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đổ cồn một lần rồi thêm từng phần cà phê (powerupgaming, prodigygamers): 384 ml chia 4 lần chỉ cần 58 ml <span class=\"tag tag-1\">tự tính</span>. Đổ hết vào một ít cồn thì mất thuốc <span class=\"tag tag-2\">đoán</span> theo bài thử Dream Cap của allthings.how. Lipobond Agent = 1/8 chất béo, trước khi đun; axit = lượng Protein, sau khi đun, không làm hụt Caffeine (allthings.how). Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. 384 ml ra khoảng 560 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
@@ -8482,7 +8529,7 @@ window.WIKI = {
    "alias": [
     "Lipobond Agent"
    ],
-   "detail": "<ul><li><strong>Cách lấy:</strong> không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.</li><li><strong>Dùng để:</strong> làm vón chất béo trong cà phê đã xay, rồi lọc bỏ. Phần dư bay hơi trong Evaporator.</li><li><strong>Lưu ý:</strong> wiki không ghi cần bao nhiêu ml cho mỗi ml chất béo.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy:</strong> không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.</li><li><strong>Dùng để:</strong> làm vón chất béo trong cà phê đã xay, rồi lọc bỏ. Phần dư bay hơi trong Evaporator.</li><li><strong>Lưu ý:</strong> cần khoảng 1/8 lượng chất béo, thêm trước khi đun vì bay hơi từ 55 °C.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/bottle-of-lipobond-agent",
     "label": "wikily.gg: bottle of lipobond agent"

@@ -19,10 +19,20 @@
 - caffeine-pill | 10 cr
 > 5 ml ra 1 viên.
 
-## vàng: Sau khi đun: lọc cặn và chất béo
-- bottle-of-lipobond-agent | dưới 50 ml, vón chất béo
+## xanh: Tiết kiệm cồn: chia cà phê làm 4 lần đun
+- mini-alcohol-bottle | mẻ 384 ml: đổ 58 ml, một lần duy nhất
++
+- coffee-beans | mỗi lần 96 ml cà phê xay | Một phần cà phê
 ->
-- water-pitcher | rót qua
+- heating-plate | đun tới khi hết bã
+->
+- coffee-beans | lặp lại đủ 4 lần | Đổ phần tiếp
+> Cồn không bị tiêu hao `[game]` nên dùng lại được. Đổ hết cà phê vào một lần thì cần 231 ml.
+
+## vàng: Lọc cặn và chất béo
+- bottle-of-lipobond-agent | trước khi đun, 5 ml cho mẻ 384 ml
+->
+- water-pitcher | đun xong thì rót qua
 +
 - water-filter | giữ cặn, chất béo, xác bã
 > Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá `[tự tính]`. Lọc xong Caffeine và cồn còn nguyên `[game]`.
@@ -35,7 +45,7 @@
 - water-filter | giữ Protein đã vón
 ->
 - evaporator | đo lại, Protein gần 0 mới làm khô
-> Chưa thử axit với Caffeine trong game, nên thử 50 ml thuốc với 4 ml axit trước `[đoán]`.
+> Đổ từ từ, hết Protein thì dừng. Axit không làm hụt Caffeine.
 
 ## xanh: Lời hơn: trồng hạt
 - coffee-beans | 1 hạt, 28 cr

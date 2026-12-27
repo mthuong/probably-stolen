@@ -624,7 +624,7 @@ src: w:wine
 ## bottle-of-lipobond-agent
 - **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
 - **Dùng để:** làm vón chất béo trong cà phê đã xay, rồi lọc bỏ. Phần dư bay hơi trong Evaporator.
-- **Lưu ý:** wiki không ghi cần bao nhiêu ml cho mỗi ml chất béo.
+- **Lưu ý:** cần khoảng 1/8 lượng chất béo, thêm trước khi đun vì bay hơi từ 55 °C.
 
 ## bottle-of-acidic-solution
 - **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
