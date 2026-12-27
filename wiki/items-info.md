@@ -200,6 +200,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | red-dot-sight | Súng | - | 60 | 1x1 | Kính ngắm chấm đỏ, bắt mục tiêu nhanh | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
 | republic-transmitter | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện | - | - |
+| rubbing-alcohol | Hóa chất và thuốc | Cồn Xoa Bóp Sát Trùng | 35 | 1x2 | Đồ y tế, chỉ để bán. Không nguồn nào ghi công thức dùng tới | Thief, Petty Thief, Scavenger | không |
 | scrap-metal | Kim loại, phế liệu, đồ in 3D | Sắt Vụn | 10 | 3x2 | Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi | Junker, Scav, Scavenger | không |
 | screwdriver | Dụng cụ | Tua vít | 25 | 1x3 | Tháo ốc từ máy hỏng | Retired Gunsmith, Scavenger, Retired Junker | không |
 | sealed-water-ration-small | Nước | - | 15 | 1x2 | 375 ml nước Basewater | Water Trader, Scavenger | không |

@@ -615,3 +615,8 @@ src: w:wine
 - **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 2 chai.
 - **Dùng để:** đun Coffee Bean Mush theo tỷ lệ 3 cồn : 4 bã, hoặc bán 3 cr.
 - **Lưu ý:** 30% trong chai là nước, nên phải đổ nhiều hơn lượng cồn cần. Cồn bay hơi từ 78,37 °C.
+
+## rubbing-alcohol
+- **Cách lấy khác:** Medical Bay Supply Crate có 75% ra món này. Eleanor cũng bán trong cốt truyện.
+- **Dùng để:** bán cho khách mua đồ y tế, hoặc đưa Lou khi Lou giả làm thanh tra đòi đồ.
+- **Lưu ý:** khác với Mini Alcohol Bottle, là chai cồn dùng để nấu hóa chất.

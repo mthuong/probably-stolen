@@ -101,6 +101,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 
 **Hạt cà phê = Coffee Beans** (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.
 - **Caffeine Pill** (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml bã × 0,75 ÷ 0,7; 384 ml bã cần 412 ml, tức 2 chai `[tự tính]`. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên `[tự tính]`.
+- **Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol** `[game]` tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml `[game]`, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).
 - **Hạng theo độ tinh khiết:** 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.
 
 ## Chăn nuôi

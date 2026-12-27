@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 244 hình vật phẩm và 144 chân dung.
+Hiện có 245 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -210,6 +210,7 @@ Hiện có 244 hình vật phẩm và 144 chân dung.
 | red-dot-sight | Red Dot Sight |  |
 | refinement-module | Refinement Module |  |
 | republic-transmitter | Republic Transmitter | Máy phát trong cốt truyện Lou |
+| rubbing-alcohol | Rubbing Alcohol | Cồn Xoa Bóp Sát Trùng |
 | scrap-metal | Scrap Metal | Sắt Vụn |
 | screwdriver | Screwdriver | Tua vít |
 | sealed-water-ration-small | Sealed Water Ration (Small) |  |

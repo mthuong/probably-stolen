@@ -394,6 +394,45 @@ window.WIKI = {
    "html": "<p><strong>Cho ăn Nutrifruit là dễ nhất. Có Livestock Feed Dispenser thì trộn Peat cho rẻ.</strong> Món nào có kcal đều trộn được, trừ thịt chuột thì nên tránh.</p>\n<div class=\"table\"><table><thead><tr><th>Thức ăn</th><th>kcal</th><th>Giá</th><th>cr cho 100 kcal <span class=\"tag tag-1\">tự tính</span></th><th>Thả rời</th></tr></thead><tbody><tr><td>Pilk</td><td>600</td><td>16 cr</td><td>2,7</td><td>được <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Peat</td><td>800</td><td>25 cr</td><td>3,1</td><td>không, phải qua máy</td></tr><tr><td>Nutrifruit</td><td>300</td><td>12 cr</td><td>4</td><td>được</td></tr><tr><td>Fillerweed</td><td>150</td><td>11 cr</td><td>7,3, tự trồng thì gần như miễn phí</td><td>được</td></tr></tbody></table></div>\n<ol><li>Gắn Livestock Feed Dispenser vào ô có sẵn trên Animal Cage.</li><li>Bỏ thức ăn vào máy, bấm Blend, hoặc bật Auto Blend để máy tự trộn mỗi đêm (mặc định tắt).</li><li>Chưa có máy thì thả thức ăn thẳng vào lồng. Chuột đói dưới 75% sẽ ăn nguyên 1 món.</li></ol>\n<ul><li><strong>Muốn khỏi mua:</strong> trồng Fillerweed, 1 đêm ra 4 cây và trả lại 1–2 hạt. Nutrifruit gần như không trả hạt.</li><li><strong>Đừng cho ăn thịt chuột:</strong> dễ nhiễm prion, giảm vĩnh viễn 20% Tốc độ lớn, Miễn dịch và Tuổi thọ.</li><li><strong>Thức ăn cá</strong> như Gutterflow Pellet thì chuột không ăn.</li><li><strong>Đừng để đói:</strong> mức đói về 0 mà đêm sau vẫn 0 là chết. Dưới 80% (400/500) đã lớn chậm lại.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi con ăn bao nhiêu kcal một đêm. Kcal của Fillerweed cũng mâu thuẫn: trang món ghi 150, trang cây ghi 87.</p>"
   },
   {
+   "id": "con-xoa-bop",
+   "q": "Cồn Xoa Bóp Sát Trùng có dùng chế tạo gì không, hay chỉ để bán?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-27",
+   "icons": [
+    "rubbing-alcohol",
+    "mini-alcohol-bottle",
+    "chemical-supplies-common",
+    "heating-plate",
+    "npc/upper-level-hospital-supplier",
+    "npc/pharmacist",
+    "npc/mid-level-nurse",
+    "npc/lou"
+   ],
+   "dia": [
+    "con-xoa-bop"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/rubbing-alcohol",
+     "label": "wikily.gg: rubbing alcohol"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/items/rubbing-alcohol",
+     "label": "gamewith.ai: rubbing alcohol"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/chemistry",
+     "label": "wikily.gg: chemistry"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/mini-alcohol-bottle",
+     "label": "wikily.gg: mini alcohol bottle"
+    }
+   ],
+   "html": "<p><strong>Chỉ để bán.</strong> Không nguồn nào ghi công thức hay máy nào dùng tới Rubbing Alcohol. Giá gốc 35 cr, không phải hàng cấm.</p>\n<div class=\"table\"><table><thead><tr><th>Khách mua đồ y tế</th><th>Tiền mang theo</th></tr></thead><tbody><tr><td>Upper Level Hospital Supplier</td><td>750–1.000 cr</td></tr><tr><td>Pharmacist</td><td>150–200 cr</td></tr><tr><td>Mid-Level Nurse</td><td>145–195 cr</td></tr></tbody></table></div>\n<ul><li><strong>Không thay được cồn nấu hóa chất</strong> <span class=\"tag tag-2\">đoán</span>: tooltip không có dòng ml như các chai chất lỏng <span class=\"tag tag-0\">thấy trong game</span>, và trang hóa chất không nhắc tới món này. Muốn đun Coffee Bean Mush thì dùng Mini Alcohol Bottle trong Chemical Supplies (Common).</li><li><strong>Thử cho chắc:</strong> cầm một chai đặt vào Heating Plate. Không đặt được, hoặc không hiện số ml, thì chỉ còn cách bán.</li><li><strong>Giữ vài chai cho Lou:</strong> khi giả làm thanh tra, Lou đòi vũ khí, đạn và đồ y tế mà không trả tiền. Rubbing Alcohol tính là đồ y tế.</li></ul>\n<p><strong>Chưa rõ:</strong> mô tả trong game nói dùng rửa vết thương, nhưng không nguồn nào ghi món này chữa được bao nhiêu.</p>"
+  },
+  {
    "id": "dan-10mm-ap",
    "q": "Đạn 10mm AP dùng chip nào để chế?",
    "group": "Đạn và súng",
@@ -3418,6 +3457,86 @@ window.WIKI = {
       {
        "id": "rat",
        "sub": "đói 2 đêm ở mức 0 là chết",
+       "label": ""
+      }
+     ],
+     "say": ""
+    }
+   ]
+  },
+  "con-xoa-bop": {
+   "title": "Cồn Xoa Bóp Sát Trùng: chỉ để bán",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Bán cho khách mua đồ y tế",
+     "nodes": [
+      {
+       "id": "rubbing-alcohol",
+       "sub": "giá gốc 35 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/upper-level-hospital-supplier",
+       "sub": "mang 750–1.000 cr",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/pharmacist",
+       "sub": "mang 150–200 cr",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/mid-level-nurse",
+       "sub": "mang 145–195 cr",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Giữ vài chai cho Lou",
+     "nodes": [
+      {
+       "id": "rubbing-alcohol",
+       "sub": "tính là đồ y tế",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/lou",
+       "sub": "lấy không trả tiền",
+       "label": ""
+      }
+     ],
+     "say": "<p>Khi Lou giả làm thanh tra để đòi vũ khí, đạn, đồ y tế.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cồn để nấu hóa chất là món khác",
+     "nodes": [
+      {
+       "id": "chemical-supplies-common",
+       "sub": "50 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "mini-alcohol-bottle",
+       "sub": "2 chai, mỗi chai 175 ml cồn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "đun với bã cà phê",
        "label": ""
       }
      ],
@@ -7526,7 +7645,7 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml bã × 0,75 ÷ 0,7; 384 ml bã cần 412 ml, tức 2 chai <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml bã × 0,75 ÷ 0,7; 384 ml bã cần 412 ml, tức 2 chai <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
@@ -10270,6 +10389,24 @@ window.WIKI = {
    "size": "1x1",
    "use": "Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện",
    "alias": []
+  },
+  "rubbing-alcohol": {
+   "name": "Rubbing Alcohol",
+   "note": "Cồn Xoa Bóp Sát Trùng",
+   "group": "Hóa chất và thuốc",
+   "price": "35",
+   "size": "1x2",
+   "use": "Đồ y tế, chỉ để bán. Không nguồn nào ghi công thức dùng tới",
+   "sell": "Thief, Petty Thief, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Cồn Xoa Bóp Sát Trùng"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> Medical Bay Supply Crate có 75% ra món này. Eleanor cũng bán trong cốt truyện.</li><li><strong>Dùng để:</strong> bán cho khách mua đồ y tế, hoặc đưa Lou khi Lou giả làm thanh tra đòi đồ.</li><li><strong>Lưu ý:</strong> khác với Mini Alcohol Bottle, là chai cồn dùng để nấu hóa chất.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/rubbing-alcohol",
+    "label": "wikily.gg: rubbing alcohol"
+   }
   },
   "scrap-metal": {
    "name": "Scrap Metal",
