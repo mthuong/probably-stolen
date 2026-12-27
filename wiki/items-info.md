@@ -99,6 +99,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | eel | Trồng trọt và chăn nuôi | Lươn | - | 3x2 | Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước | Retired Aquafarmer | - |
 | eel-fillet | Trồng trọt và chăn nuôi | Phi lê lươn | 136 | - | Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel | - | - |
 | efficiency-module | Module và nâng cấp máy | - | 70 | 2x2 | Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng | Dr. Jackson | không |
+| electric-eel | Trồng trọt và chăn nuôi | Lươn điện | 100 | 3x2 | Lươn sạc pin của bể và máy cạnh bể, con trưởng thành 3 kJ mỗi đêm. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36. Cần 1.200 ml nước | Retired Aquafarmer | - |
 | electronic-parts-common | Kim loại, phế liệu, đồ in 3D | - | 33 | 3x2 | Nâng cấp hoặc sửa nhiều loại máy | Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger | không |
 | empty-beer-bottle | Kim loại, phế liệu, đồ in 3D | - | 5 | 1x4 | Vỏ chai bia rỗng, uống Red Imp Beer cũng để lại 1 cái | Eleanor | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
@@ -219,6 +220,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | sync-self-refilling-neuroactive-perfume | Giấy tờ, quest, đồ đặc biệt | Nước hoa SYNC | 1000 | 2x3 | +15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần | Eleanor | không |
 | synthetic-yeast | Rượu | Men Nhân tạo | 8 | 1x2 | Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry | Petty Thief, Thief | có |
 | tilapia | Trồng trọt và chăn nuôi | - | - | - | Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27 | - | - |
+| tilapia-fry | Trồng trọt và chăn nuôi | Cá rô phi con | - | 2x2 | Đàn 6 cá con nở từ Tilapia Roe đã thụ tinh, tới ngày 3 tách thành 6 Tilapia. Ngoài bể thì mất | - | - |
 | tilapia-roe | Trồng trọt và chăn nuôi | - | 30 | 1x1 | Trứng Tilapia. Đã thụ tinh thì sau 1 đêm nở 6 cá con. 60 kcal | Retired Aquafarmer | không |
 | toolbox | Dụng cụ | Hộp đồ nghề | 150 | 4x3 | 3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9 | Dr. Jackson, Retired Junker | không |
 | toy-laser-pointer | Súng | - | 18 | 2x1 | Bút laser đồ chơi, công suất thấp | Lower Level Citizen | không |

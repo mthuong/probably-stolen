@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 241 hình vật phẩm và 144 chân dung.
+Hiện có 243 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -109,6 +109,7 @@ Hiện có 241 hình vật phẩm và 144 chân dung.
 | eel | Eel | Lươn |
 | eel-fillet | Eel Fillet | Phi lê lươn |
 | efficiency-module | Efficiency Module |  |
+| electric-eel | Electric Eel | Lươn điện |
 | electronic-parts-common | Electronic Parts (Common) |  |
 | empty-beer-bottle | Empty Beer Bottle |  |
 | energy-cell | Energy Cell | Pin |
@@ -229,6 +230,7 @@ Hiện có 241 hình vật phẩm và 144 chân dung.
 | sync-self-refilling-neuroactive-perfume | SYNC Self-Refilling Neuroactive Perfume | Nước hoa SYNC |
 | synthetic-yeast | Synthetic Yeast | Men Nhân tạo |
 | tilapia | Tilapia | Cá rô phi |
+| tilapia-fry | Tilapia Fry | Cá rô phi con |
 | tilapia-roe | Tilapia Roe |  |
 | toolbox | Toolbox | Hộp đồ nghề |
 | toy-laser-pointer | Toy Laser Pointer |  |

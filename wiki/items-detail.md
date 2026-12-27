@@ -600,3 +600,13 @@ src: w:wine
 - **Cách lấy:** mua của Thief, Georgio, Lower Level Citizen.
 - **Mở bằng:** Disposable Keycard (Security) hoặc Disposable Keycard (Command), hoặc 1 lượt cùng loại của Hacked Blank Keycard.
 - **Lưu ý:** hàng cấm mức vừa.
+
+## electric-eel
+- **Cách lấy:** mua của Retired Aquafarmer khi có Aquaculture II, 100 cr, 0 ngày tuổi. Không sinh sản.
+- **Dùng để:** sạc pin cho bể và các máy cạnh bể, kể cả khi mất điện. Mổ ra 2 Eel Fillet, 1 Small Eel Fillet và ít thịt vụn.
+- **Lưu ý:** đói ở mức 0 thì không sạc. Con non 1 kJ mỗi đêm, choai 2 kJ, trưởng thành 3 kJ.
+
+## tilapia-fry
+- **Cách lấy:** Tilapia Roe đã thụ tinh nở trong bể sau 1 đêm.
+- **Dùng để:** nuôi thành 6 Tilapia, ngày 3 bắt đầu nặng 51 g.
+- **Lưu ý:** không để ngoài bể. Cá đói có thể ăn cá con, vì cá con tính là 0 g.
