@@ -148,7 +148,7 @@
       const flows = x.dia.filter(d => W.flows[d]), pngs = x.dia.filter(d => !W.flows[d]);
       return `<p class="dim"><a href="#/">Hỏi đáp</a> · ${x.group} · tra ngày ${x.date.split("-").reverse().join("/")}</p><h1>${esc(x.q)}</h1>
         ${flows.length ? flows.map(d => flowHtml(W.flows[d])).join("") : `<ul class="strip">${x.icons.map(icon).map(i => `<li><a href="${i.href}" data-tip="${i.id}">${pic(i)}${esc(i.name)}</a></li>`).join("")}</ul>`}
-        ${id === "ca-phe" ? COFFEE.html() : ""}
+        ${CALC.has(id) ? CALC.html(id) : ""}
         <div class="answer">${x.html}</div>
         ${pngs.length ? "<h2>Sơ đồ</h2>" : ""}${pngs.map(d => `<figure><a href="wiki/diagrams/${d}.png"><img src="wiki/diagrams/${d}.png" alt="Sơ đồ: ${esc(x.q)}"></a></figure>`).join("")}
         ${x.diaNote ? `<p class="dim">${esc(x.diaNote)}</p>` : ""}
@@ -211,7 +211,7 @@
     else { box.value = ""; main.innerHTML = (pages[page] && pages[page](arg)) || '<h1>Không có trang này</h1><p><a href="#/">Về trang hỏi đáp</a></p>'; }
     if (page === "pha-ruou") WINE.mount(main);
     main.querySelectorAll(".answer,.note,.facts,.say").forEach(decorate);
-    if (main.querySelector("#coffee")) COFFEE.mount(main, decorate);
+    if (page === "hoi" && CALC.has(arg)) CALC.mount(main, arg, decorate);
     const tab = page === "hoi" ? "" : page;
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");

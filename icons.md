@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 247 hình vật phẩm và 144 chân dung.
+Hiện có 250 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -68,6 +68,7 @@ Hiện có 247 hình vật phẩm và 144 chân dung.
 | bottle-of-acidic-solution | Bottle of Acidic Solution |  |
 | bottle-of-catalytic-culture | Bottle of Catalytic Culture |  |
 | bottle-of-lipobond-agent | Bottle of Lipobond Agent |  |
+| bottle-of-reducing-agent | Bottle of Reducing Agent | Chất Khử |
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) |  |
@@ -165,6 +166,7 @@ Hiện có 247 hình vật phẩm và 144 chân dung.
 | junk | Junk |  |
 | kitchen-knife | Kitchen Knife |  |
 | kotton-auto-loom-hydroponic-module | Kotton Auto Loom Hydroponic Module |  |
+| kotton-fabric | Kotton Fabric | Vải Sợi Kotton |
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
 | laser-sight | Laser Sight |  |
@@ -191,6 +193,7 @@ Hiện có 247 hình vật phẩm và 144 chân dung.
 | neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
 | nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
 | node-medium | Node (Medium) |  |
+| nomore-injector | Nomore Injector | Ống Tiêm Nomore |
 | nutrifruit | Nutrifruit |  |
 | nutrifruit-hydroponic-module | Nutrifruit Hydroponic Module |  |
 | nutrifruit-seed | Nutrifruit Seed |  |

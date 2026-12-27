@@ -58,6 +58,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bottle-of-acidic-solution | Hóa chất và thuốc | Acidic Solution | 3 | 1x2 | Chai axit 250 ml, làm vón Protein để lọc bỏ và trung hòa bazơ | - | - |
 | bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
 | bottle-of-lipobond-agent | Hóa chất và thuốc | Lipobond Agent | 1 | 1x1 | Chai 150 ml làm vón dầu mỡ để lọc bỏ. Bay hơi từ 55 °C | - | - |
+| bottle-of-reducing-agent | Hóa chất và thuốc | Reducing Agent, Chất Khử | 3 | 1x2 | Chai 250 ml, nguyên liệu làm Nomore | - | không |
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
 | bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
@@ -93,7 +94,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | double-barrel-pistol-grip | Súng | - | 25 | 2x3 | Tay cầm ngắn cho Double Barrel Shotgun, kiểm soát giật +25, dễ cầm +50. Chung khe với báng | Lower Level Citizen, Mercenary | không |
 | double-barrel-shotgun | Súng | Double Barrel | 100 | 7x2 | Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60 | Lower Level Gunsmith, Lower Level Citizen, Mercenary | có |
 | double-barrel-stock | Súng | - | 25 | 4x2 | Báng cho Double Barrel Shotgun, kiểm soát giật +35, dễ cầm +40 | Lower Level Citizen, Mercenary | không |
-| dream-cap | Trồng trọt và chăn nuôi | - | 23 | 1x2 | Nấm, nguyên liệu hóa chất, 97 kcal | Shady Farmer | có |
+| dream-cap | Trồng trọt và chăn nuôi | Cây Nấm Mộng | 23 | 1x2 | Nấm, nguyên liệu hóa chất, 97 kcal | Shady Farmer | có |
 | dream-cap-neutralizer-hydroponic-module | Module và nâng cấp máy | Dream Cap Neutralizer, Module Neutralizer | 150 | 1x4 | Dream Cap thành Meal Cap, +2 nấm. Máy nhanh hơn 15%, bớt 15% điện | Retired Farmer, Dr. Jackson | không |
 | dream-cap-nightmare-hydroponic-module | Module và nâng cấp máy | Dream Cap Nightmare, Module Nightmare | 150 | 1x2 | Dream Cap thành Nightmare Cap. Máy chậm 33%, điện +50% | Retired Farmer, Dr. Jackson | có |
 | dream-cap-spores | Trồng trọt và chăn nuôi | Bào Tử Nấm Mộng Ảo | 24 | 1x1 | Bào tử trồng Dream Cap | Retired Farmer | có |
@@ -155,6 +156,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | junk | Kim loại, phế liệu, đồ in 3D | - | 3 | 3x2 | 6 Junk ra 4 Sắt Vụn trong lò có module Junk Processing | Eleanor | không |
 | kitchen-knife | Dụng cụ | - | 45 | 5x1 | Dao bếp | Scavenger, Eleanor | không |
 | kotton-auto-loom-hydroponic-module | Module và nâng cấp máy | Kotton Auto Loom | 200 | 1x4 | Kotton ra vải thay vì sợi. Máy chậm 50%, điện gấp đôi | Retired Farmer, Dr. Jackson | không |
+| kotton-fabric | Hóa chất và thuốc | Vải Sợi Kotton | 65 | 3x1 | Vải lọc thô, gắn vào Water Pitcher để giữ bã, Plant Matter và cặn không tan. Không lọc được nước uống | Shady Farmer, Retired Chemist, Supplier, Supply Runner, Eleanor, Scavenger | không |
 | labeler | Dụng cụ | Máy dán nhãn | 50 | 2x3 | Sửa nhãn món dán được, cất trong Hồ sơ được | Dr. Jackson | không |
 | lancewell-revolver | Súng | - | 240 | 4x3 | Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod | Lower Level Gunsmith, Mercenary | có |
 | laser-sight | Súng | - | 50 | 1x1 | Tia laser ngắm, súng dễ cầm hơn | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
@@ -181,6 +183,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | neural-core-module-uncapped | Module và nâng cấp máy | Neural Core (Uncapped) | 1500 | 2x2 | Tốc độ +200%, Quality +100%, điện gấp đôi | Hypertech Smuggler | có |
 | nightmare-cap | Trồng trọt và chăn nuôi | Nấm ảo mộng cực độc | 26 | 1x2 | Nấm độc, nguyên liệu Nightmare Dust | Shady Farmer | có |
 | node-medium | Module và nâng cấp máy | - | 50 | 1x2 | Khung gắn thêm, tăng chỉ số module kề bên | Dr. Jackson | không |
+| nomore-injector | Hóa chất và thuốc | Ống Tiêm Nomore | 50 | 4x1 | Thuốc giảm đau không gây nghiện, hoãn cơn nghiện. Ép từ 4 ml Nomore khô bằng Chem Finisher | - | không |
 | nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal, chủ yếu là nước và tinh bột | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |
 | nutrifruit-hydroponic-module | Module và nâng cấp máy | - | 150 | 1x4 | +1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10% | Retired Farmer, Dr. Jackson | không |
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |

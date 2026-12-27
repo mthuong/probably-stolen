@@ -630,3 +630,16 @@ src: w:wine
 - **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
 - **Dùng để:** làm vón Protein, rồi lọc bỏ bằng Water Filter. Đổ lượng bằng lượng Protein.
 - **Lưu ý:** đổ dư thì axit nằm lại làm giảm độ tinh khiết.
+
+## nomore-injector
+- **Cách lấy khác:** Security Department Evidence Locker có thể có tới 2 ống. Li Bei Wen bán mẫu và tặng 2 ống trong cốt truyện.
+- **Dùng để:** bán cho khách mua đồ y tế, hoặc dùng khi đang nghiện để hoãn cơn thèm thuốc.
+- **Lưu ý:** hợp pháp, nhưng Dream Cap và Chemical Supplies (Restricted) để làm ra nó là hàng cấm. Dưới 30% tinh khiết thì vô dụng.
+
+## bottle-of-reducing-agent
+- **Cách lấy:** mở mỗi gói Chemical Supplies (Restricted) được 1 chai.
+- **Dùng để:** làm Nomore, lượng bằng tinh chất Dream Cap.
+
+## kotton-fabric
+- **Dùng để:** gắn vào ô lọc của Water Pitcher, rót hóa chất qua để giữ bã và Plant Matter.
+- **Lưu ý:** không giữ cặn bẩn nhỏ, cần rót thêm qua Water Filter.
