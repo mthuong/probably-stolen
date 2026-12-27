@@ -28,5 +28,7 @@ src: w:chemistry, w:items/coffee-beans, w:plants/coffee, w:items/caffeine-pill, 
 - **Lời hay không:** 384 ml cà phê xay bán được nhiều nhất khoảng 580 cr, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn `[tự tính]`.
 - **Trồng lời hơn:** 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr `[tự tính]`.
 - **Kiểm tra bằng máy phân tích:** cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn `[game]`.
+- **Biết khi nào đun xong:** dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% `[game]`. Đun thêm không ra thêm.
+- **Lipobond Agent đừng quá 50 ml** cho mẻ 384 ml, để Evaporator vẫn làm khô xong trong 1 đêm `[tự tính]`.
 
 **Chưa rõ:** wiki không ghi mỗi hạt xay ra bao nhiêu ml, cũng không ghi thời gian phản ứng.
