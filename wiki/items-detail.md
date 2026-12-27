@@ -625,3 +625,8 @@ src: w:wine
 - **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
 - **Dùng để:** làm vón chất béo trong cà phê đã xay, rồi lọc bỏ. Phần dư bay hơi trong Evaporator.
 - **Lưu ý:** wiki không ghi cần bao nhiêu ml cho mỗi ml chất béo.
+
+## bottle-of-acidic-solution
+- **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
+- **Dùng để:** làm vón Protein, rồi lọc bỏ bằng Water Filter. Đổ lượng bằng lượng Protein.
+- **Lưu ý:** đổ dư thì axit nằm lại làm giảm độ tinh khiết.

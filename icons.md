@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 246 hình vật phẩm và 144 chân dung.
+Hiện có 247 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -65,6 +65,7 @@ Hiện có 246 hình vật phẩm và 144 chân dung.
 | bloomberry | BloomBerry |  |
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
+| bottle-of-acidic-solution | Bottle of Acidic Solution |  |
 | bottle-of-catalytic-culture | Bottle of Catalytic Culture |  |
 | bottle-of-lipobond-agent | Bottle of Lipobond Agent |  |
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
@@ -245,7 +246,7 @@ Hiện có 246 hình vật phẩm và 144 chân dung.
 | water-drain | Water Drain |  |
 | water-faucet | Water Faucet |  |
 | water-filter | Water Filter | Lõi lọc nước |
-| water-pitcher | Water Pitcher | Bình Rót Nước |
+| water-pitcher | Water Pitcher | Bình Lọc Nước Có Quai |
 | water-purification-tablet | Water Purification Tablet |  |
 | water-purifier | Water Purifier | Máy Lọc Nước |
 | water-tank | Water Tank | Bồn Nước |

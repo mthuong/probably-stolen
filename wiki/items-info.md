@@ -55,6 +55,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bloomberry | Trồng trọt và chăn nuôi | - | 14 | 2x2 | Quả làm rượu, 150 kcal | Hydroponic Farmer, Retired Winemaker | không |
 | bloomberry-seed | Trồng trọt và chăn nuôi | Hạt BloomBerry | 40 | 1x1 | Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch | Retired Farmer, Scavenger | không |
 | blue-labeler | Dụng cụ | Máy dán nhãn xanh | 50 | 2x3 | Đổi tên món bạn sở hữu, cất trong Hồ sơ được | Dr. Jackson, Retired Rat Rancher | không |
+| bottle-of-acidic-solution | Hóa chất và thuốc | Acidic Solution | 3 | 1x2 | Chai axit 250 ml, làm vón Protein để lọc bỏ và trung hòa bazơ | - | - |
 | bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
 | bottle-of-lipobond-agent | Hóa chất và thuốc | Lipobond Agent | 1 | 1x1 | Chai 150 ml làm vón dầu mỡ để lọc bỏ. Bay hơi từ 55 °C | - | - |
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
@@ -235,7 +236,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | water-drain | Nước | - | - | 8x2 | Đổ bỏ nước trong bình, có sẵn trong cửa hàng | - | - |
 | water-faucet | Nước | - | - | 10x5 | Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày | - | - |
 | water-filter | Nước | - | 25 | 1x2 | Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral | Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger | - |
-| water-pitcher | Nước | Bình Rót Nước | 25 | 3x4 | Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp | Retired Farmer, Retired Water Merchant, Retired Chemist, Supplier, Supply Runner, Scavenger | không |
+| water-pitcher | Nước | Bình Rót Nước, Bình Lọc Nước Có Quai | 25 | 3x4 | Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp | Retired Farmer, Retired Water Merchant, Retired Chemist, Supplier, Supply Runner, Scavenger | không |
 | water-purification-tablet | Nước | - | 6 | 1x1 | Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước | - | không |
 | water-purifier | Máy | Máy lọc, máy lọc, Máy Lọc Nước, Máy lọc nước, máy lọc nước, Water Purifier | 250 | 3x4 | Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91% | Retired Water Merchant, Dr. Jackson | không |
 | water-tank | Nước | Bồn Nước, bồn nước | 350 | 4x4 | Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L | Retired Water Merchant, Dr. Jackson | không |

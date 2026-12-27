@@ -21,11 +21,13 @@
 
 ## vàng: Lọc trước khi làm khô để bán đúng giá
 - bottle-of-lipobond-agent | vón chất béo
++
+- bottle-of-acidic-solution | vón Protein
 ->
 - water-pitcher | rót qua
 +
 - water-filter | giữ cặn bẩn và phần đã vón
-> Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá `[tự tính]`. Wiki chỉ ghi cách này cho nước nên thử ít trước `[đoán]`.
+> Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá `[tự tính]`. Lọc xong Caffeine và cồn còn nguyên `[game]`.
 
 ## xanh: Lời hơn: trồng hạt
 - coffee-beans | 1 hạt, 28 cr
