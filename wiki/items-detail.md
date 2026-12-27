@@ -610,3 +610,8 @@ src: w:wine
 - **Cách lấy:** Tilapia Roe đã thụ tinh nở trong bể sau 1 đêm.
 - **Dùng để:** nuôi thành 6 Tilapia, ngày 3 bắt đầu nặng 51 g.
 - **Lưu ý:** không để ngoài bể. Cá đói có thể ăn cá con, vì cá con tính là 0 g.
+
+## mini-alcohol-bottle
+- **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 2 chai.
+- **Dùng để:** đun Coffee Bean Mush theo tỷ lệ 3 cồn : 4 bã, hoặc bán 3 cr.
+- **Lưu ý:** 30% trong chai là nước, nên phải đổ nhiều hơn lượng cồn cần. Cồn bay hơi từ 78,37 °C.

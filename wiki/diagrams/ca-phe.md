@@ -6,9 +6,9 @@
 > Ra Coffee Bean Mush (bã cà phê) và Caffeine. Hao 35% nếu không gắn module.
 
 ## lam, bước: 2. Đun với cồn
-- ? Mini Alcohol Bottle | cồn
+- mini-alcohol-bottle | 250 ml, 70% cồn
 - heating-plate | giữ 50–78 °C
-> 3 phần cồn : 4 phần Coffee Bean Mush. Tối đa 75% thành Caffeine.
+> 3 phần cồn : 4 phần Coffee Bean Mush. Nhập số ml ở bảng tính bên dưới. Tối đa 75% thành Caffeine.
 
 ## lam, bước: 3. Làm khô
 - evaporator | 300 ml mỗi đêm

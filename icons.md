@@ -4,12 +4,12 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 243 hình vật phẩm và 144 chân dung.
+Hiện có 244 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
 - Recycler: link icon trên wikily báo Not Found, gamewith không có hình.
-- Oxymore, Immunivax, Mini Alcohol Bottle: wikily chưa có trang riêng.
+- Oxymore, Immunivax: wikily chưa có trang riêng.
 
 ## Vật phẩm, máy, module
 
@@ -178,6 +178,7 @@ Hiện có 243 hình vật phẩm và 144 chân dung.
 | metal-printer-module | Metal Printer Module | Mô-Đun In Kim Loại |
 | metallurgy-manual | Metallurgy Manual |  |
 | mind-reprogrammer | Mind Reprogrammer |  |
+| mini-alcohol-bottle | Mini Alcohol Bottle |  |
 | module-bay-expansion-kit | Module Bay Expansion Kit |  |
 | module-programmer | Module Programmer |  |
 | moisture-farm | Moisture Farm |  |

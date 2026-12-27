@@ -151,6 +151,7 @@ window.WIKI = {
     "caffeine-pill",
     "blender",
     "heating-plate",
+    "mini-alcohol-bottle",
     "evaporator",
     "chem-finisher",
     "chemical-supplies-common",
@@ -180,6 +181,10 @@ window.WIKI = {
      "label": "wikily.gg: caffeine pill"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/items/mini-alcohol-bottle",
+     "label": "wikily.gg: mini alcohol bottle"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/machines/blender",
      "label": "wikily.gg: blender"
     },
@@ -196,7 +201,7 @@ window.WIKI = {
      "label": "wikily.gg: chem finisher"
     }
    ],
-   "html": "<p><strong>Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).</strong> Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.</p>\n<ol><li><strong>Xay</strong> bằng Blender, ra Coffee Bean Mush và Caffeine. Hao 35% nếu không gắn module.</li><li><strong>Đun</strong> trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush, giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.</li><li><strong>Làm khô</strong> bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.</li><li><strong>Ép</strong> bằng Chem Finisher, 5 ml ra 1 viên.</li></ol>\n<ul><li><strong>Đừng để quá 78 °C khi đang phản ứng:</strong> cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.</li><li><strong>Cồn:</strong> Chemical Supplies (Common) 50 cr có 2 chai nhỏ. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.</li><li><strong>Hạng thuốc:</strong> 75% Caffeine, ép bằng Chem Finisher không module (thêm 12% tạp chất) còn khoảng 66%, bán đúng giá <span class=\"tag tag-1\">tự tính</span>. Dưới 60% thì mất 45% giá trở lên.</li><li><strong>Lời hay không:</strong> mỗi hạt phải ra từ 3 viên (15 ml bột khô) mới hơn bán hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trồng lời hơn:</strong> 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi mỗi hạt xay ra bao nhiêu ml.</p>"
+   "html": "<p><strong>Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).</strong> Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.</p>\n<ol><li><strong>Xay</strong> bằng Blender, ra Coffee Bean Mush và Caffeine. Hao 35% nếu không gắn module.</li><li><strong>Đun</strong> trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush, giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.</li><li><strong>Làm khô</strong> bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.</li><li><strong>Ép</strong> bằng Chem Finisher, 5 ml ra 1 viên.</li></ol>\n<ul><li><strong>Đừng để quá 78 °C khi đang phản ứng:</strong> cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.</li><li><strong>Cồn:</strong> Chemical Supplies (Common) 50 cr có 2 Mini Alcohol Bottle. Mỗi chai 250 ml chỉ có 175 ml cồn, nên 100 ml bã cần đổ khoảng 107 ml từ chai <span class=\"tag tag-1\">tự tính</span>. Cồn không bị phản ứng dùng hết. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.</li><li><strong>Hạng thuốc:</strong> 75% Caffeine, ép bằng Chem Finisher không module (thêm 12% tạp chất) còn khoảng 66%, bán đúng giá <span class=\"tag tag-1\">tự tính</span>. Dưới 60% thì mất 45% giá trở lên.</li><li><strong>Lời hay không:</strong> mỗi hạt phải ra từ 3 viên (15 ml bột khô) mới hơn bán hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trồng lời hơn:</strong> 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Đọc số ml bã:</strong> tooltip của chai chỉ ghi tổng số ml. Chai có lẫn nước hay Caffeine thì chỉ tính phần Coffee Bean Mush.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi tỷ lệ 3 : 4 tính theo ml, đây là cách hiểu <span class=\"tag tag-2\">đoán</span>. Wiki cũng không ghi mỗi hạt xay ra bao nhiêu ml.</p>"
   },
   {
    "id": "chai-u-ruou",
@@ -2610,8 +2615,8 @@ window.WIKI = {
      "name": "2. Đun với cồn",
      "nodes": [
       {
-       "id": "? Mini Alcohol Bottle",
-       "sub": "cồn",
+       "id": "mini-alcohol-bottle",
+       "sub": "250 ml, 70% cồn",
        "label": ""
       },
       {
@@ -2620,7 +2625,7 @@ window.WIKI = {
        "label": ""
       }
      ],
-     "say": "<p>3 phần cồn : 4 phần Coffee Bean Mush. Tối đa 75% thành Caffeine.</p>"
+     "say": "<p>3 phần cồn : 4 phần Coffee Bean Mush. Nhập số ml ở bảng tính bên dưới. Tối đa 75% thành Caffeine.</p>"
     },
     {
      "color": "lam",
@@ -7521,7 +7526,7 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml bã × 0,75 ÷ 0,7; 384 ml bã cần 412 ml, tức 2 chai <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi ml mỗi hạt. Bán hoặc trồng hạt lời hơn, trừ khi mỗi hạt ra từ 3 viên <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
@@ -9827,6 +9832,22 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/mind-reprogrammer",
     "label": "wikily.gg: mind reprogrammer"
+   }
+  },
+  "mini-alcohol-bottle": {
+   "name": "Mini Alcohol Bottle",
+   "note": "",
+   "group": "Hóa chất và thuốc",
+   "price": "3",
+   "use": "Chai 250 ml gồm 175 ml cồn và 75 ml nước, tức 70% cồn. Dùng để đun Coffee Bean Mush thành Caffeine",
+   "alias": [
+    "chai cồn nhỏ",
+    "Chai cồn nhỏ"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 2 chai.</li><li><strong>Dùng để:</strong> đun Coffee Bean Mush theo tỷ lệ 3 cồn : 4 bã, hoặc bán 3 cr.</li><li><strong>Lưu ý:</strong> 30% trong chai là nước, nên phải đổ nhiều hơn lượng cồn cần. Cồn bay hơi từ 78,37 °C.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/mini-alcohol-bottle",
+    "label": "wikily.gg: mini alcohol bottle"
    }
   },
   "module-bay-expansion-kit": {

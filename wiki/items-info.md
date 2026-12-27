@@ -168,6 +168,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | metal-printer-module | Module và nâng cấp máy | Mô-Đun In Kim Loại | 300 | 1x4 | Gắn vào 3D Printer để in đồ kim loại. Điện +50% | Retired Gunsmith | không |
 | metallurgy-manual | Kim loại, phế liệu, đồ in 3D | - | 25 | 2x3 | Hướng dẫn dùng lò luyện kim | Dr. Jackson | không |
 | mind-reprogrammer | Giấy tờ, quest, đồ đặc biệt | - | 5000 | 3x2 | Đổi perk, tốn điểm sạc | Hypertech Smuggler | không |
+| mini-alcohol-bottle | Hóa chất và thuốc | chai cồn nhỏ, Chai cồn nhỏ | 3 | - | Chai 250 ml gồm 175 ml cồn và 75 ml nước, tức 70% cồn. Dùng để đun Coffee Bean Mush thành Caffeine | - | - |
 | module-bay-expansion-kit | Module và nâng cấp máy | - | 150 | 2x2 | Mở rộng khay module của 1 máy, dùng 1 lần, trừ máy hóa chất | Revolution Raider, Dr. Jackson | không |
 | module-programmer | Máy | - | 500 | 3x3 | Đổi ngẫu nhiên 1 trait của module, tốn 1 điểm. Mỗi đêm nạp 1 điểm, 24 kJ | Rare Merchant, Dr. Jackson, Thief | không |
 | moisture-farm | Máy | - | 350 | 3x3 | 850 ml nước Ghostwater mỗi đêm, 6 kJ | Retired Water Merchant, Dr. Jackson | không |
