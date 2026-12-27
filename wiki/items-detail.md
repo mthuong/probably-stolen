@@ -620,3 +620,8 @@ src: w:wine
 - **Cách lấy khác:** Medical Bay Supply Crate có 75% ra món này. Eleanor cũng bán trong cốt truyện.
 - **Dùng để:** bán cho khách mua đồ y tế, hoặc đưa Lou khi Lou giả làm thanh tra đòi đồ.
 - **Lưu ý:** khác với Mini Alcohol Bottle, là chai cồn dùng để nấu hóa chất.
+
+## bottle-of-lipobond-agent
+- **Cách lấy:** không cửa hàng nào bán. Mở mỗi gói Chemical Supplies (Common) được 1 chai.
+- **Dùng để:** làm vón chất béo trong cà phê đã xay, rồi lọc bỏ. Phần dư bay hơi trong Evaporator.
+- **Lưu ý:** wiki không ghi cần bao nhiêu ml cho mỗi ml chất béo.

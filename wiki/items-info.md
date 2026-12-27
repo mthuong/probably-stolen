@@ -56,6 +56,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bloomberry-seed | Trồng trọt và chăn nuôi | Hạt BloomBerry | 40 | 1x1 | Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch | Retired Farmer, Scavenger | không |
 | blue-labeler | Dụng cụ | Máy dán nhãn xanh | 50 | 2x3 | Đổi tên món bạn sở hữu, cất trong Hồ sơ được | Dr. Jackson, Retired Rat Rancher | không |
 | bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
+| bottle-of-lipobond-agent | Hóa chất và thuốc | Lipobond Agent | 1 | 1x1 | Chai 150 ml làm vón dầu mỡ để lọc bỏ. Bay hơi từ 55 °C | - | - |
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
 | bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |

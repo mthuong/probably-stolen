@@ -3,21 +3,21 @@
   const BOTTLE = 250, DRY = 300, BIG = 2000;  // ml: Mini Alcohol Bottle, Evaporator mỗi đêm, chai lớn
   const up = n => Math.ceil(n - 1e-9);
   // Tỷ lệ 3 cồn : 4 Coffee Bean Mush. Chai cồn có lẫn nước nên phải đổ nhiều hơn lượng cồn cần.
-  function alcohol({ml, mush = 100, strength = 70}) {
+  function alcohol({ml, mush = 56, strength = 70}) {
     const pure = ml * mush / 100 * 3 / 4, pour = up(pure / (strength / 100)), bottles = up(pour / BOTTLE);
     return {pure, pour, bottles, packs: up(bottles / 2), total: ml + pour, nights: up(pour / DRY), room: Math.floor(bottles * BOTTLE * strength / 100 * 4 / 3 / (mush / 100) + 1e-9)};
   }
   if (typeof module !== "undefined") { module.exports = {alcohol}; return; }
 
   const FIELDS = [
-    ["ml", "Lượng bã trong chai", "ml, đọc trên tooltip của chai", 0, 20000, 384],
-    ["mush", "Coffee Bean Mush chiếm", "%, để 100 nếu chai chỉ có bã", 1, 100, 100],
+    ["ml", "Cà phê đã xay trong chai", "ml, đọc trên tooltip, trước khi đổ cồn", 0, 20000, 384],
+    ["mush", "Coffee Bean Mush chiếm", "%, cà phê vừa xay xong là 56", 1, 100, 56],
     ["strength", "Độ cồn", "%, Mini Alcohol Bottle là 70", 1, 100, 70],
   ];
   const num = n => n.toLocaleString("vi", {maximumFractionDigits: 1});
   const read = root => Object.fromEntries(FIELDS.map(([k, , , min, max]) => [k, Math.max(min, Math.min(max, +root.querySelector(`[data-k=${k}]`).value || 0))]));
   function out(v) {
-    if (!v.ml) return "<p>Nhập số ml bã để tính.</p>";
+    if (!v.ml) return "<p>Nhập số ml cà phê đã xay để tính.</p>";
     const r = alcohol(v);
     return `<p class="big"><strong>${num(r.pour)} ml</strong> từ chai cồn</p>
       <ul><li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li>

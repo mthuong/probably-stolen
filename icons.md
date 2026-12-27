@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 245 hình vật phẩm và 144 chân dung.
+Hiện có 246 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -66,6 +66,7 @@ Hiện có 245 hình vật phẩm và 144 chân dung.
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
 | bottle-of-catalytic-culture | Bottle of Catalytic Culture |  |
+| bottle-of-lipobond-agent | Bottle of Lipobond Agent |  |
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) |  |
