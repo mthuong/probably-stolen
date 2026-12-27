@@ -19,15 +19,23 @@
 - caffeine-pill | 10 cr
 > 5 ml ra 1 viên.
 
-## vàng: Lọc trước khi làm khô để bán đúng giá
-- bottle-of-lipobond-agent | vón chất béo
-+
-- bottle-of-acidic-solution | vón Protein
+## vàng: Sau khi đun: lọc cặn và chất béo
+- bottle-of-lipobond-agent | dưới 50 ml, vón chất béo
 ->
 - water-pitcher | rót qua
 +
-- water-filter | giữ cặn bẩn và phần đã vón
+- water-filter | giữ cặn, chất béo, xác bã
 > Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá `[tự tính]`. Lọc xong Caffeine và cồn còn nguyên `[game]`.
+
+## vàng: Rồi bỏ nốt Protein để được giá +40%
+- bottle-of-acidic-solution | bằng lượng Protein, mẻ 384 ml là 38 ml
+->
+- water-pitcher | rót qua lần nữa
++
+- water-filter | giữ Protein đã vón
+->
+- evaporator | đo lại, Protein gần 0 mới làm khô
+> Chưa thử axit với Caffeine trong game, nên thử 50 ml thuốc với 4 ml axit trước `[đoán]`.
 
 ## xanh: Lời hơn: trồng hạt
 - coffee-beans | 1 hạt, 28 cr

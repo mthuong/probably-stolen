@@ -2712,17 +2712,11 @@ window.WIKI = {
     {
      "color": "vàng",
      "step": false,
-     "name": "Lọc trước khi làm khô để bán đúng giá",
+     "name": "Sau khi đun: lọc cặn và chất béo",
      "nodes": [
       {
        "id": "bottle-of-lipobond-agent",
-       "sub": "vón chất béo",
-       "label": ""
-      },
-      "+",
-      {
-       "id": "bottle-of-acidic-solution",
-       "sub": "vón Protein",
+       "sub": "dưới 50 ml, vón chất béo",
        "label": ""
       },
       "->",
@@ -2734,11 +2728,42 @@ window.WIKI = {
       "+",
       {
        "id": "water-filter",
-       "sub": "giữ cặn bẩn và phần đã vón",
+       "sub": "giữ cặn, chất béo, xác bã",
        "label": ""
       }
      ],
      "say": "<p>Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá <span class=\"tag tag-1\">tự tính</span>. Lọc xong Caffeine và cồn còn nguyên <span class=\"tag tag-0\">thấy trong game</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Rồi bỏ nốt Protein để được giá +40%",
+     "nodes": [
+      {
+       "id": "bottle-of-acidic-solution",
+       "sub": "bằng lượng Protein, mẻ 384 ml là 38 ml",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-pitcher",
+       "sub": "rót qua lần nữa",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "water-filter",
+       "sub": "giữ Protein đã vón",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "đo lại, Protein gần 0 mới làm khô",
+       "label": ""
+      }
+     ],
+     "say": "<p>Chưa thử axit với Caffeine trong game, nên thử 50 ml thuốc với 4 ml axit trước <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
      "color": "xanh",
