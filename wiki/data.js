@@ -1880,6 +1880,42 @@ window.WIKI = {
    "html": "<p><strong>Bán miếng to, thử nuôi Lươn bằng miếng vụn.</strong> Wiki không có máy nấu hay món ăn nào làm từ thịt chuột.</p>\n<div class=\"table\"><table><thead><tr><th>Món</th><th>Giá</th><th>Kcal</th><th>Giá mỗi kcal <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Raw Meat (Standard)</td><td>159 cr</td><td>1.200</td><td>0,13</td></tr><tr><td>Raw Meat (Small)</td><td>65 cr</td><td>550</td><td>0,12</td></tr><tr><td>Morsel</td><td>30 cr</td><td>275</td><td>0,11</td></tr><tr><td>Small Morsel</td><td>15 cr</td><td>140</td><td>0,11</td></tr><tr><td>Eel Fillet</td><td>136 cr</td><td>500</td><td>0,27</td></tr></tbody></table></div>\n<ul><li><strong>Bán cho ai (ngân sách gốc):</strong> Upper Level Visitor tới 1.000 cr (chỉ mua hàng xa xỉ, tức Raw Meat (Standard) và phi lê lươn), Foodie Tourist 750 cr, Upper Level Private Chef 400–500 cr.</li><li><strong>Giữ lại vài miếng Raw Meat (Standard):</strong> Officer Lun xin 1 miếng cho tiệc BBQ, Upper Level Elite xin 2 miếng. Cadet Serpico cần đủ 2.000 kcal đồ ăn. Thịt không bao giờ hỏng.</li><li><strong>Nuôi Lươn:</strong> kcal cá đã ăn nhân với tỷ lệ chuyển thành thịt rồi cắt phi lê. Một con ra khoảng 3 Eel Fillet (408 cr). Lươn non 100 cr ở Retired Aquafarmer, cần nâng cấp Aquaculture II.</li><li><strong>Điểm hòa vốn:</strong> tỷ lệ chuyển khoảng 40% với miếng vụn, 49% với Raw Meat (Standard), chưa tính tiền mua lươn <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi tỷ lệ này, nên thử 1 con trước.</li><li><strong>Đừng cho chuột ăn:</strong> dễ nhiễm prion.</li></ul>"
   },
   {
+   "id": "thu-tinh-trung-ca",
+   "q": "Làm sao để thụ tinh trứng cá rô phi?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-27",
+   "icons": [
+    "tilapia-roe",
+    "tilapia",
+    "recirculating-aquaculture-system",
+    "auto-butcher",
+    "npc/retired-aquafarmer"
+   ],
+   "dia": [
+    "thu-tinh-trung-ca"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture/breeding",
+     "label": "wikily.gg: breeding"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/aquaculture",
+     "label": "wikily.gg: aquaculture"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/tilapia-roe",
+     "label": "wikily.gg: tilapia roe"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/tilapia",
+     "label": "wikily.gg: tilapia"
+    }
+   ],
+   "html": "<p><strong>Để trứng trong Bể cá có một con Tilapia đực trưởng thành đã được cho ăn, qua đêm trứng tự thụ tinh.</strong> Không cần món hay thao tác nào khác.</p>\n<ol><li>Nuôi cả cá đực lẫn cá cái trong cùng bể tới khi trưởng thành, từ ngày 8.</li><li>Giữ cá no từ 50%. Mỗi đêm cá cái có 15% cơ hội đẻ một Tilapia Roe.</li><li>Để nguyên trứng trong bể qua đêm cho cá đực thụ tinh. Đêm sau trứng nở 6 cá con.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Điều kiện</th><th>Cá cái</th><th>Cá đực</th></tr></thead><tbody><tr><td>Tuổi</td><td>từ ngày 8</td><td>từ ngày 8</td></tr><tr><td>Độ no</td><td>từ 50%</td><td>đã cho ăn, wiki không ghi mức</td></tr></tbody></table></div>\n<ul><li><strong>Chưa có cá đực:</strong> mua Tilapia Roe của Retired Aquafarmer (30 cr, ghé thứ Ba), loại này đã thụ tinh sẵn. Nuôi cả 6 con thì nhiều khả năng có đủ đực và cái <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Wiki không ghi:</strong> cách phân biệt đực cái, tỷ lệ đực cái, và việc lai giữa Tilapia, Gutter Tilapia với Graft Tilapia.</li><li><strong>Auto Butcher</strong> có gom trứng cá. Muốn nhân giống thì nên tháo ra <span class=\"tag tag-2\">đoán</span>.</li></ul>"
+  },
+  {
    "id": "thuoc-sung",
    "q": "Làm thuốc súng (Gunpowder) thế nào?",
    "group": "Đạn và súng",
@@ -6358,6 +6394,99 @@ window.WIKI = {
     }
    ]
   },
+  "thu-tinh-trung-ca": {
+   "title": "Thả chung bể với cá đực trưởng thành, qua đêm tự thụ tinh",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1. Cá cái đẻ trứng",
+     "nodes": [
+      {
+       "id": "tilapia",
+       "sub": "cái, từ ngày 8, no từ 50%",
+       "label": "Cá rô phi cái"
+      },
+      "+",
+      {
+       "id": "recirculating-aquaculture-system",
+       "sub": "nuôi sẵn trong bể",
+       "label": "Bể cá"
+      },
+      "->",
+      {
+       "id": "tilapia-roe",
+       "sub": "15% mỗi đêm, chưa thụ tinh",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "2. Cá đực thụ tinh qua đêm",
+     "nodes": [
+      {
+       "id": "tilapia-roe",
+       "sub": "để trong bể",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "tilapia",
+       "sub": "đực, từ ngày 8, đã cho ăn",
+       "label": "Cá rô phi đực"
+      },
+      "->",
+      {
+       "id": "tilapia-roe",
+       "sub": "đã thụ tinh, đêm sau nở 6 cá con",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Chưa có cá đực thì mua trứng thụ tinh sẵn",
+     "nodes": [
+      {
+       "id": "npc/retired-aquafarmer",
+       "sub": "ghé thứ Ba, 30 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "tilapia-roe",
+       "sub": "thả vào bể",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "tilapia",
+       "sub": "6 con, có thể đủ đực và cái",
+       "label": ""
+      }
+     ],
+     "say": "<p>Wiki không ghi tỷ lệ đực cái, nên phần đủ đực và cái là <span class=\"tag tag-2\">đoán</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Đang nhân giống thì nên tháo Auto Butcher",
+     "nodes": [
+      {
+       "id": "auto-butcher",
+       "sub": "mổ cá và gom trứng",
+       "label": ""
+      }
+     ],
+     "say": "<p>Wiki ghi máy này gom trứng cá. Tháo ra để giữ trứng lại là <span class=\"tag tag-2\">đoán</span>.</p>"
+    }
+   ]
+  },
   "tools": {
    "title": "Hộp đồ nghề: để món phải cầm lên tay thường xuyên",
    "lanes": [
@@ -7210,7 +7339,7 @@ window.WIKI = {
   },
   {
    "title": "Chăn nuôi",
-   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Xay bằng Blender <span class=\"tag tag-0\">thấy trong game</span>, ra thêm cặn không tan bằng 1/10 lượng Organic Waste.</li><li>Tên Việt trên AquaScan <span class=\"tag tag-0\">thấy trong game</span>: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Cặn bẩn không tan = Insoluble Debris <span class=\"tag tag-2\">đoán</span>, Nước Rãnh cống = Gutterflow <span class=\"tag tag-2\">đoán</span>.</li><li>40 Organic Waste + 1 Mineral + 2 Catalytic Culture ở 20–40 °C (phòng 26 °C) → 1/4 thành Saltpeter, còn lại là cặn. Mineral lấy từ Hydroponic Nutrient Tablet (5 cr, 15 ml). Sau đó lọc cặn bằng Water Filter, chiếu UV Lamp (giết cả men), bay nước bằng Evaporator <span class=\"tag tag-2\">đoán</span>. Wiki không ghi thời gian, máy, và Saltpeter có lọt lõi lọc không.</li><li>Organic Waste phân hủy từ 80 °C, 1/3 thành Physical Contaminant. Microbes chết từ 70 °C.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li><strong>Chuột ăn gì:</strong> món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.</li><li>Giá theo 100 kcal <span class=\"tag tag-1\">tự tính</span>: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.</li><li>Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Nước nuôi cá:</strong> bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.</p>\n<ul><li>Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.</li><li>Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.</li><li>Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.</li><li><strong>Trứng cá:</strong> Gutter Tilapia Roe 15 cr, Tilapia Roe 30, Graft Tilapia Roe 60. Retired Aquafarmer ghé thứ Ba, bán loại đã thụ tinh, nở sau 1 đêm ra 6 cá con. Đồ ăn không hỏng; cá con ngoài bể thì mất, cá lớn ngoài bể qua đêm thì chết. Wiki không ghi trứng ngoài bể có nở không, cần thử 1 cái trong game.</li><li>Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
+   "html": "<p><strong>Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.</p>\n<ul><li>Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Xay bằng Blender <span class=\"tag tag-0\">thấy trong game</span>, ra thêm cặn không tan bằng 1/10 lượng Organic Waste.</li><li>Tên Việt trên AquaScan <span class=\"tag tag-0\">thấy trong game</span>: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Cặn bẩn không tan = Insoluble Debris <span class=\"tag tag-2\">đoán</span>, Nước Rãnh cống = Gutterflow <span class=\"tag tag-2\">đoán</span>.</li><li>40 Organic Waste + 1 Mineral + 2 Catalytic Culture ở 20–40 °C (phòng 26 °C) → 1/4 thành Saltpeter, còn lại là cặn. Mineral lấy từ Hydroponic Nutrient Tablet (5 cr, 15 ml). Sau đó lọc cặn bằng Water Filter, chiếu UV Lamp (giết cả men), bay nước bằng Evaporator <span class=\"tag tag-2\">đoán</span>. Wiki không ghi thời gian, máy, và Saltpeter có lọt lõi lọc không.</li><li>Organic Waste phân hủy từ 80 °C, 1/3 thành Physical Contaminant. Microbes chết từ 70 °C.</li><li>Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.</li></ul>\n<p><strong>Máy Mổ Thịt Tự Động = Auto Butcher</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 400 cr, không điện, khay 10×10, đầy thì mất thịt. Chạy sau khi chuột ăn và lớn.</p>\n<ul><li>Mặc định: từ 400 g, 10 ngày, giữ 2 cái 1 đực trẻ nhất, chừa con mang thai, tiêu hủy con ốm và prion. Con có tên hoặc đánh dấu không bị mổ.</li><li>Thịt chia theo 400 g Raw Meat (Standard) 159 cr, 200 g Raw Meat (Small) 65 cr, 100 g Morsel 30 cr, 50 g Small Morsel 15 cr. Con ốm tính 75% cân nặng.</li><li>Chuột Cống <span class=\"tag tag-0\">thấy trong game</span> tên Việt của Rat. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>, nên Tốc độ lớn có lẽ nhân vào cân nặng hướng tới <span class=\"tag tag-2\">đoán</span>. Lồng chật để mốc 400 g, lồng trống và gen từ khoảng 1,34 thì 600 g (224 cr) <span class=\"tag tag-1\">tự tính</span>.</li><li>Chuột gen thường hướng tới 350 g (ngày 5), 450 g (ngày 11), 400 g (ngày 14); từ ngày 14 mỗi đêm 75% chết già. Phối giống từ ngày 3, mang thai 3 đêm.</li><li><strong>Chuột ăn gì:</strong> món nào có kcal cũng được, trừ thức ăn cá. Thả rời thì đói dưới 75% ăn nguyên 1 món. Peat chỉ ăn qua Livestock Feed Dispenser (trang đồ ăn ghi chung là đồ hộp không cho vật nuôi ăn). Wiki không ghi kcal mỗi đêm.</li><li>Giá theo 100 kcal <span class=\"tag tag-1\">tự tính</span>: Pilk 2,7 cr, Peat 3,1, Nutrifruit 4, Fillerweed 7,3. Fillerweed trồng 1 đêm ra 4 cây, trả 1–2 hạt; Nutrifruit 2 đêm, gần như không trả hạt. Fillerweed 150 kcal (trang món) hay 87 (trang cây) thì wiki mâu thuẫn.</li><li>Mức đói tối đa 500, mỗi đêm mất 65. Dưới 400 lớn chậm lại; ở 0 thêm một đêm là chết.</li><li>Chuột ăn thịt chuột: khả năng nhiễm prion là 100% trừ Immunity, chắc chắn nếu thịt từ con có prion.</li></ul>\n<p><strong>Thịt chuột:</strong> bán hoặc cho cá ăn thịt ăn, không có công thức nấu. Morsel và Small Morsel cũng tính là thịt. Không hỏng, không phải hàng cấm.</p>\n<ul><li>Officer Lun xin 1 Raw Meat (Standard), Upper Level Elite xin 2. Khách nhiều tiền: Upper Level Visitor (chỉ hàng xa xỉ), Foodie Tourist, Upper Level Private Chef.</li><li>Eel Fillet 136 cr, 500 kcal, tức 0,27 cr/kcal, thịt chuột 0,11–0,13 <span class=\"tag tag-1\">tự tính</span>. Một Eel ra khoảng 3 phi lê. Nuôi lời khi lươn giữ được trên 40–49% kcal đã ăn <span class=\"tag tag-1\">tự tính</span>, wiki không ghi tỷ lệ. Lươn non 100 cr, cần Aquaculture II.</li></ul>\n<p><strong>Nước nuôi cá:</strong> bể 12.000 ml. Chỉ Organic Waste có ngưỡng hại: từ 3% thể tích bể cá mất máu, 8% là chết. Basewater (98–99%) là đủ; wiki không ghi nước sạch hơn giúp cá lớn nhanh hay thịt đắt hơn.</p>\n<ul><li>Bể có 4 ô Water Filter (25 cr, độ bền 400), lọc vào đêm có điện. Mất điện 1 đêm mất 34% máu. Wiki không ghi lượng thải mỗi con và lượng lọc mỗi đêm.</li><li>Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.</li><li>Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.</li><li><strong>Trứng cá:</strong> Gutter Tilapia Roe 15 cr, Tilapia Roe 30, Graft Tilapia Roe 60. Retired Aquafarmer ghé thứ Ba, bán loại đã thụ tinh, nở sau 1 đêm ra 6 cá con. Đồ ăn không hỏng; cá con ngoài bể thì mất, cá lớn ngoài bể qua đêm thì chết. Wiki không ghi trứng ngoài bể có nở không, cần thử 1 cái trong game.</li><li><strong>Thụ tinh trứng cá:</strong> tự động qua đêm khi trong bể có Tilapia đực trưởng thành (từ ngày 8) đã cho ăn, không cần món nào khác. Cá cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm. Wiki không ghi cách phân biệt đực cái, tỷ lệ đực cái hay lai giống.</li><li>Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.</li></ul>\n<p><strong>Lươn (Eel):</strong> chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.</p>\n<ul><li>Thả thẳng Raw Meat (Small) (550 kcal) hoặc Fish Scrap (100 kcal) vào bể (Recirculating Aquaculture System). Raw Meat (Standard) (1.200 kcal) cũng được <span class=\"tag tag-2\">đoán</span>. Không bắt buộc trộn.</li><li>Livestock Feed Dispenser (300 cr, không điện) trộn đồ ăn thành kcal và tự cho ăn; thịt trữ riêng, cá ăn thịt chỉ lấy từ kho thịt (gamewith).</li><li>Peat (25 cr, 800 kcal) là đồ hộp, thả rời thì cá không ăn (gamewith). Trộn qua máy thì wiki mâu thuẫn: trang đồ ăn ghi \"meat\", trang Peat ghi Processed Food. Nên thử 1 hộp.</li><li>2 đêm ở mức đói 0 là chết; dưới 37,5% thì đêm đó không lớn.</li></ul>"
   },
   {
    "title": "Lò Luyện Kim",
@@ -10199,7 +10328,7 @@ window.WIKI = {
    "sell": "Retired Aquafarmer",
    "illegal": "không",
    "alias": [],
-   "detail": "<ul><li><strong>Cách lấy khác:</strong> nâng cấp Aquaculture (400 cr) và khởi đầu Aquafarmer tặng 1 cái đã thụ tinh. Tilapia cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm.</li><li><strong>Dùng để:</strong> nở 6 cá con, hoặc bán cho khách mua đồ ăn.</li><li><strong>Lưu ý:</strong> không hỏng. Để ngoài bể có nở hay không thì wiki không ghi.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> nâng cấp Aquaculture (400 cr) và khởi đầu Aquafarmer tặng 1 cái đã thụ tinh. Tilapia cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm.</li><li><strong>Thụ tinh:</strong> để trong bể có Tilapia đực trưởng thành đã cho ăn, qua đêm tự thụ tinh.</li><li><strong>Dùng để:</strong> nở 6 cá con, hoặc bán cho khách mua đồ ăn.</li><li><strong>Lưu ý:</strong> không hỏng. Để ngoài bể có nở hay không thì wiki không ghi.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/tilapia-roe",
     "label": "wikily.gg: tilapia roe"

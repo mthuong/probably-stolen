@@ -448,6 +448,7 @@ src: -
 
 ## tilapia-roe
 - **Cách lấy khác:** nâng cấp Aquaculture (400 cr) và khởi đầu Aquafarmer tặng 1 cái đã thụ tinh. Tilapia cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm.
+- **Thụ tinh:** để trong bể có Tilapia đực trưởng thành đã cho ăn, qua đêm tự thụ tinh.
 - **Dùng để:** nở 6 cá con, hoặc bán cho khách mua đồ ăn.
 - **Lưu ý:** không hỏng. Để ngoài bể có nở hay không thì wiki không ghi.
 

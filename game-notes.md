@@ -131,6 +131,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - Mỗi con cần: Tilapia các loại 750 ml, Eel 1.200, Sturgeon 3.000. Dưới một nửa tổng lượng cần là chết hết.
 - Graft Tilapia nhạy chất thải gấp đôi. Gutter Tilapia không bị hại, còn hút kim loại nặng và hóa chất.
 - **Trứng cá:** Gutter Tilapia Roe 15 cr, Tilapia Roe 30, Graft Tilapia Roe 60. Retired Aquafarmer ghé thứ Ba, bán loại đã thụ tinh, nở sau 1 đêm ra 6 cá con. Đồ ăn không hỏng; cá con ngoài bể thì mất, cá lớn ngoài bể qua đêm thì chết. Wiki không ghi trứng ngoài bể có nở không, cần thử 1 cái trong game.
+- **Thụ tinh trứng cá:** tự động qua đêm khi trong bể có Tilapia đực trưởng thành (từ ngày 8) đã cho ăn, không cần món nào khác. Cá cái trưởng thành, no từ 50%, có 15% cơ hội đẻ mỗi đêm. Wiki không ghi cách phân biệt đực cái, tỷ lệ đực cái hay lai giống.
 - Giá nước mỗi lít: Pure 80, High-Quality 60, Basewater 40, Ghostwater 26,8, Rustwater 10, Gutterflow 4.
 
 **Lươn (Eel):** chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản, cần 1.200 ml nước.
