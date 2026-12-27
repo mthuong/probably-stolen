@@ -26,7 +26,10 @@ src: w:chemistry, w:items/coffee-beans, w:plants/coffee, w:items/caffeine-pill, 
 - **Cách lọc:** đun xong, thêm Bottle of Lipobond Agent rồi rót qua Water Pitcher có gắn Water Filter. Cặn bẩn, chất béo và Plant Matter hết sạch, Caffeine và cồn còn nguyên `[game]`.
 - **Bỏ Protein:** Protein lọt qua Water Filter `[game]`. Thêm Acidic Solution bằng lượng Protein (mẻ 384 ml là khoảng 38 ml), rồi lọc lần nữa. Đổ dư thì axit nằm lại trong thuốc `[đoán]`.
 - **Đừng để quá 78 °C khi đang phản ứng:** cồn bay hơi từ 78,37 °C. Heating Plate không module hướng tới 99 °C, muốn chỉnh nhiệt cần 2 Chemical Equipment Module.
-- **Cồn:** Chemical Supplies (Common) 50 cr có 2 Mini Alcohol Bottle. Mỗi chai 250 ml chỉ có 175 ml cồn, 30% còn lại là nước `[game]`. Cồn không bị phản ứng dùng hết. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.
+- **Cồn:** Chemical Supplies (Common) 50 cr có 2 Mini Alcohol Bottle. Mỗi chai 250 ml chỉ có 175 ml cồn, 30% còn lại là nước `[game]`. Thay cồn bằng nước ở 80 °C chỉ được 12,5% Caffeine, không đáng làm.
+- **Đừng bớt cồn vì thấy còn dư:** phản ứng không tiêu hao cồn, đo trước và sau đều là 161,70 ml `[game]`. Bớt cồn thì phần bã thừa có lẽ không thành Caffeine `[đoán]`.
+- **Muốn tiết kiệm cồn** `[đoán]`: mẻ đầu đun xong, đổ thêm cà phê vừa xay vào chính chai đó rồi đun tiếp, không thêm cồn.
+- **Mẻ vừa đẹp:** 1 Mini Alcohol Bottle đủ cho 416 ml cà phê vừa xay, Evaporator vẫn làm khô trong 1 đêm `[tự tính]`.
 - **Lời hay không:** 384 ml cà phê xay bán được khoảng 560 cr khi máy không có module, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn `[tự tính]`.
 - **Trồng lời hơn:** 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr `[tự tính]`.
 - **Kiểm tra bằng máy phân tích:** cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn `[game]`.
