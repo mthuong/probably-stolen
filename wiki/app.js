@@ -129,8 +129,17 @@
     const i = icon(n.id);
     return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;
   }
+  // Bảng có hình: hàng đầu là tên cột, ô "số; chú thích", * phía trước là ô nổi bật, - là không có.
+  function gridHtml([head, ...rows]) {
+    const two = s => { const [a, b] = s.split(";"); return `<b>${esc(a.trim())}</b>${b ? `<span class="dim">${esc(b.trim())}</span>` : ""}`; };
+    const cell = (c, k) => { const best = c.startsWith("*"); return `<div role="cell" class="val${best ? " best" : ""}${c === "-" ? " no" : ""}"><small aria-hidden="true">${esc(head[k + 1].split(";")[0])}</small>${c === "-" ? '<span class="dim">không có</span>' : two(best ? c.slice(1) : c)}</div>`; };
+    return `<div class="grid" role="table" style="--n:${head.length - 1}"><div class="head" role="row">${head.map(h => `<div role="columnheader">${two(h)}</div>`).join("")}</div>${rows.map(([id, ...cs]) => {
+      const i = icon(id);
+      return `<div class="row" role="row"><div role="rowheader"><a class="name" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(i.name)}</b></a></div>${cs.map(cell).join("")}</div>`;
+    }).join("")}</div>`;
+  }
   function flowHtml(f) {
-    const lane = l => `<section class="lane${l.step ? " step" : ""}" style="--c:var(--${COLOR[l.color]})"><h3>${esc(l.name.replace(/–/g, "\u2060–\u2060"))}</h3>${l.nodes.length ? `<div class="nodes">${l.nodes.map(flowNode).join("")}</div>` : ""}${l.say ? `<div class="say">${l.say}</div>` : ""}</section>`;
+    const lane = l => `<section class="lane${l.step ? " step" : ""}${l.grid.length ? " wide" : ""}" style="--c:var(--${COLOR[l.color]})"><h3>${esc(l.name.replace(/–/g, "\u2060–\u2060"))}</h3>${l.grid.length ? gridHtml(l.grid) : ""}${l.nodes.length ? `<div class="nodes">${l.nodes.map(flowNode).join("")}</div>` : ""}${l.say ? `<div class="say">${l.say}</div>` : ""}</section>`;
     let h = "", open = false;
     for (const l of f.lanes) {
       if (l.step !== open) { h += open ? "</div>" : '<div class="steps">'; open = l.step; }

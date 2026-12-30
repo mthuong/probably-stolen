@@ -2224,7 +2224,7 @@ window.WIKI = {
      "label": "wikily.gg: efficiency module"
     }
    ],
-   "html": "<p><strong>Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.</strong> Wiki chỉ ghi tác dụng, phần xếp hạng là <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Trait</th><th>Tác dụng</th><th>Đỏ</th><th>Xanh</th><th>Vàng</th></tr></thead><tbody><tr><td>Premium</td><td>chỉ số ×1,2</td><td>rất tốt</td><td>rất tốt</td><td>rất tốt</td></tr><tr><td>Learning Algorithm</td><td>từ 0, mỗi lần chạy +1, tối đa gấp đôi gốc</td><td>tốt</td><td>tốt</td><td>rất tốt</td></tr><tr><td>Negative Feedback</td><td>×1,25, nhận 25% chỉ số âm của module kề bên</td><td>tốt</td><td>tạm</td><td>rất tốt</td></tr><tr><td>Top Mount</td><td>+20% khi chạm mép trên khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Side Mount</td><td>+20% khi chạm mép trái khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Receiver</td><td>+10% mỗi Node kề bên</td><td>tạm</td><td>tạm</td><td>tạm</td></tr><tr><td>Degrading</td><td>×2, mỗi lần chạy trừ 1</td><td>tạm</td><td>tạm</td><td>tránh</td></tr><tr><td>Overcharged</td><td>×2, mỗi lần chạy 10% hỏng</td><td>tránh</td><td>tránh</td><td>tránh</td></tr><tr><td>Inferior</td><td>chỉ số ×0,8</td><td>tránh</td><td>tránh</td><td>tránh</td></tr></tbody></table></div>\n<ul><li><strong>Đỏ</strong> là Performance Module và Overclock Module, <strong>xanh</strong> là Efficiency Module và Eco Module, <strong>vàng</strong> là Quality Module và Refinement Module.</li><li><strong>Ghép 2 trait:</strong> đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</li></ul>\n<p><strong>Learning Algorithm học được tối đa bao nhiêu:</strong> gấp đôi chỉ số gốc của từng cỡ <span class=\"tag tag-1\">tự tính</span>. Cỡ nào ứng với hình nào là <span class=\"tag tag-2\">đoán</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Module</th><th>3 ô (×0,75)</th><th>4 ô (×1)</th><th>5 ô (×1,25)</th><th>6 ô (×1,25)</th></tr></thead><tbody><tr><td>Performance Module, tốc độ</td><td>+24%</td><td>+32%</td><td>không có</td><td>không có</td></tr><tr><td>Overclock Module, tốc độ</td><td>không có</td><td>+72%</td><td>+90%</td><td>+90%</td></tr><tr><td>Efficiency Module, tiết kiệm điện</td><td>+24%</td><td>+32%</td><td>không có</td><td>không có</td></tr><tr><td>Eco Module, tiết kiệm điện</td><td>không có</td><td>+64%</td><td>+80%</td><td>+80%</td></tr><tr><td>Quality Module, chất lượng</td><td>+12%</td><td>+16%</td><td>không có</td><td>không có</td></tr><tr><td>Refinement Module, chất lượng</td><td>không có</td><td>+50%</td><td>+62%</td><td>+62%</td></tr></tbody></table></div>\n<ul><li><strong>Mấy lần chạy thì đầy:</strong> mỗi lần chạy +1, nên đúng bằng con số trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.</li><li><strong>5 ô lợi hơn 6 ô:</strong> chỉ số như nhau mà tốn ít chỗ hơn.</li><li><strong>Thêm Top Mount hoặc Side Mount</strong> được +20% nữa: Refinement Module 5 ô từ 62% lên khoảng 75% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chỉ chỉ số dương mới học.</strong> Wiki không ghi phần âm của Overclock, Eco, Refinement có đổi theo cỡ không.</li><li><strong>Số ô là <span class=\"tag tag-2\">đoán</span>:</strong> wiki chỉ ghi hệ số theo hình: C ×0,75; chuẩn 2×2, L và T ×1; S và H ×1,25. Mình coi C là 3 ô, S và H là 5 và 6 ô. Module của bạn ghi khác thì lấy chỉ số gốc trên tooltip nhân 2.</li></ul>\n<p><strong>Ghép và tránh</strong></p>\n<ul><li><strong>Không đi cùng nhau:</strong> Learning Algorithm với Premium, Inferior, Negative Feedback, Degrading, Overcharged; Premium với Inferior.</li><li><strong>Vì sao vàng hợp Negative Feedback:</strong> không module nào trừ Quality. Xanh thì ngại đứng cạnh Overclock Module và Neural Core Module vì bị lây chỉ số tốn điện.</li><li><strong>Ưu tiên đổi trait cho module nâng cao</strong> (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.</li><li><strong>Đừng dồn quá nhiều xanh:</strong> mức điện thấp nhất là 1, qua 100% Efficiency là thừa.</li></ul>\n<p><strong>Chưa rõ:</strong> Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có <span class=\"tag tag-2\">đoán</span>), và Top Mount với Side Mount có nằm chung một module được không. Wiki cũng không ghi \"gấp đôi gốc\" tính trước hay sau hệ số hình dạng; bảng trên tính sau.</p>"
+   "html": "<p><strong>Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.</strong> Wiki chỉ ghi tác dụng, phần xếp hạng là <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Trait</th><th>Tác dụng</th><th>Đỏ</th><th>Xanh</th><th>Vàng</th></tr></thead><tbody><tr><td>Premium</td><td>chỉ số ×1,2</td><td>rất tốt</td><td>rất tốt</td><td>rất tốt</td></tr><tr><td>Learning Algorithm</td><td>từ 0, mỗi lần chạy +1, tối đa gấp đôi gốc</td><td>tốt</td><td>tốt</td><td>rất tốt</td></tr><tr><td>Negative Feedback</td><td>×1,25, nhận 25% chỉ số âm của module kề bên</td><td>tốt</td><td>tạm</td><td>rất tốt</td></tr><tr><td>Top Mount</td><td>+20% khi chạm mép trên khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Side Mount</td><td>+20% khi chạm mép trái khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Receiver</td><td>+10% mỗi Node kề bên</td><td>tạm</td><td>tạm</td><td>tạm</td></tr><tr><td>Degrading</td><td>×2, mỗi lần chạy trừ 1</td><td>tạm</td><td>tạm</td><td>tránh</td></tr><tr><td>Overcharged</td><td>×2, mỗi lần chạy 10% hỏng</td><td>tránh</td><td>tránh</td><td>tránh</td></tr><tr><td>Inferior</td><td>chỉ số ×0,8</td><td>tránh</td><td>tránh</td><td>tránh</td></tr></tbody></table></div>\n<ul><li><strong>Đỏ</strong> là Performance Module và Overclock Module, <strong>xanh</strong> là Efficiency Module và Eco Module, <strong>vàng</strong> là Quality Module và Refinement Module.</li><li><strong>Ghép 2 trait:</strong> đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</li></ul>\n<p><strong>Learning Algorithm học tối đa bao nhiêu:</strong> xem bảng theo cỡ 3, 4, 5, 6 ô trong sơ đồ ở trên.</p>\n<ul><li><strong>Mấy lần chạy thì đầy:</strong> mỗi lần chạy +1, nên đúng bằng mức tối đa trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.</li><li><strong>5 ô lợi hơn 6 ô:</strong> chỉ số như nhau mà tốn ít chỗ hơn.</li><li><strong>Thêm Top Mount hoặc Side Mount</strong> được +20% nữa: Refinement Module 5 ô từ 62% lên khoảng 75% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chỉ chỉ số dương mới học.</strong> Wiki không ghi phần âm của Overclock, Eco, Refinement có đổi theo cỡ không.</li><li><strong>Số ô là <span class=\"tag tag-2\">đoán</span>:</strong> wiki chỉ ghi hệ số theo hình: C ×0,75; chuẩn 2×2, L và T ×1; S và H ×1,25. Mình coi C là 3 ô, S và H là 5 và 6 ô. Module của bạn ghi khác thì lấy chỉ số gốc trên tooltip nhân 2.</li></ul>\n<p><strong>Ghép và tránh</strong></p>\n<ul><li><strong>Không đi cùng nhau:</strong> Learning Algorithm với Premium, Inferior, Negative Feedback, Degrading, Overcharged; Premium với Inferior.</li><li><strong>Vì sao vàng hợp Negative Feedback:</strong> không module nào trừ Quality. Xanh thì ngại đứng cạnh Overclock Module và Neural Core Module vì bị lây chỉ số tốn điện.</li><li><strong>Ưu tiên đổi trait cho module nâng cao</strong> (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.</li><li><strong>Đừng dồn quá nhiều xanh:</strong> mức điện thấp nhất là 1, qua 100% Efficiency là thừa.</li></ul>\n<p><strong>Chưa rõ:</strong> Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có <span class=\"tag tag-2\">đoán</span>), và Top Mount với Side Mount có nằm chung một module được không. Wiki cũng không ghi \"gấp đôi gốc\" tính trước hay sau hệ số hình dạng; bảng trên tính sau.</p>"
   },
   {
    "id": "trung-ca",
@@ -2474,6 +2474,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Máy in phải gắn Metal Printer Module và CNC Module. Thỏi Fair ra 14 lần ép.</p>"
     },
     {
@@ -2517,6 +2518,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Vừa một đêm.</p>"
     },
     {
@@ -2535,6 +2537,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cần nâng cấp Ammo Reloading và Giấy phép vũ khí II. Khách đặt súng đôi khi trả công bằng chip này.</p>"
     }
    ]
@@ -2559,6 +2562,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không gắn module thì hao 35%.</p>"
     },
     {
@@ -2584,6 +2588,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Để ở 20–40 °C, nhiệt độ phòng là được. Từ 70 °C men chết.</p>"
     },
     {
@@ -2621,6 +2626,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hết dòng Rác thải hữu cơ mới chiếu đèn, vì đèn làm mất cả men.</p>"
     },
     {
@@ -2640,6 +2646,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>1.323 ml Organic Waste ra khoảng 331 ml Saltpeter <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -2665,6 +2672,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Wiki không ghi bình không có nước thì máy có nhận không.</p>"
     },
     {
@@ -2684,6 +2692,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -2714,6 +2723,7 @@ window.WIKI = {
        "label": "BloomBerry Wine"
       }
      ],
+     "grid": [],
      "say": "<p>Để lâu thêm 3 cr mỗi đêm.</p>"
     },
     {
@@ -2732,6 +2742,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Tự ăn không có buff. Wiki không ghi công dụng nào khác.</p>"
     },
     {
@@ -2757,6 +2768,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng một nửa số lần thu hoạch trả lại hạt.</p>"
     },
     {
@@ -2785,6 +2797,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -2808,6 +2821,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Ra 56% Coffee Bean Mush (bã cà phê), 10% Caffeine, còn lại là tạp chất <span class=\"tag tag-0\">thấy trong game</span>. Hao 35% nếu không gắn module.</p>"
     },
     {
@@ -2826,6 +2840,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>3 phần cồn : 4 phần Coffee Bean Mush. Đổ 0,6 ml từ chai cồn cho mỗi 1 ml cà phê vừa xay <span class=\"tag tag-1\">tự tính</span>. Tối đa 75% thành Caffeine. Đừng quá 78 °C: dưới 2 module thì canh rồi bấm OFF, từ 2 module thì đặt đích 70 °C.</p>"
     },
     {
@@ -2839,6 +2854,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml thì máy ép mới nhận. Máy đo hết dòng nước và cồn là xong.</p>"
     },
     {
@@ -2857,6 +2873,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Chọn xong thì bấm Output, mỗi lần bấm hết 5 ml, ra 1 viên.</p>"
     },
     {
@@ -2888,6 +2905,7 @@ window.WIKI = {
        "label": "Đổ phần tiếp"
       }
      ],
+     "grid": [],
      "say": "<p>Cồn không bị tiêu hao <span class=\"tag tag-0\">thấy trong game</span> nên dùng lại được. Đổ hết cà phê vào một lần thì cần 231 ml.</p>"
     },
     {
@@ -2913,6 +2931,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không lọc thì viên chỉ khoảng 47% tinh khiết, mất 45% giá <span class=\"tag tag-1\">tự tính</span>. Lọc xong Caffeine và cồn còn nguyên <span class=\"tag tag-0\">thấy trong game</span>.</p>"
     },
     {
@@ -2944,6 +2963,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đổ từ từ, hết Protein thì dừng. Axit không làm hụt Caffeine.</p>"
     },
     {
@@ -2969,6 +2989,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hạt chưa xay thì trồng hoặc bán. Làm viên chỉ hơn khi 20 hạt trở xuống xay ra được 384 ml <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -2992,6 +3013,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không chỉnh nhiệt thì Heating Plate đun tới 99 °C, mà cồn bay hơi từ 78,37 °C.</p>"
     }
    ]
@@ -3028,6 +3050,7 @@ window.WIKI = {
        "label": "Vỏ đạn 10mm"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3053,6 +3076,7 @@ window.WIKI = {
        "label": "Vỏ đạn 10mm"
       }
      ],
+     "grid": [],
      "say": "<p>Mua vỏ đã bắn của Mercenary hoặc Upper Level Citizen.</p>"
     },
     {
@@ -3072,6 +3096,7 @@ window.WIKI = {
        "label": "Vỏ đạn 10mm"
       }
      ],
+     "grid": [],
      "say": "<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>"
     }
    ]
@@ -3108,6 +3133,7 @@ window.WIKI = {
        "label": "Vỏ đạn .22 SR"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3131,6 +3157,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi viên cần 1 vỏ.</p>"
     }
    ]
@@ -3215,6 +3242,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đầu đạn, vỏ và hạt nổ còn phải ép ở Ammo Reloading Press mới thành viên đạn.</p>"
     },
     {
@@ -3254,6 +3282,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3333,6 +3362,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3377,6 +3407,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3421,6 +3452,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3475,6 +3507,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khung súng cần gắn thêm 1 Gun Parts.</p>"
     },
     {
@@ -3494,6 +3527,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3518,6 +3552,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3531,6 +3566,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Chép công thức của các chip bạn có, chip gốc vẫn còn.</p>"
     }
    ]
@@ -3567,6 +3603,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3610,6 +3647,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Vỏ đạn in bằng chip .22 SR Brass Casings.</p>"
     }
    ]
@@ -3638,6 +3676,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đặt trong lồng. Chuột đói dưới 75% thì ăn nguyên 1 món. Thả rời Pilk thì <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -3663,6 +3702,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Peat chỉ ăn được cách này. Món thả rời cũng trộn được.</p>"
     },
     {
@@ -3686,6 +3726,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Ăn thịt chuột dễ nhiễm prion, giảm vĩnh viễn 20% Tốc độ lớn, Miễn dịch và Tuổi thọ.</p>"
     },
     {
@@ -3709,6 +3750,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -3745,6 +3787,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3764,6 +3807,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khi Lou giả làm thanh tra để đòi vũ khí, đạn, đồ y tế.</p>"
     },
     {
@@ -3789,6 +3833,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -3807,6 +3852,7 @@ window.WIKI = {
        "label": "Đèn pin"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -3826,6 +3872,7 @@ window.WIKI = {
        "label": "Đèn pin"
       }
      ],
+     "grid": [],
      "say": "<p>Nhiều khả năng vẫn chỉ giảm một nửa <span class=\"tag tag-2\">đoán</span>. Bảng bới rác hiện sẵn %, so số là biết.</p>"
     },
     {
@@ -3839,6 +3886,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -3875,6 +3923,7 @@ window.WIKI = {
        "label": "Hạt đã có đặc tính"
       }
      ],
+     "grid": [],
      "say": "<p>Cài có thể thất bại, rê chuột lên hạt để xem. Tên các ô là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -3906,6 +3955,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mở khóa tốn 1.250 cr. Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
     }
    ]
@@ -3936,6 +3986,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>8 cây, khoảng 184 cr.</p>"
     },
     {
@@ -3967,6 +4018,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>8 cây, khoảng 208 cr. Máy chậm 33%, tốn điện thêm 50%.</p>"
     },
     {
@@ -3998,6 +4050,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>8 cây, khoảng 152 cr. Mỗi module thêm 2 nấm. Gắn cả hai loại thì vẫn ra Meal Cap.</p>"
     },
     {
@@ -4016,6 +4069,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -4034,6 +4088,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mẹ Eleanor được thả, còn sống. Bạn được 300 cr.</p>"
     },
     {
@@ -4052,6 +4107,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mẹ Eleanor chết. Sau này Eleanor quay lại mua vũ khí.</p>"
     },
     {
@@ -4065,6 +4121,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -4089,6 +4146,7 @@ window.WIKI = {
        "label": "Module khác loại"
       }
      ],
+     "grid": [],
      "say": "<p>Không trùng loại đã bỏ vào.</p>"
     },
     {
@@ -4108,6 +4166,7 @@ window.WIKI = {
        "label": "Đồ ăn"
       }
      ],
+     "grid": [],
      "say": "<p>Đạn cấm thì được thêm.</p>"
     },
     {
@@ -4127,6 +4186,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đổi vào thứ Hai. Hạt loại nào cũng được là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -4146,6 +4206,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Thấy ở một tuần khác với ưu đãi hạt giống.</p>"
     },
     {
@@ -4159,6 +4220,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bỏ đồ vào Thùng Rác trước khi ngủ, trả Dịch vụ Vệ sinh và chừa chỗ trống. Đồ thừa bị dọn như rác.</p>"
     }
    ]
@@ -4189,6 +4251,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cách rẻ nhất. Mỗi +100% Quality nâng 1 bậc.</p>"
     },
     {
@@ -4220,6 +4283,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bậc gốc Fair.</p>"
     },
     {
@@ -4245,6 +4309,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4270,6 +4335,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4288,6 +4354,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bảo đảm +1 bậc khi module chưa đủ +100%, không cộng thêm với Quality nên không lên Perfect được. Thang bậc: Very Low, Low, Fair, High, Very High, Perfect.</p>"
     }
    ]
@@ -4342,6 +4409,7 @@ window.WIKI = {
        "label": "Già"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4379,6 +4447,7 @@ window.WIKI = {
        "label": "Già"
       }
      ],
+     "grid": [],
      "say": "<p>Các số ghi \"khoảng\" là <span class=\"tag tag-2\">đoán</span>, lấy theo tỷ lệ của cá rô phi.</p>"
     },
     {
@@ -4422,6 +4491,7 @@ window.WIKI = {
        "label": "Già"
       }
      ],
+     "grid": [],
      "say": "<p>Số gam là cân nặng hướng tới, gen tốt có thể nặng hơn.</p>"
     }
    ]
@@ -4446,6 +4516,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4477,6 +4548,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Trung bình mất 3 đêm mới ra 1 cái <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -4495,6 +4567,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4526,6 +4599,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Còn in được chai bia, ống ngắm và kính ngắm.</p>"
     }
    ]
@@ -4559,6 +4633,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Retired Chemist ghé thứ Ba hằng tuần.</p>"
     },
     {
@@ -4584,6 +4659,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Xay tới khi có hơn 60 ml Plant Matter hoặc Starch, không tính nước. Không gắn module thì hao 35%.</p>"
     },
     {
@@ -4609,6 +4685,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi đêm bay tối đa 300 ml. Còn nước thì chạy thêm đêm nữa, vì bình phải khô hẳn mới ra than.</p>"
     },
     {
@@ -4634,6 +4711,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Than hình thành từ 130 °C và cháy mất khi quá 150 °C. Có than rồi thì tắt bếp.</p>"
     },
     {
@@ -4659,6 +4737,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đổ chung một bình, được 200 ml <span class=\"tag tag-1\">tự tính</span>. Không đun, không lọc. Dùng Pipette để đong lượng nhỏ.</p>"
     },
     {
@@ -4678,6 +4757,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>200 ml ép được 4 lần. Càng tinh khiết càng nhiều lần dùng, dưới 45% thì máy từ chối.</p>"
     },
     {
@@ -4697,6 +4777,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi viên .22 SR tốn 2 lần dùng, 10mm tốn 3, 12 gauge tốn 4.</p>"
     },
     {
@@ -4716,6 +4797,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mua sẵn nhanh hơn, không cần máy nào.</p>"
     }
    ]
@@ -4747,6 +4829,7 @@ window.WIKI = {
        "craft": true
       }
      ],
+     "grid": [],
      "say": "<p>Liberator không ai bán: tự in, hoặc có sẵn khi bắt đầu bằng nghề Gunsmith.</p>"
     },
     {
@@ -4777,6 +4860,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4796,6 +4880,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Rampart mạnh nhất. Double Barrel rẻ nhất trong các khẩu có bán.</p>"
     },
     {
@@ -4809,6 +4894,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không gắn được mod. Wiki chưa có trang cho đạn này.</p>"
     },
     {
@@ -4847,6 +4933,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -4877,6 +4964,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hoàn vốn sau khi lọc ra 1,5 lít chất thải hữu cơ <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -4900,6 +4988,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4913,6 +5002,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -4920,6 +5010,7 @@ window.WIKI = {
      "step": false,
      "name": "Cẩn thận",
      "nodes": [],
+     "grid": [],
      "say": "<p>Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá. Nước đã gần sạch thì gần như không có gì để ép.</p>"
     }
    ]
@@ -4944,6 +5035,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>1 thẻ thành 1 lượt cùng loại. 1 lượt mở 1 ổ, lượt Command mở được mọi ổ.</p>"
     },
     {
@@ -4963,6 +5055,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Chip không mất. Wiki không ghi máy mất mấy đêm để ghi 1 lượt.</p>"
     },
     {
@@ -5001,6 +5094,7 @@ window.WIKI = {
        "label": "Thẻ trắng"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5019,6 +5113,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5042,6 +5137,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Sau đó quay lại mua đồ ăn ít hơn.</p>"
     },
     {
@@ -5060,6 +5156,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đêm đó cửa hàng bị xịt sơn chữ \"JOHN SMITH\".</p>"
     },
     {
@@ -5078,6 +5175,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoản này chỉ có sau lần báo thứ 2.</p>"
     },
     {
@@ -5091,6 +5189,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Security +5. Báo John Smith không bao giờ bị tính là báo sai.</p>"
     },
     {
@@ -5098,6 +5197,7 @@ window.WIKI = {
      "step": false,
      "name": "Dừng ở lần 1 nếu",
      "nodes": [],
+     "grid": [],
      "say": "<p>Bạn cần uy tín Lower Levels, hoặc muốn giữ một khách mua đồ ăn.</p>"
     }
    ]
@@ -5134,6 +5234,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Tổng 21 đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5159,6 +5260,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5184,6 +5286,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5207,6 +5310,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Làm ngay đêm đầu, không chờ cây lọc xong.</p>"
     },
     {
@@ -5230,6 +5334,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5248,6 +5353,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Rút bao nhiêu thì đổ bù bấy nhiêu.</p>"
     },
     {
@@ -5267,6 +5373,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>4 máy gắn Uncapped ra 10 L mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     }
    ]
@@ -5285,6 +5392,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bán đồ cho Lou rồi bấm Call Security. Được 1.500 cr và Security +5.</p>"
     },
     {
@@ -5298,6 +5406,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đừng để trên quầy khi Lou ghé.</p>"
     },
     {
@@ -5316,6 +5425,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Thiếu món là bom thật nổ, thua game.</p>"
     },
     {
@@ -5329,6 +5439,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bạn chọn 1 quà. Hôm sau Operative trả 750 cr.</p>"
     },
     {
@@ -5357,6 +5468,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Gợi ý riêng, nguồn không xếp hạng.</p>"
     }
    ]
@@ -5381,6 +5493,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Có nhãn \"Giảm giá xả hàng tồn\" nên rao bán được <span class=\"tag tag-0\">thấy trong game</span>. Bỏ đi có an toàn không thì chưa nguồn nào xác nhận <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -5394,6 +5507,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hộp này phải giữ cho tới khi Lou quay lại.</p>"
     }
    ]
@@ -5422,6 +5536,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bật cả ba nút: chừa con mang thai, tiêu hủy con ốm, tiêu hủy con nhiễm prion.</p>"
     },
     {
@@ -5435,6 +5550,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5460,6 +5576,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5473,6 +5590,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hợp khi lồng chật. Con Tốc độ lớn 1,27 nặng 412 g ở ngày 6 <span class=\"tag tag-0\">thấy trong game</span>.</p>"
     },
     {
@@ -5492,6 +5610,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Hợp khi lồng còn trống nhiều. Phải đạt trước ngày 9 mới lời hơn <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5510,6 +5629,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5540,6 +5660,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bấm Rewrite Module Trait tốn 1 charge. Slot NONE thì được thêm một trait mới.</p>"
     },
     {
@@ -5547,6 +5668,7 @@ window.WIKI = {
      "step": false,
      "name": "Trait tốt",
      "nodes": [],
+     "grid": [],
      "say": "<p>Premium (chỉ số ×1,2), Top Mount (+20% khi chạm mép trên), Side Mount (+20% khi chạm mép trái), Receiver (+10% mỗi Node kề bên), Support Node (chỉ Node có, lấy 20% chỉ số module bên cạnh).</p>"
     },
     {
@@ -5554,6 +5676,7 @@ window.WIKI = {
      "step": false,
      "name": "Có đánh đổi",
      "nodes": [],
+     "grid": [],
      "say": "<p>Learning Algorithm (từ 0, mỗi lần chạy +1, tối đa ×2), Negative Feedback (×1,25, nhận 25% chỉ số âm kề bên), Degrading (×2, mỗi lần chạy trừ 1), Overcharged (×2, mỗi lần chạy 10% hỏng).</p>"
     },
     {
@@ -5561,6 +5684,7 @@ window.WIKI = {
      "step": false,
      "name": "Trait xấu",
      "nodes": [],
+     "grid": [],
      "say": "<p>Inferior (chỉ số ×0,8).</p>"
     },
     {
@@ -5584,6 +5708,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5602,6 +5727,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Ra Ghostwater, khoảng 23 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5627,6 +5753,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 35 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5652,6 +5779,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 193 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5677,6 +5805,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 272 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -5696,6 +5825,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 272 cr mỗi đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
     }
    ]
@@ -5740,6 +5870,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5777,6 +5908,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Chưa rõ một cây ra bao nhiêu ml, nên chưa biết có lời hơn bán thô không.</p>"
     },
     {
@@ -5802,6 +5934,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5815,6 +5948,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5839,6 +5973,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5864,6 +5999,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>5 cồn : 1 bã nấm <span class=\"tag tag-0\">thấy trong game</span>. Một nửa bã thành tinh chất, hết bã mới thêm phần tiếp.</p>"
     },
     {
@@ -5889,6 +6025,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Lắp từng tấm lọc vào Water Pitcher rồi rót qua. Được khoảng 57 ml tinh chất, đo lại cho chắc.</p>"
     },
     {
@@ -5920,6 +6057,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Quá 60 °C là hỏng hết tinh chất <span class=\"tag tag-0\">thấy trong game</span>.</p>"
     },
     {
@@ -5951,6 +6089,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -5969,6 +6108,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -5999,6 +6139,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Lên 98,85% sau 7–8 đêm <span class=\"tag tag-1\">tự tính</span>, đó cũng là mức tối đa của hạt này.</p>"
     },
     {
@@ -6012,6 +6153,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Sậy Nước không lọc khoáng chất, muốn trên 98,85% phải qua máy.</p>"
     }
    ]
@@ -6040,6 +6182,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Tạp chất tối đa 2%, luôn dưới mức hại cá (3%). Sạch hơn nữa chỉ tốn thêm tiền.</p>"
     },
     {
@@ -6059,6 +6202,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Có thể tới 4% tạp chất. Organic Waste dưới 3% mới đổ.</p>"
     },
     {
@@ -6072,6 +6216,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Organic Waste từ 3% cá mất máu, từ 8% cá chết. Chỉ Gutter Tilapia chịu được.</p>"
     },
     {
@@ -6095,6 +6240,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cá thải ra nước mỗi đêm. Mất điện 1 đêm thì cá mất 34% máu và lõi ngừng lọc.</p>"
     },
     {
@@ -6128,6 +6274,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -6164,6 +6311,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không phải lần nào họ cũng có hàng <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -6177,6 +6325,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bãi phế liệu cũng có, 0,4% mỗi lần lục trúng.</p>"
     },
     {
@@ -6196,6 +6345,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cũng tính là món giúp tỉnh táo cho Lower Level Worker.</p>"
     }
    ]
@@ -6234,6 +6384,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không cần trộn. Raw Meat (Standard) là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -6259,6 +6410,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đáng mua khi nuôi nhiều.</p>"
     },
     {
@@ -6272,6 +6424,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Thả rời thì cá không ăn. Trộn qua máy có tính là thịt không thì chưa rõ, nên thử 1 hộp.</p>"
     },
     {
@@ -6295,6 +6448,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>2 đêm ở mức đói 0 là chết.</p>"
     }
    ]
@@ -6337,6 +6491,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi đêm máy có 40 công, làm được khoảng 2–3 viên. Món ghi \"(Chưa sở hữu)\" thì máy bỏ qua.</p>"
     },
     {
@@ -6362,6 +6517,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6381,6 +6537,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Dùng Current Converter thì phải trả dịch vụ ban đêm cùng tên, bộ chuyển đổi đang bật, đêm đó không mất điện và nó không nằm trong thùng hàng đang khóa.</p>"
     }
    ]
@@ -6423,6 +6580,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 68 cr mỗi đêm, tốn chừng 12,4 kJ, chi phí khoảng 1.000 cr <span class=\"tag tag-1\">tự tính</span>. Lọc được mọi nguồn nước.</p>"
     },
     {
@@ -6448,6 +6606,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 35 cr mỗi đêm, tốn 11,4 kJ, chi phí khoảng 950 cr và 1 kit <span class=\"tag tag-1\">tự tính</span>.</p>"
     }
    ]
@@ -6478,6 +6637,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6515,6 +6675,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Khoảng 4 đêm khi đã gắn CNC Module <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -6540,6 +6701,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Wiki không nhắc tới máy hay dụng cụ nào cho bước này.</p>"
     },
     {
@@ -6571,6 +6733,7 @@ window.WIKI = {
        "label": "Chip Gun Part"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6599,6 +6762,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đều cần 2 module và 1 Gun Parts. Bốn chip chung một hình chip xanh lá, phải đọc tên để phân biệt.</p>"
     },
     {
@@ -6612,6 +6776,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Có giấy phép vũ khí II thì lần nào ghé cũng có chip Ironcraft 10, miễn là bạn chưa có cái nào.</p>"
     }
    ]
@@ -6654,6 +6819,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Từ 2 quả trở lên được thêm +1 điểm.</p>"
     },
     {
@@ -6685,6 +6851,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Thay 1 quả Normal bằng 2 quả Small cũng đủ 6 điểm. 3 quả thì vừa kín chai.</p>"
     },
     {
@@ -6716,6 +6883,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6747,6 +6915,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6772,6 +6941,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -6790,6 +6960,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Cần 50 danh tiếng An Ninh. Ngày 55 có tin cáo buộc tham nhũng lên tới lãnh đạo. Xếp hạng các kết là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -6803,6 +6974,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bê bối công khai nhưng chỉ cấp dưới bị xử.</p>"
     },
     {
@@ -6816,6 +6988,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không có tin tức. Serpico bán tài liệu rồi trốn.</p>"
     },
     {
@@ -6839,6 +7012,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Ba kết quà như nhau, đều +12 danh tiếng với phe đã chọn. Đừng báo hoặc bắn Serpico.</p>"
     }
    ]
@@ -6869,6 +7043,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Lou đòi vũ khí, đạn, thuốc trị giá 500–1.500 cr tùy độ khó. Đưa đủ, hoặc ít nhất một nửa rồi bấm \"That's All I Have\". Dưới một nửa là bom nổ.</p>"
     },
     {
@@ -6894,6 +7069,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Từ chối thì Operative bắt Lou, bạn có 750 cr nhưng Security −12 và không có kit.</p>"
     },
     {
@@ -6913,6 +7089,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Storage Bay thường thêm 2 tab, tối đa 5 tab. Cả hai cách đều mất khoản 750 cr của Operative.</p>"
     }
    ]
@@ -6943,6 +7120,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi miếng +2 L. Cầm Sắt Vụn dùng thẳng lên bồn.</p>"
     },
     {
@@ -6962,6 +7140,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Mỗi thỏi +3–14 L tùy độ tinh khiết.</p>"
     },
     {
@@ -6980,6 +7159,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -6999,6 +7179,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Sậy Nước lọc 28% mỗi đêm dù bồn to hay nhỏ. Bồn lớn chỉ cho nhiều nước hơn mỗi mẻ.</p>"
     }
    ]
@@ -7038,6 +7219,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7062,6 +7244,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Thịt không bao giờ hỏng.</p>"
     },
     {
@@ -7103,6 +7286,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Phải giữ được khoảng 40% kcal đã ăn mới hòa vốn <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi tỷ lệ này, nên thử 1 con trước.</p>"
     }
    ]
@@ -7133,6 +7317,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7158,6 +7343,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7183,6 +7369,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Wiki không ghi tỷ lệ đực cái, nên phần đủ đực và cái là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
@@ -7196,6 +7383,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Wiki ghi máy này gom trứng cá. Tháo ra để giữ trứng lại là <span class=\"tag tag-2\">đoán</span>.</p>"
     }
    ]
@@ -7234,6 +7422,7 @@ window.WIKI = {
        "label": "Xà beng"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7262,6 +7451,7 @@ window.WIKI = {
        "label": "Đèn pin"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7285,6 +7475,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7304,6 +7495,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -7327,6 +7519,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Nên ghép Premium + Top Mount hoặc Side Mount. Negative Feedback tốt, nhưng tránh đặt kề Eco Module.</p>"
     },
     {
@@ -7345,6 +7538,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Nên ghép Premium + Top Mount hoặc Side Mount. Negative Feedback chỉ tạm, vì kỵ đứng cạnh Overclock Module.</p>"
     },
     {
@@ -7363,51 +7557,73 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Nên ghép Premium + Negative Feedback. Máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</p>"
     },
     {
      "color": "xanh",
      "step": false,
-     "name": "Learning Algorithm học tối đa, module 4 ô",
-     "nodes": [
-      {
-       "id": "performance-module",
-       "sub": "+32%",
-       "label": ""
-      },
-      {
-       "id": "overclock-module",
-       "sub": "+72%",
-       "label": ""
-      },
-      {
-       "id": "efficiency-module",
-       "sub": "+32%",
-       "label": ""
-      },
-      {
-       "id": "eco-module",
-       "sub": "+64%",
-       "label": ""
-      },
-      {
-       "id": "quality-module",
-       "sub": "+16%",
-       "label": ""
-      },
-      {
-       "id": "refinement-module",
-       "sub": "+50%",
-       "label": ""
-      }
+     "name": "Learning Algorithm: học tối đa gấp đôi chỉ số gốc",
+     "nodes": [],
+     "grid": [
+      [
+       "",
+       "3 ô; ×0,75",
+       "4 ô; ×1",
+       "5 ô; ×1,25",
+       "6 ô; ×1,25"
+      ],
+      [
+       "performance-module",
+       "+24%; gốc +12%",
+       "*+32%; gốc +16%",
+       "-",
+       "-"
+      ],
+      [
+       "overclock-module",
+       "-",
+       "+72%; gốc +36%",
+       "*+90%; gốc +45%",
+       "*+90%; gốc +45%"
+      ],
+      [
+       "efficiency-module",
+       "+24%; gốc +12%",
+       "*+32%; gốc +16%",
+       "-",
+       "-"
+      ],
+      [
+       "eco-module",
+       "-",
+       "+64%; gốc +32%",
+       "*+80%; gốc +40%",
+       "*+80%; gốc +40%"
+      ],
+      [
+       "quality-module",
+       "+12%; gốc +6%",
+       "*+16%; gốc +8%",
+       "-",
+       "-"
+      ],
+      [
+       "refinement-module",
+       "-",
+       "+50%; gốc +25%",
+       "*+62%; gốc +31%",
+       "*+62%; gốc +31%"
+      ]
      ],
-     "say": "<p>Gấp đôi chỉ số gốc <span class=\"tag tag-1\">tự tính</span>. Module 3 ô nhân 0,75; module 5 và 6 ô nhân 1,25.</p>"
+     "say": "<p>Bắt đầu từ 0, mỗi lần máy chạy +1, nên đầy sau số lần chạy bằng đúng con số đó. Mức tối đa là <span class=\"tag tag-1\">tự tính</span>, hình nào mấy ô là <span class=\"tag tag-2\">đoán</span>.</p>"
     },
     {
      "color": "đỏ",
      "step": false,
      "name": "Trait nên tránh",
      "nodes": [],
+     "grid": [],
      "say": "<p>Inferior: đổi ngay. Overcharged: sau 10 lần chạy chỉ còn 35% khả năng chưa hỏng <span class=\"tag tag-1\">tự tính</span>. Degrading: tránh với module vàng, tạm với đỏ và xanh.</p>"
     },
     {
@@ -7431,6 +7647,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -7461,6 +7678,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Có bể rồi hãy mua.</p>"
     },
     {
@@ -7480,6 +7698,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Wiki không ghi trứng ngoài bể có nở không. Thử 1 cái qua 1–2 đêm trước khi trữ nhiều.</p>"
     },
     {
@@ -7493,6 +7712,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Chỉ trứng chưa thụ tinh mới dùng được, nên xem tooltip trước khi mua.</p>"
     }
    ]
@@ -7529,6 +7749,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Trung bình khoảng 4 thùng ra 1 túi <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -7554,6 +7775,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7579,6 +7801,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7598,6 +7821,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -7628,6 +7852,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Diệt hết vi sinh vật trong bình. Chiếu trước, rồi mới bỏ bình vào máy.</p>"
     },
     {
@@ -7651,6 +7876,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -7685,6 +7911,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bẩn cỡ nào cũng được.</p>"
     },
     {
@@ -7716,6 +7943,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bán 80 cr mỗi lít. Không gắn module chỉ tới 99,01%, bán 60 cr mỗi lít.</p>"
     },
     {
@@ -7741,6 +7969,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7759,6 +7988,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     }
    ]
@@ -7803,6 +8033,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7834,6 +8065,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đã có máy thì hoàn vốn chip sau khoảng 9 chai <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -7859,6 +8091,7 @@ window.WIKI = {
        "label": "BloomBerry Wine"
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7882,6 +8115,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7895,6 +8129,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>+3 cr mỗi đêm, AgeWell giúp già nhanh hơn.</p>"
     }
    ]
@@ -7925,6 +8160,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Lời khoảng 24 cr mỗi chai. Ủ lâu cũng không tăng giá.</p>"
     },
     {
@@ -7956,6 +8192,7 @@ window.WIKI = {
        "label": "BloomBerry Wine"
       }
      ],
+     "grid": [],
      "say": "<p>+3 cr mỗi đêm, rồi nhân theo hạng. Master Vintage ủ 10 đêm được khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
@@ -7974,6 +8211,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -7997,6 +8235,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Nước Sậy Nước chỉ 98,85% nên được 0 điểm, qua Máy Lọc Nước thì được +1.</p>"
     }
    ]
@@ -8027,6 +8266,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -8066,6 +8306,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Không phải lần nào họ cũng có hàng. Tránh ống có nhãn hàng trộm.</p>"
     },
     {
@@ -8084,6 +8325,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Đồ uống thật không phải món họ cần.</p>"
     }
    ]
@@ -8118,6 +8360,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -8136,6 +8379,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": ""
     },
     {
@@ -8149,6 +8393,7 @@ window.WIKI = {
        "label": ""
       }
      ],
+     "grid": [],
      "say": "<p>Bới bãi phế liệu: 0,4% mỗi lần tìm thành công.</p>"
     }
    ]

@@ -172,7 +172,7 @@ def read_flow(p, items, npcs):
         if l.startswith("# "):
             out["title"] = l[2:]
         elif m := FLOW_HEAD.match(l):
-            out["lanes"].append({"color": m[1], "step": bool(m[2]), "name": m[3], "nodes": [], "say": ""})
+            out["lanes"].append({"color": m[1], "step": bool(m[2]), "name": m[3], "nodes": [], "grid": [], "say": ""})
         elif not out["lanes"]:
             errors.append(f"diagrams/{p.name}:{n}: chưa có dòng ## nào")
         elif l in ("->", "+", "hoặc"):
@@ -185,6 +185,13 @@ def read_flow(p, items, npcs):
             if sub.startswith("[tự chế]"):
                 node["craft"] = True
             out["lanes"][-1]["nodes"].append(node)
+        elif l.startswith("| "):
+            row, grid = [c.strip() for c in l.strip("|").split("|")], out["lanes"][-1]["grid"]
+            if grid and row[0] not in items:
+                errors.append(f"diagrams/{p.name}:{n}: không có hình {row[0]}")
+            if grid and len(row) != len(grid[0]):
+                errors.append(f"diagrams/{p.name}:{n}: hàng có {len(row)} ô, dòng đầu có {len(grid[0])}")
+            grid.append(row)
         elif l.startswith("> "):
             out["lanes"][-1]["say"] += f"<p>{inline(l[2:])}</p>"
         else:

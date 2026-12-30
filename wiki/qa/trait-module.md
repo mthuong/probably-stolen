@@ -23,18 +23,9 @@ src: w:modules/random-effects, w:modules/random-modules, w:module-calculator, w:
 - **Đỏ** là Performance Module và Overclock Module, **xanh** là Efficiency Module và Eco Module, **vàng** là Quality Module và Refinement Module.
 - **Ghép 2 trait:** đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.
 
-**Learning Algorithm học được tối đa bao nhiêu:** gấp đôi chỉ số gốc của từng cỡ `[tự tính]`. Cỡ nào ứng với hình nào là `[đoán]`.
+**Learning Algorithm học tối đa bao nhiêu:** xem bảng theo cỡ 3, 4, 5, 6 ô trong sơ đồ ở trên.
 
-| Module | 3 ô (×0,75) | 4 ô (×1) | 5 ô (×1,25) | 6 ô (×1,25) |
-|---|---|---|---|---|
-| Performance Module, tốc độ | +24% | +32% | không có | không có |
-| Overclock Module, tốc độ | không có | +72% | +90% | +90% |
-| Efficiency Module, tiết kiệm điện | +24% | +32% | không có | không có |
-| Eco Module, tiết kiệm điện | không có | +64% | +80% | +80% |
-| Quality Module, chất lượng | +12% | +16% | không có | không có |
-| Refinement Module, chất lượng | không có | +50% | +62% | +62% |
-
-- **Mấy lần chạy thì đầy:** mỗi lần chạy +1, nên đúng bằng con số trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.
+- **Mấy lần chạy thì đầy:** mỗi lần chạy +1, nên đúng bằng mức tối đa trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.
 - **5 ô lợi hơn 6 ô:** chỉ số như nhau mà tốn ít chỗ hơn.
 - **Thêm Top Mount hoặc Side Mount** được +20% nữa: Refinement Module 5 ô từ 62% lên khoảng 75% `[tự tính]`.
 - **Chỉ chỉ số dương mới học.** Wiki không ghi phần âm của Overclock, Eco, Refinement có đổi theo cỡ không.
