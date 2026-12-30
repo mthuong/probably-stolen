@@ -21,7 +21,7 @@
 +
 - kotton-fabric | giữ cặn không tan
 +
-- water-filter | giữ khoáng chất, mỗi lõi khoảng 205 ml
+- water-filter | giữ khoáng chất, mỗi lõi giữ 200 ml
 ->
 - evaporator | bay nước
 > Hết dòng Rác thải hữu cơ mới chiếu đèn, vì đèn làm mất cả men.

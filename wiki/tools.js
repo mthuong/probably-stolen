@@ -30,7 +30,7 @@
     const raw = small * 10 + mid * 20 + large * 40, waste = raw * (100 - LOSS[mods]) / 100;
     return {raw, waste, debris: waste / 10};
   }
-  const FILTER = 205;  // ml cặn và khoáng chất một Water Filter 400 độ bền giữ được: trong game 880 độ bền giữ khoảng 452 ml
+  const FILTER = 200;  // ml cặn một Water Filter 400 độ bền giữ được, đo trong game: 589,65 còn 389,65 ml
   // Saltpeter sau khi lọc: đèn UV biến vi khuẩn thành nước, Evaporator chỉ làm bay nước, chất khác thì còn lẫn lại.
   const dry = ({salt, water = 0, microbes = 0, other = 0, debris = 0}) => ({filters: up(debris / FILTER), wet: water + microbes, nights: up((water + microbes) / DRY), left: salt + other, purity: salt + other ? salt / (salt + other) * 100 : 0});
   // Gunpowder: 15 Saltpeter : 3 Than : 2 Lưu huỳnh, ép 50 ml mỗi lần. Than bằng một nửa Plant Matter.
@@ -249,7 +249,7 @@
         return `<p class="big"><strong>${r.nights ? `${num(r.nights)} đêm` : "Không cần"}</strong> Evaporator</p>
           <ul><li><b>Khi nào làm:</b> hết dòng Rác thải hữu cơ thì làm ngay, không cần để thêm.</li>
           <li><b>Thứ tự:</b> chiếu UV Lamp lên chai, lọc qua Water Pitcher, rồi bỏ vào Evaporator.</li>
-          ${r.filters ? `<li><b>Lọc:</b> gắn Kotton Fabric trước để giữ cặn không tan, rồi 1 Water Filter để giữ khoáng chất. Chỉ dùng Water Filter thì cần khoảng <b>${num(r.filters)} lõi</b>, mỗi lõi giữ khoảng ${FILTER} ml.</li>` : ""}
+          ${r.filters ? `<li><b>Lọc:</b> gắn Kotton Fabric trước để giữ cặn không tan, rồi 1 Water Filter để giữ khoáng chất. Chỉ dùng Water Filter thì cần khoảng <b>${num(r.filters)} lõi</b>, mỗi lõi 400 độ bền giữ ${FILTER} ml.</li>` : ""}
           <li><b>Làm bay:</b> ${num(r.wet)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
           <li><b>Còn lại:</b> ${num(r.left)} ml, trong đó ${num(r.purity)}% là Saltpeter.</li></ul>
           <p class="dim">Kim loại nặng và tạp chất hóa học chỉ vài ml thì không cần lọc. Diêm Tiêu lọt qua lõi, không hụt.</p>`;
