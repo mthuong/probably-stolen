@@ -59,8 +59,9 @@
   const FINISHER = ["mods", "Chemical Equipment Module", "số module gắn vào Chem Finisher, 0–4", 0, 4, 0];
   const PARTS = (what, n) => ["parts", "Chia làm mấy lần đun", `đổ cồn một lần, ${what} chia đều`, 1, 20, n];
   const acid = n => n ? `<li><b>Bỏ Protein:</b> thêm từ từ ${num(n)} ml Acidic Solution, hết Protein thì dừng, rồi rót qua Water Filter lần nữa.</li>` : "";
-  const pressed = (r, unit, dose) => `<p class="big"><strong>${num(r.count)} ${unit}</strong>, khoảng ${num(Math.round(r.money))} cr</p>
-    <ul><li><b>Độ tinh khiết:</b> khoảng ${Math.floor(r.purity)}%, ${r.bonus ? `giá ${r.bonus > 0 ? "+" : "−"}${Math.abs(r.bonus)}%` : "đúng giá"}, tức ${num(r.each)} cr mỗi ${unit}.</li>
+  const pressed = (r, unit, dose, recipe) => `<p class="big"><strong>${num(r.count)} ${unit}</strong>, khoảng ${num(Math.round(r.money))} cr</p>
+    <ul><li><b>Thiết lập máy:</b> bấm Configure, chọn ${recipe}, rồi bấm Output ${num(r.count)} lần.</li>
+    <li><b>Độ tinh khiết:</b> khoảng ${Math.floor(r.purity)}%, ${r.bonus ? `giá ${r.bonus > 0 ? "+" : "−"}${Math.abs(r.bonus)}%` : "đúng giá"}, tức ${num(r.each)} cr mỗi ${unit}.</li>
     <li><b>Mỗi ${unit}:</b> ${dose} ml${r.left > 0.05 ? `, dư ${num(r.left)} ml` : ""}.</li></ul>`;
   // Mỗi bước ứng với một ô có số thứ tự trong sơ đồ, đúng thứ tự. next() điền kết quả sang bước sau.
   const TOOLS = {
@@ -95,6 +96,7 @@
             <ul><li><b>Trước khi đun:</b> thêm ${num(c.lipobond)} ml Lipobond Agent để làm vón chất béo.</li>
             ${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.ml / v.parts)} ml cà phê. Hết bã mới đổ phần tiếp.</li>` : ""}<li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li>
             <li>${bottles(r)} ${r.bottles} chai đủ cho tối đa ${num(r.room)} ml.</li>
+            <li><b>Thiết lập Heating Plate:</b> chọn LOW, giữ 60–70 °C, gần 70 °C thì bấm OFF. Có 2 module thì đặt đích 70 °C.</li>
             <li><b>Đun xong:</b> chai có ${num(r.total)} ml, trong đó khoảng ${num(c.caff)} ml Caffeine.</li></ul>${tooBig(r.total)}`;
         },
       },
@@ -121,7 +123,7 @@
           ["main", "Caffeine đã khô", "ml", 0, 20000, 199.7],
           ["other", "Chất khác còn sót", "ml, bỏ hết Protein rồi thì để 0", 0, 20000, 38.4], FINISHER,
         ],
-        out: v => v.main ? pressed(press({...v, dose: 5, price: 10}), "viên", 5) : "<p>Nhập số ml Caffeine để tính.</p>",
+        out: v => v.main ? pressed(press({...v, dose: 5, price: 10}), "viên", 5, "Caffeine Pill") : "<p>Nhập số ml Caffeine để tính.</p>",
       },
     ]},
     "nomore": {start: 1, steps: [
@@ -186,7 +188,7 @@
           ["main", "Nomore đã khô", "ml, đo sau khi lọc lại và làm bay Lipobond", 0, 20000, 34.2],
           ["other", "Chất khác còn sót", "ml, lọc sạch thì để 0", 0, 20000, 0], FINISHER,
         ],
-        out: v => v.main ? pressed(press({...v, dose: 4, price: 50}), "ống", 4) : "<p>Nhập số ml Nomore để tính.</p>",
+        out: v => v.main ? pressed(press({...v, dose: 4, price: 50}), "ống", 4, "Nomore Injector") : "<p>Nhập số ml Nomore để tính.</p>",
       },
     ]},
   };

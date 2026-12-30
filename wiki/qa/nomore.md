@@ -17,6 +17,7 @@ src: w:chemistry, w:items/nomore-injector, w:items/dream-cap, w:items/bottle-of-
 | 5. Lọc lại, làm bay Lipobond, ép `[game]` | khoảng 34 ml Nomore, 4 ml mỗi ống, được 8 ống |
 
 - **Nhiệt độ là chỗ dễ hỏng nhất:** từ 50 °C bã nấm hỏng dần, từ 55 °C Lipobond bay hơi, từ 60 °C tinh chất bị phân hủy. Canh khoảng 45 °C ở bước 2 và 50 °C ở bước 4.
+- **Thiết lập Chem Finisher:** bấm Configure, chọn Nomore Injector, rồi bấm Output, mỗi lần bấm ra 1 ống.
 - **Tiết kiệm cồn:** cồn không bị tiêu hao. Đổ cả 114 ml bã một lần thì cần 815 ml từ chai cồn `[tự tính]`.
 - **Lọc:** rót qua Water Pitcher gắn Kotton Fabric để giữ xác bã, rồi gắn Water Filter để giữ cặn bẩn. Còn Protein thì thêm Acidic Solution trước khi lọc.
 - **Đo lại sau bước 3:** bấm vào bước 4 trong sơ đồ rồi nhập số ml tinh chất thật, vì hai chất ở bước này tính theo nó.

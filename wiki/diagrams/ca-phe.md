@@ -2,22 +2,22 @@
 
 ## lam, bước: 1. Xay
 - coffee-beans
-- blender | không cần điện
+- blender | bấm Start
 > Ra 56% Coffee Bean Mush (bã cà phê), 10% Caffeine, còn lại là tạp chất `[game]`. Hao 35% nếu không gắn module.
 
 ## lam, bước: 2. Đun với cồn
 - mini-alcohol-bottle | 250 ml, 70% cồn
-- heating-plate | giữ 50–78 °C
-> 3 phần cồn : 4 phần Coffee Bean Mush. Đổ 0,6 ml từ chai cồn cho mỗi 1 ml cà phê vừa xay `[tự tính]`. Tối đa 75% thành Caffeine.
+- heating-plate | chọn LOW, giữ 60–70 °C
+> 3 phần cồn : 4 phần Coffee Bean Mush. Đổ 0,6 ml từ chai cồn cho mỗi 1 ml cà phê vừa xay `[tự tính]`. Tối đa 75% thành Caffeine. Đừng quá 78 °C: dưới 2 module thì canh rồi bấm OFF, từ 2 module thì đặt đích 70 °C.
 
 ## lam, bước: 3. Làm khô
 - evaporator | 300 ml mỗi đêm
 > Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml thì máy ép mới nhận. Máy đo hết dòng nước và cồn là xong.
 
 ## lam, bước: 4. Ép viên
-- chem-finisher | xong ngay
+- chem-finisher | Configure → chọn Caffeine Pill
 - caffeine-pill | 10 cr
-> 5 ml ra 1 viên.
+> Chọn xong thì bấm Output, mỗi lần bấm hết 5 ml, ra 1 viên.
 
 ## xanh: Tiết kiệm cồn: chia cà phê làm 4 lần đun
 - mini-alcohol-bottle | mẻ 384 ml: đổ 58 ml, một lần duy nhất

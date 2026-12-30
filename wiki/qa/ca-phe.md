@@ -8,11 +8,21 @@ src: w:chemistry, w:items/coffee-beans, w:plants/coffee, w:items/caffeine-pill, 
 ---
 **Đun với cồn, làm khô, rồi ép thành Caffeine Pill (10 cr một viên).** Wiki không có công thức pha cà phê để uống. Còn hạt chưa xay thì nên trồng hoặc bán, vì mỗi hạt đã 28 cr.
 
-1. **Xay** bằng Blender, ra cà phê xay gồm 56% Coffee Bean Mush, 10% Caffeine, còn lại là tạp chất `[game]`. Hao 35% nếu không gắn module.
-2. **Đun** trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush. Tính nhanh: số ml đổ từ chai cồn = 0,6 × số ml cà phê vừa xay `[tự tính]`. Giữ 50–78 °C. Tối đa 75% thành Caffeine, còn lại thành Plant Matter.
+1. **Xay** bằng Blender, chỉ có nút Start. Ra cà phê xay gồm 56% Coffee Bean Mush, 10% Caffeine, còn lại là tạp chất `[game]`. Hao 35% nếu không gắn module.
+2. **Đun** trên Heating Plate với 3 phần cồn : 4 phần Coffee Bean Mush. Tính nhanh: số ml đổ từ chai cồn = 0,6 × số ml cà phê vừa xay `[tự tính]`. Chọn LOW, giữ 60–70 °C, đừng quá 78 °C (xem bảng thiết lập). Tối đa 75% thành Caffeine, còn lại thành Plant Matter.
 3. **Lọc tạp chất**, nếu muốn bán đúng giá (xem bảng dưới).
-4. **Làm khô** bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.
-5. **Ép** bằng Chem Finisher, 5 ml ra 1 viên.
+4. **Làm khô** bằng Evaporator, 300 ml mỗi đêm. Không có gì để chọn, cắm pin rồi để qua đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.
+5. **Ép** bằng Chem Finisher: bấm Configure, chọn **Caffeine Pill**, rồi bấm Output. Mỗi lần bấm hết 5 ml, ra 1 viên.
+
+| Máy | Thiết lập phải chọn |
+|---|---|
+| Blender | Không có, chỉ bấm Start |
+| Heating Plate, dưới 2 module | LOW, gần 70 °C thì bấm OFF, nguội thì bật lại `[đoán]`. Không đổi được đích 99 °C, gắn 1 module thì đích lên 160 °C |
+| Heating Plate, 2 Chemical Equipment Module trở lên | Đặt đích 70 °C `[tự tính]` |
+| Evaporator | Không có |
+| Chem Finisher | Configure → Caffeine Pill → Output |
+
+Tên nút lấy theo bản tiếng Anh. HIGH nóng nhanh gấp 3 LOW nên dễ lố.
 
 Bấm vào từng bước trong sơ đồ để mở form tính cho số ml của bạn. 384 ml cà phê xay ra được gì, ép bằng Chem Finisher không module `[tự tính]`:
 
@@ -37,6 +47,6 @@ Bấm vào từng bước trong sơ đồ để mở form tính cho số ml củ
 - **Biết khi nào đun xong:** dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% `[game]`. Đun thêm không ra thêm.
 - **Biết khi nào bay hơi xong:** máy đo không còn dòng nước và cồn. Mẻ 384 ml đã lọc, khô còn 202,30 ml: Caffeine 199,67 ml (98,70%), 0,86 ml kim loại nặng, 1,36 ml tạp chất hóa học, 0,41 ml Protein `[game]`. Caffeine không hụt, ép được 40 viên: khoảng 560 cr, gắn 1 Chemical Equipment Module thì khoảng 740 cr `[tự tính]`.
 
-**Mâu thuẫn:** sách trong game khuyên cồn gấp 3–6 lần bã và đun từ 80 °C. Trang hóa chất của wikily và powerupgaming ghi 0,75 lần, 50–78 °C. Số đo trong game cho thấy 0,75 lần là đủ đạt 75% `[game]`.
+**Mâu thuẫn:** sách trong game khuyên cồn gấp 3–6 lần bã và đun từ 80 °C. Trang hóa chất của wikily và powerupgaming ghi 0,75 lần, 50–78 °C. prodigygamers dùng LOW, 60–70 °C. Số đo trong game cho thấy 0,75 lần là đủ đạt 75% `[game]`.
 
 **Chưa rõ:** wiki không ghi mỗi hạt xay ra bao nhiêu ml, cũng không ghi thời gian phản ứng.
