@@ -30,8 +30,8 @@
     const raw = small * 10 + mid * 20 + large * 40, waste = raw * (100 - LOSS[mods]) / 100;
     return {raw, waste, debris: waste / 10};
   }
-  // Saltpeter sau khi lọc: Evaporator chỉ làm bay nước, chất khác còn lại thì lẫn vào.
-  const dry = ({salt, water = 0, other = 0}) => ({nights: up(water / DRY), left: salt + other, purity: salt + other ? salt / (salt + other) * 100 : 0});
+  // Saltpeter sau khi lọc: đèn UV biến vi khuẩn thành nước, Evaporator chỉ làm bay nước, chất khác thì còn lẫn lại.
+  const dry = ({salt, water = 0, microbes = 0, other = 0}) => ({wet: water + microbes, nights: up((water + microbes) / DRY), left: salt + other, purity: salt + other ? salt / (salt + other) * 100 : 0});
   // Gunpowder: 15 Saltpeter : 3 Than : 2 Lưu huỳnh, ép 50 ml mỗi lần. Than bằng một nửa Plant Matter.
   function powder({salt}) {
     const total = salt * 20 / 15;
@@ -195,7 +195,7 @@
     fields: [
       ["waste", "Rác thải hữu cơ", "ml, đọc trên AquaScan. 1,32 L là 1320", 0, 50000, 1323],
       ["mineral", "Khoáng chất đang có", "ml, không có thì để 0", 0, 50000, 15],
-      ["culture", "Men xúc tác đang có", "ml, chưa đổ thì để 0", 0, 50000, 0],
+      ["culture", "Nuôi Cấy Xúc Tác (men) đang có", "ml, chưa đổ thì để 0", 0, 50000, 0],
       ["total", "Tổng đang có trong bình", "ml, dòng Tổng thể tích trên máy đo. Để 0 thì chỉ cộng 3 ô trên", 0, 50000, 0],
       ["cap", "Bình chứa được tối đa", "ml, chai lớn 2000, Water Pitcher 3000", 1, 50000, 2000],
     ],
@@ -236,18 +236,20 @@
       title: "Bước 3. Lọc sạch: làm khô mấy đêm",
       next: v => ({salt: v.salt}),
       fields: [
-        ["salt", "Saltpeter trong bình", "ml, đọc trên máy đo sau khi ủ", 0, 50000, 331],
-        ["water", "Nước trong bình", "ml", 0, 50000, 284],
-        ["other", "Chất khác còn sót", "ml, đo lại sau khi lọc và chiếu đèn. Sạch hết thì để 0", 0, 50000, 0],
+        ["salt", "Diêm Tiêu (Saltpeter)", "ml, đọc trên máy đo sau khi ủ", 0, 50000, 331],
+        ["water", "Nước", "ml", 0, 50000, 284],
+        ["microbes", "Vi khuẩn / Vi sinh vật", "ml, đèn UV biến thành nước. Chiếu rồi thì để 0", 0, 50000, 245],
+        ["other", "Chất khác còn sót", "ml, không tính cặn, khoáng chất vì lõi lọc giữ lại. Sạch hết thì để 0", 0, 50000, 0],
       ],
       out(v) {
         if (!v.salt) return "<p>Nhập số ml Saltpeter để tính.</p>";
         const r = dry(v);
         return `<p class="big"><strong>${r.nights ? `${num(r.nights)} đêm` : "Không cần"}</strong> Evaporator</p>
-          <ul><li><b>Thứ tự:</b> rót qua Water Filter, chiếu UV Lamp, rồi mới bỏ vào Evaporator.</li>
-          <li><b>Làm bay:</b> ${num(v.water)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
+          <ul><li><b>Khi nào lọc:</b> hết dòng Rác thải hữu cơ thì lọc ngay, không cần để thêm.</li>
+          <li><b>Thứ tự:</b> rót qua Water Pitcher gắn Water Filter, đổ lại vào chai, chiếu UV Lamp, rồi mới bỏ vào Evaporator.</li>
+          <li><b>Làm bay:</b> ${num(r.wet)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
           <li><b>Còn lại:</b> ${num(r.left)} ml, trong đó ${num(r.purity)}% là Saltpeter.</li></ul>
-          <p class="dim">Wiki không ghi Saltpeter có lọt qua lõi lọc không, và men chết rồi có bay hơi không. Hãy lọc thử một ít trước.</p>`;
+          <p class="dim">Wiki không ghi Saltpeter có lọt qua lõi lọc không, và men chết rồi thành gì. Hãy rót thử 100 ml trước rồi đo lại.</p>`;
       },
     },
     {

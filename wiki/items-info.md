@@ -56,10 +56,10 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bloomberry-seed | Trồng trọt và chăn nuôi | Hạt BloomBerry | 40 | 1x1 | Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch | Retired Farmer, Scavenger | không |
 | blue-labeler | Dụng cụ | Máy dán nhãn xanh | 50 | 2x3 | Đổi tên món bạn sở hữu, cất trong Hồ sơ được | Dr. Jackson, Retired Rat Rancher | không |
 | bottle-of-acidic-solution | Hóa chất và thuốc | Acidic Solution | 3 | 1x2 | Chai axit 250 ml, làm vón Protein để lọc bỏ và trung hòa bazơ | - | - |
-| bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
+| bottle-of-catalytic-culture | Hóa chất và thuốc | Catalytic Culture, Nuôi Cấy Xúc Tác | 3 | 1x2 | Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men | - | không |
 | bottle-of-lipobond-agent | Hóa chất và thuốc | Lipobond Agent | 1 | 1x1 | Chai 150 ml làm vón dầu mỡ để lọc bỏ. Bay hơi từ 55 °C | - | - |
 | bottle-of-reducing-agent | Hóa chất và thuốc | Reducing Agent, Chất Khử | 3 | 1x2 | Chai 250 ml, nguyên liệu làm Nomore | - | không |
-| bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
+| bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter, Diêm Tiêu | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
 | bottle-of-water-large | Nước | Chai Nước Ngọt (Lớn) | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
 | bottle-of-water-small | Nước | - | 4 | 1x3 | Chai nước cỡ nhỏ | Scav, Spacer, Thirsty Spacer | không |
@@ -234,7 +234,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | underground-exchange-directive | Giấy tờ, quest, đồ đặc biệt | Chỉ Thị Giao Dịch Ngầm | - | 2x3 | Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh | - | - |
 | used-10mm-casings | Đạn và nguyên liệu làm đạn | - | 22 | 2x2 | Vỏ 10mm đã bắn, máy nạp đạn làm sạch được | Mercenary, Upper Level Citizen | không |
 | used-22-sr-casings | Đạn và nguyên liệu làm đạn | - | 16 | 2x2 | Vỏ .22 SR đã bắn, máy nạp đạn làm sạch được | Lower Level Citizen | không |
-| uv-lamp | Nước | Đèn khử UV, Đèn UV, đèn UV | 150 | 5x1 | Diệt hết vi sinh trong bình nước, dùng mãi | Dr. Jackson | không |
+| uv-lamp | Nước | Đèn khử UV, Đèn UV, đèn UV | 150 | 5x1 | Biến hết vi sinh trong bình nước thành nước, dùng mãi | Dr. Jackson | không |
 | vial-of-nightmare-dust | Hóa chất và thuốc | Nightmare Dust | 36 | 1x1 | Chất độc, làm bằng Chem Finisher | - | có |
 | water-drain | Nước | - | - | 8x2 | Đổ bỏ nước trong bình, có sẵn trong cửa hàng | - | - |
 | water-faucet | Nước | - | - | 10x5 | Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày | - | - |

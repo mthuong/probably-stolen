@@ -2,7 +2,7 @@
 hoi: Phân Động Vật (phân chuột) xay ra thì dùng làm gì, thêm mỗi chất bao nhiêu?
 nhom: Trồng trọt và gen
 ngay: 2026-12-25
-hinh: animal-feces, animal-feces-small, animal-feces-large, blender, hydroponic-nutrient-tablet, bottle-of-catalytic-culture, bottle-of-water-large, water-pitcher, water-filter, uv-lamp, evaporator, bottle-of-saltpeter, gunpowder, gutterflow-press, water-purifier, cleaner-robot, chemical-supplies-common, npc/retired-rat-rancher
+hinh: animal-feces, animal-feces-small, animal-feces-large, blender, hydroponic-nutrient-tablet, bottle-of-catalytic-culture, bottle-of-water-large, water-pitcher, water-filter, uv-lamp, aquascan, evaporator, bottle-of-saltpeter, gunpowder, gutterflow-press, water-purifier, cleaner-robot, chemical-supplies-common, npc/retired-rat-rancher
 sodo: animal-feces
 src: w:items/animal-feces, w:machines/blender, w:chemistry, w:items/bottle-of-saltpeter, w:items/hydroponic-nutrient-tablet, w:items/bottle-of-catalytic-culture, w:water-grades-and-purification/cleaning-tools, w:items/gutterflow-press, w:animal-husbandry/health, w:machines/cleaner-robot
 ---
@@ -29,8 +29,8 @@ Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nế
 1. **Chừa chỗ:** Chai Nước Ngọt (Lớn) 2 L đã đầy thì đổ sang Water Pitcher 3 L **chưa gắn lõi lọc**, hoặc chia đôi ra 2 chai, mỗi chai 1 viên và 33 ml men.
 2. **Thêm Mineral và men** theo bảng trên. Men không mất đi.
 3. **Để ở 20–40 °C.** Nhiệt độ phòng 26 °C là được, không cần đun. Từ 70 °C thì men chết.
-4. **Lọc cặn:** đợi hết Organic Waste rồi mới rót qua Water Pitcher có gắn Water Filter, vì lõi giữ cả Organic Waste. Mineral dư cũng bị giữ lại.
-5. **Diệt khuẩn bằng UV Lamp**, rồi bỏ vào Evaporator cho bay nước. Đừng chiếu đèn trước bước 3, vì đèn giết luôn men.
+4. **Lọc cặn:** máy đo hết dòng "Rác thải hữu cơ" là xong, lọc ngay, không cần để thêm `[game]`. Rót qua Water Pitcher có gắn Water Filter, vì lõi giữ cả Organic Waste. Mineral dư cũng bị giữ lại. Rót thử 100 ml trước, đo bằng AquaScan xem còn Diêm Tiêu không.
+5. **Đổ lại vào chai, chiếu UV Lamp**, rồi bỏ vào Evaporator. Đèn biến vi khuẩn thành nước, nên số đêm tính theo nước cộng vi khuẩn. Đừng chiếu đèn trước bước 3, vì đèn giết luôn men.
 6. **Làm Gunpowder:** 15 Saltpeter : 3 Than : 2 Lưu huỳnh. 331 ml Saltpeter pha được khoảng 441 ml, đủ ép 8 lần 50 ml `[tự tính]`.
 
 - **Có đáng không:** gom khoảng 600 ml Organic Waste mới bằng 1 Bottle of Saltpeter mua sẵn (trong gói 100 cr) `[tự tính]`. Có sẵn đồ lọc thì tận dụng, chưa có thì mua gói cho nhanh.
@@ -38,4 +38,6 @@ Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nế
 - **Đừng:** đổ vào bể cá, Organic Waste làm cá mất máu. Đừng đun tới 80 °C, Organic Waste sẽ phân hủy.
 - **Không muốn làm:** dọn phân đi, vì phủ từ 1/4 lồng thì chuột dễ bệnh. Cleaner Robot (250 cr, Retired Rat Rancher) tự dọn.
 
-**Chưa rõ:** wiki không ghi phản ứng mất bao lâu, thiếu men thì có chạy hết không, có cần nước không, và Saltpeter có lọt qua lõi lọc không. Nên thử với lượng nhỏ trước.
+**Đã thử trong game** `[game]`: khoảng 1.193 ml Organic Waste ra 298 ml Diêm Tiêu, đúng 1/4. Mineral giảm từ 56,2 xuống 26,4 ml, đúng 1/40. Men chỉ có 55,9 ml, thiếu một chút so với 59,6 ml, mà phản ứng vẫn chạy hết và men còn nguyên.
+
+**Chưa rõ:** wiki không ghi phản ứng mất bao lâu, và Diêm Tiêu có lọt qua lõi lọc không.

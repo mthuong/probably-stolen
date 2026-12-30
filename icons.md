@@ -66,10 +66,10 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | bloomberry-seed | Bloomberry Seed |  |
 | blue-labeler | Blue Labeler | Máy dán nhãn xanh |
 | bottle-of-acidic-solution | Bottle of Acidic Solution |  |
-| bottle-of-catalytic-culture | Bottle of Catalytic Culture |  |
+| bottle-of-catalytic-culture | Bottle of Catalytic Culture | Nuôi Cấy Xúc Tác |
 | bottle-of-lipobond-agent | Bottle of Lipobond Agent |  |
 | bottle-of-reducing-agent | Bottle of Reducing Agent | Chất Khử |
-| bottle-of-saltpeter | Bottle of Saltpeter |  |
+| bottle-of-saltpeter | Bottle of Saltpeter | Diêm Tiêu |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
 | bottle-of-water-large | Bottle of Water (Large) | Chai Nước Ngọt (Lớn) |
 | bottle-of-water-small | Bottle of Water (Small) |  |

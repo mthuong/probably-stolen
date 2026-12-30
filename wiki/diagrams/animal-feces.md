@@ -17,12 +17,12 @@
 ## xanh, bước: 3. Lọc sạch
 - water-pitcher | rót qua
 +
-- water-filter | giữ cặn
+- water-filter | giữ cặn, rót thử 100 ml trước
 ->
-- uv-lamp | diệt Microbes
+- uv-lamp | Microbes thành nước
 ->
 - evaporator | bay nước
-> Chỉ chiếu đèn sau khi ủ xong, vì đèn giết cả men.
+> Hết dòng Rác thải hữu cơ là lọc ngay. Chỉ chiếu đèn sau khi ủ xong, vì đèn giết cả men.
 
 ## xanh, bước: 4. Thành phẩm
 - bottle-of-saltpeter | 1/4 lượng Organic Waste
