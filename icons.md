@@ -118,7 +118,7 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | energy-drink | Energy Drink | Nước tăng lực |
-| evaporator | Evaporator |  |
+| evaporator | Evaporator | Máy Bay Hơi |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
 | express-foregrip | Express Foregrip |  |
 | extended-10mm-magazine | Extended 10mm Magazine |  |

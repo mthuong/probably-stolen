@@ -12,7 +12,7 @@
 
 ## lam, bước: 3. Làm khô
 - evaporator | 300 ml mỗi đêm
-> Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml thì máy ép mới nhận.
+> Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml thì máy ép mới nhận. Máy đo hết dòng nước và cồn là xong.
 
 ## lam, bước: 4. Ép viên
 - chem-finisher | xong ngay

@@ -35,6 +35,7 @@ Bấm vào từng bước trong sơ đồ để mở form tính cho số ml củ
 - **Trồng lời hơn:** 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr `[tự tính]`.
 - **Kiểm tra bằng máy phân tích:** cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn `[game]`.
 - **Biết khi nào đun xong:** dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% `[game]`. Đun thêm không ra thêm.
+- **Biết khi nào bay hơi xong:** máy đo không còn dòng nước và cồn. Mẻ 384 ml đã lọc, khô còn 202,30 ml: Caffeine 199,67 ml (98,70%), 0,86 ml kim loại nặng, 1,36 ml tạp chất hóa học, 0,41 ml Protein `[game]`. Caffeine không hụt, ép được 40 viên: khoảng 560 cr, gắn 1 Chemical Equipment Module thì khoảng 740 cr `[tự tính]`.
 
 **Mâu thuẫn:** sách trong game khuyên cồn gấp 3–6 lần bã và đun từ 80 °C. Trang hóa chất của wikily và powerupgaming ghi 0,75 lần, 50–78 °C. Số đo trong game cho thấy 0,75 lần là đủ đạt 75% `[game]`.
 
