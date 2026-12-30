@@ -1,7 +1,7 @@
 // Máy tính cân đo hóa chất, gắn vào bài có cùng tên file. Phần tính không đụng tới trang, chạy được bằng node để kiểm tra.
 (() => {
   const BOTTLE = 250, DRY = 300, BIG = 2000;  // ml: Mini Alcohol Bottle, Evaporator mỗi đêm, chai lớn
-  const up = n => Math.ceil(n - 1e-9);
+  const up = n => Math.max(0, Math.ceil(n - 1e-9));
   // Cồn không bị tiêu hao, nên chia nguyên liệu làm nhiều lần đun (parts) thì chỉ cần cồn cho một phần.
   // Chai cồn có lẫn nước nên phải đổ nhiều hơn lượng cồn cần.
   function pourOf(pure, strength) {
@@ -18,7 +18,13 @@
     const e = extract || mush / 2, out = e * 0.6;
     return {...pourOf(mush / parts * 5, strength), extract: e, reducing: e, lipobond: e / 4, out, shots: Math.floor(out / 4 + 1e-9)};
   }
-  if (typeof module !== "undefined") { module.exports = {alcohol, nomore}; return; }
+  // 40 Organic Waste : 1 Mineral : 2 Catalytic Culture, một phần tư thành Saltpeter. Trong bình có sẵn bao nhiêu thì trừ ra.
+  function saltpeter({waste, mineral = 0, culture = 0, total = 0}) {
+    const tablets = up(Math.max(0, waste / 40 - mineral) / 15), add = Math.max(0, waste / 20 - culture);
+    return {needMineral: waste / 40, tablets, needCulture: waste / 20, culture: add, bottles: up(add / BOTTLE),
+      total: Math.max(total, waste + mineral + culture) + tablets * 15 + add, out: waste / 4, debris: waste * 3 / 4};
+  }
+  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter}; return; }
 
   const num = n => n.toLocaleString("vi", {maximumFractionDigits: 1});
   const STRENGTH = ["strength", "Độ cồn", "%, Mini Alcohol Bottle là 70", 1, 100, 70];
@@ -57,6 +63,26 @@
           <li><b>Phản ứng:</b> ${about}${num(r.extract)} ml tinh chất + <b>${num(r.reducing)} ml</b> Reducing Agent + <b>${num(r.lipobond)} ml</b> Lipobond Agent.</li>
           <li><b>Ép:</b> khoảng ${num(r.out)} ml Nomore, 4 ml mỗi ống.</li></ul>${tooBig(v.mush + r.pour)}`;
       },
+    },
+  };
+  TOOLS["phan-dong-vat"] = {
+    title: "Tính lượng chất cần thêm",
+    fields: [
+      ["waste", "Rác thải hữu cơ", "ml, đọc trên AquaScan. 1,32 L là 1320", 0, 50000, 1323],
+      ["mineral", "Khoáng chất đang có", "ml, không có thì để 0", 0, 50000, 15],
+      ["culture", "Men xúc tác đang có", "ml, chưa đổ thì để 0", 0, 50000, 0],
+      ["total", "Tổng thể tích trong bình", "ml, để biết có tràn không", 0, 50000, 2000],
+    ],
+    out(v) {
+      if (!v.waste) return "<p>Nhập số ml rác thải hữu cơ để tính.</p>";
+      const r = saltpeter(v);
+      return `<p class="big"><strong>${num(r.tablets)} viên + ${num(r.culture)} ml men</strong></p>
+        <ul><li><b>Hydroponic Nutrient Tablet:</b> ${r.tablets ? `${num(r.tablets)} viên, mỗi viên 15 ml Mineral` : "không cần thêm"}. Phản ứng cần ${num(r.needMineral)} ml, đang có ${num(v.mineral)} ml.</li>
+        <li><b>Bottle of Catalytic Culture:</b> ${r.bottles ? `${num(r.culture)} ml, lấy từ ${num(r.bottles)} chai` : "không cần thêm"}.</li>
+        <li><b>Thể tích sau khi thêm:</b> ${num(r.total)} ml.</li>
+        <li><b>Được:</b> khoảng ${num(r.out)} ml Saltpeter, bằng ${num(r.out / 150)} chai 150 ml. Thêm ${num(r.debris)} ml cặn phải lọc.</li></ul>
+        ${r.total > 3000 ? `<p class="bad">Quá 3.000 ml, Water Pitcher cũng không chứa hết. Hãy chia ra nhiều bình.</p>`
+          : r.total > BIG ? `<p class="bad">Quá ${num(BIG)} ml, một chai lớn sẽ không đủ chỗ. Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia đôi ra 2 chai.</p>` : ""}`;
     },
   };
   const html = id => `<section id="tool"><h2>${TOOLS[id].title}</h2><div class="box"><div>${TOOLS[id].fields.map(([k, name, sub, min, max, v]) =>

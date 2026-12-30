@@ -7,9 +7,9 @@
 > Không gắn module thì hao 35%.
 
 ## xanh, bước: 2. Ủ
-- hydroponic-nutrient-tablet | 1 phần Mineral : 40 Organic Waste
+- hydroponic-nutrient-tablet | Mineral = Organic Waste ÷ 40
 +
-- bottle-of-catalytic-culture | 1 phần : 20 Organic Waste
+- bottle-of-catalytic-culture | men = Organic Waste ÷ 20
 > Để ở 20–40 °C, nhiệt độ phòng là được. Từ 70 °C men chết.
 
 ## xanh, bước: 3. Lọc sạch
@@ -26,7 +26,7 @@
 - bottle-of-saltpeter | 1/4 lượng Organic Waste
 ->
 - gunpowder | thêm than, lưu huỳnh
-> 232 ml Organic Waste ra khoảng 58 ml Saltpeter `[tự tính]`.
+> 1.323 ml Organic Waste ra khoảng 331 ml Saltpeter `[tự tính]`.
 
 ## vàng: Cách khác, chưa chắc
 - water-purifier
