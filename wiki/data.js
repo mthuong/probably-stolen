@@ -2355,6 +2355,51 @@ window.WIKI = {
    "html": "<p><strong>In bằng Máy in 3D với chip x14 10mm Brass Casings (200 cr) là rẻ nhất.</strong></p>\n<ol><li><strong>In:</strong> 4 Sắt Vụn, khoảng 40 cr, ra vỏ đủ 14 lần ép sau 1 đêm. Không cần module.</li><li><strong>Rửa vỏ đã bắn:</strong> mua của Mercenary hoặc Upper Level Citizen, 22 cr mỗi nắm 10 vỏ. Ra 10–15 vỏ sạch, tốn 80 công, tức 2 đêm.</li><li><strong>Mua sẵn:</strong> Retired Gunsmith bán 110 cr, đắt nhất.</li></ol>\n<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>\n<p><strong>Chưa rõ:</strong> tự bắn súng có rơi ra vỏ dùng lại được không.</p>"
   },
   {
+   "id": "yeu-cau-cach-mang",
+   "q": "\"Đồ giải khát\" trong yêu cầu của Phe Cách Mạng là món gì?",
+   "group": "Nhân vật và quest",
+   "date": "2026-12-30",
+   "icons": [
+    "oxymore-injector",
+    "codeword-list",
+    "soda",
+    "red-imp-beer",
+    "medical-bay-supply-crate",
+    "npc/upper-level-pharmacist",
+    "npc/pharmacist",
+    "npc/mid-level-nurse",
+    "npc/security-requisition-officer",
+    "npc/scavenger"
+   ],
+   "dia": [
+    "yeu-cau-cach-mang"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/store-requests",
+     "label": "wikily.gg: store requests"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/mentors-notes",
+     "label": "wikily.gg: mentors notes"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/codeword-list",
+     "label": "wikily.gg: codeword list"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/oxymore-injector",
+     "label": "wikily.gg: oxymore injector"
+    },
+    {
+     "url": "https://allthings.how/probably-stolen-refreshment/",
+     "label": "allthings.how: probably stolen refreshment"
+    }
+   ],
+   "html": "<p><strong>Nộp 3 Oxymore Injector (Ống Tiêm Oxymore).</strong> \"Đồ giải khát\" là mật danh, không phải đồ uống. Soda và Red Imp Beer không phải món họ cần.</p>\n<ol><li><strong>Kiếm 3 ống</strong> trong 5 ngày, giá gốc 50 cr mỗi ống, hợp pháp. Upper Level Pharmacist, Pharmacist, Mid-Level Nurse, Security Requisition Officer và Scavenger có thể mang tới quầy. Medical Bay Supply Crate có 50% ra ống này.</li><li><strong>Nộp</strong> bằng nút \"Giao nộp món đồ\" trên máy tính cửa hàng. Ống còn trong thùng chưa mở thì không tính, tình trạng nào cũng nhận.</li><li><strong>Nhận</strong> 262 cr và 5 danh tiếng <span class=\"tag tag-0\">thấy trong game</span>. Mua đúng giá gốc hết 150 cr thì lời 112 cr <span class=\"tag tag-1\">tự tính</span>.</li></ol>\n<p>Mật danh dùng chung cho mọi yêu cầu của phe này, có ghi trong Codeword List. Tên Việt trong bảng là tự dịch, trừ ba dòng đã thấy trong game:</p>\n<div class=\"table\"><table><thead><tr><th>Mật danh</th><th>Nghĩa thật</th></tr></thead><tbody><tr><td>Refreshment, Đồ giải khát <span class=\"tag tag-0\">thấy trong game</span></td><td>Oxymore Injector</td></tr><tr><td>Birthday Party, tiệc sinh nhật <span class=\"tag tag-0\">thấy trong game</span></td><td>Chiến dịch sắp tới</td></tr><tr><td>Last-Minute, phút chót <span class=\"tag tag-0\">thấy trong game</span></td><td>Khẩn cấp, ưu tiên cao</td></tr><tr><td>Housewarming Gift, quà tân gia</td><td>Security Access Card (chưa có hình)</td></tr><tr><td>Gathering, buổi tụ họp</td><td>Cuộc đột kích</td></tr><tr><td>Garden, khu vườn</td><td>Nhà an toàn</td></tr><tr><td>Vacation, kỳ nghỉ</td><td>Rút người</td></tr><tr><td>Decrepit, xập xệ</td><td>Đã bị lộ</td></tr></tbody></table></div>\n<ul><li><strong>Coi chừng hàng trộm:</strong> wikily ghi nộp đồ trộm bị tính là tiêu thụ đồ gian. Xem nhãn ống trước khi mua.</li></ul>\n<p><strong>Mâu thuẫn:</strong> allthings.how ghi yêu cầu này không có tiền thưởng. Trong game ghi 262 cr, khớp với wikily.</p>"
+  },
+  {
    "id": "zerochew",
    "q": "Ai bán ZeroChew, mua ở đâu?",
    "group": "Kho và trao đổi",
@@ -7910,6 +7955,93 @@ window.WIKI = {
     }
    ]
   },
+  "yeu-cau-cach-mang": {
+   "title": "Đồ giải khát = 3 Ống Tiêm Oxymore",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nộp cái này",
+     "nodes": [
+      {
+       "id": "codeword-list",
+       "sub": "tờ giải mật danh",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "oxymore-injector",
+       "sub": "3 ống, 50 cr mỗi ống",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Alexandra",
+       "sub": "262 cr, +5 danh tiếng",
+       "label": ""
+      }
+     ],
+     "say": ""
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Kiếm trong 5 ngày",
+     "nodes": [
+      {
+       "id": "npc/upper-level-pharmacist",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/pharmacist",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/mid-level-nurse",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/security-requisition-officer",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "npc/scavenger",
+       "sub": "",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "medical-bay-supply-crate",
+       "sub": "50% có, mở thùng ra",
+       "label": ""
+      }
+     ],
+     "say": "<p>Không phải lần nào họ cũng có hàng. Tránh ống có nhãn hàng trộm.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng nộp",
+     "nodes": [
+      {
+       "id": "soda",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "red-imp-beer",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "say": "<p>Đồ uống thật không phải món họ cần.</p>"
+    }
+   ]
+  },
   "zerochew": {
    "title": "ZeroChew: chờ ba khách này ghé quầy",
    "lanes": [
@@ -8015,7 +8147,7 @@ window.WIKI = {
   },
   {
    "title": "Nhân vật và quest",
-   "html": "<p><strong>Lou</strong> (lời nhất: 2.250 cr và 1 quà)</p>\n<ol><li>Bán đồ cho Lou, rồi Call Security khi cô ấy còn ở quầy: 1.500 cr, Security +5.</li><li>Cất Republic Transmitter, đừng để trên quầy khi Lou ghé.</li><li>Bom đầu tiên là bom giả, bán hoặc vứt được <span class=\"tag tag-2\">đoán</span>.</li><li>Giữ nguyên mọi món trong Box of Toys. Thiếu món là bom thật nổ, thua game.</li><li>Bỏ Transmitter <strong>vào trong hộp</strong> trước khi Lou quay lại. Chọn 1 quà: Advanced Turbo Booster, Smuggler's Bay, Backpack (Small) hoặc 2 Module Bay Expansion Kit. Hôm sau nhận 750 cr.</li></ol>\n<p>Muốn lấy <strong>Storage Bay Expansion Kit</strong> thì không bỏ Transmitter vào hộp. Khoảng 1 tuần sau Lou giả thanh tra đòi đồ (500–1.500 cr tùy độ khó); đưa ít nhất một nửa, 2 ngày sau có kit, nhưng mất 750 cr. Đưa dưới một nửa thì bom nổ.</p>\n<p><strong>Eleanor:</strong> [Nộp lại ổ cứng để cứu mẹ cô ấy] là kết tốt, +300 cr. Tuồn tin cho báo thì mẹ cô ấy chết, đổi lại hạt Nutrifruit hết vô sinh. Cách nào cũng được Nước hoa SYNC.</p>\n<p><strong>Cadet Serpico:</strong> đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất <span class=\"tag tag-2\">đoán</span>. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.</p>\n<p><strong>John Smith:</strong> mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.</p>"
+   "html": "<p><strong>Lou</strong> (lời nhất: 2.250 cr và 1 quà)</p>\n<ol><li>Bán đồ cho Lou, rồi Call Security khi cô ấy còn ở quầy: 1.500 cr, Security +5.</li><li>Cất Republic Transmitter, đừng để trên quầy khi Lou ghé.</li><li>Bom đầu tiên là bom giả, bán hoặc vứt được <span class=\"tag tag-2\">đoán</span>.</li><li>Giữ nguyên mọi món trong Box of Toys. Thiếu món là bom thật nổ, thua game.</li><li>Bỏ Transmitter <strong>vào trong hộp</strong> trước khi Lou quay lại. Chọn 1 quà: Advanced Turbo Booster, Smuggler's Bay, Backpack (Small) hoặc 2 Module Bay Expansion Kit. Hôm sau nhận 750 cr.</li></ol>\n<p>Muốn lấy <strong>Storage Bay Expansion Kit</strong> thì không bỏ Transmitter vào hộp. Khoảng 1 tuần sau Lou giả thanh tra đòi đồ (500–1.500 cr tùy độ khó); đưa ít nhất một nửa, 2 ngày sau có kit, nhưng mất 750 cr. Đưa dưới một nửa thì bom nổ.</p>\n<p><strong>Eleanor:</strong> [Nộp lại ổ cứng để cứu mẹ cô ấy] là kết tốt, +300 cr. Tuồn tin cho báo thì mẹ cô ấy chết, đổi lại hạt Nutrifruit hết vô sinh. Cách nào cũng được Nước hoa SYNC.</p>\n<p><strong>Cadet Serpico:</strong> đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất <span class=\"tag tag-2\">đoán</span>. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.</p>\n<p><strong>John Smith:</strong> mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.</p>\n<ul><li><strong>Yêu cầu của Phe Cách Mạng dùng mật danh</strong> (Codeword List): Refreshment, Đồ giải khát <span class=\"tag tag-0\">thấy trong game</span> = 3 Ống Tiêm Oxymore (Oxymore Injector, 50 cr, hợp pháp), thưởng 262 cr và 5 danh tiếng <span class=\"tag tag-0\">thấy trong game</span>. Housewarming Gift = Security Access Card. Birthday Party = chiến dịch sắp tới, Last-Minute = khẩn cấp, Gathering = đột kích, Garden = nhà an toàn, Vacation = rút người, Decrepit = đã lộ. Nộp trên máy tính cửa hàng.</li></ul>"
   },
   {
    "title": "Thẻ khóa",
@@ -8968,6 +9100,19 @@ window.WIKI = {
    "use": "Đặt trong Animal Cage để tự nhặt phân, không tốn điện",
    "sell": "Retired Rat Rancher",
    "alias": []
+  },
+  "codeword-list": {
+   "name": "Codeword List",
+   "note": "tờ giải mật danh của Phe Cách Mạng",
+   "group": "Giấy tờ, quest, đồ đặc biệt",
+   "size": "1x1",
+   "use": "Tờ giải mật danh trong yêu cầu của Phe Cách Mạng. Không ai mua",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy:</strong> tự có trên quầy vào buổi sáng khi đủ 20 danh tiếng Phe Cách Mạng và đã mua nâng cấp Marketplace Requests.</li><li><strong>Dùng để:</strong> tra mật danh trong yêu cầu của Phe Cách Mạng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/codeword-list, w:mentors-notes",
+    "label": "wikily.gg: codeword list, w:mentors notes"
+   }
   },
   "coffee-beans": {
    "name": "Coffee Beans",
@@ -10611,6 +10756,25 @@ window.WIKI = {
     "Overclock"
    ]
   },
+  "oxymore-injector": {
+   "name": "Oxymore Injector",
+   "note": "Ống Tiêm Oxymore",
+   "group": "Hóa chất và thuốc",
+   "price": "50",
+   "size": "4x1",
+   "use": "Thuốc giảm đau gây nghiện, hợp pháp. Phe Cách Mạng gọi là \"đồ giải khát\"",
+   "sell": "Upper Level Pharmacist, Pharmacist, Mid-Level Nurse, Security Requisition Officer, Courier, Lower Level Vendor, Shifty Dealer, Thief, Petty Thief, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Ống Tiêm Oxymore",
+    "Oxymore"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> Medical Bay Supply Crate 50%, Security Department Evidence Locker 25%, hoặc đổi 4 lọ Dream Dust với Sawyer.</li><li><strong>Dùng để:</strong> nộp 3 ống cho yêu cầu \"Đồ giải khát\" của Phe Cách Mạng, hoặc bán cho khách mua đồ y tế.</li><li><strong>Lưu ý:</strong> hàng trộm có độ nóng 50%, xem nhãn trước khi mua.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/oxymore-injector",
+    "label": "wikily.gg: oxymore injector"
+   }
+  },
   "peacemaker-heavy-smg": {
    "name": "Peacemaker Heavy SMG",
    "note": "",
@@ -10802,6 +10966,22 @@ window.WIKI = {
     "Bể cá",
     "bể cá"
    ]
+  },
+  "red-imp-beer": {
+   "name": "Red Imp Beer",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "18",
+   "size": "1x4",
+   "use": "Bia, đồ uống có cồn. Uống xong để lại 1 Empty Beer Bottle",
+   "sell": "Petty Thief, Lower Level Trader, Scavenger",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> Red Imp Courier giao 8 chai mỗi lần, cần nâng cấp Red Imp Brewery. Bãi phế liệu 0,4%.</li><li><strong>Dùng để:</strong> bán cho khách mua đồ có cồn, hoặc nộp 6 chai cho yêu cầu của Sawyer (162 cr, +2 Chợ Đen).</li><li><strong>Lưu ý:</strong> không dùng được cho yêu cầu \"Đồ giải khát\" của Phe Cách Mạng.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/red-imp-beer",
+    "label": "wikily.gg: red imp beer"
+   }
   },
   "red-dot-sight": {
    "name": "Red Dot Sight",

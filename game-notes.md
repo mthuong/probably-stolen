@@ -228,6 +228,7 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 **Cadet Serpico:** đưa cho Sĩ Quan An Ninh (cần 50 danh tiếng An Ninh) là tốt nhất `[đoán]`. Thứ hai là Quân Cách Mạng, kém nhất là Chợ Đen. Quà như nhau. Ngày 57 đừng báo hoặc bắn anh ấy.
 
 **John Smith:** mỗi lần báo An ninh được 125 cr, Security +5, không bị tính báo sai. Sau lần 2 hắn xịt sơn cửa hàng, sáng sau báo tiếp tội phá hoại được thêm 125 cr. Có thể mất uy tín Lower Levels.
+- **Yêu cầu của Phe Cách Mạng dùng mật danh** (Codeword List): Refreshment, Đồ giải khát `[game]` = 3 Ống Tiêm Oxymore (Oxymore Injector, 50 cr, hợp pháp), thưởng 262 cr và 5 danh tiếng `[game]`. Housewarming Gift = Security Access Card. Birthday Party = chiến dịch sắp tới, Last-Minute = khẩn cấp, Gathering = đột kích, Garden = nhà an toàn, Vacation = rút người, Decrepit = đã lộ. Nộp trên máy tính cửa hàng.
 
 ## Thẻ khóa
 

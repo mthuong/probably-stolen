@@ -4,12 +4,13 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 250 hình vật phẩm và 144 chân dung.
+Hiện có 253 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
 - Recycler: link icon trên wikily báo Not Found, gamewith không có hình.
-- Oxymore, Immunivax: wikily chưa có trang riêng.
+- Immunivax, Security Access Card: wikily chưa có trang riêng.
+- Alexandra (người gửi yêu cầu của Phe Cách Mạng): chưa có chân dung.
 
 ## Vật phẩm, máy, module
 
@@ -82,6 +83,7 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | chemical-supplies-common | Chemical Supplies (Common) |  |
 | chemical-supplies-restricted | Chemical Supplies (Restricted) |  |
 | cleaner-robot | Cleaner Robot |  |
+| codeword-list | Codeword List | tờ giải mật danh của Phe Cách Mạng |
 | coffee-beans | Coffee Beans | Hạt cà phê |
 | combat-knife | Combat Knife |  |
 | combat-machete | Combat Machete | Rựa Chiến |
@@ -199,6 +201,7 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | nutrifruit-seed | Nutrifruit Seed |  |
 | outlet-hopper | Outlet Hopper | Phễu xả |
 | overclock-module | Overclock Module |  |
+| oxymore-injector | Oxymore Injector | Ống Tiêm Oxymore |
 | peacemaker-heavy-smg | Peacemaker Heavy SMG |  |
 | peat | Peat | Thịt hộp |
 | performance-module | Performance Module |  |
@@ -212,6 +215,7 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | raw-meat-small | Raw Meat (Small) | Thịt sống miếng nhỏ |
 | raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
 | recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
+| red-imp-beer | Red Imp Beer |  |
 | red-dot-sight | Red Dot Sight |  |
 | refinement-module | Refinement Module |  |
 | republic-transmitter | Republic Transmitter | Máy phát trong cốt truyện Lou |

@@ -72,6 +72,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | chemical-supplies-common | Hóa chất và thuốc | - | 50 | 3x2 | Gói hóa chất: cồn, Lipobond, axit, bazơ, lưu huỳnh, men xúc tác | Thief, Revolution Raider, Retired Chemist, Scavenger | không |
 | chemical-supplies-restricted | Hóa chất và thuốc | - | 100 | 3x2 | Gói hóa chất: 1 Saltpeter, 1 Reducing Agent, 2 N-Methylol Base | Revolution Raider, Retired Chemist | có |
 | cleaner-robot | Máy | - | 250 | 3x2 | Đặt trong Animal Cage để tự nhặt phân, không tốn điện | Retired Rat Rancher | - |
+| codeword-list | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Tờ giải mật danh trong yêu cầu của Phe Cách Mạng. Không ai mua | - | - |
 | coffee-beans | Trồng trọt và chăn nuôi | Hạt cà phê, hạt cà phê | 28 | - | Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill | Shady Farmer, Retired Farmer | không |
 | combat-knife | Dụng cụ | - | 75 | 5x1 | Dao chiến đấu | Scav Addict, Scavenger | không |
 | combat-machete | Dụng cụ | Rựa Chiến | 185 | 9x1 | Mã tấu, đáng giá nhất trong các loại dao in được | - | không |
@@ -189,6 +190,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |
 | outlet-hopper | Máy | Phễu xả | - | 2x2 | Nhận đồ từ mọi Intake Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn | Dr. Jackson | không |
 | overclock-module | Module và nâng cấp máy | Overclock | 100 | 2x2 | Tốc độ +36%, điện +44% | Thief, Dr. Jackson, Revolution Raider | không |
+| oxymore-injector | Hóa chất và thuốc | Ống Tiêm Oxymore, Oxymore | 50 | 4x1 | Thuốc giảm đau gây nghiện, hợp pháp. Phe Cách Mạng gọi là "đồ giải khát" | Upper Level Pharmacist, Pharmacist, Mid-Level Nurse, Security Requisition Officer, Courier, Lower Level Vendor, Shifty Dealer, Thief, Petty Thief, Scavenger | không |
 | peacemaker-heavy-smg | Súng | - | 280 | 7x3 | Súng 10mm, sát thương 65, chính xác 50, tin cậy 65 | Revolution Raider, Security Requisition Officer, Upper Level Citizen | có |
 | peat | Trồng trọt và chăn nuôi | - | 25 | 2x2 | Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn | Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief | không |
 | performance-module | Module và nâng cấp máy | - | 70 | 2x2 | Tốc độ +16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
@@ -202,6 +204,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | raw-meat-small | Trồng trọt và chăn nuôi | - | 65 | - | Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
 | recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
+| red-imp-beer | Trồng trọt và chăn nuôi | - | 18 | 1x4 | Bia, đồ uống có cồn. Uống xong để lại 1 Empty Beer Bottle | Petty Thief, Lower Level Trader, Scavenger | không |
 | red-dot-sight | Súng | - | 60 | 1x1 | Kính ngắm chấm đỏ, bắt mục tiêu nhanh | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
 | republic-transmitter | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện | - | - |

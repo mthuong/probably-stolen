@@ -643,3 +643,18 @@ src: w:wine
 ## kotton-fabric
 - **Dùng để:** gắn vào ô lọc của Water Pitcher, rót hóa chất qua để giữ bã và Plant Matter.
 - **Lưu ý:** không giữ cặn bẩn nhỏ, cần rót thêm qua Water Filter.
+
+## oxymore-injector
+- **Cách lấy khác:** Medical Bay Supply Crate 50%, Security Department Evidence Locker 25%, hoặc đổi 4 lọ Dream Dust với Sawyer.
+- **Dùng để:** nộp 3 ống cho yêu cầu "Đồ giải khát" của Phe Cách Mạng, hoặc bán cho khách mua đồ y tế.
+- **Lưu ý:** hàng trộm có độ nóng 50%, xem nhãn trước khi mua.
+
+## red-imp-beer
+- **Cách lấy khác:** Red Imp Courier giao 8 chai mỗi lần, cần nâng cấp Red Imp Brewery. Bãi phế liệu 0,4%.
+- **Dùng để:** bán cho khách mua đồ có cồn, hoặc nộp 6 chai cho yêu cầu của Sawyer (162 cr, +2 Chợ Đen).
+- **Lưu ý:** không dùng được cho yêu cầu "Đồ giải khát" của Phe Cách Mạng.
+
+## codeword-list
+- **Cách lấy:** tự có trên quầy vào buổi sáng khi đủ 20 danh tiếng Phe Cách Mạng và đã mua nâng cấp Marketplace Requests.
+- **Dùng để:** tra mật danh trong yêu cầu của Phe Cách Mạng.
+src: w:items/codeword-list, w:mentors-notes
