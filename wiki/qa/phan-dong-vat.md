@@ -16,7 +16,7 @@ src: w:items/animal-feces, w:machines/blender, w:chemistry, w:items/bottle-of-sa
 
 Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nếu không gắn module.
 
-**Công thức:** lấy số ml Organic Waste rồi chia. Bảng tính trên trang làm sẵn phần này.
+**Công thức:** lấy số ml Organic Waste rồi chia. Bấm vào từng bước trong sơ đồ để mở form tính sẵn.
 
 | Cần | Cách tính | Chai 2 L có 1.323 ml Organic Waste, 15 ml Mineral `[tự tính]` |
 |---|---|---|
