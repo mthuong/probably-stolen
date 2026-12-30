@@ -19,7 +19,9 @@
 ->
 - water-pitcher | rót qua
 +
-- water-filter | giữ cặn, rót thử 100 ml trước
+- kotton-fabric | giữ cặn không tan
++
+- water-filter | giữ khoáng chất, mỗi lõi khoảng 205 ml
 ->
 - evaporator | bay nước
 > Hết dòng Rác thải hữu cơ mới chiếu đèn, vì đèn làm mất cả men.

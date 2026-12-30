@@ -238,7 +238,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | vial-of-nightmare-dust | Hóa chất và thuốc | Nightmare Dust | 36 | 1x1 | Chất độc, làm bằng Chem Finisher | - | có |
 | water-drain | Nước | - | - | 8x2 | Đổ bỏ nước trong bình, có sẵn trong cửa hàng | - | - |
 | water-faucet | Nước | - | - | 10x5 | Nước vô hạn sau khi mua nâng cấp, độ sạch đổi mỗi ngày | - | - |
-| water-filter | Nước | - | 25 | 1x2 | Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant và Mineral | Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger | - |
+| water-filter | Nước | - | 25 | 1x2 | Lõi lọc, độ bền 400. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant, Mineral và cặn không tan | Retired Aquafarmer, Retired Water Merchant, Retired Chemist, Retired Farmer, Supplier, Supply Runner, Petty Thief, Scavenger | - |
 | water-pitcher | Nước | Bình Rót Nước, Bình Lọc Nước Có Quai | 25 | 3x4 | Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp | Retired Farmer, Retired Water Merchant, Retired Chemist, Supplier, Supply Runner, Scavenger | không |
 | water-purification-tablet | Nước | - | 6 | 1x1 | Diệt phần lớn vi sinh, thêm 15 ml chlorine vào nước | - | không |
 | water-purifier | Máy | Máy lọc, máy lọc, Máy Lọc Nước, Máy lọc nước, máy lọc nước, Water Purifier | 250 | 3x4 | Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91% | Retired Water Merchant, Dr. Jackson | không |
