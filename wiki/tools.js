@@ -71,18 +71,20 @@
       ["waste", "Rác thải hữu cơ", "ml, đọc trên AquaScan. 1,32 L là 1320", 0, 50000, 1323],
       ["mineral", "Khoáng chất đang có", "ml, không có thì để 0", 0, 50000, 15],
       ["culture", "Men xúc tác đang có", "ml, chưa đổ thì để 0", 0, 50000, 0],
-      ["total", "Tổng thể tích trong bình", "ml, để biết có tràn không", 0, 50000, 2000],
+      ["total", "Tổng đang có trong bình", "ml, dòng Tổng thể tích trên máy đo. Để 0 thì chỉ cộng 3 ô trên", 0, 50000, 0],
+      ["cap", "Bình chứa được tối đa", "ml, chai lớn 2000, Water Pitcher 3000", 1, 50000, 2000],
     ],
     out(v) {
       if (!v.waste) return "<p>Nhập số ml rác thải hữu cơ để tính.</p>";
-      const r = saltpeter(v);
+      const r = saltpeter(v), sum = v.waste + v.mineral + v.culture, over = r.total - v.cap;
+      // Máy đo làm tròn tới 0,01 L nên cho lệch 10 ml.
+      const wrong = v.total && v.total + 10 < sum ? `<p class="bad">Tổng đang có (${num(v.total)} ml) nhỏ hơn các chất cộng lại (${num(sum)} ml). Hãy xem lại: ô đầu là riêng rác thải hữu cơ, không phải cả bình.</p>` : "";
       return `<p class="big"><strong>${num(r.tablets)} viên + ${num(r.culture)} ml men</strong></p>
         <ul><li><b>Hydroponic Nutrient Tablet:</b> ${r.tablets ? `${num(r.tablets)} viên, mỗi viên 15 ml Mineral` : "không cần thêm"}. Phản ứng cần ${num(r.needMineral)} ml, đang có ${num(v.mineral)} ml.</li>
         <li><b>Bottle of Catalytic Culture:</b> ${r.bottles ? `${num(r.culture)} ml, lấy từ ${num(r.bottles)} chai` : "không cần thêm"}.</li>
-        <li><b>Thể tích sau khi thêm:</b> ${num(r.total)} ml.</li>
+        <li><b>Sau khi thêm:</b> ${v.total ? "" : "ít nhất "}${num(r.total)} ml trong bình ${num(v.cap)} ml${over > 0 ? "" : `, còn trống ${num(-over)} ml`}.${v.total ? "" : " Chưa tính nước, vi khuẩn, cặn, vì chưa nhập tổng đang có."}</li>
         <li><b>Được:</b> khoảng ${num(r.out)} ml Saltpeter, bằng ${num(r.out / 150)} chai 150 ml. Thêm ${num(r.debris)} ml cặn phải lọc.</li></ul>
-        ${r.total > 3000 ? `<p class="bad">Quá 3.000 ml, Water Pitcher cũng không chứa hết. Hãy chia ra nhiều bình.</p>`
-          : r.total > BIG ? `<p class="bad">Quá ${num(BIG)} ml, Chai Nước Ngọt (Lớn) sẽ không đủ chỗ. Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia đôi ra 2 chai.</p>` : ""}`;
+        ${wrong}${over > 0 ? `<p class="bad">Tràn ${num(over)} ml. ${v.cap < 3000 && r.total <= 3000 ? "Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia" : "Hãy chia"} đều ra ${up(r.total / v.cap)} bình rồi tính lại từng bình.</p>` : ""}`;
     },
   };
   const html = id => `<section id="tool"><h2>${TOOLS[id].title}</h2><div class="box"><div>${TOOLS[id].fields.map(([k, name, sub, min, max, v]) =>
