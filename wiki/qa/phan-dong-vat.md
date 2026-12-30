@@ -29,8 +29,8 @@ Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nế
 1. **Chừa chỗ:** Chai Nước Ngọt (Lớn) 2 L đã đầy thì đổ sang Water Pitcher 3 L **chưa gắn lõi lọc**, hoặc chia đôi ra 2 chai, mỗi chai 1 viên và 33 ml men.
 2. **Thêm Mineral và men** theo bảng trên. Men không mất đi.
 3. **Để ở 20–40 °C.** Nhiệt độ phòng 26 °C là được, không cần đun. Từ 70 °C thì men chết.
-4. **Lọc cặn:** máy đo hết dòng "Rác thải hữu cơ" là xong, lọc ngay, không cần để thêm `[game]`. Rót qua Water Pitcher có gắn Water Filter, vì lõi giữ cả Organic Waste. Mineral dư cũng bị giữ lại. Rót thử 100 ml trước, đo bằng AquaScan xem còn Diêm Tiêu không.
-5. **Đổ lại vào chai, chiếu UV Lamp**, rồi bỏ vào Evaporator. Đèn biến vi khuẩn thành nước, nên số đêm tính theo nước cộng vi khuẩn. Đừng chiếu đèn trước bước 3, vì đèn giết luôn men.
+4. **Chiếu UV Lamp lên chai:** máy đo hết dòng "Rác thải hữu cơ" thì làm ngay, không cần để thêm `[game]`. Vi khuẩn thành nước, men mất hẳn `[game]`. Đừng chiếu sớm hơn, và muốn giữ men cho mẻ sau thì chưa chiếu.
+5. **Lọc cặn rồi làm khô:** rót qua Water Pitcher có gắn Water Filter, lõi giữ cặn và Mineral dư. Rót thử 100 ml trước, đo bằng AquaScan xem còn Diêm Tiêu không. Sau đó bỏ vào Evaporator, 300 ml nước mỗi đêm.
 6. **Làm Gunpowder:** 15 Saltpeter : 3 Than : 2 Lưu huỳnh. 331 ml Saltpeter pha được khoảng 441 ml, đủ ép 8 lần 50 ml `[tự tính]`.
 
 - **Có đáng không:** gom khoảng 600 ml Organic Waste mới bằng 1 Bottle of Saltpeter mua sẵn (trong gói 100 cr) `[tự tính]`. Có sẵn đồ lọc thì tận dụng, chưa có thì mua gói cho nhanh.
@@ -38,6 +38,6 @@ Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nế
 - **Đừng:** đổ vào bể cá, Organic Waste làm cá mất máu. Đừng đun tới 80 °C, Organic Waste sẽ phân hủy.
 - **Không muốn làm:** dọn phân đi, vì phủ từ 1/4 lồng thì chuột dễ bệnh. Cleaner Robot (250 cr, Retired Rat Rancher) tự dọn.
 
-**Đã thử trong game** `[game]`: khoảng 1.193 ml Organic Waste ra 298 ml Diêm Tiêu, đúng 1/4. Mineral giảm từ 56,2 xuống 26,4 ml, đúng 1/40. Men chỉ có 55,9 ml, thiếu một chút so với 59,6 ml, mà phản ứng vẫn chạy hết và men còn nguyên.
+**Đã thử trong game** `[game]`: khoảng 1.193 ml Organic Waste ra 298 ml Diêm Tiêu, đúng 1/4. Mineral giảm từ 56,2 xuống 26,4 ml, đúng 1/40. Men chỉ có 55,9 ml, thiếu một chút so với 59,6 ml, mà phản ứng vẫn chạy hết và men còn nguyên. Chiếu đèn xong, 221,62 ml vi khuẩn thành đúng chừng đó nước, 55,9 ml men biến mất.
 
 **Chưa rõ:** wiki không ghi phản ứng mất bao lâu, và Diêm Tiêu có lọt qua lõi lọc không.

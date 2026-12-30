@@ -239,17 +239,17 @@
         ["salt", "Diêm Tiêu (Saltpeter)", "ml, đọc trên máy đo sau khi ủ", 0, 50000, 331],
         ["water", "Nước", "ml", 0, 50000, 284],
         ["microbes", "Vi khuẩn / Vi sinh vật", "ml, đèn UV biến thành nước. Chiếu rồi thì để 0", 0, 50000, 245],
-        ["other", "Chất khác còn sót", "ml, không tính cặn, khoáng chất vì lõi lọc giữ lại. Sạch hết thì để 0", 0, 50000, 0],
+        ["other", "Chất khác còn sót", "ml, không tính cặn, khoáng chất (lõi lọc giữ) và men (chiếu đèn là mất)", 0, 50000, 0],
       ],
       out(v) {
         if (!v.salt) return "<p>Nhập số ml Saltpeter để tính.</p>";
         const r = dry(v);
         return `<p class="big"><strong>${r.nights ? `${num(r.nights)} đêm` : "Không cần"}</strong> Evaporator</p>
-          <ul><li><b>Khi nào lọc:</b> hết dòng Rác thải hữu cơ thì lọc ngay, không cần để thêm.</li>
-          <li><b>Thứ tự:</b> rót qua Water Pitcher gắn Water Filter, đổ lại vào chai, chiếu UV Lamp, rồi mới bỏ vào Evaporator.</li>
+          <ul><li><b>Khi nào làm:</b> hết dòng Rác thải hữu cơ thì làm ngay, không cần để thêm.</li>
+          <li><b>Thứ tự:</b> chiếu UV Lamp lên chai, rót qua Water Pitcher gắn Water Filter, rồi bỏ vào Evaporator.</li>
           <li><b>Làm bay:</b> ${num(r.wet)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
           <li><b>Còn lại:</b> ${num(r.left)} ml, trong đó ${num(r.purity)}% là Saltpeter.</li></ul>
-          <p class="dim">Wiki không ghi Saltpeter có lọt qua lõi lọc không, và men chết rồi thành gì. Hãy rót thử 100 ml trước rồi đo lại.</p>`;
+          <p class="dim">Wiki không ghi Saltpeter có lọt qua lõi lọc không. Hãy rót thử 100 ml trước rồi đo lại.</p>`;
       },
     },
     {

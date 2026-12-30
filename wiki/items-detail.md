@@ -467,7 +467,7 @@ src: -
 ## bottle-of-catalytic-culture
 - **Cách lấy:** mở Chemical Supplies (Common), mỗi gói 1 chai.
 - **Dùng để:** làm Saltpeter, 1 phần cho 20 phần Organic Waste. Men còn nguyên sau phản ứng.
-- **Lưu ý:** men chết từ 70 °C, và chết khi gặp chlorine hoặc UV Lamp.
+- **Lưu ý:** men chết từ 70 °C, và chết khi gặp chlorine hoặc UV Lamp. Chiếu đèn thì men mất hẳn, không để lại gì `[game]`.
 
 ## hydroponic-nutrient-tablet-bottle
 - **Cách lấy khác:** khởi đầu Hydroponic Farmer có sẵn 1 lọ.

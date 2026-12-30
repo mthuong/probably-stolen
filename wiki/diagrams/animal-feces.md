@@ -15,14 +15,14 @@
 > Để ở 20–40 °C, nhiệt độ phòng là được. Từ 70 °C men chết.
 
 ## xanh, bước: 3. Lọc sạch
+- uv-lamp | chiếu lên chai, Microbes thành nước
+->
 - water-pitcher | rót qua
 +
 - water-filter | giữ cặn, rót thử 100 ml trước
 ->
-- uv-lamp | Microbes thành nước
-->
 - evaporator | bay nước
-> Hết dòng Rác thải hữu cơ là lọc ngay. Chỉ chiếu đèn sau khi ủ xong, vì đèn giết cả men.
+> Hết dòng Rác thải hữu cơ mới chiếu đèn, vì đèn làm mất cả men.
 
 ## xanh, bước: 4. Thành phẩm
 - bottle-of-saltpeter | 1/4 lượng Organic Waste
