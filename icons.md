@@ -71,7 +71,7 @@ Hiện có 250 hình vật phẩm và 144 chân dung.
 | bottle-of-reducing-agent | Bottle of Reducing Agent | Chất Khử |
 | bottle-of-saltpeter | Bottle of Saltpeter |  |
 | bottle-of-sulfur | Bottle of Sulfur | Lưu huỳnh |
-| bottle-of-water-large | Bottle of Water (Large) |  |
+| bottle-of-water-large | Bottle of Water (Large) | Chai Nước Ngọt (Lớn) |
 | bottle-of-water-small | Bottle of Water (Small) |  |
 | bottle-printer | Bottle Printer |  |
 | box-cutter | Box Cutter |  |

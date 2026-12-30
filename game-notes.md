@@ -110,7 +110,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 
 **Phân Động Vật (Bãi Nhỏ) = Animal Feces (Small)** `[game]` tên Việt: 0 cr, wikily ghi không bán được (gamewith ghi Merchant có mua). Nên dọn khỏi Animal Cage: phân và xác chuột phủ từ 1/4 lồng thì tăng nguy cơ bệnh.
 - Tan ra Organic Waste + Microbes: nhỏ 10 + 4 ml, vừa 20 + 8 ml, lớn 40 + 16 ml. Xay bằng Blender `[game]`, ra thêm cặn không tan bằng 1/10 lượng Organic Waste.
-- Tên Việt trên AquaScan `[game]`: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Khoáng chất = Mineral, Cặn bẩn không tan = Insoluble Debris `[đoán]`, Nước Rãnh cống = Gutterflow `[đoán]`.
+- Tên Việt trên AquaScan `[game]`: Rác thải hữu cơ = Organic Waste, Vi khuẩn / Vi sinh vật = Microbes, Khoáng chất = Mineral, Cặn bẩn không tan = Insoluble Debris `[đoán]`, Nước Rãnh cống = Gutterflow `[đoán]`. Chai Nước Ngọt (Lớn) = Bottle of Water (Large), 2 L, không phải Soda `[game]`.
 - 40 Organic Waste + 1 Mineral + 2 Catalytic Culture ở 20–40 °C (phòng 26 °C) → 1/4 thành Saltpeter, còn lại là cặn. Mineral lấy từ Hydroponic Nutrient Tablet (5 cr, 15 ml). Sau đó lọc cặn bằng Water Filter, chiếu UV Lamp (giết cả men), bay nước bằng Evaporator `[đoán]`. Wiki không ghi thời gian, máy, thiếu men thì có chạy hết không, và Saltpeter có lọt lõi lọc không. Ví dụ chai 2 L có 1.323 ml Organic Waste, 15 ml Mineral `[game]`: thêm 2 viên và 66 ml men, ra khoảng 331 ml Saltpeter `[tự tính]`. Tính nhanh bằng `saltpeter()` trong `wiki/tools.js`.
 - Organic Waste phân hủy từ 80 °C, 1/3 thành Physical Contaminant. Microbes chết từ 70 °C.
 - Cleaner Robot (250 cr, Retired Rat Rancher) tự nhặt phân, không tốn điện. Gắn Electronic Parts (Common) để đốt phân.

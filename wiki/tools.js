@@ -82,7 +82,7 @@
         <li><b>Thể tích sau khi thêm:</b> ${num(r.total)} ml.</li>
         <li><b>Được:</b> khoảng ${num(r.out)} ml Saltpeter, bằng ${num(r.out / 150)} chai 150 ml. Thêm ${num(r.debris)} ml cặn phải lọc.</li></ul>
         ${r.total > 3000 ? `<p class="bad">Quá 3.000 ml, Water Pitcher cũng không chứa hết. Hãy chia ra nhiều bình.</p>`
-          : r.total > BIG ? `<p class="bad">Quá ${num(BIG)} ml, một chai lớn sẽ không đủ chỗ. Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia đôi ra 2 chai.</p>` : ""}`;
+          : r.total > BIG ? `<p class="bad">Quá ${num(BIG)} ml, Chai Nước Ngọt (Lớn) sẽ không đủ chỗ. Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia đôi ra 2 chai.</p>` : ""}`;
     },
   };
   const html = id => `<section id="tool"><h2>${TOOLS[id].title}</h2><div class="box"><div>${TOOLS[id].fields.map(([k, name, sub, min, max, v]) =>

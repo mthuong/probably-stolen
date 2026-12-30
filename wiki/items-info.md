@@ -61,7 +61,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | bottle-of-reducing-agent | Hóa chất và thuốc | Reducing Agent, Chất Khử | 3 | 1x2 | Chai 250 ml, nguyên liệu làm Nomore | - | không |
 | bottle-of-saltpeter | Hóa chất và thuốc | Saltpeter | 1 | 1x1 | Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted) | - | không |
 | bottle-of-sulfur | Hóa chất và thuốc | Lưu huỳnh | 3 | 1x2 | Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common) | - | không |
-| bottle-of-water-large | Nước | - | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
+| bottle-of-water-large | Nước | Chai Nước Ngọt (Lớn) | 9 | 2x4 | Chai 2 L | Spacer, Lower Level Citizen, Corporate Representative, Water Stockpiler, Supplier, Supply Runner, Ice Miner, Water Trader, Georgio, Scav, Sick Scav, Thirsty Spacer | không |
 | bottle-of-water-small | Nước | - | 4 | 1x3 | Chai nước cỡ nhỏ | Scav, Spacer, Thirsty Spacer | không |
 | bottle-printer | Máy | - | 100 | 2x3 | In chai nước ngay lập tức, 4 kJ cho chai nhỏ | Dr. Jackson | không |
 | box-cutter | Dụng cụ | - | 28 | 4x1 | Dao rọc giấy | Scav Addict, Scavenger, Eleanor | không |

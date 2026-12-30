@@ -7,6 +7,8 @@
 > Không gắn module thì hao 35%.
 
 ## xanh, bước: 2. Ủ
+- bottle-of-water-large | Organic Waste đã xay, chừa chỗ
++
 - hydroponic-nutrient-tablet | Mineral = Organic Waste ÷ 40
 +
 - bottle-of-catalytic-culture | men = Organic Waste ÷ 20

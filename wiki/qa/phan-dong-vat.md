@@ -2,7 +2,7 @@
 hoi: Phân Động Vật (phân chuột) xay ra thì dùng làm gì, thêm mỗi chất bao nhiêu?
 nhom: Trồng trọt và gen
 ngay: 2026-12-25
-hinh: animal-feces, animal-feces-small, animal-feces-large, blender, hydroponic-nutrient-tablet, bottle-of-catalytic-culture, water-pitcher, water-filter, uv-lamp, evaporator, bottle-of-saltpeter, gunpowder, gutterflow-press, water-purifier, cleaner-robot, chemical-supplies-common, npc/retired-rat-rancher
+hinh: animal-feces, animal-feces-small, animal-feces-large, blender, hydroponic-nutrient-tablet, bottle-of-catalytic-culture, bottle-of-water-large, water-pitcher, water-filter, uv-lamp, evaporator, bottle-of-saltpeter, gunpowder, gutterflow-press, water-purifier, cleaner-robot, chemical-supplies-common, npc/retired-rat-rancher
 sodo: animal-feces
 src: w:items/animal-feces, w:machines/blender, w:chemistry, w:items/bottle-of-saltpeter, w:items/hydroponic-nutrient-tablet, w:items/bottle-of-catalytic-culture, w:water-grades-and-purification/cleaning-tools, w:items/gutterflow-press, w:animal-husbandry/health, w:machines/cleaner-robot
 ---
@@ -26,7 +26,7 @@ Xay bằng Blender còn ra thêm ít cặn không tan `[game]`, và hao 35% nế
 
 **Các bước:**
 
-1. **Chừa chỗ:** chai 2 L đã đầy thì đổ sang Water Pitcher 3 L **chưa gắn lõi lọc**, hoặc chia đôi ra 2 chai, mỗi chai 1 viên và 33 ml men.
+1. **Chừa chỗ:** Chai Nước Ngọt (Lớn) 2 L đã đầy thì đổ sang Water Pitcher 3 L **chưa gắn lõi lọc**, hoặc chia đôi ra 2 chai, mỗi chai 1 viên và 33 ml men.
 2. **Thêm Mineral và men** theo bảng trên. Men không mất đi.
 3. **Để ở 20–40 °C.** Nhiệt độ phòng 26 °C là được, không cần đun. Từ 70 °C thì men chết.
 4. **Lọc cặn:** đợi hết Organic Waste rồi mới rót qua Water Pitcher có gắn Water Filter, vì lõi giữ cả Organic Waste. Mineral dư cũng bị giữ lại.
