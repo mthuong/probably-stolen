@@ -129,9 +129,9 @@
     const i = icon(n.id);
     return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;
   }
-  // Bảng có hình: hàng đầu là tên cột, ô "số; chú thích", * phía trước là ô nổi bật, - là không có.
+  // Bảng có hình: hàng đầu là tên cột, ô "số; chú thích; hình trong icons/module", * phía trước là ô nổi bật, - là không có.
   function gridHtml([head, ...rows]) {
-    const two = s => { const [a, b] = s.split(";"); return `<b>${esc(a.trim())}</b>${b ? `<span class="dim">${esc(b.trim())}</span>` : ""}`; };
+    const two = s => { const [a, b, p] = s.split(";"); return `${p ? `<span class="shapes">${p.trim().split(" ").map(x => `<img src="icons/module/${x}.webp" alt="">`).join("")}</span>` : ""}<b>${esc(a.trim())}</b>${b ? `<span class="dim">${esc(b.trim())}</span>` : ""}`; };
     const cell = (c, k) => { const best = c.startsWith("*"); return `<div role="cell" class="val${best ? " best" : ""}${c === "-" ? " no" : ""}"><small aria-hidden="true">${esc(head[k + 1].split(";")[0])}</small>${c === "-" ? '<span class="dim">không có</span>' : two(best ? c.slice(1) : c)}</div>`; };
     return `<div class="grid" role="table" style="--n:${head.length - 1}"><div class="head" role="row">${head.map(h => `<div role="columnheader">${two(h)}</div>`).join("")}</div>${rows.map(([id, ...cs]) => {
       const i = icon(id);

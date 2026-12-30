@@ -4,7 +4,7 @@ nhom: Máy và module
 ngay: 2026-12-24
 hinh: module-programmer, performance-module, overclock-module, efficiency-module, eco-module, quality-module, refinement-module, node-medium, npc/dr-jackson
 sodo: trait-module
-src: w:modules/random-effects, w:modules/random-modules, w:module-calculator, w:modules, w:items/module-programmer, w:items/efficiency-module
+src: https://gamewikistation.com/games/probably-stolen/tools/module-assembler/, w:modules/random-effects, w:modules/random-modules, w:modules, w:items/module-programmer, w:items/efficiency-module
 ---
 **Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.** Wiki chỉ ghi tác dụng, phần xếp hạng là `[tự tính]`.
 
@@ -23,13 +23,13 @@ src: w:modules/random-effects, w:modules/random-modules, w:module-calculator, w:
 - **Đỏ** là Performance Module và Overclock Module, **xanh** là Efficiency Module và Eco Module, **vàng** là Quality Module và Refinement Module.
 - **Ghép 2 trait:** đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.
 
-**Learning Algorithm học tối đa bao nhiêu:** xem bảng theo cỡ 3, 4, 5, 6 ô trong sơ đồ ở trên.
+**Learning Algorithm học tối đa bao nhiêu:** gấp đôi chỉ số gốc, xem bảng theo cỡ và hình dạng trong sơ đồ ở trên. Module chỉ có 3, 4 hoặc 5 ô, **không có 6 ô**.
 
 - **Mấy lần chạy thì đầy:** mỗi lần chạy +1, nên đúng bằng mức tối đa trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.
-- **5 ô lợi hơn 6 ô:** chỉ số như nhau mà tốn ít chỗ hơn.
-- **Thêm Top Mount hoặc Side Mount** được +20% nữa: Refinement Module 5 ô từ 62% lên khoảng 75% `[tự tính]`.
-- **Chỉ chỉ số dương mới học.** Wiki không ghi phần âm của Overclock, Eco, Refinement có đổi theo cỡ không.
-- **Số ô là `[đoán]`:** wiki chỉ ghi hệ số theo hình: C ×0,75; chuẩn 2×2, L và T ×1; S và H ×1,25. Mình coi C là 3 ô, S và H là 5 và 6 ô. Module của bạn ghi khác thì lấy chỉ số gốc trên tooltip nhân 2.
+- **Hình nào ở module nào:** Performance, Efficiency, Quality có hình vuông, L, T (4 ô) và góc (3 ô). Overclock, Eco, Refinement có hình vuông (4 ô), chữ P và chữ U (5 ô).
+- **Chọn theo chỗ trống:** tính trên mỗi ô thì các cỡ của cùng một loại gần như bằng nhau, nên lấy hình nào xếp vừa khay.
+- **Phần âm không phải học:** có đủ ngay từ đầu, và cũng nhân theo cỡ. Bản 5 ô: Overclock Module điện −55%, Eco Module tốc độ −20%, Refinement Module tốc độ −10% và điện −18%.
+- **Thêm Top Mount hoặc Side Mount** được +20% nữa: Refinement Module 5 ô từ 62% lên 74% `[tự tính]`.
 
 **Ghép và tránh**
 
@@ -38,4 +38,6 @@ src: w:modules/random-effects, w:modules/random-modules, w:module-calculator, w:
 - **Ưu tiên đổi trait cho module nâng cao** (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.
 - **Đừng dồn quá nhiều xanh:** mức điện thấp nhất là 1, qua 100% Efficiency là thừa.
 
-**Chưa rõ:** Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có `[đoán]`), và Top Mount với Side Mount có nằm chung một module được không. Wiki cũng không ghi "gấp đôi gốc" tính trước hay sau hệ số hình dạng; bảng trên tính sau.
+**Theo công cụ của gamewikistation** (trích từ file game): Premium nhân cả chỉ số âm, số lẻ thì bỏ phần thập phân. Top Mount và Side Mount không bị cấm đi chung một module. Wikily gọi hình P là "H-shaped", hình U là "S-shaped".
+
+**Chưa rõ:** Negative Feedback có nhân chỉ số âm của chính module không. Mô tả trong game chỉ nói chỉ số dương.

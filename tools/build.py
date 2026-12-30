@@ -191,6 +191,9 @@ def read_flow(p, items, npcs):
                 errors.append(f"diagrams/{p.name}:{n}: không có hình {row[0]}")
             if grid and len(row) != len(grid[0]):
                 errors.append(f"diagrams/{p.name}:{n}: hàng có {len(row)} ô, dòng đầu có {len(grid[0])}")
+            for pic in [x for c in row[1:] for x in (c.split(";") + ["", ""])[2].split()] if grid else []:
+                if not (ROOT / f"icons/module/{pic}.webp").exists():
+                    errors.append(f"diagrams/{p.name}:{n}: không có hình icons/module/{pic}.webp")
             grid.append(row)
         elif l.startswith("> "):
             out["lanes"][-1]["say"] += f"<p>{inline(l[2:])}</p>"

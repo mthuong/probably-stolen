@@ -72,7 +72,8 @@ a.node:hover,a.node:focus-visible{background:var(--card2);border-color:var(--gol
 .grid .row{padding:6px;background:var(--bg);border-radius:8px}
 .name{display:flex;gap:10px;align-items:center;color:var(--text);line-height:1.3;text-decoration:none}.name:hover,.name:focus-visible{color:var(--gold)}
 .val{padding:6px 4px;background:var(--card2);border-radius:6px;line-height:1.3;text-align:center}.val b{font-size:20px}.val small{display:none;color:var(--dim)}
-.val.best{box-shadow:inset 0 0 0 1px var(--green)}.val.best b{color:var(--green)}.val.no{background:none}
+.shapes{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;min-height:78px;margin-bottom:4px}.shapes img{image-rendering:pixelated;zoom:.75}
+.val.best{box-shadow:inset 0 0 0 1px var(--green)}.val.best b{color:var(--green)}.val.no{background:none}.grid .row .val{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end}.grid .row .val.no{justify-content:center}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:0 0 10px}
 .step{display:flex;flex-direction:column;align-items:stretch;margin:0;border-left-width:1px;border-top:6px solid var(--c)}
 .step .nodes{justify-content:center}.step .node{width:104px;padding:8px 2px}
@@ -97,7 +98,7 @@ a.node:hover,a.node:focus-visible{background:var(--card2);border-color:var(--gol
 .quote h3{margin:0 0 6px}.quote p{margin:6px 0;overflow-wrap:break-word}
 summary{cursor:pointer;color:var(--blue)}
 .src{font-size:14px;padding-left:20px}
-@media(max-width:600px){.grid .head{display:none}.grid .row{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}.grid .row>:first-child{grid-column:1/-1}.val small{display:block}.val b{font-size:17px}.val .dim{font-size:11px}}
+@media(max-width:600px){.grid .head{display:none}.grid .row{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}.grid .row>:first-child{grid-column:1/-1}.val small{display:block}.val b{font-size:17px}.shapes{gap:6px;min-height:56px}.shapes img{zoom:.5}.val .dim{font-size:11px}}
 @media(max-width:760px){.lane{display:flex;flex-direction:column;align-items:stretch}.nodes{justify-content:center}.node{width:112px}}
 @media(max-width:600px){h1{font-size:22px}nav{flex-wrap:nowrap;gap:0;justify-content:space-between;overflow-x:auto}nav a{padding:5px 4px;font-size:13px;white-space:nowrap}}
 /* Máy tính pha rượu */

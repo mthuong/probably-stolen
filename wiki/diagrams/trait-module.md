@@ -16,14 +16,14 @@
 > Nên ghép Premium + Negative Feedback. Máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.
 
 ## xanh: Learning Algorithm: học tối đa gấp đôi chỉ số gốc
-|  | 3 ô; ×0,75 | 4 ô; ×1 | 5 ô; ×1,25 | 6 ô; ×1,25 |
-| performance-module | +24%; gốc +12% | *+32%; gốc +16% | - | - |
-| overclock-module | - | +72%; gốc +36% | *+90%; gốc +45% | *+90%; gốc +45% |
-| efficiency-module | +24%; gốc +12% | *+32%; gốc +16% | - | - |
-| eco-module | - | +64%; gốc +32% | *+80%; gốc +40% | *+80%; gốc +40% |
-| quality-module | +12%; gốc +6% | *+16%; gốc +8% | - | - |
-| refinement-module | - | +50%; gốc +25% | *+62%; gốc +31% | *+62%; gốc +31% |
-> Bắt đầu từ 0, mỗi lần máy chạy +1, nên đầy sau số lần chạy bằng đúng con số đó. Mức tối đa là `[tự tính]`, hình nào mấy ô là `[đoán]`.
+|  | 3 ô; ×0,75, hình góc | 4 ô; ×1, vuông, L, T | 5 ô; ×1,25, chữ P, chữ U |
+| performance-module | +24%; gốc +12%; red-corner | *+32%; gốc +16%; red-square red-l red-t | - |
+| overclock-module | - | +72%; gốc +36%; red-adv-square | *+90%; gốc +45%; red-adv-p red-adv-u |
+| efficiency-module | +24%; gốc +12%; green-corner | *+32%; gốc +16%; green-square green-l green-t | - |
+| eco-module | - | +64%; gốc +32%; green-adv-square | *+80%; gốc +40%; green-adv-p green-adv-u |
+| quality-module | +12%; gốc +6%; yellow-corner | *+16%; gốc +8%; yellow-square yellow-l yellow-t | - |
+| refinement-module | - | +50%; gốc +25%; yellow-adv-square | *+62%; gốc +31%; yellow-adv-p yellow-adv-u |
+> Bắt đầu từ 0, mỗi lần máy chạy +1, nên đầy sau số lần chạy bằng đúng con số đó. Mức tối đa là `[tự tính]` theo quy tắc trích từ file game. Không có module 6 ô.
 
 ## đỏ: Trait nên tránh
 > Inferior: đổi ngay. Overcharged: sau 10 lần chạy chỉ còn 35% khả năng chưa hỏng `[tự tính]`. Degrading: tránh với module vàng, tạm với đỏ và xanh.

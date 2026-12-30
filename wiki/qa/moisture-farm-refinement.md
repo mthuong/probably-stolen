@@ -14,6 +14,6 @@ src: w:modules, w:machines/moisture-farm, w:items/refinement-module, w:items/mod
 | Sau 1 kit, 31 ô | 6 Refinement, 150 Quality | Pure |
 | Sau 2 kit, 35 ô | 6, xếp thoải mái | Pure |
 
-Vị trí ô bị chặn ở mức 26 ô là `[đoán]`.
+Lúc mới mua, khay bị chặn 4 góc và 5 ô hình dấu cộng ở giữa. Kit đầu mở phần giữa, kit thứ hai mở 4 góc (gamewikistation, games.gg).
 
 **Nhưng không đáng làm** `[tự tính]`: nước còn 442 ml mỗi đêm thay vì 850 ml, điện tăng từ 6 lên 11,4 kJ, thu khoảng 35 cr mỗi đêm. Neural Core thì ra khoảng 3,4 lít Pure mỗi đêm nhưng tốn 18–24 kJ, là hàng cấm và khó kiếm.
