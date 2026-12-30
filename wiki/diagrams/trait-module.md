@@ -15,6 +15,15 @@
 - refinement-module | +25%
 > Nên ghép Premium + Negative Feedback. Máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.
 
+## xanh: Learning Algorithm học tối đa, module 4 ô
+- performance-module | +32%
+- overclock-module | +72%
+- efficiency-module | +32%
+- eco-module | +64%
+- quality-module | +16%
+- refinement-module | +50%
+> Gấp đôi chỉ số gốc `[tự tính]`. Module 3 ô nhân 0,75; module 5 và 6 ô nhân 1,25.
+
 ## đỏ: Trait nên tránh
 > Inferior: đổi ngay. Overcharged: sau 10 lần chạy chỉ còn 35% khả năng chưa hỏng `[tự tính]`. Degrading: tránh với module vàng, tạm với đỏ và xanh.
 

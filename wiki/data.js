@@ -2204,6 +2204,14 @@ window.WIKI = {
      "label": "wikily.gg: random effects"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/modules/random-modules",
+     "label": "wikily.gg: random modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/module-calculator",
+     "label": "wikily.gg: module calculator"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/modules",
      "label": "wikily.gg: modules"
     },
@@ -2216,7 +2224,7 @@ window.WIKI = {
      "label": "wikily.gg: efficiency module"
     }
    ],
-   "html": "<p><strong>Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.</strong> Wiki chỉ ghi tác dụng, phần xếp hạng là <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Trait</th><th>Tác dụng</th><th>Đỏ</th><th>Xanh</th><th>Vàng</th></tr></thead><tbody><tr><td>Premium</td><td>chỉ số ×1,2</td><td>rất tốt</td><td>rất tốt</td><td>rất tốt</td></tr><tr><td>Learning Algorithm</td><td>từ 0, mỗi lần chạy +1, tối đa gấp đôi gốc</td><td>tốt</td><td>tốt</td><td>rất tốt</td></tr><tr><td>Negative Feedback</td><td>×1,25, nhận 25% chỉ số âm của module kề bên</td><td>tốt</td><td>tạm</td><td>rất tốt</td></tr><tr><td>Top Mount</td><td>+20% khi chạm mép trên khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Side Mount</td><td>+20% khi chạm mép trái khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Receiver</td><td>+10% mỗi Node kề bên</td><td>tạm</td><td>tạm</td><td>tạm</td></tr><tr><td>Degrading</td><td>×2, mỗi lần chạy trừ 1</td><td>tạm</td><td>tạm</td><td>tránh</td></tr><tr><td>Overcharged</td><td>×2, mỗi lần chạy 10% hỏng</td><td>tránh</td><td>tránh</td><td>tránh</td></tr><tr><td>Inferior</td><td>chỉ số ×0,8</td><td>tránh</td><td>tránh</td><td>tránh</td></tr></tbody></table></div>\n<ul><li><strong>Đỏ</strong> là Performance Module và Overclock Module, <strong>xanh</strong> là Efficiency Module và Eco Module, <strong>vàng</strong> là Quality Module và Refinement Module.</li><li><strong>Ghép 2 trait:</strong> đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</li><li><strong>Learning Algorithm hơn chỉ số gốc sau:</strong> Quality 8 lần chạy, Performance và Efficiency 16, Refinement 25, Eco 32, Overclock 36. Đạt gấp đôi sau số lần gấp đôi.</li><li><strong>Không đi cùng nhau:</strong> Learning Algorithm với Premium, Inferior, Negative Feedback, Degrading, Overcharged; Premium với Inferior.</li><li><strong>Vì sao vàng hợp Negative Feedback:</strong> không module nào trừ Quality. Xanh thì ngại đứng cạnh Overclock Module và Neural Core Module vì bị lây chỉ số tốn điện.</li><li><strong>Ưu tiên đổi trait cho module nâng cao</strong> (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.</li><li><strong>Đừng dồn quá nhiều xanh:</strong> mức điện thấp nhất là 1, qua 100% Efficiency là thừa.</li></ul>\n<p><strong>Chưa rõ:</strong> Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có <span class=\"tag tag-2\">đoán</span>), và Top Mount với Side Mount có nằm chung một module được không.</p>"
+   "html": "<p><strong>Premium tốt cho cả ba màu. Vàng còn hợp Negative Feedback và Learning Algorithm.</strong> Wiki chỉ ghi tác dụng, phần xếp hạng là <span class=\"tag tag-1\">tự tính</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Trait</th><th>Tác dụng</th><th>Đỏ</th><th>Xanh</th><th>Vàng</th></tr></thead><tbody><tr><td>Premium</td><td>chỉ số ×1,2</td><td>rất tốt</td><td>rất tốt</td><td>rất tốt</td></tr><tr><td>Learning Algorithm</td><td>từ 0, mỗi lần chạy +1, tối đa gấp đôi gốc</td><td>tốt</td><td>tốt</td><td>rất tốt</td></tr><tr><td>Negative Feedback</td><td>×1,25, nhận 25% chỉ số âm của module kề bên</td><td>tốt</td><td>tạm</td><td>rất tốt</td></tr><tr><td>Top Mount</td><td>+20% khi chạm mép trên khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Side Mount</td><td>+20% khi chạm mép trái khay</td><td>tốt</td><td>tốt</td><td>tốt</td></tr><tr><td>Receiver</td><td>+10% mỗi Node kề bên</td><td>tạm</td><td>tạm</td><td>tạm</td></tr><tr><td>Degrading</td><td>×2, mỗi lần chạy trừ 1</td><td>tạm</td><td>tạm</td><td>tránh</td></tr><tr><td>Overcharged</td><td>×2, mỗi lần chạy 10% hỏng</td><td>tránh</td><td>tránh</td><td>tránh</td></tr><tr><td>Inferior</td><td>chỉ số ×0,8</td><td>tránh</td><td>tránh</td><td>tránh</td></tr></tbody></table></div>\n<ul><li><strong>Đỏ</strong> là Performance Module và Overclock Module, <strong>xanh</strong> là Efficiency Module và Eco Module, <strong>vàng</strong> là Quality Module và Refinement Module.</li><li><strong>Ghép 2 trait:</strong> đỏ và xanh lấy Premium + Top Mount hoặc Side Mount. Vàng lấy Premium + Negative Feedback; máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</li></ul>\n<p><strong>Learning Algorithm học được tối đa bao nhiêu:</strong> gấp đôi chỉ số gốc của từng cỡ <span class=\"tag tag-1\">tự tính</span>. Cỡ nào ứng với hình nào là <span class=\"tag tag-2\">đoán</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Module</th><th>3 ô (×0,75)</th><th>4 ô (×1)</th><th>5 ô (×1,25)</th><th>6 ô (×1,25)</th></tr></thead><tbody><tr><td>Performance Module, tốc độ</td><td>+24%</td><td>+32%</td><td>không có</td><td>không có</td></tr><tr><td>Overclock Module, tốc độ</td><td>không có</td><td>+72%</td><td>+90%</td><td>+90%</td></tr><tr><td>Efficiency Module, tiết kiệm điện</td><td>+24%</td><td>+32%</td><td>không có</td><td>không có</td></tr><tr><td>Eco Module, tiết kiệm điện</td><td>không có</td><td>+64%</td><td>+80%</td><td>+80%</td></tr><tr><td>Quality Module, chất lượng</td><td>+12%</td><td>+16%</td><td>không có</td><td>không có</td></tr><tr><td>Refinement Module, chất lượng</td><td>không có</td><td>+50%</td><td>+62%</td><td>+62%</td></tr></tbody></table></div>\n<ul><li><strong>Mấy lần chạy thì đầy:</strong> mỗi lần chạy +1, nên đúng bằng con số trong bảng. Refinement Module 4 ô cần 50 lần. Từ nửa số đó trở đi là hơn module cùng cỡ không có trait.</li><li><strong>5 ô lợi hơn 6 ô:</strong> chỉ số như nhau mà tốn ít chỗ hơn.</li><li><strong>Thêm Top Mount hoặc Side Mount</strong> được +20% nữa: Refinement Module 5 ô từ 62% lên khoảng 75% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chỉ chỉ số dương mới học.</strong> Wiki không ghi phần âm của Overclock, Eco, Refinement có đổi theo cỡ không.</li><li><strong>Số ô là <span class=\"tag tag-2\">đoán</span>:</strong> wiki chỉ ghi hệ số theo hình: C ×0,75; chuẩn 2×2, L và T ×1; S và H ×1,25. Mình coi C là 3 ô, S và H là 5 và 6 ô. Module của bạn ghi khác thì lấy chỉ số gốc trên tooltip nhân 2.</li></ul>\n<p><strong>Ghép và tránh</strong></p>\n<ul><li><strong>Không đi cùng nhau:</strong> Learning Algorithm với Premium, Inferior, Negative Feedback, Degrading, Overcharged; Premium với Inferior.</li><li><strong>Vì sao vàng hợp Negative Feedback:</strong> không module nào trừ Quality. Xanh thì ngại đứng cạnh Overclock Module và Neural Core Module vì bị lây chỉ số tốn điện.</li><li><strong>Ưu tiên đổi trait cho module nâng cao</strong> (Overclock, Eco, Refinement), vì cùng 1 charge mà cộng được nhiều hơn.</li><li><strong>Đừng dồn quá nhiều xanh:</strong> mức điện thấp nhất là 1, qua 100% Efficiency là thừa.</li></ul>\n<p><strong>Chưa rõ:</strong> Premium, Negative Feedback có nhân luôn chỉ số âm của chính module không (chắc là có <span class=\"tag tag-2\">đoán</span>), và Top Mount với Side Mount có nằm chung một module được không. Wiki cũng không ghi \"gấp đôi gốc\" tính trước hay sau hệ số hình dạng; bảng trên tính sau.</p>"
   },
   {
    "id": "trung-ca",
@@ -7358,6 +7366,44 @@ window.WIKI = {
      "say": "<p>Nên ghép Premium + Negative Feedback. Máy chạy mỗi đêm thì Learning Algorithm + Top Mount hoặc Side Mount.</p>"
     },
     {
+     "color": "xanh",
+     "step": false,
+     "name": "Learning Algorithm học tối đa, module 4 ô",
+     "nodes": [
+      {
+       "id": "performance-module",
+       "sub": "+32%",
+       "label": ""
+      },
+      {
+       "id": "overclock-module",
+       "sub": "+72%",
+       "label": ""
+      },
+      {
+       "id": "efficiency-module",
+       "sub": "+32%",
+       "label": ""
+      },
+      {
+       "id": "eco-module",
+       "sub": "+64%",
+       "label": ""
+      },
+      {
+       "id": "quality-module",
+       "sub": "+16%",
+       "label": ""
+      },
+      {
+       "id": "refinement-module",
+       "sub": "+50%",
+       "label": ""
+      }
+     ],
+     "say": "<p>Gấp đôi chỉ số gốc <span class=\"tag tag-1\">tự tính</span>. Module 3 ô nhân 0,75; module 5 và 6 ô nhân 1,25.</p>"
+    },
+    {
      "color": "đỏ",
      "step": false,
      "name": "Trait nên tránh",
@@ -8115,7 +8161,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (wikily): Performance, Efficiency, Quality có hình chuẩn, L, T (chỉ số ×1) và C (×0,75); Overclock, Eco, Refinement có hình chuẩn (×1), S và H (×1,25). Wiki không ghi số ô: C = 3 ô, S và H = 5 và 6 ô là <span class=\"tag tag-2\">đoán</span>. Learning Algorithm tối đa = 2 × gốc × hệ số hình: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
