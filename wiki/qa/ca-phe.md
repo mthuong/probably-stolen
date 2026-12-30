@@ -14,14 +14,14 @@ src: w:chemistry, w:items/coffee-beans, w:plants/coffee, w:items/caffeine-pill, 
 4. **Làm khô** bằng Evaporator, 300 ml mỗi đêm. Cồn, nước và Lipobond còn tổng cộng tối đa 0,1 ml.
 5. **Ép** bằng Chem Finisher, 5 ml ra 1 viên.
 
-384 ml cà phê xay ra được gì, ép bằng Chem Finisher không module `[tự tính]`:
+Bấm vào từng bước trong sơ đồ để mở form tính cho số ml của bạn. 384 ml cà phê xay ra được gì, ép bằng Chem Finisher không module `[tự tính]`:
 
 | Lọc bỏ | Độ tinh khiết | Số viên | Tổng tiền |
 |---|---|---|---|
-| Không lọc | 48%, mất 45% giá | 73 | khoảng 400 cr |
+| Không lọc | 47%, mất 45% giá | 73 | khoảng 400 cr |
 | Cặn bẩn, chất béo, Plant Matter | 73%, đúng giá | 47 | khoảng 470 cr |
-| Thêm cả Protein | 87%, giá +40% | 40 | khoảng 560 cr |
-| Thêm cả Protein, gắn 1 Chemical Equipment Module | 93%, giá +85% | 40 | khoảng 740 cr |
+| Thêm cả Protein | 87%, giá +40% | 39 | khoảng 550 cr |
+| Thêm cả Protein, gắn 1 Chemical Equipment Module | 93%, giá +85% | 39 | khoảng 720 cr |
 
 - **Chất béo:** thêm Bottle of Lipobond Agent bằng 1/8 lượng chất béo **trước khi đun**, vì chất này bay hơi từ 55 °C. Mẻ 384 ml có 38 ml chất béo, cần khoảng 5 ml `[tự tính]`.
 - **Lọc:** đun xong thì rót qua Water Pitcher có gắn Water Filter. Cặn bẩn, chất béo và Plant Matter hết sạch, Caffeine và cồn còn nguyên `[game]`.
@@ -31,7 +31,7 @@ src: w:chemistry, w:items/coffee-beans, w:plants/coffee, w:items/caffeine-pill, 
 - **Muốn tốn ít cồn thì chia nhỏ cà phê:** cồn không bị tiêu hao, đo trước và sau đều là 161,70 ml `[game]`. Đổ cồn một lần, thêm từng phần cà phê, hết bã mới thêm phần tiếp. Mẻ 384 ml chia 4 lần chỉ cần 58 ml từ chai cồn thay vì 231 ml `[tự tính]`.
 - **Đừng đổ hết cà phê vào một ít cồn:** với Dream Cap, bài thử của allthings.how cho thấy thiếu cồn thì ra ít thuốc hơn và nhiều Plant Matter hơn. Cà phê có lẽ cũng vậy `[đoán]`.
 - **Mẻ vừa đẹp:** 1 Mini Alcohol Bottle đủ cho 416 ml cà phê vừa xay, Evaporator vẫn làm khô trong 1 đêm `[tự tính]`.
-- **Lời hay không:** 384 ml cà phê xay bán được khoảng 560 cr khi máy không có module, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn `[tự tính]`.
+- **Lời hay không:** 384 ml cà phê xay bán được khoảng 550 cr khi máy không có module, bằng 20 hạt. Dùng hơn 20 hạt để xay ra chừng đó thì bán hạt lời hơn `[tự tính]`.
 - **Trồng lời hơn:** 1 Coffee Beans trồng trong Hydroponic System 3 đêm ra 8 hạt, tức 224 cr `[tự tính]`.
 - **Kiểm tra bằng máy phân tích:** cồn phải bằng ít nhất 75% Coffee Bean Mush. Ví dụ 215 ml bã cần 161,3 ml cồn `[game]`.
 - **Biết khi nào đun xong:** dòng bã cà phê xay biến mất. 215 ml bã ra thêm 161 ml Caffeine và 54 ml Plant Matter, đúng 75% `[game]`. Đun thêm không ra thêm.

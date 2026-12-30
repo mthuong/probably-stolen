@@ -165,6 +165,7 @@ legend+.line{border-top:0}
 @media(max-width:700px){#tool .box{grid-template-columns:minmax(0,1fr)}}
 .pick{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:36px;padding:0;font:inherit;text-align:left;color:inherit;background:none;border:0;cursor:pointer}
 .pick small{flex:none;padding:2px 10px;font-size:12px;font-weight:400;color:var(--text);border:1px solid var(--line);border-radius:99px}
-.step:has(.pick){cursor:pointer}.step:has(.pick):hover{background:var(--card2)}
-.step.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.step.on .pick small{color:var(--bg);background:var(--gold);border-color:var(--gold)}
+.lane:has(.pick){cursor:pointer}.lane:has(.pick):hover{background:var(--card2)}
+.lane:not(.step) .pick{flex-wrap:wrap}
+.lane.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.lane.on .pick small{color:var(--bg);background:var(--gold);border-color:var(--gold)}
 #tool{scroll-margin:150px 0 12px}.flow #tool{margin:0 0 16px}.flow #tool h2{margin:14px 0 8px}

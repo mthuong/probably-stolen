@@ -14,7 +14,7 @@
     return {...r, total: ml + r.pour, room: Math.floor(r.bottles * BOTTLE * strength / 100 * 4 / 3 / (mush / 100) * parts + 1e-9)};
   }
   // 5 cồn : 1 bã nấm, được một nửa thành tinh chất. Tinh chất : Chất Khử : Lipobond = 4 : 4 : 1, khoảng 60% thành Nomore, 4 ml mỗi ống.
-  function nomore({mush, strength = 70, parts = 1, extract = 0}) {
+  function nomore({mush = 0, strength = 70, parts = 1, extract = 0}) {
     const e = extract || mush / 2, out = e * 0.6;
     return {...pourOf(mush / parts * 5, strength), extract: e, reducing: e, lipobond: e / 4, out, shots: Math.floor(out / 4 + 1e-9)};
   }
@@ -37,46 +37,157 @@
     const total = salt * 20 / 15;
     return {coal: salt * 3 / 15, plant: salt * 6 / 15, sulfur: salt * 2 / 15, total, presses: Math.floor(total / 50 + 1e-9)};
   }
-  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder}; return; }
+  // Cà phê vừa xay: 10% mỗi thứ Caffeine, Protein, chất béo, cặn và 4% nước. Đun thì 75% bã thành Caffeine. Lipobond bằng 1/8 chất béo.
+  const coffee = ({ml, mush = 56}) => ({mush: ml * mush / 100, part: ml / 10, water: ml * 0.04, lipobond: ml / 80, caff: ml / 10 + ml * mush / 100 * 0.75});
+  // Mỗi Dream Cap có 29,3 ml bã trước khi trừ phần Blender làm hao.
+  const caps = ({caps: n, mods = 0}) => n * 29.3 * (100 - LOSS[mods]) / 100;
+  // Chem Finisher thêm tạp chất tùy số module. Hàng khô còn lẫn tối đa 0,1 ml nước, cồn. Hạng quyết định giá.
+  const DIRT = [12, 6, 3, 1, 0], GRADE = [[99, 135], [90, 85], [80, 40], [60, 0], [45, -45], [30, -75], [0, -95]];
+  function press({main, other = 0, mods = 0, dose, price}) {
+    const total = main + other, purity = total ? main / (total + 0.1) * (100 - DIRT[mods]) : 0, bonus = GRADE.find(g => purity >= g[0])[1];
+    const count = Math.floor(total / dose + 1e-9), each = price * (100 + bonus) / 100;
+    return {count, left: total - count * dose, purity, bonus, each, money: count * each};
+  }
+  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder, coffee, caps, press}; return; }
 
   const num = n => n.toLocaleString("vi", {maximumFractionDigits: 1});
   const STRENGTH = ["strength", "Độ cồn", "%, Mini Alcohol Bottle là 70", 1, 100, 70];
   const bottles = r => `Cần <b>${r.bottles} chai</b> Mini Alcohol Bottle, tức ${r.packs} gói Chemical Supplies (Common).`;
   const tooBig = n => n > BIG ? `<p class="bad">Quá ${num(BIG)} ml, một chai lớn không chứa hết. Hãy chia ra nhiều chai.</p>` : "";
+  const BLENDER = ["mods", "Chemical Equipment Module", "số module gắn vào Blender, 0–4", 0, 4, 0];
+  const FINISHER = ["mods", "Chemical Equipment Module", "số module gắn vào Chem Finisher, 0–4", 0, 4, 0];
+  const PARTS = (what, n) => ["parts", "Chia làm mấy lần đun", `đổ cồn một lần, ${what} chia đều`, 1, 20, n];
+  const acid = n => n ? `<li><b>Bỏ Protein:</b> thêm từ từ ${num(n)} ml Acidic Solution, hết Protein thì dừng, rồi rót qua Water Filter lần nữa.</li>` : "";
+  const pressed = (r, unit, dose) => `<p class="big"><strong>${num(r.count)} ${unit}</strong>, khoảng ${num(Math.round(r.money))} cr</p>
+    <ul><li><b>Độ tinh khiết:</b> khoảng ${Math.floor(r.purity)}%, ${r.bonus ? `giá ${r.bonus > 0 ? "+" : "−"}${Math.abs(r.bonus)}%` : "đúng giá"}, tức ${num(r.each)} cr mỗi ${unit}.</li>
+    <li><b>Mỗi ${unit}:</b> ${dose} ml${r.left > 0.05 ? `, dư ${num(r.left)} ml` : ""}.</li></ul>`;
+  // Mỗi bước ứng với một ô có số thứ tự trong sơ đồ, đúng thứ tự. next() điền kết quả sang bước sau.
   const TOOLS = {
-    "ca-phe": {
-      title: "Tính lượng cồn cần đổ",
-      fields: [
-        ["ml", "Cà phê đã xay trong chai", "ml, đọc trên tooltip, trước khi đổ cồn", 0, 20000, 384],
-        ["mush", "Coffee Bean Mush chiếm", "%, cà phê vừa xay xong là 56", 1, 100, 56], STRENGTH,
-        ["parts", "Chia làm mấy lần đun", "đổ cồn một lần, cà phê chia đều", 1, 20, 1],
-      ],
-      out(v) {
-        if (!v.ml) return "<p>Nhập số ml cà phê đã xay để tính.</p>";
-        const r = alcohol(v);
-        return `<p class="big"><strong>${num(r.pour)} ml</strong> từ chai cồn</p>
-          <ul>${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.ml / v.parts)} ml cà phê. Hết bã mới đổ phần tiếp.</li>` : ""}<li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li>
-          <li>${bottles(r)} ${r.bottles} chai đủ cho tối đa ${num(r.room)} ml.</li>
-          <li>Đổ xong chai có ${num(r.total)} ml. Evaporator cần ít nhất ${r.nights} đêm để làm khô.</li></ul>${tooBig(r.total)}`;
+    "ca-phe": {start: 1, steps: [
+      {
+        title: "Bước 1. Xay: trong cà phê xay có gì",
+        next: v => ({ml: v.ml}),
+        fields: [
+          ["ml", "Cà phê đã xay trong chai", "ml, đọc trên tooltip", 0, 20000, 384],
+          ["beans", "Số hạt đã xay", "để so với bán hạt. Không nhớ thì để 0", 0, 9999, 0],
+        ],
+        out(v) {
+          if (!v.ml) return "<p>Nhập số ml cà phê đã xay để tính.</p>";
+          const c = coffee(v), r = press({main: c.caff, dose: 5, price: 10}), sell = v.beans * 28;
+          return `<p class="big"><strong>${num(c.mush)} ml</strong> bã cà phê</p>
+            <ul><li><b>Có sẵn:</b> ${num(c.part)} ml Caffeine, và cũng chừng đó Protein, chất béo, cặn.</li>
+            <li><b>Làm viên, lọc sạch hết:</b> khoảng ${num(r.count)} viên, ${num(Math.round(r.money))} cr khi máy không có module.</li>
+            ${sell ? `<li><b>Bán ${num(v.beans)} hạt chưa xay:</b> ${num(sell)} cr, ${sell > r.money ? "lời hơn làm viên" : "ít hơn làm viên"}. Mỗi hạt ra ${num(v.ml / v.beans)} ml.</li>` : ""}</ul>`;
+        },
       },
-    },
-    "nomore": {
-      title: "Tính công thức cân đo",
-      fields: [
-        ["mush", "Bã Nấm Mộng", "ml, đọc trên máy phân tích", 0, 20000, 114], STRENGTH,
-        ["parts", "Chia làm mấy lần đun", "đổ cồn một lần, bã nấm chia đều", 1, 20, 3],
-        ["extract", "Tinh chất đo được", "ml, sau khi làm khô. Để 0 thì tự ước tính", 0, 20000, 0],
-      ],
-      out(v) {
-        if (!v.mush && !v.extract) return "<p>Nhập số ml bã nấm hoặc tinh chất để tính.</p>";
-        const r = nomore(v), about = v.extract ? "" : "khoảng ";
-        return `<p class="big"><strong>${about}${num(r.shots)} ống</strong> Nomore Injector</p>
-          <ul>${v.mush ? `<li><b>Chiết xuất:</b> đổ ${num(r.pour)} ml từ chai cồn${v.parts > 1 ? ` một lần, rồi mỗi lần thêm ${num(v.mush / v.parts)} ml bã nấm` : ""}. ${bottles(r)}</li>
-          <li><b>Làm khô:</b> Evaporator ít nhất ${r.nights} đêm.</li>` : ""}
-          <li><b>Phản ứng:</b> ${about}${num(r.extract)} ml tinh chất + <b>${num(r.reducing)} ml</b> Reducing Agent + <b>${num(r.lipobond)} ml</b> Lipobond Agent.</li>
-          <li><b>Ép:</b> khoảng ${num(r.out)} ml Nomore, 4 ml mỗi ống.</li></ul>${tooBig(v.mush + r.pour)}`;
+      {
+        title: "Bước 2. Đun với cồn: đổ bao nhiêu",
+        next(v) { const c = coffee(v), r = alcohol(v); return {caff: c.caff, liquid: r.pour + c.water, protein: c.part}; },
+        fields: [
+          ["ml", "Cà phê đã xay trong chai", "ml, đọc trên tooltip, trước khi đổ cồn", 0, 20000, 384],
+          ["mush", "Coffee Bean Mush chiếm", "%, cà phê vừa xay xong là 56", 1, 100, 56], STRENGTH, PARTS("cà phê", 1),
+        ],
+        out(v) {
+          if (!v.ml) return "<p>Nhập số ml cà phê đã xay để tính.</p>";
+          const r = alcohol(v), c = coffee(v);
+          return `<p class="big"><strong>${num(r.pour)} ml</strong> từ chai cồn</p>
+            <ul><li><b>Trước khi đun:</b> thêm ${num(c.lipobond)} ml Lipobond Agent để làm vón chất béo.</li>
+            ${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.ml / v.parts)} ml cà phê. Hết bã mới đổ phần tiếp.</li>` : ""}<li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li>
+            <li>${bottles(r)} ${r.bottles} chai đủ cho tối đa ${num(r.room)} ml.</li>
+            <li><b>Đun xong:</b> chai có ${num(r.total)} ml, trong đó khoảng ${num(c.caff)} ml Caffeine.</li></ul>${tooBig(r.total)}`;
+        },
       },
-    },
+      {
+        title: "Bước 3. Làm khô: lọc gì, mấy đêm",
+        next: v => ({main: v.caff, other: v.protein + v.dirt}),
+        fields: [
+          ["caff", "Caffeine trong chai", "ml, đọc trên máy phân tích sau khi đun", 0, 20000, 199.7],
+          ["liquid", "Cồn và nước", "ml, cộng cả hai", 0, 20000, 246.4],
+          ["protein", "Protein còn lại", "ml, bỏ rồi thì để 0", 0, 20000, 38.4],
+          ["dirt", "Cặn, chất béo, Plant Matter còn lại", "ml, lọc rồi thì để 0", 0, 20000, 0],
+        ],
+        out(v) {
+          if (!v.caff) return "<p>Nhập số ml Caffeine để tính.</p>";
+          const n = up(v.liquid / DRY);
+          return `<p class="big"><strong>${n ? `${num(n)} đêm` : "Không cần"}</strong> Evaporator</p>
+            <ul><li><b>Lọc trước:</b> rót qua Water Pitcher gắn Water Filter để bỏ cặn, chất béo và Plant Matter.</li>${acid(v.protein)}
+            <li><b>Làm bay:</b> ${num(v.liquid)} ml cồn và nước, mỗi đêm tối đa ${DRY} ml. Còn tối đa 0,1 ml thì máy ép mới nhận.</li></ul>`;
+        },
+      },
+      {
+        title: "Bước 4. Ép viên: được bao nhiêu",
+        fields: [
+          ["main", "Caffeine đã khô", "ml", 0, 20000, 199.7],
+          ["other", "Chất khác còn sót", "ml, bỏ hết Protein rồi thì để 0", 0, 20000, 38.4], FINISHER,
+        ],
+        out: v => v.main ? pressed(press({...v, dose: 5, price: 10}), "viên", 5) : "<p>Nhập số ml Caffeine để tính.</p>",
+      },
+    ]},
+    "nomore": {start: 1, steps: [
+      {
+        title: "Bước 1. Xay nấm: được bao nhiêu bã",
+        next: v => ({mush: caps(v)}),
+        fields: [["caps", "Dream Cap", "số cây nấm", 0, 9999, 6], BLENDER],
+        out(v) {
+          if (!v.caps) return "<p>Nhập số cây nấm để tính.</p>";
+          const m = caps(v);
+          return `<p class="big">khoảng <strong>${num(m)} ml</strong> bã nấm</p>
+            <ul><li><b>Blender làm hao:</b> ${LOSS[v.mods]}%.</li>
+            <li><b>Cuối cùng được:</b> khoảng ${num(nomore({mush: m}).shots)} ống Nomore Injector.</li></ul>
+            <p class="dim">Các bài thử được 14–20 ml mỗi cây khi không gắn module. Đo lại trên máy phân tích rồi sửa ở bước 2.</p>`;
+        },
+      },
+      {
+        title: "Bước 2. Chiết xuất: đổ bao nhiêu cồn",
+        next(v) { const r = nomore(v); return {extract: r.extract, liquid: r.pour}; },
+        fields: [["mush", "Bã Nấm Mộng", "ml, đọc trên máy phân tích", 0, 20000, 114], STRENGTH, PARTS("bã nấm", 3)],
+        out(v) {
+          if (!v.mush) return "<p>Nhập số ml bã nấm để tính.</p>";
+          const r = nomore(v);
+          return `<p class="big"><strong>${num(r.pour)} ml</strong> từ chai cồn</p>
+            <ul>${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.mush / v.parts)} ml bã nấm. Hết bã mới đổ phần tiếp.</li>` : ""}
+            <li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li><li>${bottles(r)}</li>
+            <li><b>Giữ khoảng 45 °C.</b> Được khoảng ${num(r.extract)} ml tinh chất.</li></ul>${tooBig(v.mush + r.pour)}`;
+        },
+      },
+      {
+        title: "Bước 3. Lọc rồi làm khô: mấy đêm",
+        next: v => ({extract: v.extract}),
+        fields: [
+          ["extract", "Tinh chất trong chai", "ml, đọc trên máy phân tích", 0, 20000, 57],
+          ["liquid", "Cồn và nước", "ml, cộng cả hai", 0, 20000, 272],
+          ["protein", "Protein còn lại", "ml, không có thì để 0", 0, 20000, 0],
+        ],
+        out(v) {
+          if (!v.extract) return "<p>Nhập số ml tinh chất để tính.</p>";
+          const n = up(v.liquid / DRY);
+          return `<p class="big"><strong>${n ? `${num(n)} đêm` : "Không cần"}</strong> Evaporator</p>
+            <ul><li><b>Lọc trước:</b> rót qua Water Pitcher gắn Kotton Fabric, rồi gắn Water Filter.</li>${acid(v.protein)}
+            <li><b>Làm bay:</b> ${num(v.liquid)} ml cồn và nước, mỗi đêm tối đa ${DRY} ml.</li></ul>`;
+        },
+      },
+      {
+        title: "Bước 4. Phản ứng: thêm bao nhiêu",
+        next: v => ({main: nomore(v).out}),
+        fields: [["extract", "Tinh chất đã khô", "ml, đo lại sau bước 3", 0, 20000, 57]],
+        out(v) {
+          if (!v.extract) return "<p>Nhập số ml tinh chất để tính.</p>";
+          const r = nomore(v);
+          return `<p class="big"><strong>${num(r.reducing)} ml Reducing Agent + ${num(r.lipobond)} ml Lipobond Agent</strong></p>
+            <ul><li><b>Cần:</b> ${num(up(r.reducing / 250))} chai Reducing Agent 250 ml, ${num(up(r.lipobond / 150))} chai Lipobond Agent 150 ml.</li>
+            <li><b>Giữ khoảng 50 °C.</b> Từ 55 °C Lipobond bay hơi, từ 60 °C tinh chất hỏng.</li>
+            <li><b>Được:</b> khoảng ${num(r.out)} ml Nomore, bằng 60% tinh chất.</li></ul>`;
+        },
+      },
+      {
+        title: "Bước 5. Lọc lại, làm khô, ép",
+        fields: [
+          ["main", "Nomore đã khô", "ml, đo sau khi lọc lại và làm bay Lipobond", 0, 20000, 34.2],
+          ["other", "Chất khác còn sót", "ml, lọc sạch thì để 0", 0, 20000, 0], FINISHER,
+        ],
+        out: v => v.main ? pressed(press({...v, dose: 4, price: 50}), "ống", 4) : "<p>Nhập số ml Nomore để tính.</p>",
+      },
+    ]},
   };
   const brew = {
     title: "Bước 2. Ủ: tính lượng chất cần thêm",
@@ -101,7 +212,6 @@
         ${wrong}${over > 0 ? `<p class="bad">Tràn ${num(over)} ml. ${v.cap < 3000 && r.total <= 3000 ? "Đổ sang Water Pitcher 3 L chưa gắn lõi lọc, hoặc chia" : "Hãy chia"} đều ra ${up(r.total / v.cap)} bình rồi tính lại từng bình.</p>` : ""}`;
     },
   };
-  // Mỗi bước ứng với một ô "bước" trong sơ đồ, đúng thứ tự. next() điền kết quả sang bước sau.
   TOOLS["phan-dong-vat"] = {start: 1, steps: [
     {
       title: "Bước 1. Xay: được bao nhiêu rác hữu cơ",
@@ -110,7 +220,7 @@
         ["small", "Animal Feces (Small)", "bãi, chuột dưới 600 g", 0, 9999, 10],
         ["mid", "Animal Feces", "bãi, chuột 600 g đến dưới 1 kg", 0, 9999, 0],
         ["large", "Animal Feces (Large)", "bãi, chuột từ 1 kg", 0, 9999, 0],
-        ["mods", "Chemical Equipment Module", "số module gắn vào Blender, 0–4", 0, 4, 0],
+        BLENDER,
       ],
       out(v) {
         const r = grind(v);
@@ -154,15 +264,15 @@
       },
     },
   ]};
-  const WHOLE = ["parts", "small", "mid", "large", "mods"];  // ô chỉ nhận số nguyên
+  const WHOLE = ["parts", "small", "mid", "large", "mods", "beans", "caps"];  // ô chỉ nhận số nguyên
   const form = (t, v) => `<h2>${t.title}</h2><div class="box"><div>${t.fields.map(([k, name, sub, min, max]) =>
     `<label><span>${name}<small>${sub}</small></span><input type="number" inputmode="decimal" min="${min}" max="${max}" value="${v[k]}" data-k="${k}"></label>`).join("")}</div>
     <div class="answer res" aria-live="polite"></div></div>`;
   const html = () => '<section id="tool"></section>';
   function mount(main, id, decorate) {
-    const root = main.querySelector("#tool"), steps = TOOLS[id].steps || [TOOLS[id]];
+    const root = main.querySelector("#tool"), {steps, start} = TOOLS[id];
     const vals = steps.map(t => Object.fromEntries(t.fields.map(f => [f[0], f[5]]))), edited = steps.map(() => new Set());
-    let cur = TOOLS[id].start || 0;
+    let cur = start;
     const draw = () => {
       const res = root.querySelector(".res");
       res.innerHTML = steps[cur].out(vals[cur]) + (steps[cur].next ? '<p class="dim">Kết quả tự điền sang bước sau, trừ ô bạn đã tự sửa.</p>' : ""); decorate(res);
@@ -180,20 +290,20 @@
       if (WHOLE.includes(k)) vals[cur][k] = Math.floor(vals[cur][k]);
       carry(cur); draw();
     });
-    const cards = steps.length > 1 ? [...main.querySelectorAll(".flow .step")] : [];
+    // Các ô có số thứ tự trong sơ đồ, form mở ngay dưới ô được bấm (hoặc dưới cả hàng nếu các ô xếp cạnh nhau).
+    const cards = [...main.querySelectorAll(".flow .lane")].filter(c => /^\d+\. /.test(c.querySelector("h3").textContent));
+    if (cards.length !== steps.length) throw Error(`${id}: sơ đồ có ${cards.length} bước, form có ${steps.length}`);
     const pick = n => {
-      cur = n; root.innerHTML = form(steps[n], vals[n]); draw();
-      cards.forEach((c, i) => { c.classList.toggle("on", i === n); c.querySelector(".pick").setAttribute("aria-pressed", i === n); });
+      const c = cards[n]; cur = n; (c.closest(".steps") || c).after(root);
+      root.innerHTML = form(steps[n], vals[n]); draw();
+      cards.forEach((x, i) => { x.classList.toggle("on", i === n); x.querySelector(".pick").setAttribute("aria-pressed", i === n); });
     };
-    if (cards.length) {
-      cards[0].parentElement.after(root);
-      main.querySelector(".flow>.dim").append(" Bấm vào một bước để mở form tính của bước đó.");
-      cards.forEach((c, n) => {
-        const h = c.querySelector("h3"), b = Object.assign(document.createElement("button"), {type: "button", className: "pick"});
-        b.append(...h.childNodes, Object.assign(document.createElement("small"), {textContent: "Nhập số"})); h.append(b);
-        c.addEventListener("click", e => { if (e.target.closest("a")) return; pick(n); root.scrollIntoView({block: "nearest"}); });
-      });
-    }
+    main.querySelector(".flow>.dim").append(" Bấm vào một bước để mở form tính của bước đó.");
+    cards.forEach((c, n) => {
+      const h = c.querySelector("h3"), b = Object.assign(document.createElement("button"), {type: "button", className: "pick"});
+      b.append(...h.childNodes, Object.assign(document.createElement("small"), {textContent: "Nhập số"})); h.append(b);
+      c.addEventListener("click", e => { if (e.target.closest("a")) return; pick(n); root.scrollIntoView({block: "nearest"}); });
+    });
     pick(cur);
   }
   window.CALC = {has: id => Object.hasOwn(TOOLS, id), html, mount};

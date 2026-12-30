@@ -35,7 +35,7 @@
 - water-pitcher | đun xong thì rót qua
 +
 - water-filter | giữ cặn, chất béo, xác bã
-> Không lọc thì viên chỉ khoảng 48% tinh khiết, mất 45% giá `[tự tính]`. Lọc xong Caffeine và cồn còn nguyên `[game]`.
+> Không lọc thì viên chỉ khoảng 47% tinh khiết, mất 45% giá `[tự tính]`. Lọc xong Caffeine và cồn còn nguyên `[game]`.
 
 ## vàng: Rồi bỏ nốt Protein để được giá +40%
 - bottle-of-acidic-solution | bằng lượng Protein, mẻ 384 ml là 38 ml
