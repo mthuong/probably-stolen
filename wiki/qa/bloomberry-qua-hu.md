@@ -41,6 +41,15 @@ Cộng lại 4% mỗi công, một vụ 12 công mất khoảng 48%, chưa nhân
 
 **Lọc phải đủ 100 Quality** (ví dụ 4 Refinement Module). Water Purifier bỏ kim loại nặng và tạp chất hóa học sau cùng. Không gắn module thì máy dừng ở 99,01%, hai chất này còn khoảng 0,25% và 0,74%, vẫn hại cây `[tự tính]`. Bình 5 L này lọc khoảng 6 đêm `[tự tính]`.
 
+**Bình 5 L hay 2 L đều được.** Cây tính theo phần trăm tạp chất, không theo số lít. Không nguồn nào ghi bình, máy hay cây tự sinh kim loại nặng, nên nhiều khả năng nó có sẵn trong nước đổ vào `[đoán]`.
+
+| Bình | Dùng được `[tự tính]` | Lọc từ 95,9% lên 99,91% `[tự tính]` |
+|---|---|---|
+| 2 L | 20 đêm | khoảng 3 đêm |
+| 5 L | 50 đêm | khoảng 6 đêm |
+
+Nguồn không ghi cây uống nước không hay uống luôn tạp chất và khoáng. Nếu chỉ uống nước thì bình càng cạn càng đậm, nên lâu lâu đo lại.
+
 **Mất bao nhiêu sức khỏe:** tính theo từng công, một vụ sau của BloomBerry là 12 công.
 
 | Nước | Mỗi công | Mỗi vụ 12 công `[tự tính]` |
