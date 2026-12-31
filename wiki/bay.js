@@ -283,7 +283,7 @@
         ${check("psu", "Commercial Grade Power Supply Unit", "chỉ bật khi đã mua nâng cấp này, mỗi chỗ chạm được 4 kJ")}${check("diag", "Tính cả chạm chéo góc", "wiki không nói rõ, bật nếu trong game thấy có sạc")}${check("extra", "Lấp kín được thêm Recharger", "sạc nhiều hơn ở chỗ hẹp, nhưng phải tự lấy pin ra thay cho máy")}</div>
         <div class="side"><div id="bay-out" aria-live="polite">${result(c)}</div>
         <div class="palette">${palette()}</div></div></div>
-      <p class="dim">Mỗi PowerBloc cho từng pin và từng máy đặt kề 2 kJ, nhiều cục cộng dồn. Cần trả tiền điện và đêm đó không mất điện. Bể cá có lươn điện thì bấm vào bể để khai số con: mỗi con trưởng thành sạc 3 kJ cho bể và từng món đặt cạnh, trang tính là không chia ra. Trang tính như thể pin nào cũng còn chỗ chứa.</p>
+      <p class="dim">Mỗi PowerBloc cho từng pin và từng máy đặt kề 2 kJ, nhiều cục cộng dồn. Cần trả tiền điện và đêm đó không mất điện. Bể cá có lươn điện thì bấm vào bể để khai số con: mỗi con trưởng thành sạc 3 kJ cho bể và từng món đặt cạnh, không chia ra. Trang tính như thể pin nào cũng còn chỗ chứa.</p>
       <h2>Nguồn</h2><ul class="src"><li><a href="https://wikily.gg/probably-stolen/machines/powerbloc" rel="noopener">wikily: PowerBloc</a></li><li><a href="https://wikily.gg/probably-stolen/machines/recharger" rel="noopener">wikily: Recharger</a></li><li><a href="https://wikily.gg/probably-stolen/aquaculture/sturgeon-and-eels" rel="noopener">wikily: lươn điện</a></li><li><a href="https://wikily.gg/probably-stolen/storage-bays" rel="noopener">wikily: cỡ các khoang</a></li><li><a href="#/hoi/xep-sac-pin">Bài: xếp PowerBloc và pin thế nào cho nhiều điện nhất</a></li></ul></div>`;
   }
 

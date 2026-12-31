@@ -604,7 +604,7 @@ src: w:wine
 
 ## electric-eel
 - **Cách lấy:** mua của Retired Aquafarmer khi có Aquaculture II, 100 cr, 0 ngày tuổi. Không sinh sản.
-- **Dùng để:** sạc pin cho bể và các máy cạnh bể, kể cả khi mất điện. Mổ ra 2 Eel Fillet, 1 Small Eel Fillet và ít thịt vụn.
+- **Dùng để:** sạc pin cho bể, các máy và pin rời cạnh bể, mỗi món nhận đủ, kể cả khi mất điện. Mổ ra 2 Eel Fillet, 1 Small Eel Fillet và ít thịt vụn.
 - **Lưu ý:** đói ở mức 0 thì không sạc. Con non 1 kJ mỗi đêm, choai 2 kJ, trưởng thành 3 kJ.
 
 ## tilapia-fry

@@ -54,7 +54,9 @@ Chỉ nên gom riêng khi phần lớn máy nghỉ nhiều đêm: pin trong máy
 | Bỏ cả Recharger và Bottle Printer, thành 4 PowerBloc | 40 kJ |
 | Bỏ Bottle Printer, đặt Recharger thứ hai vào đó | **48 kJ** |
 
-**Bể cá có lươn điện là nguồn sạc mạnh nhất, hãy đặt nó giữa khoang.** Mỗi Electric Eel trưởng thành sạc 3 kJ mỗi đêm cho bể và mọi pin, máy đặt cạnh bể, mất điện vẫn sạc. Bể 2 con thì được 6 kJ `[game]`, gấp 3 PowerBloc ở mỗi chỗ chạm. Khoang mẫu có bể 2 lươn, 2 PowerBloc, 7 pin `[tự tính]`:
+**Bể cá có lươn điện là nguồn sạc mạnh nhất, hãy đặt nó giữa khoang.** Mỗi Electric Eel trưởng thành sạc 3 kJ mỗi đêm cho bể và mọi pin, máy đặt cạnh bể, mất điện vẫn sạc. Bể 2 con thì mỗi món nhận đủ 6 kJ, không chia ra: thử một đêm, cả 4 pin rời cạnh bể đều tăng đúng 6 `[game]`. Mỗi chỗ chạm gấp 3 PowerBloc, và bể 4×3 có tới 14 chỗ kề, nên tối đa 84 kJ, bằng hơn 5 PowerBloc `[tự tính]`.
+
+Khoang mẫu có bể 2 lươn, 2 PowerBloc, 7 pin `[tự tính]`:
 
 | Cách xếp | Tổng mỗi đêm |
 |---|---|
@@ -64,7 +66,6 @@ Chỉ nên gom riêng khi phần lớn máy nghỉ nhiều đêm: pin trong máy
 
 - Đừng cho PowerBloc kề bể lươn: bể chỉ dùng 5 kJ, lươn đã đủ, phần của PowerBloc bị phí.
 - Lươn bị đói thì không sạc.
-- Wiki ghi "mọi pin cạnh bể" nhưng không nói rõ mỗi món có nhận đủ 6 kJ hay phải chia ra. Bảng trên tính là nhận đủ `[đoán]`.
 
 **Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 

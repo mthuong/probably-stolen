@@ -105,7 +105,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | eel | Trồng trọt và chăn nuôi | Lươn | - | 3x2 | Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước | Retired Aquafarmer | - |
 | eel-fillet | Trồng trọt và chăn nuôi | Phi lê lươn | 136 | - | Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel | - | - |
 | efficiency-module | Module và nâng cấp máy | - | 70 | 2x2 | Tiết kiệm điện +16%, không giảm tốc độ hay chất lượng | Dr. Jackson | không |
-| electric-eel | Trồng trọt và chăn nuôi | Lươn điện | 100 | 3x2 | Lươn sạc pin của bể và máy cạnh bể, con trưởng thành 3 kJ mỗi đêm. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36. Cần 1.200 ml nước | Retired Aquafarmer | - |
+| electric-eel | Trồng trọt và chăn nuôi | Lươn điện | 100 | 3x2 | Lươn sạc bể, máy và pin cạnh bể, con trưởng thành cho mỗi món 3 kJ mỗi đêm. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36. Cần 1.200 ml nước | Retired Aquafarmer | - |
 | electronic-parts-common | Kim loại, phế liệu, đồ in 3D | - | 33 | 3x2 | Nâng cấp hoặc sửa nhiều loại máy | Junker, Scav, Salvage Ship Pilot, Revolution Raider, Lower Level Trader, Thief, Eleanor, Scavenger | không |
 | empty-beer-bottle | Kim loại, phế liệu, đồ in 3D | - | 5 | 1x4 | Vỏ chai bia rỗng, uống Red Imp Beer cũng để lại 1 cái | Eleanor | không |
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
