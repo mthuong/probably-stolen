@@ -22,7 +22,7 @@
 - heating-plate | 130–150 °C
 ->
 - ? Than (Charcoal) | bằng nửa tinh bột và đường
-> Rẻ, dễ mua, nhưng nhiều nước nên tốn đêm làm khô.
+> Mỗi quả ra 45 ml tinh bột và đường, tức 22,5 ml than, cùng 196 ml nước `[game]`. Rẻ, dễ mua, nhưng tốn đêm làm khô.
 
 ## vàng: Dream Cap
 - dream-cap | 23 cr, hàng cấm

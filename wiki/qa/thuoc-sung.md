@@ -20,12 +20,13 @@ src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:items/gunpowder, w:manu
 1. **Mua đồ.** Cần nâng cấp Retired Chemist (1.000 cr) hoặc nghề Chemist mới mua bán được hóa chất.
 2. **Xay.** Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.
    - Dream Cap cũng được: bã nấm thành Plant Matter từ 50 °C, nên đun trước rồi mới làm khô. Wiki không ghi được bao nhiêu phần và có cần cồn không.
-   - **Cần mấy cái:** số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Xay thử 1 cái vào bình rỗng rồi đo, form ở bước 2 tính tiếp cho bạn.
+   - **Cần mấy cái:** số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Form ở bước 2 tính sẵn cho bạn.
+   - **Mỗi Nutrifruit** ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất `[game]`. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả `[tự tính]`. Số này có thể đổi theo số module gắn trên Blender.
    - Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.
    - Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.
 3. **Làm khô.** Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.
 4. **Nung thành than.** Đặt bình khô lên Heating Plate gắn **2 Chemical Equipment Module**, chỉnh khoảng 140 °C. Than hình thành từ 130 °C, thể tích còn một nửa. Có than rồi thì tắt bếp.
-5. **Trộn.** Đổ 150 ml Saltpeter, 30 ml Than và 20 ml Lưu huỳnh vào một bình. Không đun, không lọc. Pipette đong được lượng nhỏ tới 0,05 ml.
+5. **Trộn.** Than từ Nutrifruit còn lẫn Protein và khoáng chất, nên đổ theo công thức: ml than cần ÷ % than trên máy đo. Đổ 150 ml Saltpeter, 30 ml Than và 20 ml Lưu huỳnh vào một bình. Không đun, không lọc. Pipette đong được lượng nhỏ tới 0,05 ml.
 6. **Ép.** Bỏ bình vào Chem Finisher, chọn Gunpowder. Mỗi lần dùng 50 ml, nên ép được 4 lần, mỗi lần ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.
 
 **Hay hỏng ở đâu**
@@ -37,7 +38,7 @@ src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:items/gunpowder, w:manu
 **Có lời không:** một mẻ ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất. 2 Chemical Equipment Module tốn thêm 500 cr, nên khoảng 3 mẻ mới hoàn vốn riêng phần module `[tự tính]`.
 
 **Chưa rõ**
-- Wiki không ghi mỗi Meal Cap hay Nutrifruit xay ra bao nhiêu ml. Phải xay thử 1 cái rồi đo. Dream Cap thì wiki ghi 29,3 ml bã.
+- Wiki không ghi mỗi Meal Cap xay ra bao nhiêu ml. Phải xay thử 1 cây rồi đo. Dream Cap thì wiki ghi 29,3 ml bã.
 - Wiki không ghi nung mất bao lâu, chỉ ghi chất lỏng phản ứng thêm 6 phút khi qua đêm.
 - Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.
 

@@ -38,7 +38,7 @@
     const total = salt * 20 / 15;
     return {coal: salt * 3 / 15, plant: salt * 6 / 15, sulfur: salt * 2 / 15, total, presses: Math.floor(total / 50 + 1e-9)};
   }
-  // Số quả hoặc cây nấm cần xay để đủ than. Không nguồn nào ghi ml mỗi quả, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
+  // Số quả hoặc cây nấm cần xay để đủ than. Đo trong game: 1 Nutrifruit ra 43,32 tinh bột, 1,67 đường, 196,37 nước. Meal Cap thì chưa ai ghi, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
   function fruits({coal, tries = 1, starch, water = 0}) {
     const each = starch / tries, count = up(coal * 2 / each);
     return {each, count, more: Math.max(0, count - tries), starch: count * each, water: count * water / tries, coal: count * each / 2};
@@ -303,13 +303,14 @@
       fields: [
         ["coal", "Than cần có", "ml, lấy từ bước 1", 0, 50000, 59.6],
         ["tries", "Số quả hoặc cây nấm đã xay thử", "chỉ một loại, xay vào bình rỗng", 1, 9999, 1],
-        ["starch", "Phần nung được, đọc trên máy đo", "ml. Nutrifruit: tinh bột + đường. Meal Cap: Plant Matter. Dream Cap: Plant Matter sau khi đun", 0, 50000, 0],
-        ["water", "Nước đo được", "ml, để tính số đêm làm khô", 0, 50000, 0],
+        ["starch", "Phần nung được, đọc trên máy đo", "ml. Nutrifruit: tinh bột + đường. Meal Cap: Plant Matter. Dream Cap: Plant Matter sau khi đun. Số có sẵn là 1 quả Nutrifruit đã đo", 0, 50000, 45],
+        ["water", "Nước đo được", "ml, để tính số đêm làm khô", 0, 50000, 196.4],
       ],
       out(v) {
         if (!v.coal) return "<p>Nhập số ml than cần có để tính.</p>";
         if (!v.starch) return `<p class="big">Cần <strong>${num(v.coal * 2)} ml</strong> Plant Matter, hoặc tinh bột và đường</p>
-          <ul><li><b>Nutrifruit, Meal Cap:</b> xay thử 1 cái vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái. Wiki không ghi mỗi cái ra bao nhiêu.</li>
+          <ul><li><b>Nutrifruit:</b> mỗi quả khoảng 45 ml, đo trong game.</li>
+          <li><b>Meal Cap:</b> xay thử 1 cây vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái.</li>
           <li><b>Dream Cap:</b> ước tính ${num(up(v.coal * 2 / caps({caps: 1})))} cây khi Blender không có module, nếu bã thành Plant Matter hết.</li></ul>`;
         const r = fruits(v);
         return `<p class="big"><strong>${num(r.count)} quả hoặc cây</strong>${r.more ? `, xay thêm ${num(r.more)} nữa` : ", đã đủ"}</p>
@@ -323,9 +324,9 @@
       title: "Bước 3. Làm khô: mấy đêm",
       next: v => ({starch: v.starch, ...keep(v)}),
       fields: [
-        ["water", "Nước", "ml, đọc trên máy đo", 0, 50000, 0],
-        ["starch", "Tinh bột, đường, Plant Matter", "ml, cộng lại", 0, 50000, 119.2],
-        ["protein", "Protein", "ml, không muốn bỏ thì để 0", 0, 50000, 0],
+        ["water", "Nước", "ml, đọc trên máy đo", 0, 50000, 589.2],
+        ["starch", "Tinh bột, đường, Plant Matter", "ml, cộng lại", 0, 50000, 135],
+        ["protein", "Protein", "ml, mỗi quả Nutrifruit có 5. Không muốn bỏ thì để 0", 0, 50000, 0],
       ],
       out(v) {
         const n = up(v.water / DRY);
@@ -338,7 +339,7 @@
     {
       title: "Bước 4. Nung: ra bao nhiêu than",
       next: v => ({coal: v.starch / 2, ...keep(v)}),
-      fields: [["starch", "Tinh bột, đường, Plant Matter đã khô", "ml, cộng lại", 0, 50000, 119.2]],
+      fields: [["starch", "Tinh bột, đường, Plant Matter đã khô", "ml, cộng lại", 0, 50000, 135]],
       out: v => v.starch ? `<p class="big"><strong>${num(v.starch / 2)} ml</strong> than</p>
         <ul><li><b>Thiết lập Heating Plate:</b> gắn 2 Chemical Equipment Module, đặt 140 °C.</li>
         <li><b>Đủ cho:</b> ${num(v.starch / 2 * 5)} ml Saltpeter.</li></ul>` : "<p>Nhập số ml đã khô để tính.</p>",
@@ -348,7 +349,7 @@
       next: v => ({total: blend(v).total}),
       fields: [
         ["salt", "Diêm Tiêu (Saltpeter)", "ml đang có", 0, 50000, 298.1],
-        ["coal", "Than", "ml đang có", 0, 50000, 59.6],
+        ["coal", "Than", "ml đang có", 0, 50000, 67.5],
         ["sulfur", "Lưu huỳnh", "ml đang có, 1 chai là 250", 0, 50000, 250],
       ],
       out(v) {
@@ -357,13 +358,14 @@
         const left = [["Saltpeter", v.salt - r.salt], ["than", v.coal - r.coal], ["lưu huỳnh", v.sulfur - r.sulfur]].filter(x => x[1] > 0.1);
         return `<p class="big"><strong>${num(r.salt)} ml Saltpeter + ${num(r.coal)} ml than + ${num(r.sulfur)} ml lưu huỳnh</strong></p>
           <ul><li><b>Được:</b> ${num(r.total)} ml.</li>
-          ${left.length ? `<li><b>Để lại, đừng đổ hết:</b> ${left.map(x => `${num(x[1])} ml ${x[0]}`).join(", ")}.</li>` : ""}</ul>`;
+          ${left.length ? `<li><b>Để lại, đừng đổ hết:</b> ${left.map(x => `${num(x[1])} ml ${x[0]}`).join(", ")}.</li>` : ""}
+          <li><b>Than còn lẫn tạp chất:</b> số ml phải đổ = ${num(r.coal)} ÷ % than trên máy đo. Ví dụ bình 72% than thì đổ ${num(r.coal / 0.72)} ml.</li></ul>`;
       },
     },
     {
       title: "Bước 6. Ép: được mấy lần",
       fields: [
-        ["total", "Hỗn hợp ba chất", "ml, không tính tạp chất", 0, 50000, 397.3],
+        ["total", "Hỗn hợp ba chất", "ml, không tính tạp chất", 0, 50000, 397.5],
         ["other", "Tạp chất còn lẫn", "ml, cộng mọi chất khác", 0, 50000, 3.8],
       ],
       out(v) {

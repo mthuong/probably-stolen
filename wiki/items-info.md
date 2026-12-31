@@ -187,7 +187,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | nightmare-cap | Trồng trọt và chăn nuôi | Nấm ảo mộng cực độc | 26 | 1x2 | Nấm độc, nguyên liệu Nightmare Dust | Shady Farmer | có |
 | node-medium | Module và nâng cấp máy | - | 50 | 1x2 | Khung gắn thêm, tăng chỉ số module kề bên | Dr. Jackson | không |
 | nomore-injector | Hóa chất và thuốc | Ống Tiêm Nomore | 50 | 4x1 | Thuốc giảm đau không gây nghiện, hoãn cơn nghiện. Ép từ 4 ml Nomore khô bằng Chem Finisher | - | không |
-| nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal, chủ yếu là nước và tinh bột | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |
+| nutrifruit | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal. Xay ra khoảng 250 ml, trong đó 45 ml tinh bột và đường | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |
 | nutrifruit-hydroponic-module | Module và nâng cấp máy | - | 150 | 1x4 | +1 Nutrifruit mỗi vụ. Máy chậm 10%, điện +10% | Retired Farmer, Dr. Jackson | không |
 | nutrifruit-seed | Trồng trọt và chăn nuôi | Hạt Nutrifruit, hạt Nutrifruit | 40 | 1x1 | Gen vô sinh nên gần như không trả lại hạt | - | không |
 | outlet-hopper | Máy | Phễu xả | - | 2x2 | Nhận đồ từ mọi Intake Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn | Dr. Jackson | không |

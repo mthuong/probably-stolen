@@ -15,7 +15,7 @@ hoặc
 - dream-cap | ra bã, phải đun từ 50 °C
 ->
 - blender | gắn 1 bình chứa
-> Số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Xay thử 1 cái rồi đo.
+> Số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Mỗi Nutrifruit khoảng 45 ml `[game]`, 150 ml Saltpeter cần 2 quả. Nấm thì xay thử 1 cây rồi đo.
 
 ## lam: 3. Làm khô
 - evaporator | bỏ bình vào, qua 1 đêm
