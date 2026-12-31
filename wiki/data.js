@@ -2307,7 +2307,8 @@ window.WIKI = {
     "npc/retired-gunsmith"
    ],
    "dia": [
-    "gunpowder"
+    "gunpowder",
+    "than"
    ],
    "diaNote": "",
    "src": [
@@ -7829,6 +7830,151 @@ window.WIKI = {
      ],
      "grid": [],
      "say": "<p>Sậy Nước lọc 28% mỗi đêm dù bồn to hay nhỏ. Bồn lớn chỉ cho nhiều nước hơn mỗi mẻ.</p>"
+    }
+   ]
+  },
+  "than": {
+   "title": "Làm than: Meal Cap là dễ nhất",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Meal Cap",
+     "nodes": [
+      {
+       "id": "meal-cap",
+       "sub": "19 cr, tự trồng",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blender",
+       "sub": "ra thẳng Plant Matter",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "nếu còn nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "130–150 °C",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Than (Charcoal)",
+       "sub": "bằng nửa thể tích",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Không phải đun thêm bước nào trước khi nung.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Nutrifruit",
+     "nodes": [
+      {
+       "id": "nutrifruit",
+       "sub": "12 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blender",
+       "sub": "ra nước và tinh bột",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "làm khô hẳn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "130–150 °C",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Than (Charcoal)",
+       "sub": "bằng nửa tinh bột và đường",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Rẻ, dễ mua, nhưng nhiều nước nên tốn đêm làm khô.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Dream Cap",
+     "nodes": [
+      {
+       "id": "dream-cap",
+       "sub": "23 cr, hàng cấm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "blender",
+       "sub": "ra bã nấm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "từ 50 °C, bã thành Plant Matter",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "nếu còn nước",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "heating-plate",
+       "sub": "130–150 °C",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "? Than (Charcoal)",
+       "sub": "bằng nửa Plant Matter",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Wiki không ghi bã thành Plant Matter được bao nhiêu phần, nên thử 1 cây trước.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Heating Plate phải chỉnh được nhiệt",
+     "nodes": [
+      {
+       "id": "heating-plate",
+       "sub": "",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "chemical-equipment-module",
+       "sub": "gắn đúng 2 cái",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Đặt 140 °C. Quá 150 °C thì than cháy, còn nước thì không ra than.</p>"
     }
    ]
   },
