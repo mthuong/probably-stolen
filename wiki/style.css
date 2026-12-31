@@ -180,6 +180,9 @@ legend+.line{border-top:0}
 .lane.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.lane.on .pick small{color:var(--bg);background:var(--gold);border-color:var(--gold)}
 #tool{scroll-margin:150px 0 12px}.flow #tool{margin:0 0 16px}.flow #tool h2{margin:14px 0 8px}
 /* Xếp thử khoang đặt máy */
+.moved::after{content:"";position:absolute;inset:3px;border:2px dashed var(--text);border-radius:4px;pointer-events:none}
+.chip.main{border-color:var(--gold);color:var(--gold)!important}
+.found{margin-top:10px;padding:10px 14px;background:var(--card);border-left:3px solid var(--green);border-radius:0 8px 8px 0}.found p{margin:0}.found .chip{margin-top:8px}.found small{display:block;margin-top:4px;color:var(--dim)}
 .bay{display:grid;grid-template-columns:minmax(0,auto) minmax(300px,1fr);gap:16px 24px;align-items:start;margin:16px 0}
 .mini{display:none;margin:0 0 6px;scroll-margin-top:146px}.mini b{color:var(--green);font-size:20px}
 .frame{container-type:inline-size;padding:6px;background:#2e2d2c;border:1px solid var(--line);border-radius:6px}

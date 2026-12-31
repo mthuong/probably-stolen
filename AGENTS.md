@@ -60,7 +60,7 @@ Tra được điều mới, hoặc người dùng xác nhận trong game, thì s
 
 `wiki/tools.js` là form tính theo từng bước, gắn vào bài có cùng tên file (`ca-phe`, `nomore`, `phan-dong-vat`). Mỗi hàng có số thứ tự trong sơ đồ (`1. Xay`) ứng với một form, đúng thứ tự. Thêm hay bớt hàng có số thì sửa `TOOLS` cho khớp, không thì trang báo lỗi. Phần tính ở đầu file, chạy được bằng node.
 
-`wiki/bay.js` là trang xếp thử khoang đặt máy (`#/xep-khoang`): kéo thả PowerBloc, pin, máy và cộng số kJ sạc mỗi đêm. Thêm máy thì thêm vào `TYPES` (cỡ ô, kJ mỗi đêm), cách xếp mẫu nằm ở `PRESETS`. Phần tính ở đầu file, chạy được bằng node.
+`wiki/bay.js` là trang xếp thử khoang đặt máy (`#/xep-khoang`): kéo thả PowerBloc, pin, máy và cộng số kJ sạc mỗi đêm. Thêm máy thì thêm vào `TYPES` (cỡ ô, kJ mỗi đêm), cách xếp mẫu nằm ở `PRESETS`. `optimizer()` tìm chỗ đặt PowerBloc (máy giữ nguyên) hoặc dời cả máy, `tile()` xếp pin quanh cục sạc. Phần tính ở đầu file, chạy được bằng node.
 
 `index.html` là trang tra cứu, đọc `wiki/data.js`. **Đừng sửa `data.js` bằng tay**, nó được sinh ra từ `wiki/qa/`, `wiki/items-info.md`, `wiki/items-detail.md`, `game-notes.md` và `icons.md`.
 

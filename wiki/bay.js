@@ -135,20 +135,22 @@
       return swapIn(items, {[i]: {r: d.r, x: rnd(Math.max(1, w - c.w + 1)), y: rnd(Math.max(1, h - c.h + 1))}});
     }
     const can = body.flatMap((p, i) => machines || p.t === "powerbloc" ? [i] : []), start = dress(body) || list, top = body.filter(p => p.t === "powerbloc").length * 8 * k;
-    let best = list, high = score(list), now = body, cur = score(start), n = 0;
+    let best = list, high = score(list), now = body, cur = score(start);
     if (cur > high) { best = start; high = cur; }
     return {
-      // Chạy thêm count lần thử. heat đi từ 1 xuống 0: càng nguội càng ít nhận cách kém hơn.
-      run(count, heat) {
-        for (let c = 0; c < count && can.length; c++, n++) {
+      // Chạy một lượt. Lượt chẵn bắt đầu lại từ cách xếp ban đầu, lượt lẻ sửa tiếp cách tốt nhất đang có.
+      round(turn, count = 3000) {
+        const hot = [3, 1, 14, 2][turn % 4];
+        now = turn % 2 ? best.filter(p => !isPin(p.t)) : body; cur = turn % 2 ? high : score(start);
+        for (let c = 0; c < count && can.length; c++) {
           const items = step(now); if (!ok(items)) continue;
           const full = dress(items); if (!full) continue;
-          const v = score(full);
-          if (v >= cur || rnd(1e6) / 1e6 < Math.exp((v - cur) / (0.4 + 45 * heat * heat))) { now = items; cur = v; }
+          // Càng về cuối lượt càng ít nhận cách kém hơn.
+          const heat = 1 - c / count, v = score(full);
+          if (v >= cur || rnd(1e6) / 1e6 < Math.exp((v - cur) / (0.3 + hot * heat * heat))) { now = items; cur = v; }
           if (v > high) { high = v; best = full; }
         }
       },
-      back() { now = best.filter(p => !isPin(p.t)); cur = high; },
       get best() { return best; }, get value() { return useful({list: best, psu, diag}); }, top,
     };
   }
@@ -177,6 +179,7 @@
     if (old && SIZES[old.size] && Array.isArray(old.list) && old.list.every(p => TYPES[p.t])) s = {...s, ...old};
   } catch { /* không đọc được thì dùng mẫu đầu */ }
   let sel = -1, arm = null, turn = 0, undo = [], drag = null, root = null;
+  let tip = null;  // kết quả tự xếp: {list, moved, text, alt}, chỉ hiện khi lưới còn đúng cách xếp đó
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* bỏ qua */ } };
   const dim = () => SIZES[s.size];
   const change = list => { undo = [...undo.slice(-49), {size: s.size, list: s.list}]; s.list = list; };
@@ -187,7 +190,7 @@
   function piece(p, i, c) {
     const kind = TYPES[p.t][2], src = kind === "sac", n = src ? c.give[i] : c.gain[i], cls = src ? "bloc" : kind === 0 ? "none" : n > 2 * (s.psu ? 2 : 1) ? "hi" : n ? "ok" : "zero";
     const say = src ? `sạc ra ${n} kJ` : kind === 0 ? "không dùng điện" : `nhận ${n} kJ`;
-    return `<button type="button" class="piece ${cls}" data-i="${i}" aria-pressed="${sel === i}" aria-label="${esc(name(p.t))}, cột ${p.x + 1}, hàng ${p.y + 1}, ${say}" style="${place(box(p))}">${art(p)}${kind === 0 ? "" : `<b>${n}</b>`}</button>`;
+    return `<button type="button" class="piece ${cls}${tip && tip.list === s.list && tip.moved[i] ? " moved" : ""}" data-i="${i}" aria-pressed="${sel === i}" aria-label="${esc(name(p.t))}, cột ${p.x + 1}, hàng ${p.y + 1}, ${say}" style="${place(box(p))}">${art(p)}${kind === 0 ? "" : `<b>${n}</b>`}</button>`;
   }
   const PALETTE = [["Cục sạc và pin", t => typeof TYPES[t][2] === "string"], ["Máy dùng điện", t => TYPES[t][2] > 0], ["Không dùng điện", t => TYPES[t][2] === 0]];
   const palette = () => PALETTE.map(([title, f]) => `<fieldset><legend>${title}</legend><div class="pal">${Object.keys(TYPES).filter(f).map(t => {
@@ -196,11 +199,13 @@
   }).join("")}</div></fieldset>`).join("");
   const kj = n => n.toLocaleString("vi") + " kJ";
   function result(c) {
-    const row = (a, b, cls = "") => `<div class="line${cls}"><span>${a}</span><b>${b}</b></div>`;
+    const used = useful(s) + c.recharger, row = (a, b, cls = "") => `<div class="line${cls}"><span>${a}</span><b>${b}</b></div>`;
     return `<div class="sum"><strong>${kj(c.total)}</strong><span>sạc được mỗi đêm</span>${c.blocs ? `<span class="dim">PowerBloc dùng ${Math.round((c.pins + c.machines) / c.max * 100)}% sức, tối đa ${kj(c.max)} cho ${c.blocs} cục</span>` : ""}</div>
       ${row("Vào pin rời", kj(c.pins))}${row("Vào thẳng máy", kj(c.machines))}${c.recharger ? row("Trong Recharger<small>tính đủ 4 pin mỗi máy</small>", kj(c.recharger)) : ""}
       ${c.use ? row("Máy cần mỗi đêm<small>nếu mọi máy trong khoang đều chạy</small>", kj(c.use)) : ""}
       ${c.self ? `<p class="dim">Self Charging Energy Cell tự thêm ${kj(c.self)} mỗi đêm, đặt đâu cũng vậy nên không cộng vào tổng.</p>` : ""}
+      ${s.psu ? `<p class="hint">Đang tính gấp đôi vì ô Commercial Grade Power Supply Unit bật: mỗi chỗ chạm 4 kJ thay vì 2. Chưa mua nâng cấp này thì tắt đi.</p>` : ""}
+      ${c.total > used ? `<p class="hint">${kj(c.total - used)} bị thừa: có máy nhận nhiều hơn mức nó dùng mỗi đêm.</p>` : ""}
       ${c.idle ? `<p class="hint">${c.idle} pin không kề PowerBloc nào nên không được sạc.</p>` : ""}`;
   }
   function html() {
@@ -210,11 +215,12 @@
       <p class="dim">Chọn món rồi bấm vào ô để đặt, hoặc kéo thả. Bấm vào món đã đặt để chọn, kéo để dời. Phím R xoay, Delete bỏ ra, Esc thôi chọn.</p>
       <div class="chips">${SIZES.map(([a, b, t], i) => chip("size", i, s.size === i, `${t} <b>${a}×${b}</b>`)).join("")}</div>
       <details class="fold"><summary><h2>Cách xếp mẫu</h2></summary><div class="chips samples">${PRESETS.map(([t, size, list], i) => chip("preset", i, false, `${t} <b>${kj(charge({list}).total)}</b>`)).join("")}</div></details>
-      <div class="bay" style="--w:${w};--h:${h}"><div><p class="mini" aria-hidden="true"><b>${kj(c.total)}</b> sạc được mỗi đêm</p><div class="frame"><div class="board" id="board">${s.list.map((p, i) => piece(p, i, c)).join("")}<div class="ghost" id="ghost" hidden></div></div></div>
+      <div class="bay" style="--w:${w};--h:${h}"><div><p class="mini" aria-hidden="true"><b>${kj(c.total)}</b> sạc được mỗi đêm${s.psu ? ", đang tính gấp đôi" : ""}</p><div class="frame"><div class="board" id="board">${s.list.map((p, i) => piece(p, i, c)).join("")}<div class="ghost" id="ghost" hidden></div></div></div>
         ${p ? `<div class="picked"><b>${esc(name(p.t))}</b><div class="chips"><button type="button" class="chip" data-do="turn">Xoay</button><button type="button" class="chip" data-do="copy">Đặt thêm</button><button type="button" class="chip" data-do="del">Bỏ ra</button></div></div>` : ""}
-        <div class="chips tools"><button type="button" class="chip" data-do="undo"${undo.length ? "" : " disabled"}>Hoàn tác</button><button type="button" class="chip" data-do="fill"${c.blocs ? "" : " disabled"}>Tự lấp pin vào chỗ trống</button><button type="button" class="chip" data-do="clear"${s.list.length ? "" : " disabled"}>Dọn hết</button></div>
-        <p class="legend dim"><span><i class="hi"></i>kề từ 2 cục sạc</span><span><i class="ok"></i>kề 1 cục</span><span><i class="zero"></i>không được sạc</span><span><i class="bloc"></i>cục sạc</span></p>
-        ${check("psu", "Commercial Grade Power Supply Unit", "nâng cấp mạng, sạc gấp đôi")}${check("diag", "Tính cả chạm chéo góc", "wiki không nói rõ, bật nếu trong game thấy có sạc")}</div>
+        <div class="chips tools"><button type="button" class="chip main" data-do="best"${c.blocs && !busy() ? "" : " disabled"}>${busy() ? "Đang tìm…" : "Đặt PowerBloc tối ưu"}</button><button type="button" class="chip" data-do="undo"${undo.length ? "" : " disabled"}>Hoàn tác</button><button type="button" class="chip" data-do="fill"${c.blocs ? "" : " disabled"}>Tự lấp pin vào chỗ trống</button><button type="button" class="chip" data-do="clear"${s.list.length ? "" : " disabled"}>Dọn hết</button></div>
+        ${tip && tip.list === s.list ? `<div class="found" role="status"><p>${tip.text}</p>${tip.alt ? `<button type="button" class="chip" data-do="alt">Dời cả máy để được <b>${kj(tip.alt.value)}</b></button><small>${tip.alt.say}</small>` : ""}</div>` : ""}
+        <p class="legend dim"><span><i class="hi"></i>kề từ 2 cục, ${s.psu ? 8 : 4} kJ trở lên</span><span><i class="ok"></i>kề 1 cục, ${s.psu ? 4 : 2} kJ</span><span><i class="zero"></i>không được sạc</span><span><i class="bloc"></i>cục sạc</span></p>
+        ${check("psu", "Commercial Grade Power Supply Unit", "chỉ bật khi đã mua nâng cấp này, mỗi chỗ chạm được 4 kJ")}${check("diag", "Tính cả chạm chéo góc", "wiki không nói rõ, bật nếu trong game thấy có sạc")}</div>
         <div class="side"><div id="bay-out" aria-live="polite">${result(c)}</div>
         <div class="palette">${palette()}</div></div></div>
       <p class="dim">Mỗi PowerBloc cho từng pin và từng máy đặt kề 2 kJ, nhiều cục cộng dồn. Cần trả tiền điện và đêm đó không mất điện. Trang tính như thể pin nào cũng còn chỗ chứa.</p>
@@ -243,6 +249,7 @@
     g.className = "ghost" + (ok ? "" : " no"); g.style.cssText = place(box(p)); g.innerHTML = art(p) + (ok ? `<b>+${d}</b>` : "");
   }
   let last = null;
+  const live = () => root && root.isConnected;
   const hover = e => { last = e; if (drag) { const a = aim(e, drag.t, drag.r, drag.grab); ghost(a.inside ? a.p : null, drag.i); } else if (arm) { const a = aim(e, arm, turn); ghost(a.inside ? a.p : null); } };
   function put(p, skip) {
     if (!can(p, skip)) return false;
@@ -257,7 +264,39 @@
     for (const [dx, dy] of [[0, 0], [-1, 0], [0, -1], [1, 0], [0, 1], [-1, -1], [-2, 0], [0, -2], [-3, 0], [0, -3]]) if (put({...p, r: p.r ^ 1, x: p.x + dx, y: p.y + dy}, sel)) break;
     draw();
   }
+  // Tìm từng lượt ngắn, xen giữa là lúc trang vẽ và nhận thao tác. Người dùng đổi gì trên lưới thì bỏ kết quả đang tìm.
+  let job = null;
+  const busy = () => job && job.list === s.list && job.size === s.size && job.psu === s.psu && job.diag === s.diag;
+  const count = (list, moved) => [["PowerBloc", t => t === "powerbloc"], ["máy", t => t !== "powerbloc" && !isPin(t)], ["pin", isPin]].map(([n, f]) => [moved.filter((m, i) => m && f(list[i].t)).length, n]).filter(x => x[0]).map(x => x.join(" ")).join(", ");
+  function best() {
+    const was = s.list, from = useful(s), me = job = {...s}, arg = {w: dim()[0], h: dim()[1], ...me};
+    const search = (machines, done) => {
+      const o = optimizer(arg, machines), t0 = performance.now(); let n = 0;
+      const tick = () => {
+        if (job !== me || !live() || !busy()) return;
+        // Đang kéo dở thì chờ, vẽ lại lúc này sẽ làm rơi món đang cầm.
+        if (drag) return setTimeout(tick, 100);
+        o.round(n++);
+        n < (machines ? 16 : 8) && performance.now() - t0 < 2000 ? setTimeout(tick) : done(o);
+      };
+      setTimeout(tick, 30);
+    };
+    search(false, a => {
+      const better = a.value > from, moved = movedOf(was, better ? a.best : was), full = a.value >= a.top;
+      const finish = alt => {
+        job = null;
+        if (better) { change(a.best); sel = -1; }
+        tip = {list: s.list, moved, alt, text: (better ? `Dời ${count(a.best, moved)}: từ ${kj(from)} lên <b>${kj(a.value)}</b> mỗi đêm. Món đã dời có viền trắng đứt.` : "Không tìm được chỗ đặt PowerBloc nào tốt hơn.") +
+          (full ? " Các cục sạc đã dùng hết sức." : alt ? "" : was.some(p => typeof TYPES[p.t][2] === "number") ? " Dời cả máy cũng không hơn." : " Muốn hơn thì thêm pin nếu còn ô trống, hoặc dùng khoang rộng hơn.")};
+        draw();
+      };
+      if (full || !was.some(p => typeof TYPES[p.t][2] === "number")) return finish(null);
+      search(true, b => { const m = movedOf(was, b.best); finish(b.value > a.value ? {list: b.best, moved: m, value: b.value, say: `phải dời ${count(b.best, m)} so với ban đầu`} : null); });
+    });
+  }
   const act = {
+    best,
+    alt: () => { const {alt} = tip; change(alt.list); sel = -1; tip = {list: s.list, moved: alt.moved, alt: null, text: `Đã xếp lại, được <b>${kj(alt.value)}</b> mỗi đêm. Món đã dời so với ban đầu có viền trắng đứt.`}; },
     size: d => { if (+d.v === s.size) return; const [w, h] = SIZES[+d.v]; change(s.list.filter(p => { const b = box(p); return b.x + b.w <= w && b.y + b.h <= h; })); s.size = +d.v; sel = -1; },
     preset: d => { change(PRESETS[+d.v][2]); s.size = PRESETS[+d.v][1]; sel = -1; arm = null; },
     undo: () => { const u = undo.at(-1); if (u) { undo = undo.slice(0, -1); s = {...s, ...u}; sel = -1; } },
@@ -269,7 +308,7 @@
   function free(t) { const [w, h] = dim(); for (const r of [turn, turn ^ 1]) for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (can({t, x, y, r})) return {t, x, y, r}; return null; }
 
   function mount(main) {
-    root = main.querySelector("#bay"); drag = null; arm = null; sel = -1;
+    root = main.querySelector("#bay"); drag = null; arm = null; sel = -1; job = null;
     root.addEventListener("click", e => {
       const b = e.target.closest("[data-do]"); if (b) { if (b.dataset.do === "turn") rotate(); else { act[b.dataset.do](b.dataset); draw(); } return; }
       const t = e.target.closest("[data-t]"); if (!t) return;
@@ -294,7 +333,6 @@
     });
     root.addEventListener("contextmenu", e => { if (drag || (arm && e.target.closest("#board"))) { e.preventDefault(); rotate(); } });
   }
-  const live = () => root && root.isConnected;
   addEventListener("pointermove", e => {
     if (!live()) return;
     if (drag && !drag.moved) { if (Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 5) return; drag.moved = true; arm = null; root.classList.add("dragging"); }
