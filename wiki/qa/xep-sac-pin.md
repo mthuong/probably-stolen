@@ -2,9 +2,9 @@
 hoi: Xếp PowerBloc, pin và máy trong khoang đặt máy thế nào để sạc nhiều và nhanh nhất?
 nhom: Máy và module
 ngay: 2026-12-31
-hinh: powerbloc, energy-cell, energy-cell-mk-ii, recharger, hydroponic-system, 3d-printer, npc/dr-jackson
+hinh: powerbloc, energy-cell, energy-cell-mk-ii, recharger, hydroponic-system, 3d-printer, electric-eel, npc/dr-jackson
 sodo: xep-sac-pin
-src: w:machines/powerbloc, w:machines/recharger, w:energy-cells, w:storage-bays, w:machines
+src: w:machines/powerbloc, w:machines/recharger, w:energy-cells, w:storage-bays, w:machines, w:aquaculture/sturgeon-and-eels
 ---
 **Có máy chạy mỗi đêm thì chèn PowerBloc giữa các máy và lấp pin vào khe, đừng gom vào một khoang chỉ có pin.** Mỗi PowerBloc sạc tối đa 16 kJ mỗi đêm, và xếp đúng cách thì khoang có máy cũng đạt mức đó `[tự tính]`. Thử cách xếp của bạn ở [trang Xếp khoang](#/xep-khoang), trang tự cộng số điện.
 
@@ -53,6 +53,18 @@ Chỉ nên gom riêng khi phần lớn máy nghỉ nhiều đêm: pin trong máy
 | 1 Recharger, 2 PowerBloc, có Bottle Printer | 36 kJ |
 | Bỏ cả Recharger và Bottle Printer, thành 4 PowerBloc | 40 kJ |
 | Bỏ Bottle Printer, đặt Recharger thứ hai vào đó | **48 kJ** |
+
+**Bể cá có lươn điện là nguồn sạc mạnh nhất, hãy đặt nó giữa khoang.** Mỗi Electric Eel trưởng thành sạc 3 kJ mỗi đêm cho bể và mọi pin, máy đặt cạnh bể, mất điện vẫn sạc. Bể 2 con thì được 6 kJ `[game]`, gấp 3 PowerBloc ở mỗi chỗ chạm. Khoang mẫu có bể 2 lươn, 2 PowerBloc, 7 pin `[tự tính]`:
+
+| Cách xếp | Tổng mỗi đêm |
+|---|---|
+| Bể lươn nằm sát mép, PowerBloc kề luôn bể | 58 kJ |
+| Không dời máy: dựng 4 pin dưới bể, PowerBloc dời sang phải | 62 kJ |
+| Đưa bể lươn vào giữa, pin và máy vây quanh | **86 kJ** |
+
+- Đừng cho PowerBloc kề bể lươn: bể chỉ dùng 5 kJ, lươn đã đủ, phần của PowerBloc bị phí.
+- Lươn bị đói thì không sạc.
+- Wiki ghi "mọi pin cạnh bể" nhưng không nói rõ mỗi món có nhận đủ 6 kJ hay phải chia ra. Bảng trên tính là nhận đủ `[đoán]`.
 
 **Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 

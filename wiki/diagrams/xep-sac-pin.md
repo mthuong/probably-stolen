@@ -17,6 +17,14 @@
 ->
 - energy-cell-mk-ii | 4 kJ mỗi đêm
 
+## xanh: Bể có lươn điện đặt giữa khoang
+- electric-eel | 2 con trưởng thành
+->
+- recirculating-aquaculture-system | bể thành nguồn sạc
+->
+- energy-cell | 6 kJ cho mỗi pin, máy cạnh bể
+> Gấp 3 PowerBloc ở mỗi chỗ chạm, mất điện vẫn sạc.
+
 ## vàng: Chỉ sạc pin
 - powerbloc | 4 cục
 +

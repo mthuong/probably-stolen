@@ -181,6 +181,7 @@ legend+.line{border-top:0}
 #tool{scroll-margin:150px 0 12px}.flow #tool{margin:0 0 16px}.flow #tool h2{margin:14px 0 8px}
 /* Xếp thử khoang đặt máy */
 .moved::after{content:"";position:absolute;inset:3px;border:2px dashed var(--text);border-radius:4px;pointer-events:none}
+.piece em{position:absolute;left:2px;top:2px;padding:0 6px;font-size:12px;font-style:normal;font-weight:700;line-height:18px;color:var(--bg);background:var(--blue);border-radius:9px;pointer-events:none}
 .chip.main{border-color:var(--gold);color:var(--gold)!important}
 .found{margin-top:10px;padding:10px 14px;background:var(--card);border-left:3px solid var(--green);border-radius:0 8px 8px 0}.found p{margin:0}.found .chip{margin-top:8px}.found small{display:block;margin-top:4px;color:var(--dim)}
 .bay{display:grid;grid-template-columns:minmax(0,auto) minmax(300px,1fr);gap:16px 24px;align-items:start;margin:16px 0}
