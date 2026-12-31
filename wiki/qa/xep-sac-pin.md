@@ -24,11 +24,21 @@ Mỗi PowerBloc cho **từng** pin và **từng** máy kề nó 2 kJ, không chi
 3. Đặt PowerBloc đúng chỗ giáp nhau của hai máy, ở cột 4–5 và 8–9. Mỗi cục chạm 4 máy.
 4. Ba khe còn lại, mỗi khe 2 pin nằm ngang. Pin ở khe giữa chạm 2 cục nên được 4 kJ.
 
-**Không muốn tự tính:** bấm "Đặt PowerBloc tối ưu" ở [trang Xếp khoang](#/xep-khoang). Trang tìm chỗ đặt cục sạc trước, máy giữ nguyên. Dời máy mà được thêm điện thì trang đưa ra thành lựa chọn riêng.
+**Không muốn tự tính:** vào [trang Xếp khoang](#/xep-khoang), đặt các máy rồi bấm "Lấp kín tối ưu". Trang tự thêm PowerBloc và pin cho kín chỗ trống, máy giữ nguyên. Chưa muốn mua thêm thì bấm "Chỉ xếp lại món đang có".
+
+**Mua thêm PowerBloc tới mấy cục là đủ?** Tổng kJ mỗi đêm khi máy giữ nguyên chỗ và đủ pin để lấp kín `[tự tính]`:
+
+| Số PowerBloc | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Khoang 6×8, chỉ pin | 16 | 32 | 42 | 48 | 50 | **54** | 52 |
+| Khoang mẫu có tủ lạnh | 16 | 30 | 42 | 52 | 56 | **60** | 60 |
+| Khoang mẫu có bể cá | 16 | 28 | 32 | **36** | 28 | - | - |
+
+Cục sạc chiếm chỗ của pin nên quá số in đậm là không lợi thêm. Hai cục đầu được 12 tới 16 kJ mỗi cục, mấy cục cuối chỉ thêm 2 tới 4 kJ mà vẫn tốn 200 cr.
 
 **Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 
-**Khoang 6×8 chỉ có pin:** 16 pin là kín, xem mẫu trong trang Xếp khoang. Đã thử hết mọi cách đặt 4 cục, không cách nào hơn 48 kJ nếu chỉ tính kề cạnh `[tự tính]`. Muốn hơn thì thay bằng 6 Recharger: 24 pin, 72 kJ mỗi đêm, tốn 900 cr. PowerBloc không sạc pin nằm trong Recharger.
+**Khoang 6×8 chỉ có pin:** xem mẫu trong trang Xếp khoang. 4 PowerBloc được tối đa 48 kJ, 6 PowerBloc với 12 pin được 54 kJ `[tự tính]`. Muốn hơn thì thay bằng 6 Recharger: 24 pin, 72 kJ mỗi đêm, tốn 900 cr. PowerBloc không sạc pin nằm trong Recharger.
 
 **Điều kiện:** trả tiền điện mỗi đêm và không bị mất điện. Nâng cấp mạng Commercial Grade Power Supply Unit làm mọi số trên gấp đôi.
 
