@@ -48,6 +48,8 @@ Cộng lại 4% mỗi công, một vụ 12 công mất khoảng 48%, chưa nhân
 | 2 L | 20 đêm | khoảng 3 đêm |
 | 5 L | 50 đêm | khoảng 6 đêm |
 
+**Thả khoáng xong độ sạch tụt là bình thường.** Nước 99,91% còn khoảng 97,7% `[tự tính]`, vì máy đo trừ cả Mineral. Với cây thì Mineral không phải tạp chất, nên chỉ nhìn các dòng khác. Nước đã thả khoáng thì đừng đem ủ rượu.
+
 Nguồn không ghi cây uống nước không hay uống luôn tạp chất và khoáng. Nếu chỉ uống nước thì bình càng cạn càng đậm, nên lâu lâu đo lại.
 
 **Mất bao nhiêu sức khỏe:** tính theo từng công, một vụ sau của BloomBerry là 12 công.
