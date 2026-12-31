@@ -189,7 +189,8 @@ src: w:chemistry
 
 ## hydroreed-filter
 - **Cách lấy:** trồng Hydroreed Seed trong Hydroponic System có gắn Hydroreed Filter Hydroponic Module, mỗi module ra 1 lõi mỗi vụ.
-- **Dùng để:** lọc cùng các loại bẩn như Water Filter, nhưng độ bền chỉ bằng nửa (200 so với 400). Bán cho khách mua đồ gia dụng được.
+- **Dùng để:** lọc cùng các loại bẩn như Water Filter, nhưng kém bền hơn: 250 `[game]` (wiki ghi 200) so với 400. Bán cho khách mua đồ gia dụng được.
+- **Lưu ý:** Giao Dịch Ngầm chỉ ghi đổi Water Filter, không ghi lõi này.
 
 ## bottle-of-water-large
 - **Tự làm:** Bottle Printer đã nâng cấp 9 lần. Trang vật phẩm ghi tốn 11 kJ, trang máy ghi 9 kJ.

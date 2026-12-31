@@ -145,7 +145,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | hydroponic-nutrient-tablet | Trồng trọt và chăn nuôi | - | 5 | 1x1 | Hòa tan ra 15 ml Mineral cho cây thủy canh, cũng dùng làm Saltpeter | - | không |
 | hydroponic-nutrient-tablet-bottle | Trồng trọt và chăn nuôi | - | 1 | 1x2 | Lọ đựng tối đa 9 viên Hydroponic Nutrient Tablet, mua thì có sẵn 9 viên. Giá ghi là của lọ | Supplier, Supply Runner, Retired Farmer | không |
 | hydroponic-system | Máy | Máy Thủy Canh, máy thủy canh, Giàn Thủy Canh | 300 | 3x4 | Trồng 1 hạt trong bình nước, 8 kJ mỗi đêm | Dr. Jackson, Retired Farmer | không |
-| hydroreed-filter | Nước | - | 20 | 1x2 | Lõi lọc nước, độ bền 200 | - | không |
+| hydroreed-filter | Nước | Lõi Lọc Cây Thủy Sậy, Lõi sậy | 20 | 1x2 | Lõi lọc nước, độ bền 250 | - | không |
 | hydroreed-filter-hydroponic-module | Module và nâng cấp máy | Hydroreed Filter Module | 105 | 1x4 | Mỗi lần thu hoạch Sậy Nước thêm 1 Hydroreed Filter. Điện +15% | Retired Farmer, Dr. Jackson | không |
 | hydroreed-seed | Trồng trọt và chăn nuôi | Sậy Nước, Hydroreed | 20 | 1x1 | Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai | Retired Farmer | không |
 | hypertech-turbo-booster | Điện và tăng tốc | - | 15000 | 3x3 | Mỗi chu kỳ nạp 5, tốn 15 cho 1 lần tăng tốc, phần dư giữ lại | Hypertech Smuggler | không |

@@ -11,6 +11,7 @@ src: w:items/underground-exchange-directive, w:nightly-services/janitorial, http
 **Luôn có**
 - 2 module bất kỳ đổi 1 module ngẫu nhiên, không trùng loại đã bỏ vào.
 - 2 nắm đạn đổi ít nhất 2 món ăn. Đạn cấm thì được thêm.
+- 3 Water Filter, mòn cỡ nào cũng được, đổi 1 cái mới. Lõi sậy không có trong danh sách, xem bài đổi lõi lọc.
 
 **Ưu đãi tuần từng thấy** `[game]`
 - 5 hạt giống đổi 1 pin đầy điện.

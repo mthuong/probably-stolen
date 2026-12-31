@@ -156,7 +156,7 @@ Hiện có 261 hình vật phẩm và 144 chân dung.
 | hydroponic-nutrient-tablet | Hydroponic Nutrient Tablet |  |
 | hydroponic-nutrient-tablet-bottle | Hydroponic Nutrient Tablet Bottle |  |
 | hydroponic-system | Hydroponic System | Máy Thủy Canh |
-| hydroreed-filter | Hydroreed Filter |  |
+| hydroreed-filter | Hydroreed Filter | Lõi Lọc Cây Thủy Sậy |
 | hydroreed-filter-hydroponic-module | Hydroreed Filter Hydroponic Module |  |
 | hydroreed-seed | Hydroreed Seed | Hạt Sậy Nước |
 | hypertech-turbo-booster | Hypertech Turbo Booster |  |

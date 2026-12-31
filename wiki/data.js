@@ -713,6 +713,41 @@ window.WIKI = {
    "html": "<p><strong>Dùng Máy Chỉnh Sửa ADN để cài đặc tính trên đĩa vào hạt giống. Ô Mục Tiêu là chỗ bỏ hạt giống.</strong></p>\n<p>Chưa có máy thì mở khóa Plant Genetics (cần Retired Farmer, 1.250 cr). Mở xong được máy, một Gene Scanner và vài đĩa trắng.</p>\n<p><strong>Các ô của máy</strong> (đọc theo tên ô <span class=\"tag tag-2\">đoán</span>)</p>\n<ul><li><strong>Pin:</strong> nguồn điện. <strong>Mô-đun:</strong> module gắn thêm.</li><li><strong>Đĩa Đặc Tính:</strong> đĩa đã chứa đặc tính, ví dụ Sức Sống Dẻo Dai.</li><li><strong>Mục Tiêu:</strong> hạt giống cần chỉnh.</li><li><strong>Đĩa Trắng:</strong> dùng khi muốn trích gen từ hạt ra. Khi cài thì lấy đĩa trắng ra cho chắc.</li><li><strong>Đầu Ra:</strong> nhận hạt hoặc đĩa đã xong.</li></ul>\n<p><strong>Đĩa Sức Sống Dẻo Dai</strong> <span class=\"tag tag-0\">thấy trong game</span>: nhạy cảm ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ. Bán khoảng 140 cr.</p>\n<p><strong>Sau khi cài</strong></p>\n<ol><li>Rê chuột lên hạt xem đã có đặc tính chưa, vì cài <strong>có thể thất bại</strong>.</li><li>Hạt càng phức tạp thì lần sau càng khó cài. Cài đặc tính quan trọng nhất trước.</li><li>Hạt thu hoạch chép lại đủ mọi đặc tính. Trồng một vụ rồi cài tiếp trên hạt mới thì dễ hơn, xem <a href=\"#/hoi/nhiet-do-canh-bao-hat\">cách giảm nhiệt độ cảnh báo</a>.</li></ol>\n<p><strong>Cẩn thận:</strong> trích gen ra đĩa trắng thường làm mất luôn hạt, kể cả khi trích hỏng.</p>\n<p>Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
   },
   {
+   "id": "doi-loi-loc",
+   "q": "Lõi Lọc Cây Thủy Sậy có đổi ra lõi lọc mới ở Giao Dịch Ngầm được không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-31",
+   "icons": [
+    "hydroreed-filter",
+    "water-filter",
+    "underground-exchange-directive",
+    "hydroreed-filter-hydroponic-module"
+   ],
+   "dia": [
+    "doi-loi-loc"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/underground-exchange-directive",
+     "label": "wikily.gg: underground exchange directive"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter",
+     "label": "wikily.gg: hydroreed filter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/water-filter",
+     "label": "wikily.gg: water filter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/nightly-services",
+     "label": "wikily.gg: nightly services"
+    }
+   ],
+   "html": "<p><strong>Theo wiki thì không.</strong> Giao Dịch Ngầm chỉ có dòng 3 Water Filter đổi 1 Water Filter mới, không dòng nào ghi Hydroreed Filter.</p>\n<p><strong>Chưa rõ:</strong> hai món cùng nhãn Lõi lọc, wiki không nói máy xét theo tên hay theo nhãn. Chưa ai thử trong game.</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Hydroreed Filter</th><th>Water Filter</th></tr></thead><tbody><tr><td>Độ bền</td><td>250 <span class=\"tag tag-0\">thấy trong game</span>, wiki ghi 200</td><td>400</td></tr><tr><td>Giá gốc</td><td>20</td><td>25</td></tr><tr><td>Đổi lõi mới</td><td>Không có dòng nào</td><td>3 cái, mòn cỡ nào cũng được</td></tr></tbody></table></div>\n<p><strong>Muốn thử:</strong> bỏ 3 lõi sậy gần hết độ bền vào Thùng Rác trước khi ngủ và trả Dịch vụ Vệ sinh. Không khớp thì mất cả 3, nên đừng thử bằng lõi mới.</p>"
+  },
+  {
    "id": "eleanor",
    "q": "Eleanor: chọn cái nào để có kết tốt?",
    "group": "Nhân vật và quest",
@@ -832,7 +867,7 @@ window.WIKI = {
      "label": "gamewith.ai: immunivax injector"
     }
    ],
-   "html": "<p><strong>Được.</strong> Mỗi dòng đổi được 1 lần mỗi đêm và tính riêng, nên nhiều dòng chạy cùng lúc.</p>\n<p><strong>Luôn có</strong></p>\n<ul><li>2 module bất kỳ đổi 1 module ngẫu nhiên, không trùng loại đã bỏ vào.</li><li>2 nắm đạn đổi ít nhất 2 món ăn. Đạn cấm thì được thêm.</li></ul>\n<p><strong>Ưu đãi tuần từng thấy</strong> <span class=\"tag tag-0\">thấy trong game</span></p>\n<ul><li>5 hạt giống đổi 1 pin đầy điện.</li><li>2 Ống Tiêm Oxymore đổi 1 Ống Tiêm Immunivax.</li></ul>\n<p><strong>Để đổi thành công</strong></p>\n<ol><li>Bỏ đồ vào Thùng Rác <strong>trước khi ngủ</strong>.</li><li><strong>Trả Dịch vụ Vệ sinh</strong> đêm đó. Không trả thì không đổi gì.</li><li><strong>Chừa chỗ trống</strong> trong thùng, thưởng không vừa sẽ mất.</li><li>Lấy đồ muốn giữ ra. Đồ thừa bị dọn như rác.</li><li>Hai dòng cần cùng một loại hàng thì có thể tranh nhau.</li></ol>"
+   "html": "<p><strong>Được.</strong> Mỗi dòng đổi được 1 lần mỗi đêm và tính riêng, nên nhiều dòng chạy cùng lúc.</p>\n<p><strong>Luôn có</strong></p>\n<ul><li>2 module bất kỳ đổi 1 module ngẫu nhiên, không trùng loại đã bỏ vào.</li><li>2 nắm đạn đổi ít nhất 2 món ăn. Đạn cấm thì được thêm.</li><li>3 Water Filter, mòn cỡ nào cũng được, đổi 1 cái mới. Lõi sậy không có trong danh sách, xem bài đổi lõi lọc.</li></ul>\n<p><strong>Ưu đãi tuần từng thấy</strong> <span class=\"tag tag-0\">thấy trong game</span></p>\n<ul><li>5 hạt giống đổi 1 pin đầy điện.</li><li>2 Ống Tiêm Oxymore đổi 1 Ống Tiêm Immunivax.</li></ul>\n<p><strong>Để đổi thành công</strong></p>\n<ol><li>Bỏ đồ vào Thùng Rác <strong>trước khi ngủ</strong>.</li><li><strong>Trả Dịch vụ Vệ sinh</strong> đêm đó. Không trả thì không đổi gì.</li><li><strong>Chừa chỗ trống</strong> trong thùng, thưởng không vừa sẽ mất.</li><li>Lấy đồ muốn giữ ra. Đồ thừa bị dọn như rác.</li><li>Hai dòng cần cùng một loại hàng thì có thể tranh nhau.</li></ol>"
   },
   {
    "id": "glass-cullet",
@@ -4284,6 +4319,77 @@ window.WIKI = {
     }
    ]
   },
+  "doi-loi-loc": {
+   "title": "Lõi sậy không có trong danh sách đổi",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Được: Water Filter",
+     "nodes": [
+      {
+       "id": "water-filter",
+       "sub": "3 cái, mòn cũng được",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-filter",
+       "sub": "1 cái mới",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Mỗi đêm 1 lần. Dùng gần hết rồi mới đem đổi.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Không có dòng này",
+     "nodes": [
+      {
+       "id": "hydroreed-filter",
+       "sub": "3 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-filter",
+       "sub": "chưa thấy nguồn ghi",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Muốn thử thì dùng lõi gần hết. Không khớp là bị dọn như rác.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Cách có thêm lõi sậy",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "trồng",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "hydroreed-filter-hydroponic-module",
+       "sub": "gắn vào máy trồng",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroreed-filter",
+       "sub": "1 lõi mỗi module, mỗi vụ",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    }
+   ]
+  },
   "dreamcap-chain": {
    "title": "Bào Tử Nấm Mộng Ảo ra nấm nào là tùy module",
    "lanes": [
@@ -4492,6 +4598,26 @@ window.WIKI = {
      ],
      "grid": [],
      "say": "<p>Đạn cấm thì được thêm.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Luôn có: lõi lọc",
+     "nodes": [
+      {
+       "id": "water-filter",
+       "sub": "3 cái, mòn cũng được",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-filter",
+       "sub": "1 cái mới",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
     },
     {
      "color": "lam",
@@ -9030,7 +9156,7 @@ window.WIKI = {
  "notes": [
   {
    "title": "Tên Việt – Anh",
-   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Lõi Lọc Cây Thủy Sậy</td><td>Hydroreed Filter</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
   },
   {
    "title": "Quy tắc chung của máy",
@@ -9074,7 +9200,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.</li></ul></li><li><strong>Lõi Lọc Cây Thủy Sậy</strong> (Hydroreed Filter): độ bền 250/250, giá gốc 20 <span class=\"tag tag-0\">thấy trong game</span>. Wiki ghi độ bền 200.</li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
@@ -11029,14 +11155,17 @@ window.WIKI = {
   },
   "hydroreed-filter": {
    "name": "Hydroreed Filter",
-   "note": "",
+   "note": "Lõi Lọc Cây Thủy Sậy",
    "group": "Nước",
    "price": "20",
    "size": "1x2",
-   "use": "Lõi lọc nước, độ bền 200",
+   "use": "Lõi lọc nước, độ bền 250",
    "illegal": "không",
-   "alias": [],
-   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Hydroreed Seed trong Hydroponic System có gắn Hydroreed Filter Hydroponic Module, mỗi module ra 1 lõi mỗi vụ.</li><li><strong>Dùng để:</strong> lọc cùng các loại bẩn như Water Filter, nhưng độ bền chỉ bằng nửa (200 so với 400). Bán cho khách mua đồ gia dụng được.</li></ul>",
+   "alias": [
+    "Lõi Lọc Cây Thủy Sậy",
+    "Lõi sậy"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Hydroreed Seed trong Hydroponic System có gắn Hydroreed Filter Hydroponic Module, mỗi module ra 1 lõi mỗi vụ.</li><li><strong>Dùng để:</strong> lọc cùng các loại bẩn như Water Filter, nhưng kém bền hơn: 250 <span class=\"tag tag-0\">thấy trong game</span> (wiki ghi 200) so với 400. Bán cho khách mua đồ gia dụng được.</li><li><strong>Lưu ý:</strong> Giao Dịch Ngầm chỉ ghi đổi Water Filter, không ghi lõi này.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter",
     "label": "wikily.gg: hydroreed filter"

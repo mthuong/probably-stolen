@@ -12,6 +12,11 @@
 - peat | ít nhất 2 món | Đồ ăn
 > Đạn cấm thì được thêm.
 
+## xanh: Luôn có: lõi lọc
+- water-filter | 3 cái, mòn cũng được
+->
+- water-filter | 1 cái mới
+
 ## lam: Ưu đãi tuần: hạt giống
 - hydroreed-seed | 5 hạt
 ->
