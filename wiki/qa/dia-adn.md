@@ -4,7 +4,7 @@ nhom: Trồng trọt và gen
 ngay: 2026-12-20
 hinh: dna-data-disk, dna-manipulator, gene-scanner, dream-cap-spores, npc/retired-farmer
 sodo: dna-flow
-src: https://wikily.gg/probably-stolen/items, w:crafting-recipes
+src: https://wikily.gg/probably-stolen/items, w:crafting-recipes, w:plant-traits-and-genetics/rules, w:machines/dna-manipulator
 ---
 **Dùng Máy Chỉnh Sửa ADN để cài đặc tính trên đĩa vào hạt giống. Ô Mục Tiêu là chỗ bỏ hạt giống.**
 
@@ -22,6 +22,8 @@ Chưa có máy thì mở khóa Plant Genetics (cần Retired Farmer, 1.250 cr). 
 **Sau khi cài**
 1. Rê chuột lên hạt xem đã có đặc tính chưa, vì cài **có thể thất bại**.
 2. Hạt càng phức tạp thì lần sau càng khó cài. Cài đặc tính quan trọng nhất trước.
-3. Chưa rõ đặc tính có truyền sang hạt thu hoạch không. Xem hạt mới để biết.
+3. Hạt thu hoạch chép lại đủ mọi đặc tính. Trồng một vụ rồi cài tiếp trên hạt mới thì dễ hơn, xem [cách giảm nhiệt độ cảnh báo](#/hoi/nhiet-do-canh-bao-hat).
+
+**Cẩn thận:** trích gen ra đĩa trắng thường làm mất luôn hạt, kể cả khi trích hỏng.
 
 Gene Scanner dùng cho động vật, không cần cho hạt giống.

@@ -102,7 +102,7 @@ Hiện có 255 hình vật phẩm và 144 chân dung.
 | disposable-keycard-service | Disposable Keycard (Service) |  |
 | disposable-turbo-booster | Disposable Turbo Booster |  |
 | dna-data-disk | DNA Data Disk | Đĩa Dữ Liệu ADN |
-| dna-manipulator | DNA Manipulator | Máy Chỉnh Sửa ADN |
+| dna-manipulator | DNA Manipulator | Máy Chỉnh Sửa ADN, Máy Thao Túng ADN |
 | double-barrel-pistol-grip | Double Barrel Pistol Grip |  |
 | double-barrel-shotgun | Double Barrel Shotgun |  |
 | double-barrel-stock | Double Barrel Stock |  |

@@ -91,7 +91,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | disposable-keycard-service | Dụng cụ | - | 40 | - | Mở Service Department Supply Crate, dùng 1 lần là mất | Thief | có |
 | disposable-turbo-booster | Điện và tăng tốc | - | 35 | 3x2 | Làm xong ngay 1 chu kỳ máy, dùng 1 lần | - | không |
 | dna-data-disk | Trồng trọt và chăn nuôi | Đĩa Dữ Liệu ADN | 140 | 2x1 | Đĩa chứa 1 đặc tính của hạt, dùng trong DNA Manipulator để cài sang hạt khác | Dr. Jackson | không |
-| dna-manipulator | Máy | Máy Chỉnh Sửa ADN | 1000 | 3x3 | Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại | Dr. Jackson | không |
+| dna-manipulator | Máy | Máy Chỉnh Sửa ADN, Máy Thao Túng ADN | 1000 | 3x3 | Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại | Dr. Jackson | không |
 | double-barrel-pistol-grip | Súng | - | 25 | 2x3 | Tay cầm ngắn cho Double Barrel Shotgun, kiểm soát giật +25, dễ cầm +50. Chung khe với báng | Lower Level Citizen, Mercenary | không |
 | double-barrel-shotgun | Súng | Double Barrel | 100 | 7x2 | Súng 12 gauge, sát thương 28, chính xác 20, tin cậy 60 | Lower Level Gunsmith, Lower Level Citizen, Mercenary | có |
 | double-barrel-stock | Súng | - | 25 | 4x2 | Báng cho Double Barrel Shotgun, kiểm soát giật +35, dễ cầm +40 | Lower Level Citizen, Mercenary | không |

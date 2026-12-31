@@ -654,9 +654,17 @@ window.WIKI = {
     {
      "url": "https://wikily.gg/probably-stolen/crafting-recipes",
      "label": "wikily.gg: crafting recipes"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plant-traits-and-genetics/rules",
+     "label": "wikily.gg: rules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/dna-manipulator",
+     "label": "wikily.gg: dna manipulator"
     }
    ],
-   "html": "<p><strong>Dùng Máy Chỉnh Sửa ADN để cài đặc tính trên đĩa vào hạt giống. Ô Mục Tiêu là chỗ bỏ hạt giống.</strong></p>\n<p>Chưa có máy thì mở khóa Plant Genetics (cần Retired Farmer, 1.250 cr). Mở xong được máy, một Gene Scanner và vài đĩa trắng.</p>\n<p><strong>Các ô của máy</strong> (đọc theo tên ô <span class=\"tag tag-2\">đoán</span>)</p>\n<ul><li><strong>Pin:</strong> nguồn điện. <strong>Mô-đun:</strong> module gắn thêm.</li><li><strong>Đĩa Đặc Tính:</strong> đĩa đã chứa đặc tính, ví dụ Sức Sống Dẻo Dai.</li><li><strong>Mục Tiêu:</strong> hạt giống cần chỉnh.</li><li><strong>Đĩa Trắng:</strong> dùng khi muốn trích gen từ hạt ra. Khi cài thì lấy đĩa trắng ra cho chắc.</li><li><strong>Đầu Ra:</strong> nhận hạt hoặc đĩa đã xong.</li></ul>\n<p><strong>Đĩa Sức Sống Dẻo Dai</strong> <span class=\"tag tag-0\">thấy trong game</span>: nhạy cảm ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ. Bán khoảng 140 cr.</p>\n<p><strong>Sau khi cài</strong></p>\n<ol><li>Rê chuột lên hạt xem đã có đặc tính chưa, vì cài <strong>có thể thất bại</strong>.</li><li>Hạt càng phức tạp thì lần sau càng khó cài. Cài đặc tính quan trọng nhất trước.</li><li>Chưa rõ đặc tính có truyền sang hạt thu hoạch không. Xem hạt mới để biết.</li></ol>\n<p>Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
+   "html": "<p><strong>Dùng Máy Chỉnh Sửa ADN để cài đặc tính trên đĩa vào hạt giống. Ô Mục Tiêu là chỗ bỏ hạt giống.</strong></p>\n<p>Chưa có máy thì mở khóa Plant Genetics (cần Retired Farmer, 1.250 cr). Mở xong được máy, một Gene Scanner và vài đĩa trắng.</p>\n<p><strong>Các ô của máy</strong> (đọc theo tên ô <span class=\"tag tag-2\">đoán</span>)</p>\n<ul><li><strong>Pin:</strong> nguồn điện. <strong>Mô-đun:</strong> module gắn thêm.</li><li><strong>Đĩa Đặc Tính:</strong> đĩa đã chứa đặc tính, ví dụ Sức Sống Dẻo Dai.</li><li><strong>Mục Tiêu:</strong> hạt giống cần chỉnh.</li><li><strong>Đĩa Trắng:</strong> dùng khi muốn trích gen từ hạt ra. Khi cài thì lấy đĩa trắng ra cho chắc.</li><li><strong>Đầu Ra:</strong> nhận hạt hoặc đĩa đã xong.</li></ul>\n<p><strong>Đĩa Sức Sống Dẻo Dai</strong> <span class=\"tag tag-0\">thấy trong game</span>: nhạy cảm ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ. Bán khoảng 140 cr.</p>\n<p><strong>Sau khi cài</strong></p>\n<ol><li>Rê chuột lên hạt xem đã có đặc tính chưa, vì cài <strong>có thể thất bại</strong>.</li><li>Hạt càng phức tạp thì lần sau càng khó cài. Cài đặc tính quan trọng nhất trước.</li><li>Hạt thu hoạch chép lại đủ mọi đặc tính. Trồng một vụ rồi cài tiếp trên hạt mới thì dễ hơn, xem <a href=\"#/hoi/nhiet-do-canh-bao-hat\">cách giảm nhiệt độ cảnh báo</a>.</li></ol>\n<p><strong>Cẩn thận:</strong> trích gen ra đĩa trắng thường làm mất luôn hạt, kể cả khi trích hỏng.</p>\n<p>Gene Scanner dùng cho động vật, không cần cho hạt giống.</p>"
   },
   {
    "id": "eleanor",
@@ -1467,6 +1475,41 @@ window.WIKI = {
     }
    ],
    "html": "<p><strong>Để bán, hoặc chế thành chất độc \"Nightmare Dust\".</strong> Nhiều khả năng đây là <strong>Nightmare Cap</strong> <span class=\"tag tag-2\">đoán</span>, bản cực độc của Dream Cap.</p>\n<ul><li><strong>Bán thẳng:</strong> giá gốc 26 cr. Người mua: Lower Level Chemist, Pharmacist, Ashish, Shady Merchant, Odin Haraldsson.</li><li><strong>Chế độc:</strong> xay bằng Blender, ngâm với 5 Alcohol từ 40 °C, rồi qua Chem Finisher. Mỗi 4 ml Extract ra một lọ 36 cr.</li><li>Đây là <strong>hàng cấm cấp cao</strong>. Cất trong Smuggler's Bay hoặc Hidden Stash.</li></ul>\n<p><strong>Có thêm:</strong> mua của Shady Farmer, hoặc trồng Dream Cap với module Nightmare và <strong>không</strong> gắn Neutralizer.</p>\n<p><strong>Chưa rõ:</strong> một cây nấm ra bao nhiêu ml Extract, nên chưa biết chế có lời hơn bán thô không.</p>"
+  },
+  {
+   "id": "nhiet-do-canh-bao-hat",
+   "q": "Làm sao giảm nhiệt độ cảnh báo của hạt giống?",
+   "group": "Trồng trọt và gen",
+   "date": "2026-12-31",
+   "icons": [
+    "hydroreed-seed",
+    "dna-manipulator",
+    "dna-data-disk",
+    "hydroponic-system"
+   ],
+   "dia": [
+    "nhiet-do-canh-bao-hat"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/plant-traits-and-genetics",
+     "label": "wikily.gg: plant traits and genetics"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plant-traits-and-genetics/rules",
+     "label": "wikily.gg: rules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/dna-manipulator",
+     "label": "wikily.gg: dna manipulator"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
+     "label": "wikily.gg: hydroreed"
+    }
+   ],
+   "html": "<p><strong>Trồng hạt đó rồi thu hoạch, hạt mới có nhiệt bằng 0</strong> và giữ nguyên mọi đặc tính. Wiki chỉ ghi đúng một cách này.</p>\n<ol><li>Lấy hạt ra khỏi DNA Manipulator, đem trồng trong Hydroponic System.</li><li>Thu hoạch, lấy hạt mới.</li><li>Muốn cài thêm đặc tính thì cài trên hạt mới.</li></ol>\n<p><strong>Nhiệt (Heat) là gì:</strong> mỗi lần cài gen cộng thêm 2 + độ phức tạp của đặc tính, cài hỏng cũng cộng. Nó chỉ làm lần cài sau khó hơn. Không định cài thêm thì cứ để yên.</p>\n<p>Hạt Sậy Nước phức tạp 6, nhiệt +5 <span class=\"tag tag-0\">thấy trong game</span>:</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Hạt cũ</th><th>Hạt mới thu hoạch</th></tr></thead><tbody><tr><td>Phức tạp + nhiệt</td><td>6 + 5 = 11</td><td>6 + 0 = 6</td></tr><tr><td>Tỉ lệ cài thành công <span class=\"tag tag-1\">tự tính</span></td><td>40%</td><td><strong>65%</strong></td></tr><tr><td>Công máy phải làm <span class=\"tag tag-1\">tự tính</span></td><td>64</td><td><strong>44</strong></td></tr></tbody></table></div>\n<p>Công thức: 95% trừ 5% cho mỗi điểm phức tạp và nhiệt, thấp nhất 5%. Công = 20 + 4 cho mỗi điểm.</p>\n<p><strong>Phức tạp thì không về 0</strong>, vì hạt mới chép lại đặc tính. Con số 6 là do Thanh Lọc Nước tăng từ bậc IV lên VI, mỗi bậc +3 <span class=\"tag tag-1\">tự tính</span>.</p>"
   },
   {
    "id": "nomore",
@@ -5977,6 +6020,69 @@ window.WIKI = {
     }
    ]
   },
+  "nhiet-do-canh-bao-hat": {
+   "title": "Trồng rồi thu hoạch, lấy hạt mới: nhiệt về 0",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nên trồng một vụ rồi mới cài tiếp",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "phức tạp 6, nhiệt +5",
+       "label": "Hạt cũ"
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "trồng, thu hoạch",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroreed-seed",
+       "sub": "nhiệt 0, vẫn đủ đặc tính",
+       "label": "Hạt mới"
+      },
+      "->",
+      {
+       "id": "dna-manipulator",
+       "sub": "cài lần sau 65%, 44 công",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Tỉ lệ là <span class=\"tag tag-1\">tự tính</span> theo công thức wiki.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng cài tiếp ngay trên hạt cũ",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "phức tạp 6, nhiệt +5",
+       "label": "Hạt cũ"
+      },
+      "+",
+      {
+       "id": "dna-data-disk",
+       "sub": "đặc tính muốn cài",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "dna-manipulator",
+       "sub": "chỉ 40%, 64 công",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Cài hỏng thì nhiệt vẫn tăng.</p>"
+    }
+   ]
+  },
   "nightmare-cap": {
    "title": "Nightmare Cap: bán thẳng, hoặc chế thành Nightmare Dust",
    "lanes": [
@@ -8542,7 +8648,7 @@ window.WIKI = {
  "notes": [
   {
    "title": "Tên Việt – Anh",
-   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
   },
   {
    "title": "Quy tắc chung của máy",
@@ -8558,7 +8664,7 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>Ống Tiêm Nomore = Nomore Injector</strong> (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) <span class=\"tag tag-0\">thấy trong game</span>: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống <span class=\"tag tag-1\">tự tính</span>. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Chưa rõ có truyền sang hạt thu hoạch không.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 47%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 39 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đổ cồn một lần rồi thêm từng phần cà phê (powerupgaming, prodigygamers): 384 ml chia 4 lần chỉ cần 58 ml <span class=\"tag tag-1\">tự tính</span>. Đổ hết vào một ít cồn thì mất thuốc <span class=\"tag tag-2\">đoán</span> theo bài thử Dream Cap của allthings.how. Lipobond Agent = 1/8 chất béo, trước khi đun; axit = lượng Protein, sau khi đun, không làm hụt Caffeine (allthings.how). Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Qua Evaporator (Máy Bay Hơi) còn 202,30 ml, Caffeine vẫn 199,67 ml = 98,70%, hết dòng nước và cồn là xong <span class=\"tag tag-0\">thấy trong game</span>; ép được 40 viên, khoảng 560 cr, gắn 1 module khoảng 740 cr <span class=\"tag tag-1\">tự tính</span>. 384 ml ra khoảng 550 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Thiết lập máy hóa chất</strong> (wikily, allthings.how): Blender chỉ có Start; Evaporator không có gì để chọn; Heating Plate có OFF/LOW/HIGH, HIGH nhanh gấp 3, đích cố định 99 °C (1 module 160 °C, 2 module chọn được 26–160 °C); Chem Finisher bấm Configure chọn công thức (Caffeine Pill, Nomore Injector...) rồi bấm Output, mỗi lần 1 món. Đun cà phê: LOW, 60–70 °C (prodigygamers).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>Ống Tiêm Nomore = Nomore Injector</strong> (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) <span class=\"tag tag-0\">thấy trong game</span>: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống <span class=\"tag tag-1\">tự tính</span>. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Hạt thu hoạch chép lại đủ mọi đặc tính của cây mẹ.</li><li><strong>Nhiệt độ cảnh báo (Heat) của hạt:</strong> mỗi lần cài cộng 2 + độ phức tạp của đặc tính, cài hỏng cũng cộng. Chỉ về 0 ở hạt mới thu hoạch, phức tạp thì giữ nguyên. Tỉ lệ cài = 95% − 5% × (phức tạp + nhiệt), thấp nhất 5%; công = 20 + 4 mỗi điểm. Hạt Sậy Nước Thanh Lọc Nước VI: lọc 38%, tối đa 99,24%, phức tạp 6, nhiệt +5 <span class=\"tag tag-0\">thấy trong game</span>, đúng bằng 2 bậc × 3 và 2 + 3 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trích gen ra Đĩa Trắng làm mất hạt</strong>, kể cả khi trích hỏng, trừ khi máy gắn Genetic Stabilizer Module.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 47%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 39 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đổ cồn một lần rồi thêm từng phần cà phê (powerupgaming, prodigygamers): 384 ml chia 4 lần chỉ cần 58 ml <span class=\"tag tag-1\">tự tính</span>. Đổ hết vào một ít cồn thì mất thuốc <span class=\"tag tag-2\">đoán</span> theo bài thử Dream Cap của allthings.how. Lipobond Agent = 1/8 chất béo, trước khi đun; axit = lượng Protein, sau khi đun, không làm hụt Caffeine (allthings.how). Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Qua Evaporator (Máy Bay Hơi) còn 202,30 ml, Caffeine vẫn 199,67 ml = 98,70%, hết dòng nước và cồn là xong <span class=\"tag tag-0\">thấy trong game</span>; ép được 40 viên, khoảng 560 cr, gắn 1 module khoảng 740 cr <span class=\"tag tag-1\">tự tính</span>. 384 ml ra khoảng 550 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Thiết lập máy hóa chất</strong> (wikily, allthings.how): Blender chỉ có Start; Evaporator không có gì để chọn; Heating Plate có OFF/LOW/HIGH, HIGH nhanh gấp 3, đích cố định 99 °C (1 module 160 °C, 2 module chọn được 26–160 °C); Chem Finisher bấm Configure chọn công thức (Caffeine Pill, Nomore Injector...) rồi bấm Output, mỗi lần 1 món. Đun cà phê: LOW, 60–70 °C (prodigygamers).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
@@ -9806,7 +9912,7 @@ window.WIKI = {
   },
   "dna-manipulator": {
    "name": "DNA Manipulator",
-   "note": "Máy Chỉnh Sửa ADN",
+   "note": "Máy Chỉnh Sửa ADN, Máy Thao Túng ADN",
    "group": "Máy",
    "price": "1000",
    "size": "3x3",
@@ -9814,7 +9920,8 @@ window.WIKI = {
    "sell": "Dr. Jackson",
    "illegal": "không",
    "alias": [
-    "Máy Chỉnh Sửa ADN"
+    "Máy Chỉnh Sửa ADN",
+    "Máy Thao Túng ADN"
    ]
   },
   "double-barrel-pistol-grip": {

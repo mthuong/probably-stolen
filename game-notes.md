@@ -18,7 +18,8 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Máy in 3D | 3D Printer |
 | Rựa Chiến | Combat Machete `[game]` |
 | Lò Luyện Kim, Lò Nung | Furnace |
-| Máy Chỉnh Sửa ADN | DNA Manipulator |
+| Máy Thao Túng ADN `[game]`, Máy Chỉnh Sửa ADN | DNA Manipulator |
+| Nhiệt độ cảnh báo (của hạt giống) | Heat |
 | Máy Quét Gen | Gene Scanner |
 | Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai) | DNA Data Disk (Resilient Vitality) |
 | Bộ chuyển đổi điện | Current Converter |
@@ -98,7 +99,9 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Nightmare Dust** (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).
 - **Ống Tiêm Nomore = Nomore Injector** (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) `[game]`: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống `[tự tính]`. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.
 - **DNA Manipulator:** bỏ **hạt giống** vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc `[đoán]`. Có thể thất bại, gen càng phức tạp càng khó.
-- **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Chưa rõ có truyền sang hạt thu hoạch không.
+- **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Hạt thu hoạch chép lại đủ mọi đặc tính của cây mẹ.
+- **Nhiệt độ cảnh báo (Heat) của hạt:** mỗi lần cài cộng 2 + độ phức tạp của đặc tính, cài hỏng cũng cộng. Chỉ về 0 ở hạt mới thu hoạch, phức tạp thì giữ nguyên. Tỉ lệ cài = 95% − 5% × (phức tạp + nhiệt), thấp nhất 5%; công = 20 + 4 mỗi điểm. Hạt Sậy Nước Thanh Lọc Nước VI: lọc 38%, tối đa 99,24%, phức tạp 6, nhiệt +5 `[game]`, đúng bằng 2 bậc × 3 và 2 + 3 `[tự tính]`.
+- **Trích gen ra Đĩa Trắng làm mất hạt**, kể cả khi trích hỏng, trừ khi máy gắn Genetic Stabilizer Module.
 - Gene Scanner dùng cho động vật.
 
 **Hạt cà phê = Coffee Beans** (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.
