@@ -24,7 +24,7 @@ Mỗi PowerBloc cho **từng** pin và **từng** máy kề nó 2 kJ, không chi
 3. Đặt PowerBloc đúng chỗ giáp nhau của hai máy, ở cột 4–5 và 8–9. Mỗi cục chạm 4 máy.
 4. Ba khe còn lại, mỗi khe 2 pin nằm ngang. Pin ở khe giữa chạm 2 cục nên được 4 kJ.
 
-**Không muốn tự tính:** vào [trang Xếp khoang](#/xep-khoang), đặt các máy rồi bấm "Lấp kín tối ưu". Trang tự thêm PowerBloc và pin cho kín chỗ trống, máy giữ nguyên. Chưa muốn mua thêm thì bấm "Chỉ xếp lại món đang có".
+**Không muốn tự tính:** vào [trang Xếp khoang](#/xep-khoang), đặt các máy rồi bấm "Lấp kín tối ưu". Trang tự thêm PowerBloc, Recharger và pin cho kín chỗ trống, máy giữ nguyên. Chưa muốn mua thêm thì bấm "Chỉ xếp lại món đang có".
 
 **Mua thêm PowerBloc tới mấy cục là đủ?** Tổng kJ mỗi đêm khi máy giữ nguyên chỗ và đủ pin để lấp kín `[tự tính]`:
 
@@ -45,6 +45,14 @@ Cục sạc chiếm chỗ của pin nên quá số in đậm là không lợi th
 | Khoang riêng 11×14 | 96 kJ | 34 pin, 1.200 cr tiền khoang, tự thay pin |
 
 Chỉ nên gom riêng khi phần lớn máy nghỉ nhiều đêm: pin trong máy đầy rồi thì điện sạc vào máy có thể bị phí `[đoán]`.
+
+**Khoang nhiều Máy Lọc Nước, ít chỗ trống:** dùng thêm Recharger. Nó chỉ chiếm 2×4 ô mà cho 12 kJ, trong khi PowerBloc cần chỗ cho pin quanh nó. Khoang mẫu có 8 máy lọc và 2 giàn thủy canh `[tự tính]`:
+
+| Cách xếp, không dời máy | Tổng mỗi đêm |
+|---|---|
+| 1 Recharger, 2 PowerBloc, có Bottle Printer | 36 kJ |
+| Bỏ cả Recharger và Bottle Printer, thành 4 PowerBloc | 40 kJ |
+| Bỏ Bottle Printer, đặt Recharger thứ hai vào đó | **48 kJ** |
 
 **Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 
