@@ -12,4 +12,4 @@ src: w:items/bloomberry, w:wine
 2. **Bán làm đồ ăn**, 14 cr.
 3. **Tự ăn**, 150 kcal, không có buff.
 
-**Muốn có nhiều:** trồng trong Máy Thủy Canh (300 cr). Một hạt 40 cr ra 6 quả sau 3 đêm, sau đó cứ 2 đêm lại ra. Khoảng một nửa số lần thu hoạch trả lại hạt. Nước càng sạch thì quả càng tốt, và chất lượng quả tính vào điểm rượu.
+**Muốn có nhiều:** trồng trong Máy Thủy Canh (300 cr). Một hạt 40 cr ra 6 quả sau 3 đêm, sau đó cứ 2 đêm lại ra. Khoảng một nửa số lần thu hoạch trả lại hạt. Quả tốt hay xấu tùy sức khỏe của cây: nước phải ít tạp chất nhưng vẫn cần 1,25–2,75% Mineral. Chất lượng quả tính vào điểm rượu.

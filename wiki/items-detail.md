@@ -151,7 +151,7 @@ src: w:machines/cryptographic-desequencer
 
 ## bloomberry-seed
 - **Dùng để:** trồng trong Hydroponic System ra BloomBerry.
-- **Lưu ý:** nước càng sạch quả càng tốt. Đặc tính Fertile tăng khả năng trả lại hạt. Muốn bỏ cây thì dùng Hatchet.
+- **Lưu ý:** nước cần ít tạp chất và có 1,25–2,75% Mineral, thiếu khoáng thì quả cũng xấu. Đặc tính Fertile tăng khả năng trả lại hạt. Muốn bỏ cây thì dùng Hatchet.
 
 ## bottle-of-saltpeter
 - **Cách lấy:** mở Chemical Supplies (Restricted), 100 cr một gói, mỗi gói đúng 1 chai. Không ai bán chai lẻ. Gói này do Retired Chemist và Revolution Raider bán, và là hàng cấm.

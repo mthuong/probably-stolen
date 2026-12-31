@@ -90,6 +90,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Mỗi hạng rượu có hình chai riêng** `[game]`, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt `[game]`, xem ở dòng Nhãn dán: Master Vintage = Rượu vang Kiệt tác Đỉnh cao, Reserve = Rượu vang Thượng hạng, Production Wine = Rượu vang Đóng chai Tiêu chuẩn, Homebrew = Rượu vang Tự nấu ở nhà. Còn tự dịch `[đoán]`: Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.
 - **Men Nhân tạo** chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.
 - BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.
+- **Quả BloomBerry hư là do sức khỏe cây:** chất lượng quả quay theo sức khỏe, số quả không giảm. Cây bắt đầu 100%, mỗi công mất 1% nếu Mineral dưới 1,25%, 0,5% nếu trên 2,75%, cộng phần của từng tạp chất (tới 0,1% là 0; 0,31–0,4% là 0,6; 1–2% là 3,2; trên 2% là 6,4) nhân độ nhạy. Vụ sau 12 công `[game]`. Nước Pure không có khoáng nên phải thêm Hydroponic Nutrient Tablet: 2 L 3 viên, 5 L 7 viên, 20 L 27 viên `[tự tính]`. Nguồn không ghi cây có hồi sức không, và không ghi tỉ lệ từng loại quả. Quả không hư thêm khi cất.
 
 ## Trồng nấm và chỉnh gen
 
