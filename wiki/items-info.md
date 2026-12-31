@@ -197,6 +197,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | peat | Trồng trọt và chăn nuôi | - | 25 | 2x2 | Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn | Scavenger, Food Thief, Lower Level Trader, Lower Level Laborer, Petty Thief | không |
 | performance-module | Module và nâng cấp máy | - | 70 | 2x2 | Tốc độ +16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
 | pilk | Trồng trọt và chăn nuôi | - | 16 | 2x3 | Hộp sữa, 600 kcal, rẻ nhất tính theo kcal | Food Thief, Lower Level Laborer, Petty Thief, Lower Level Trader, Scavenger | - |
+| plant-analyzer | Trồng trọt và chăn nuôi | - | 200 | 2x3 | Xem khoảng khoáng, lượng nước, độ nhạy tạp chất và điểm tăng trưởng của cây | Retired Farmer, Dr. Jackson | không |
 | plasma-cutter | Dụng cụ | Máy cắt Plasma | 80 | 1x4 | Tháo máy hỏng ra 4 Sắt Vụn | Scavenger, Retired Junker | không |
 | powerbloc | Điện và tăng tốc | Cục sạc pin, cục sạc pin | 200 | 2x2 | Sạc 2 kJ mỗi đêm cho mỗi pin và máy đặt kề, nhiều cục cộng dồn | Dr. Jackson | không |
 | primers | Đạn và nguyên liệu làm đạn | Hạt nổ, hạt nổ | 50 | 3x2 | 1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |

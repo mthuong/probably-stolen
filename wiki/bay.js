@@ -35,29 +35,122 @@
       use: sum(p => typeof TYPES[p.t][2] === "number" && TYPES[p.t][2]), idle: list.filter((p, i) => isPin(p.t) && !gain[i]).length};
   }
 
-  // Thêm pin vào ô trống sao cho tổng điện sạc lớn nhất, bằng nhau thì dùng ít pin hơn. Duyệt từng ô, nhớ ô nào của hàng kế đã bị chiếm.
-  function fill({w, h, list, diag = false}) {
-    const boxes = list.map(box), blocs = boxes.filter((b, i) => list[i].t === "powerbloc");
-    const taken = (x, y) => boxes.some(b => over({x, y, w: 1, h: 1}, b));
-    const full = Array.from({length: w * h}, (_, i) => taken(i % w, i / w | 0));
-    const score = b => { const n = blocs.filter(c => near(c, b, diag)).length; return n ? n * 1000 - 1 : 0; };
-    let row = new Map([[0, 0]]);
-    const back = [];
-    for (let i = 0; i < w * h; i++) {
-      const x = i % w, y = i / w | 0, next = new Map(), from = new Map();
-      const put = (m, s, prev, r) => { if (!(next.get(m) >= s)) { next.set(m, s); from.set(m, [prev, r]); } };
-      const across = !full[i] && x + 1 < w && !full[i + 1] ? score({x, y, w: 2, h: 1}) : 0, down = !full[i] && y + 1 < h && !full[i + w] ? score({x, y, w: 1, h: 2}) : 0;
-      for (const [m, s] of row) {
-        put(m >> 1, s, m, null);
-        if (m & 1) continue;
-        if (across && !(m & 2)) put((m | 2) >> 1, s + across, m, 1);
-        if (down) put(m >> 1 | 1 << w - 1, s + down, m, 0);
-      }
-      row = next; back.push(from);
+  // Lát pin 1×2 vào ô trống quanh các cục sạc sao cho tổng điểm lớn nhất. Duyệt từng ô, nhớ ô nào của hàng kế đã bị chiếm.
+  // value(số cục kề, x, y, xoay) là điểm của một pin, 0 là không đặt.
+  let trail = new Int32Array(0);
+  const rows = [new Float64Array(2048).fill(-1), new Float64Array(2048).fill(-1)];
+  function tile(w, h, boxes, blocs, value, diag) {
+    const N = w * h, S = 1 << w, open = new Uint8Array(N), touch = new Uint8Array(N * 2);
+    if (trail.length < N * S) trail = new Int32Array(N * S);
+    // Pin kề cục sạc thì cả hai ô của nó cách cục sạc không quá 2 ô, các ô xa hơn khỏi xét.
+    for (const c of blocs) for (let y = Math.max(0, c.y - 2); y < Math.min(h, c.y + 4); y++) for (let x = Math.max(0, c.x - 2); x < Math.min(w, c.x + 4); x++) {
+      open[y * w + x] = 1;
+      if (near(c, {x, y, w: 1, h: 2}, diag)) touch[(y * w + x) * 2]++;
+      if (near(c, {x, y, w: 2, h: 1}, diag)) touch[(y * w + x) * 2 + 1]++;
     }
-    const add = [];
-    for (let i = w * h - 1, m = 0; i >= 0; i--) { const [prev, r] = back[i].get(m); if (r !== null) add.push({t: "energy-cell", x: i % w, y: i / w | 0, r}); m = prev; }
-    return [...list, ...add.reverse()];
+    for (const b of boxes) for (let y = b.y; y < b.y + b.h; y++) for (let x = b.x; x < b.x + b.w; x++) open[y * w + x] = 0;
+    let [row, next] = rows, live = [0];
+    row[0] = 0;
+    for (let i = 0; i < N; i++) {
+      const x = i % w, y = i / w | 0, seen = [];
+      const across = open[i] && x + 1 < w && open[i + 1] ? value(touch[i * 2 + 1], x, y, 1) : 0, down = open[i] && y + 1 < h && open[i + w] ? value(touch[i * 2], x, y, 0) : 0;
+      const put = (m, v, f) => { if (next[m] < 0) seen.push(m); if (v > next[m]) { next[m] = v; trail[i * S + m] = f; } };
+      for (const m of live) {
+        const v = row[m]; row[m] = -1;
+        put(m >> 1, v, m * 3);
+        if (m & 1) continue;
+        if (across && !(m & 2)) put((m | 2) >> 1, v + across, m * 3 + 1);
+        if (down) put(m >> 1 | 1 << w - 1, v + down, m * 3 + 2);
+      }
+      [row, next] = [next, row]; live = seen;
+    }
+    for (const m of live) row[m] = -1;
+    const out = [];
+    for (let i = N - 1, m = 0; i >= 0; i--) { const f = trail[i * S + m], k = f % 3; if (k) { const r = k === 1 ? 1 : 0; out.push({x: i % w, y: i / w | 0, r, n: touch[i * 2 + r]}); } m = (f - k) / 3; }
+    return out.reverse();
+  }
+  const blocsOf = list => list.filter(p => p.t === "powerbloc").map(box);
+  // Thêm pin vào ô trống kề cục sạc, bằng điểm thì dùng ít pin hơn.
+  const fill = ({w, h, list, diag = false}) => [...list, ...tile(w, h, list.map(box), blocsOf(list), n => n ? n * 1000 - 1 : 0, diag).map(({x, y, r}) => ({t: "energy-cell", x, y, r}))];
+
+  // Tìm chỗ đặt PowerBloc tốt nhất, pin xếp theo quanh đó. machines là true thì được dời cả máy.
+  // Thử đổi chỗ nhiều lần, cách kém hơn vẫn được giữ lại một lúc để khỏi kẹt.
+  // Ưu tiên điện dùng được, sau đó là dời ít món. Máy nhận hơn mức dùng mỗi đêm thì phần dư không tính.
+  const spot = p => `${p.t} ${p.x} ${p.y} ${p.r}`;
+  function movedOf(before, after) {
+    const have = new Map(); before.forEach(p => have.set(spot(p), (have.get(spot(p)) || 0) + 1));
+    return after.map(p => { const k = spot(p), n = have.get(k) || 0; if (n) have.set(k, n - 1); return !n; });
+  }
+  const useful = ({list, psu, diag}) => { const {gain} = charge({list, psu, diag}); return gain.reduce((n, g, i) => n + (isPin(list[i].t) ? g : Math.min(g, +TYPES[list[i].t][2] || 0)), 0); };
+  function optimizer({w, h, list, psu = false, diag = false}, machines = false, seed = 1) {
+    let r = seed; const rnd = n => (r = Math.imul(r ^ r >>> 15, 0x2c1b3c6d) + 0x9e3779b9 | 0, ((r ^ r >>> 13) >>> 0) % n);
+    const pins = list.filter(p => isPin(p.t)), body = list.filter(p => !isPin(p.t)), k = psu ? 4 : 2, was = new Set(pins.map(p => `${p.x} ${p.y} ${p.r}`));
+    const old = (x, y, d) => was.has(`${x} ${y} ${d}`) ? 1 : 0;
+    // Đặt lại toàn bộ pin quanh các máy. Trả về null khi không đủ chỗ cho hết số pin.
+    function seat(items) {
+      if (!pins.length) return [];
+      const boxes = items.map(box), blocs = blocsOf(items); let best = null, top = -1;
+      for (const curve of [n => n, n => n * n]) {
+        const use = tile(w, h, boxes, blocs, (n, x, y, d) => curve(n) * 1000 + old(x, y, d) * 5 + 1, diag), spare = use.length > pins.length;
+        use.sort((a, b) => b.n - a.n || old(b.x, b.y, b.r) - old(a.x, a.y, a.r)).splice(pins.length);
+        const sum = use.reduce((n, p) => n + p.n * 100 + old(p.x, p.y, p.r), 0);
+        if (sum > top) { top = sum; best = use; }
+        if (!spare) break;  // không thừa chỗ thì cách tính thứ hai cũng ra y vậy
+      }
+      // Pin không còn chỗ kề cục sạc thì để tạm vào ô trống bất kỳ, ưu tiên chỗ cũ.
+      const held = [...boxes, ...best.map(p => box({t: "energy-cell", ...p}))], drop = (x, y, r) => {
+        const b = box({t: "energy-cell", x, y, r});
+        if (best.length < pins.length && b.x + b.w <= w && b.y + b.h <= h && !held.some(q => over(b, q))) { held.push(b); best.push({x, y, r, n: 0}); }
+      };
+      for (const p of pins) drop(p.x, p.y, p.r);
+      for (let y = 0; y < h && best.length < pins.length; y++) for (let x = 0; x < w; x++) { drop(x, y, 0); drop(x, y, 1); }
+      return best.length < pins.length ? null : best;
+    }
+    // Pin nào đang nằm đúng chỗ thì giữ nguyên, pin còn lại chia vào các chỗ mới.
+    function dress(items) {
+      const free = seat(items); if (!free) return null;
+      const rest = [], out = [];
+      for (const p of pins) { const i = free.findIndex(f => f.x === p.x && f.y === p.y && f.r === p.r); if (i >= 0) { free.splice(i, 1); out.push(p); } else rest.push(p); }
+      return [...items, ...out, ...rest.map((p, i) => ({t: p.t, x: free[i].x, y: free[i].y, r: free[i].r}))];
+    }
+    const score = full => useful({list: full, psu, diag}) * 25 - movedOf(list, full).reduce((n, m, i) => n + (m ? isPin(full[i].t) ? 0.3 : 1 : 0), 0);
+    const ok = items => { for (let i = 0; i < items.length; i++) if (!fits(w, h, items, items[i], i)) return false; return true; };
+    const swapIn = (items, changes) => items.map((p, i) => changes[i] ? {...p, ...changes[i]} : p);
+    function step(items) {
+      const n = items.length, i = can[rnd(can.length)], a = items[i], A = box(a), j = rnd(n), b = items[j], B = box(b), kind = machines ? rnd(10) : rnd(2) ? 3 : 9;
+      if (kind < 3 && i !== j) {  // hai món cạnh nhau cùng hàng hoặc cùng cột thì đổi thứ tự, còn lại đổi góc cho nhau
+        if (A.y === B.y && A.h === B.h && A.x + A.w === B.x) return swapIn(items, {[i]: {x: A.x + B.w}, [j]: {x: A.x}});
+        if (A.x === B.x && A.w === B.w && A.y + A.h === B.y) return swapIn(items, {[i]: {y: A.y + B.h}, [j]: {y: A.y}});
+        return swapIn(items, {[i]: {x: B.x, y: B.y}, [j]: {x: A.x, y: A.y}});
+      }
+      if (kind < 6) { const d = 1 + rnd(3), s = rnd(2) ? d : -d; return swapIn(items, {[i]: rnd(2) ? {x: a.x + s} : {y: a.y + s}}); }
+      if (kind < 7) {  // đổi chỗ hai dải ngang nằm sát nhau
+        const y = rnd(h), p = 2 + rnd(3), q = 2 + rnd(3);
+        return items.map(o => { const c = box(o); return c.y >= y && c.y + c.h <= y + p ? {...o, y: o.y + q} : c.y >= y + p && c.y + c.h <= y + p + q ? {...o, y: o.y - p} : o; });
+      }
+      if (kind < 8) {  // dời cả dải ngang sang trái hoặc phải
+        const d = rnd(2) ? 1 : -1; return items.map(o => { const c = box(o); return c.y < A.y + A.h && A.y < c.y + c.h ? {...o, x: o.x + d} : o; });
+      }
+      const d = {t: a.t, x: 0, y: 0, r: rnd(2)}, c = box(d);
+      return swapIn(items, {[i]: {r: d.r, x: rnd(Math.max(1, w - c.w + 1)), y: rnd(Math.max(1, h - c.h + 1))}});
+    }
+    const can = body.flatMap((p, i) => machines || p.t === "powerbloc" ? [i] : []), start = dress(body) || list, top = body.filter(p => p.t === "powerbloc").length * 8 * k;
+    let best = list, high = score(list), now = body, cur = score(start), n = 0;
+    if (cur > high) { best = start; high = cur; }
+    return {
+      // Chạy thêm count lần thử. heat đi từ 1 xuống 0: càng nguội càng ít nhận cách kém hơn.
+      run(count, heat) {
+        for (let c = 0; c < count && can.length; c++, n++) {
+          const items = step(now); if (!ok(items)) continue;
+          const full = dress(items); if (!full) continue;
+          const v = score(full);
+          if (v >= cur || rnd(1e6) / 1e6 < Math.exp((v - cur) / (0.4 + 45 * heat * heat))) { now = items; cur = v; }
+          if (v > high) { high = v; best = full; }
+        }
+      },
+      back() { now = best.filter(p => !isPin(p.t)); cur = high; },
+      get best() { return best; }, get value() { return useful({list: best, psu, diag}); }, top,
+    };
   }
 
   // Cách xếp mẫu, viết "tên x y" cách nhau bằng dấu phẩy, thêm r là xoay ngang.
@@ -72,7 +165,7 @@
     ["Khoang bể cá, trước", 1, read(B + "in3d 4 3, be 7 3, taiche 4 8, cay 7 8 r")],
     ["Khoang bể cá, đổi chỗ", 1, read(B + "be 4 3, in3d 8 3, cay 4 8 r, taiche 8 8")],
   ];
-  if (typeof module !== "undefined") { module.exports = {TYPES, SIZES, PRESETS, box, near, fits, charge, fill}; return; }
+  if (typeof module !== "undefined") { module.exports = {TYPES, SIZES, PRESETS, box, near, fits, charge, fill, optimizer, movedOf, useful}; return; }
 
   /* ---------- Trang ---------- */
   const W = window.WIKI, KEY = "ps-xep-khoang", esc = s => s.replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));

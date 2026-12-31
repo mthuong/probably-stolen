@@ -26,10 +26,18 @@
 - bloomberry | dễ hư
 > Chưa nhân độ nhạy của cây `[tự tính]`.
 
-## lam: Cây đã yếu lâu: chặt, trồng lại
-- aquascan | đo và sửa nước trước
+## lam: Lọc bình nước bẩn để dùng lại
+- jug-of-water | bình 5 L | Nước bẩn
 ->
-- hatchet | chặt cây cũ
+- water-purifier | khoảng 6 đêm
++
+- refinement-module | 4 cái, đủ 100 Quality
 ->
-- bloomberry-seed | 40 cr, sức khỏe 100% | Hạt mới
-> Nguồn không ghi cây có hồi sức hay không `[đoán]`.
+- hydroponic-nutrient-tablet | 7 viên, sau khi lọc xong
+> Không gắn module thì còn sót kim loại nặng và tạp chất hóa học. Số đêm là `[tự tính]`.
+
+## vàng: Giữ cây hay chặt
+- plant-analyzer | còn 100% thì giữ cây
+hoặc
+- hatchet | điểm thấp, đổi nước vẫn không lên thì chặt
+> `[đoán]`, nguồn không ghi cây có hồi sức hay không.

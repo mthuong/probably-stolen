@@ -208,6 +208,7 @@ Hiện có 261 hình vật phẩm và 144 chân dung.
 | peat | Peat | Thịt hộp |
 | performance-module | Performance Module |  |
 | pilk | Pilk |  |
+| plant-analyzer | Plant Analyzer |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |
 | powerbloc | PowerBloc | Cục sạc pin |
 | primers | Primers | Hạt nổ |
