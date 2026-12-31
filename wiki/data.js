@@ -2290,6 +2290,10 @@ window.WIKI = {
     "bottle-of-sulfur",
     "meal-cap",
     "nutrifruit",
+    "small-nutrifruit",
+    "large-nutrifruit",
+    "huge-nutrifruit",
+    "nightmare-cap",
     "blender",
     "dream-cap",
     "evaporator",
@@ -2325,6 +2329,14 @@ window.WIKI = {
      "label": "wikily.gg: dream cap"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/plants/nutrifruit",
+     "label": "wikily.gg: nutrifruit"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/dream-cap",
+     "label": "wikily.gg: dream cap"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/items/gunpowder",
      "label": "wikily.gg: gunpowder"
     },
@@ -2357,7 +2369,7 @@ window.WIKI = {
      "label": "wikily.gg: bottle of sulfur"
     }
    ],
-   "html": "<p><strong>Nấu than, trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Chỉ cần ít đạn thì mua sẵn nhanh hơn: 90 cr một nắm 60 lần dùng.</p>\n<p><strong>Cho một mẻ 200 ml</strong> <span class=\"tag tag-1\">tự tính</span></p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Cần</th><th>Lấy từ</th></tr></thead><tbody><tr><td>Saltpeter</td><td>150 ml</td><td>1 Chemical Supplies (Restricted), 100 cr</td></tr><tr><td>Lưu huỳnh</td><td>20 ml</td><td>1 Chemical Supplies (Common), 50 cr, có 250 ml nên dùng được nhiều mẻ</td></tr><tr><td>Than</td><td>30 ml</td><td>nung 60 ml Plant Matter hoặc Starch đã khô</td></tr></tbody></table></div>\n<p><strong>Các bước</strong></p>\n<ol><li><strong>Mua đồ.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc nghề Chemist mới mua bán được hóa chất.</li><li><strong>Xay.</strong> Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.<ul><li>Dream Cap cũng được: bã nấm thành Plant Matter từ 50 °C, nên đun trước rồi mới làm khô. Wiki không ghi được bao nhiêu phần và có cần cồn không.</li><li><strong>Cần mấy cái:</strong> số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên <span class=\"tag tag-1\">tự tính</span>. Form ở bước 2 tính sẵn cho bạn.</li><li><strong>Mỗi Nutrifruit</strong> ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất <span class=\"tag tag-0\">thấy trong game</span>. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả <span class=\"tag tag-1\">tự tính</span>. Số này có thể đổi theo số module gắn trên Blender.</li><li>Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.</li><li>Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.</li></ul></li><li><strong>Làm khô.</strong> Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.</li><li><strong>Nung thành than.</strong> Đặt bình khô lên Heating Plate gắn <strong>2 Chemical Equipment Module</strong>, chỉnh khoảng 140 °C. Than hình thành từ 130 °C, thể tích còn một nửa. Có than rồi thì tắt bếp.</li><li><strong>Trộn.</strong> Than từ Nutrifruit còn lẫn Protein và khoáng chất, nên đổ theo công thức: ml than cần ÷ % than trên máy đo. Đổ 150 ml Saltpeter, 30 ml Than và 20 ml Lưu huỳnh vào một bình. Không đun, không lọc. Pipette đong được lượng nhỏ tới 0,05 ml.</li><li><strong>Ép.</strong> Bỏ bình vào Chem Finisher, chọn Gunpowder. Mỗi lần dùng 50 ml, nên ép được 4 lần, mỗi lần ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<p><strong>Hay hỏng ở đâu</strong></p>\n<ul><li><strong>Máy báo \"Quá nhiều tạp chất (dưới 45%)\":</strong> thường là bình chưa có Than và Lưu huỳnh. Bình 98,73% Saltpeter vẫn bị báo lỗi này <span class=\"tag tag-0\">thấy trong game</span>, vì máy tính độ tinh khiết theo hỗn hợp ba chất chứ không theo riêng Saltpeter <span class=\"tag tag-2\">đoán</span>. Với 298 ml Saltpeter thì thêm 59,6 ml Than và 39,8 ml Lưu huỳnh, được khoảng 401 ml, ép 8 lần <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Bình còn nước:</strong> nung không ra than.</li><li><strong>Quá 150 °C:</strong> than cháy, chỉ còn một phần tư thành Mineral. Heating Plate gắn 1 module sẽ lên thẳng 160 °C, không gắn thì chỉ tới 99 °C, nên cần đúng 2 module.</li><li><strong>Dùng Nutrifruit:</strong> muốn bỏ Protein thì thêm Acidic Solution bằng lượng Protein rồi lọc bằng Water Filter. Bước này không bắt buộc, làm <strong>trước khi</strong> trộn.</li></ul>\n<p><strong>Có lời không:</strong> một mẻ ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất. 2 Chemical Equipment Module tốn thêm 500 cr, nên khoảng 3 mẻ mới hoàn vốn riêng phần module <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Chưa rõ</strong></p>\n<ul><li>Wiki không ghi mỗi Meal Cap xay ra bao nhiêu ml. Phải xay thử 1 cây rồi đo. Dream Cap thì wiki ghi 29,3 ml bã.</li><li>Wiki không ghi nung mất bao lâu, chỉ ghi chất lỏng phản ứng thêm 6 phút khi qua đêm.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>\n<p>Advanced Chemistry Manual (100 cr, Dr. Jackson) có hướng dẫn nấu than ngay trong game. Wiki không nói bắt buộc phải có sách.</p>"
+   "html": "<p><strong>Nấu than, trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.</strong> Chỉ cần ít đạn thì mua sẵn nhanh hơn: 90 cr một nắm 60 lần dùng.</p>\n<p><strong>Cho một mẻ 200 ml</strong> <span class=\"tag tag-1\">tự tính</span></p>\n<div class=\"table\"><table><thead><tr><th>Nguyên liệu</th><th>Cần</th><th>Lấy từ</th></tr></thead><tbody><tr><td>Saltpeter</td><td>150 ml</td><td>1 Chemical Supplies (Restricted), 100 cr</td></tr><tr><td>Lưu huỳnh</td><td>20 ml</td><td>1 Chemical Supplies (Common), 50 cr, có 250 ml nên dùng được nhiều mẻ</td></tr><tr><td>Than</td><td>30 ml</td><td>nung 60 ml Plant Matter hoặc Starch đã khô</td></tr></tbody></table></div>\n<p><strong>Các bước</strong></p>\n<ol><li><strong>Mua đồ.</strong> Cần nâng cấp Retired Chemist (1.000 cr) hoặc nghề Chemist mới mua bán được hóa chất.</li><li><strong>Xay.</strong> Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.<ul><li>Dream Cap cũng được: bã nấm thành Plant Matter từ 50 °C, nên đun trước rồi mới làm khô. Wiki không ghi được bao nhiêu phần và có cần cồn không.</li><li><strong>Cần mấy cái:</strong> số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên <span class=\"tag tag-1\">tự tính</span>. Form ở bước 2 tính sẵn cho bạn.</li><li><strong>Mỗi Nutrifruit</strong> ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất <span class=\"tag tag-0\">thấy trong game</span>. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả <span class=\"tag tag-1\">tự tính</span>. Số này là của quả cỡ thường và có thể đổi theo số module gắn trên Blender.</li><li><strong>Nutrifruit có 4 cỡ:</strong> nhỏ 27 ml, thường 45 ml, lớn 72 ml, khổng lồ 144 ml nung được. Ba cỡ kia là suy theo kcal <span class=\"tag tag-2\">đoán</span>.</li><li>Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.</li><li>Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.</li></ul></li><li><strong>Làm khô.</strong> Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.</li><li><strong>Nung thành than.</strong> Đặt bình khô lên Heating Plate gắn <strong>2 Chemical Equipment Module</strong>, chỉnh khoảng 140 °C. Than hình thành từ 130 °C, thể tích còn một nửa. Có than rồi thì tắt bếp.</li><li><strong>Trộn.</strong> Than từ Nutrifruit còn lẫn Protein và khoáng chất, nên đổ theo công thức: ml than cần ÷ % than trên máy đo. Đổ 150 ml Saltpeter, 30 ml Than và 20 ml Lưu huỳnh vào một bình. Không đun, không lọc. Pipette đong được lượng nhỏ tới 0,05 ml.</li><li><strong>Ép.</strong> Bỏ bình vào Chem Finisher, chọn Gunpowder. Mỗi lần dùng 50 ml, nên ép được 4 lần, mỗi lần ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.</li></ol>\n<p><strong>Hay hỏng ở đâu</strong></p>\n<ul><li><strong>Máy báo \"Quá nhiều tạp chất (dưới 45%)\":</strong> thường là bình chưa có Than và Lưu huỳnh. Bình 98,73% Saltpeter vẫn bị báo lỗi này <span class=\"tag tag-0\">thấy trong game</span>, vì máy tính độ tinh khiết theo hỗn hợp ba chất chứ không theo riêng Saltpeter <span class=\"tag tag-2\">đoán</span>. Với 298 ml Saltpeter thì thêm 59,6 ml Than và 39,8 ml Lưu huỳnh, được khoảng 401 ml, ép 8 lần <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Bình còn nước:</strong> nung không ra than.</li><li><strong>Quá 150 °C:</strong> than cháy, chỉ còn một phần tư thành Mineral. Heating Plate gắn 1 module sẽ lên thẳng 160 °C, không gắn thì chỉ tới 99 °C, nên cần đúng 2 module.</li><li><strong>Dùng Nutrifruit:</strong> muốn bỏ Protein thì thêm Acidic Solution bằng lượng Protein rồi lọc bằng Water Filter. Bước này không bắt buộc, làm <strong>trước khi</strong> trộn.</li></ul>\n<p><strong>Có lời không:</strong> một mẻ ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất. 2 Chemical Equipment Module tốn thêm 500 cr, nên khoảng 3 mẻ mới hoàn vốn riêng phần module <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Chưa rõ</strong></p>\n<ul><li>Wiki không ghi mỗi Meal Cap xay ra bao nhiêu ml. Phải xay thử 1 cây rồi đo. Dream Cap thì wiki ghi 29,3 ml bã.</li><li>Wiki không ghi nung mất bao lâu, chỉ ghi chất lỏng phản ứng thêm 6 phút khi qua đêm.</li><li>Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.</li></ul>\n<p>Advanced Chemistry Manual (100 cr, Dr. Jackson) có hướng dẫn nấu than ngay trong game. Wiki không nói bắt buộc phải có sách.</p>"
   },
   {
    "id": "trait-module",
@@ -9365,7 +9377,7 @@ window.WIKI = {
   },
   {
    "title": "Đạn",
-   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất. Đủ 55 chip nằm ở <code>wiki/qa/chip-may-in-3d.md</code>. Màu chip theo nhóm: cam là đạn, xanh lõi đỏ là mod và băng đạn, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh, tím là chip lập trình được:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li><strong>Module máy in:</strong> Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.</li><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>Bỏ bình chỉ có Saltpeter (98,73%) vào Chem Finisher, chọn Thuốc Súng thì máy báo \"Quá nhiều tạp chất (dưới 45%)\" <span class=\"tag tag-0\">thấy trong game</span>: thiếu Than và Lưu huỳnh, không phải do lọc chưa sạch <span class=\"tag tag-2\">đoán</span>. 298,13 ml Saltpeter cần 59,6 ml Than và 39,8 ml Lưu huỳnh, ra khoảng 401 ml, tinh khiết khoảng 99% <span class=\"tag tag-1\">tự tính</span>.</li><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Dream Cap ra bã, bã thành Plant Matter từ 50 °C (wiki không ghi tỷ lệ, cũng không ghi có cần cồn không); Nightmare Cap thì wiki không nói; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Xay 1 Nutrifruit <span class=\"tag tag-0\">thấy trong game</span>: 249,99 ml = 196,37 nước, 43,32 tinh bột, 1,67 đường, 5,00 Protein, 1,67 khoáng chất, 0,825 rác hữu cơ, 0,825 vi khuẩn, 0,299 cặn bẩn; không rõ Blender lúc đó gắn mấy module. Tức 45 ml nung được, ra 22,5 ml than; 298 ml Saltpeter cần 3 quả, 2 đêm Evaporator, không lọc thì hỗn hợp còn khoảng 93% <span class=\"tag tag-1\">tự tính</span>. Wiki, gamewith và noobfeed đều không ghi ml mỗi quả, cũng không ghi thời gian nung. Số quả = ml Saltpeter × 0,4 ÷ ml tinh bột và đường mỗi quả (đo bằng cách xay thử 1 quả), làm tròn lên <span class=\"tag tag-1\">tự tính</span>; tính nhanh bằng <code>fruits()</code> trong <code>wiki/tools.js</code>. Nutrifruit làm khô xong được 82% tinh bột, lọc xong khoảng 95% (noobfeed).</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
+   "html": "<p><strong>Máy Nạp Đạn</strong> (150 cr): 40 công và 6 kJ mỗi đêm, công dư cộng sang đêm sau. Mỗi viên cần 1 đầu đạn, 1 vỏ, thuốc súng và 1 hạt nổ, cùng cỡ đạn.</p>\n<div class=\"table\"><table><thead><tr><th>Đạn</th><th>Công</th><th>Thuốc súng</th></tr></thead><tbody><tr><td>.22 SR không sát thương</td><td>14</td><td>2</td></tr><tr><td>10mm (AP)</td><td>36</td><td>3</td></tr></tbody></table></div>\n<p>Chip in 3D dùng mãi không mất. Đủ 55 chip nằm ở <code>wiki/qa/chip-may-in-3d.md</code>. Màu chip theo nhóm: cam là đạn, xanh lõi đỏ là mod và băng đạn, xanh lõi lam là dao, xanh lõi xanh đậm là súng, xám là chai thủy tinh, tím là chip lập trình được:</p>\n<div class=\"table\"><table><thead><tr><th>Chip</th><th>Giá</th><th>Nguyên liệu → ra</th></tr></thead><tbody><tr><td>.22 SR Brass Casings (x15)</td><td>150</td><td>3 Sắt Vụn → 15 lần</td></tr><tr><td>.22 SR Non-Lethal Projectiles (x80)</td><td></td><td>1 Nhựa In 3D → 80 lần</td></tr><tr><td>10mm Brass Casings (x14)</td><td>200</td><td>4 Sắt Vụn → 14 lần</td></tr><tr><td>10mm AP Projectiles</td><td>300</td><td>1 Thỏi Kim Loại → 10–32 lần tùy độ tinh khiết; cần Metal Printer Module và CNC Module</td></tr></tbody></table></div>\n<ul><li><strong>Module máy in:</strong> Metal Printer Module (Mô-Đun In Kim Loại) 300 cr, điện +50%; CNC Module (Mô-Đun Điều Khiển Số) 400 cr, chậm 25%, điện +25%. Cả hai 1x4, mua của Retired Gunsmith.</li><li>Chip 10mm mua của Retired Gunsmith hoặc Dr. Jackson, cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</li><li><strong>Cleaning Input</strong> nhận vỏ đã bắn: 10 vỏ .22 tốn 50 công, 10 vỏ 10mm tốn 80 công.</li><li><strong>Chưa rõ:</strong> hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.</li></ul>\n<p><strong>Thuốc súng (Gunpowder)</strong> (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.</p>\n<ul><li>Bỏ bình chỉ có Saltpeter (98,73%) vào Chem Finisher, chọn Thuốc Súng thì máy báo \"Quá nhiều tạp chất (dưới 45%)\" <span class=\"tag tag-0\">thấy trong game</span>: thiếu Than và Lưu huỳnh, không phải do lọc chưa sạch <span class=\"tag tag-2\">đoán</span>. 298,13 ml Saltpeter cần 59,6 ml Than và 39,8 ml Lưu huỳnh, ra khoảng 401 ml, tinh khiết khoảng 99% <span class=\"tag tag-1\">tự tính</span>.</li><li>1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Than:</strong> Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Dream Cap ra bã, bã thành Plant Matter từ 50 °C (wiki không ghi tỷ lệ, cũng không ghi có cần cồn không); Nightmare Cap thì wiki không nói; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Xay 1 Nutrifruit <span class=\"tag tag-0\">thấy trong game</span>: 249,99 ml = 196,37 nước, 43,32 tinh bột, 1,67 đường, 5,00 Protein, 1,67 khoáng chất, 0,825 rác hữu cơ, 0,825 vi khuẩn, 0,299 cặn bẩn; không rõ Blender lúc đó gắn mấy module. Tức 45 ml nung được, ra 22,5 ml than; 298 ml Saltpeter cần 3 quả, 2 đêm Evaporator, không lọc thì hỗn hợp còn khoảng 93% <span class=\"tag tag-1\">tự tính</span>. Quả đó là cỡ thường. Nutrifruit có 4 cỡ, mỗi cỡ một hình: Small 8 cr 225 kcal, thường 12 cr 375 kcal, Large 18 cr 600 kcal, Huge 32 cr 1.200 kcal (trang cây; trang món lại ghi quả thường 300 kcal). Cỡ do máu cây lúc thu hoạch, 100% thì toàn Huge. Suy theo kcal thì mỗi quả nung được 27, 45, 72, 144 ml <span class=\"tag tag-2\">đoán</span>. Dream Cap nhỏ, thường, lớn có 19,2, 29,3, 65,1 ml bã; Meal Cap và Nightmare Cap thì wiki không ghi ml. Wiki, gamewith và noobfeed đều không ghi ml mỗi quả, cũng không ghi thời gian nung. Số quả = ml Saltpeter × 0,4 ÷ ml tinh bột và đường mỗi quả (đo bằng cách xay thử 1 quả), làm tròn lên <span class=\"tag tag-1\">tự tính</span>; tính nhanh bằng <code>fruits()</code> trong <code>wiki/tools.js</code>. Nutrifruit làm khô xong được 82% tinh bột, lọc xong khoảng 95% (noobfeed).</li><li>Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.</li><li>Mua sẵn: Retired Gunsmith, sau khi có nâng cấp Ammo Reloading.</li></ul>"
   },
   {
    "title": "Súng",
@@ -11273,6 +11285,22 @@ window.WIKI = {
    "illegal": "không",
    "alias": []
   },
+  "huge-nutrifruit": {
+   "name": "Huge Nutrifruit",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "32",
+   "use": "1.200 kcal. Quả Nutrifruit cỡ khổng lồ, đoán xay ra khoảng 144 ml tinh bột và đường",
+   "illegal": "không",
+   "alias": [
+    "Nutrifruit khổng lồ"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Nutrifruit trong Hydroponic System. Máu cây 100% khi thu hoạch thì cả vụ ra cỡ này, 96–99% thì lẫn với cỡ lớn. Chỉ Nutrifruit mới có cỡ này.</li><li><strong>Dùng để:</strong> ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.</li><li><strong>Lưu ý:</strong> wiki không ghi xay ra bao nhiêu ml. Con số 144 ml là suy theo kcal từ quả cỡ thường đã đo <span class=\"tag tag-2\">đoán</span>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/plants/nutrifruit",
+    "label": "wikily.gg: nutrifruit"
+   }
+  },
   "hydratech-micro-water-purifier": {
    "name": "HydraTech Micro Water Purifier",
    "note": "",
@@ -11577,6 +11605,22 @@ window.WIKI = {
    "sell": "Lower Level Gunsmith, Mercenary",
    "illegal": "có",
    "alias": []
+  },
+  "large-nutrifruit": {
+   "name": "Large Nutrifruit",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "18",
+   "use": "600 kcal. Quả Nutrifruit cỡ lớn, đoán xay ra khoảng 72 ml tinh bột và đường",
+   "illegal": "không",
+   "alias": [
+    "Nutrifruit lớn"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Nutrifruit trong Hydroponic System. Máu cây 91–95% khi thu hoạch thì cả vụ ra cỡ này.</li><li><strong>Dùng để:</strong> ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.</li><li><strong>Lưu ý:</strong> wiki không ghi xay ra bao nhiêu ml. Con số 72 ml là suy theo kcal từ quả cỡ thường đã đo <span class=\"tag tag-2\">đoán</span>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/plants/nutrifruit",
+    "label": "wikily.gg: nutrifruit"
+   }
   },
   "laser-sight": {
    "name": "Laser Sight",
@@ -12523,6 +12567,22 @@ window.WIKI = {
    "size": "1x1",
    "use": "Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được",
    "alias": []
+  },
+  "small-nutrifruit": {
+   "name": "Small Nutrifruit",
+   "note": "",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "8",
+   "use": "225 kcal. Quả Nutrifruit cỡ nhỏ, đoán xay ra khoảng 27 ml tinh bột và đường",
+   "illegal": "không",
+   "alias": [
+    "Nutrifruit nhỏ"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> trồng Nutrifruit trong Hydroponic System. Máu cây 15% trở xuống khi thu hoạch thì cả vụ ra cỡ này, 16–30% thì phần lớn.</li><li><strong>Dùng để:</strong> ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.</li><li><strong>Lưu ý:</strong> wiki không ghi xay ra bao nhiêu ml. Con số 27 ml là suy theo kcal từ quả cỡ thường đã đo <span class=\"tag tag-2\">đoán</span>.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/plants/nutrifruit",
+    "label": "wikily.gg: nutrifruit"
+   }
   },
   "smugglers-bay": {
    "name": "Smuggler's Bay",

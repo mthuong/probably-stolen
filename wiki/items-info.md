@@ -141,6 +141,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | high-capacity-10mm-magazine | Súng | - | 40 | 1x2 | Băng đạn 10mm, chứa 14 viên | Security Requisition Officer, Mercenary, Upper Level Citizen, Retired Gunsmith | không |
 | high-capacity-22-magazine | Súng | - | 25 | 1x2 | Băng đạn .22, chứa 24 viên | Lower Level Citizen, Retired Gunsmith | không |
 | hivemind-ar-reflex-sight | Súng | - | 120 | 2x1 | Mod gắn ray, chính xác +30%, không làm khó cầm. Hợp mọi súng gắn được mod | Security Requisition Officer, Upper Level Citizen, Retired Gunsmith | không |
+| huge-nutrifruit | Trồng trọt và chăn nuôi | Nutrifruit khổng lồ | 32 | - | 1.200 kcal. Quả Nutrifruit cỡ khổng lồ, đoán xay ra khoảng 144 ml tinh bột và đường | - | không |
 | hydratech-micro-water-purifier | Nước | HydraTech Micro, HydraTech | 325 | 2x2 | Đưa nước lên 98% ngay. Độ bền 300, mỗi 100 ml tốn 1, tức 30 L | Upper Level Citizen, Thief, Dr. Jackson | không |
 | hydroponic-nutrient-tablet | Trồng trọt và chăn nuôi | - | 5 | 1x1 | Hòa tan ra 15 ml Mineral cho cây thủy canh, cũng dùng làm Saltpeter | - | không |
 | hydroponic-nutrient-tablet-bottle | Trồng trọt và chăn nuôi | - | 1 | 1x2 | Lọ đựng tối đa 9 viên Hydroponic Nutrient Tablet, mua thì có sẵn 9 viên. Giá ghi là của lọ | Supplier, Supply Runner, Retired Farmer | không |
@@ -161,6 +162,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | kotton-fabric | Hóa chất và thuốc | Vải Sợi Kotton | 65 | 3x1 | Vải lọc thô, gắn vào Water Pitcher để giữ bã, Plant Matter và cặn không tan. Không lọc được nước uống | Shady Farmer, Retired Chemist, Supplier, Supply Runner, Eleanor, Scavenger | không |
 | labeler | Dụng cụ | Máy dán nhãn | 50 | 2x3 | Sửa nhãn món dán được, cất trong Hồ sơ được | Dr. Jackson | không |
 | lancewell-revolver | Súng | - | 240 | 4x3 | Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod | Lower Level Gunsmith, Mercenary | có |
+| large-nutrifruit | Trồng trọt và chăn nuôi | Nutrifruit lớn | 18 | - | 600 kcal. Quả Nutrifruit cỡ lớn, đoán xay ra khoảng 72 ml tinh bột và đường | - | không |
 | laser-sight | Súng | - | 50 | 1x1 | Tia laser ngắm, súng dễ cầm hơn | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | liberator-3d-printed-pistol | Súng | Liberator | 40 | 4x3 | Súng nhựa .22 SR, sát thương 15, chính xác 15, tin cậy 15 | - | có |
 | livestock-feed-dispenser | Máy | Máy trộn thức ăn, máy trộn thức ăn | 300 | - | Trộn đồ ăn thành kcal rồi tự cho vật nuôi ăn mỗi đêm. Chứa 40.000 kcal, không tốn điện | Retired Rat Rancher, Retired Aquafarmer, Dr. Jackson | - |
@@ -226,6 +228,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | sentinel-mk-iii | Súng | - | 200 | 4x3 | Súng 10mm, sát thương 30, chính xác 45, tin cậy 42 | Revolution Raider, Security Requisition Officer, Officer Lun, Upper Level Citizen, Lower Level Citizen | có |
 | small-eel-fillet | Trồng trọt và chăn nuôi | - | 68 | - | Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ | - | - |
 | small-morsel | Trồng trọt và chăn nuôi | - | 15 | 1x1 | Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được | - | - |
+| small-nutrifruit | Trồng trọt và chăn nuôi | Nutrifruit nhỏ | 8 | - | 225 kcal. Quả Nutrifruit cỡ nhỏ, đoán xay ra khoảng 27 ml tinh bột và đường | - | không |
 | smugglers-bay | Kho chứa | - | - | - | Kho 5×5, Loan Shark không tịch thu, An Ninh không thấy. Quà của Lou | - | - |
 | soda | Trồng trọt và chăn nuôi | - | 15 | 1x2 | Nước ngọt có ga, tính là 350 ml nước | Scavenger, Petty Thief, Lower Level Trader | không |
 | stinger-smg | Súng | - | 170 | 7x3 | Súng .22 SR, sát thương 30, chính xác 35, tin cậy 36, 8 khe mod | Lower Level Gunsmith, Mercenary | có |

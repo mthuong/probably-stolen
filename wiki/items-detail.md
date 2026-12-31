@@ -696,3 +696,21 @@ src: w:machines/recharger
 ## self-charging-energy-cell
 - **Cách lấy khác:** cửa hàng Dr. Jackson 8% mỗi lần ghé, thùng hàng Engineering Foundry 12%.
 - **Dùng để:** cấp điện như Energy Cell. Tự hồi 4 kJ mỗi đêm tới tối đa 100 kJ, không cần PowerBloc hay Recharger.
+
+## small-nutrifruit
+- **Cách lấy:** trồng Nutrifruit trong Hydroponic System. Máu cây 15% trở xuống khi thu hoạch thì cả vụ ra cỡ này, 16–30% thì phần lớn.
+- **Dùng để:** ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.
+- **Lưu ý:** wiki không ghi xay ra bao nhiêu ml. Con số 27 ml là suy theo kcal từ quả cỡ thường đã đo `[đoán]`.
+src: w:plants/nutrifruit
+
+## large-nutrifruit
+- **Cách lấy:** trồng Nutrifruit trong Hydroponic System. Máu cây 91–95% khi thu hoạch thì cả vụ ra cỡ này.
+- **Dùng để:** ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.
+- **Lưu ý:** wiki không ghi xay ra bao nhiêu ml. Con số 72 ml là suy theo kcal từ quả cỡ thường đã đo `[đoán]`.
+src: w:plants/nutrifruit
+
+## huge-nutrifruit
+- **Cách lấy:** trồng Nutrifruit trong Hydroponic System. Máu cây 100% khi thu hoạch thì cả vụ ra cỡ này, 96–99% thì lẫn với cỡ lớn. Chỉ Nutrifruit mới có cỡ này.
+- **Dùng để:** ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.
+- **Lưu ý:** wiki không ghi xay ra bao nhiêu ml. Con số 144 ml là suy theo kcal từ quả cỡ thường đã đo `[đoán]`.
+src: w:plants/nutrifruit

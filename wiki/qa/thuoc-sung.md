@@ -2,9 +2,9 @@
 hoi: Làm thuốc súng (Gunpowder) thế nào?
 nhom: Đạn và súng
 ngay: 2026-12-24
-hinh: gunpowder, bottle-of-saltpeter, bottle-of-sulfur, meal-cap, nutrifruit, blender, dream-cap, evaporator, energy-cell, aquascan, heating-plate, chemical-equipment-module, chem-finisher, chemical-supplies-common, chemical-supplies-restricted, advanced-chemistry-manual, ammo-reloading-press, npc/retired-chemist, npc/dr-jackson, npc/retired-gunsmith
+hinh: gunpowder, bottle-of-saltpeter, bottle-of-sulfur, meal-cap, nutrifruit, small-nutrifruit, large-nutrifruit, huge-nutrifruit, nightmare-cap, blender, dream-cap, evaporator, energy-cell, aquascan, heating-plate, chemical-equipment-module, chem-finisher, chemical-supplies-common, chemical-supplies-restricted, advanced-chemistry-manual, ammo-reloading-press, npc/retired-chemist, npc/dr-jackson, npc/retired-gunsmith
 sodo: gunpowder, than
-src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-manual, w:machines/blender, w:machines/evaporator, w:machines/heating-plate, w:machines/chem-finisher, w:items/bottle-of-saltpeter, w:items/bottle-of-sulfur
+src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:plants/nutrifruit, w:plants/dream-cap, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-manual, w:machines/blender, w:machines/evaporator, w:machines/heating-plate, w:machines/chem-finisher, w:items/bottle-of-saltpeter, w:items/bottle-of-sulfur
 ---
 **Nấu than, trộn nguội 15 Saltpeter : 3 Than : 2 Lưu huỳnh, rồi ép bằng Chem Finisher.** Chỉ cần ít đạn thì mua sẵn nhanh hơn: 90 cr một nắm 60 lần dùng.
 
@@ -21,7 +21,8 @@ src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:items/gunpowder, w:manu
 2. **Xay.** Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.
    - Dream Cap cũng được: bã nấm thành Plant Matter từ 50 °C, nên đun trước rồi mới làm khô. Wiki không ghi được bao nhiêu phần và có cần cồn không.
    - **Cần mấy cái:** số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Form ở bước 2 tính sẵn cho bạn.
-   - **Mỗi Nutrifruit** ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất `[game]`. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả `[tự tính]`. Số này có thể đổi theo số module gắn trên Blender.
+   - **Mỗi Nutrifruit** ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất `[game]`. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả `[tự tính]`. Số này là của quả cỡ thường và có thể đổi theo số module gắn trên Blender.
+   - **Nutrifruit có 4 cỡ:** nhỏ 27 ml, thường 45 ml, lớn 72 ml, khổng lồ 144 ml nung được. Ba cỡ kia là suy theo kcal `[đoán]`.
    - Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.
    - Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.
 3. **Làm khô.** Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.

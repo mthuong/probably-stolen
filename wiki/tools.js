@@ -38,10 +38,28 @@
     const total = salt * 20 / 15;
     return {coal: salt * 3 / 15, plant: salt * 6 / 15, sulfur: salt * 2 / 15, total, presses: Math.floor(total / 50 + 1e-9)};
   }
-  // Số quả hoặc cây nấm cần xay để đủ than. Đo trong game: 1 Nutrifruit ra 43,32 tinh bột, 1,67 đường, 196,37 nước. Meal Cap thì chưa ai ghi, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
-  function fruits({coal, tries = 1, starch, water = 0}) {
-    const each = starch / tries, count = up(coal * 2 / each);
-    return {each, count, more: Math.max(0, count - tries), starch: count * each, water: count * water / tries, coal: count * each / 2};
+  // Nguyên liệu nấu than, ml nung được mỗi cái. Đo trong game: Nutrifruit cỡ thường 249,99 ml = 44,99 tinh bột và đường + 196,37 nước + chất khác.
+  // Cỡ khác suy theo kcal (225 : 375 : 600 : 1.200). Dream Cap lấy ml bã trên wiki trừ 35% hao. each = 0 là chưa ai ghi.
+  const FRUIT = 44.99, WET = 196.37 / FRUIT, FULL = 249.99 / FRUIT;
+  const FUEL = [
+    {id: "small-nutrifruit", name: "Small Nutrifruit", label: "Nhỏ", each: FRUIT * 0.6, price: 8, from: "guess"},
+    {id: "nutrifruit", name: "Nutrifruit", label: "Thường", each: FRUIT, price: 12, from: "game"},
+    {id: "large-nutrifruit", name: "Large Nutrifruit", label: "Lớn", each: FRUIT * 1.6, price: 18, from: "guess"},
+    {id: "huge-nutrifruit", name: "Huge Nutrifruit", label: "Khổng lồ", each: FRUIT * 3.2, price: 32, from: "guess"},
+    {id: "meal-cap", name: "Meal Cap", label: "Meal Cap", each: 0, price: 19, cap: true},
+    {id: "dream-cap", name: "Dream Cap", label: "Dream Cap", cap: true, from: "wiki", sizes: [["Nhỏ", 19.2, 17], ["Thường", 29.3, 23], ["Lớn", 65.1, 31]]},
+    {id: "nightmare-cap", name: "Nightmare Cap", label: "Nightmare Cap", each: 0, price: 26, cap: true},
+  ];
+  // Loại đang chọn. Số người dùng tự đo (mine) thay cho số có sẵn, nhớ riêng từng loại và cỡ.
+  function fuel({kind, size = 1, mine = {}}) {
+    const f = FUEL.find(x => x.id === kind), [label, mush, cost] = f.sizes ? f.sizes[size] : [], key = f.sizes ? `${kind}/${size}` : kind;
+    const base = f.sizes ? mush * (100 - LOSS[0]) / 100 : f.each;
+    return {...f, key, mush, size: label, price: cost || f.price, each: mine[key] ?? base, from: key in mine ? "mine" : f.from};
+  }
+  // Số cái cần xay để đủ than, làm tròn lên.
+  function fruits({coal, each}) {
+    const count = up(coal * 2 / each);
+    return {count, starch: count * each, coal: count * each / 2};
   }
   // Trộn 15 : 3 : 2 theo chất nào thiếu nhất, phần dư để lại.
   function blend({salt, coal, sulfur}) {
@@ -59,7 +77,7 @@
     const count = Math.floor(total / dose + 1e-9), each = price * (100 + bonus) / 100;
     return {count, left: total - count * dose, purity, bonus, each, money: count * each};
   }
-  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder, fruits, blend, coffee, caps, press}; return; }
+  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder, fruits, fuel, blend, coffee, caps, press}; return; }
 
   const num = n => n.toLocaleString("vi", {maximumFractionDigits: 1});
   const STRENGTH = ["strength", "Độ cồn", "%, Mini Alcohol Bottle là 70", 1, 100, 70];
@@ -298,39 +316,64 @@
       },
     },
     {
-      title: "Bước 2. Xay: cần mấy quả Nutrifruit hoặc mấy cây nấm",
-      next(v) { if (!v.starch) return keep(v); const r = fruits(v); return {water: r.water, starch: r.starch, ...keep(v)}; },
+      title: "Bước 2. Xay: chọn loại, form tính số lượng",
+      state: {kind: "nutrifruit", size: 1, mine: {}},
+      next(v) {
+        const f = fuel(v);
+        if (!f.each) return keep(v);
+        const r = fruits({coal: v.coal, each: f.each});
+        return {water: f.cap ? 0 : r.starch * WET, starch: r.starch, ...keep(v)};
+      },
+      top(v) {
+        const tile = x => {
+          const f = fuel({...v, kind: x.id});
+          return `<button type="button" class="fuel" data-set="kind:${x.id}" aria-pressed="${x.id === v.kind}"><img src="icons/items/${x.id}.webp" alt="" data-tip="${x.id}"><b>${x.label}</b><small>${f.each ? `${["guess", "wiki"].includes(f.from) ? "~" : ""}${num(f.each)} ml` : "chưa có số"}</small></button>`;
+        };
+        const set = (name, l) => `<div role="group" aria-label="${name}"><h3>${name}</h3><div class="fuels">${l.map(tile).join("")}</div></div>`;
+        const f = fuel(v);
+        return `<div class="kinds">${set("Nutrifruit", FUEL.filter(x => !x.cap))}${set("Nấm", FUEL.filter(x => x.cap))}</div>` +
+          (f.sizes ? `<div class="sizes" role="group" aria-label="Cỡ nấm"><span>Cỡ nấm:</span>${f.sizes.map((s, n) => `<button type="button" data-set="size:${n}" aria-pressed="${n === v.size}">${s[0]}</button>`).join("")}</div>` : "");
+      },
+      choose(v, k, x) { v[k] = k === "size" ? +x : x; v.have = 0; },
+      sync(v) { v.each = Math.round(fuel(v).each * 10) / 10; },
+      edit(v, k) { if (k === "each") { const {key} = fuel(v); if (v.each) v.mine[key] = v.each; else delete v.mine[key]; } },
       fields: [
         ["coal", "Than cần có", "ml, lấy từ bước 1", 0, 50000, 59.6],
-        ["tries", "Số quả hoặc cây nấm đã xay thử", "chỉ một loại, xay vào bình rỗng", 1, 9999, 1],
-        ["starch", "Phần nung được, đọc trên máy đo", "ml. Nutrifruit: tinh bột + đường. Meal Cap: Plant Matter. Dream Cap: Plant Matter sau khi đun. Số có sẵn là 1 quả Nutrifruit đã đo", 0, 50000, 45],
-        ["water", "Nước đo được", "ml, để tính số đêm làm khô", 0, 50000, 196.4],
+        ["each", "Mỗi cái nung được", "ml tinh bột + đường, nấm thì Plant Matter. Đo được số khác thì sửa ở đây", 0, 50000, 45],
+        ["have", "Đã xay sẵn trong bình", "mấy quả hoặc cây cùng loại", 0, 9999, 0],
       ],
       out(v) {
         if (!v.coal) return "<p>Nhập số ml than cần có để tính.</p>";
-        if (!v.starch) return `<p class="big">Cần <strong>${num(v.coal * 2)} ml</strong> Plant Matter, hoặc tinh bột và đường</p>
-          <ul><li><b>Nutrifruit:</b> mỗi quả khoảng 45 ml, đo trong game.</li>
-          <li><b>Meal Cap:</b> xay thử 1 cây vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái.</li>
-          <li><b>Dream Cap:</b> ước tính ${num(up(v.coal * 2 / caps({caps: 1})))} cây khi Blender không có module, nếu bã thành Plant Matter hết.</li></ul>`;
-        const r = fruits(v);
-        return `<p class="big"><strong>${num(r.count)} quả hoặc cây</strong>${r.more ? `, xay thêm ${num(r.more)} nữa` : ", đã đủ"}</p>
-          <ul><li><b>Mỗi quả hoặc cây:</b> ${num(r.each)} ml nung được.</li>
-          <li><b>Xay đủ được:</b> ${num(r.starch)} ml, cần ${num(v.coal * 2)} ml. Nung ra ${num(r.coal)} ml than${r.coal - v.coal > 0.05 ? `, dư ${num(r.coal - v.coal)} ml` : ""}.</li>
-          <li><b>Bình phải chứa:</b> ít nhất ${num(r.starch + r.water)} ml.</li></ul>
-          <p class="dim">Gắn thêm hoặc tháo Chemical Equipment Module trên Blender thì xay thử lại, vì phần hao đổi theo.</p>`;
+        const f = fuel(v), unit = f.cap ? "cây" : "quả", img = id => `<img src="icons/items/${id}.webp" alt="" data-tip="${id}">`;
+        const why = {
+          guess: `Số ${num(f.each)} ml là <b>đoán</b> theo kcal, dựa trên quả cỡ thường đã đo. Xay thử 1 quả rồi sửa ô bên trái cho chắc.`,
+          game: "Đo trong game. Gắn thêm hoặc tháo module trên Blender thì số này đổi, nên đo lại.",
+          wiki: `Wiki ghi ${num(f.mush || 0)} ml bã mỗi cây. Số ở đây đã trừ ${LOSS[0]}% hao khi Blender không có module, và <b>đoán</b> là bã thành Plant Matter hết.`,
+          mine: "Đang dùng số bạn tự đo. Xóa ô đó về 0 để lấy lại số có sẵn.",
+        }[f.from];
+        const nightmare = f.id === "nightmare-cap" ? '<p class="bad">Wiki không ghi bã Nightmare Cap có thành Plant Matter hay không, và đây là hàng cấm nặng. Nên dùng loại khác.</p>' : "";
+        if (!f.each) return `<div class="need">${img(f.id)}<p class="big"><strong>Xay thử 1 ${unit}</strong><br>${f.name}</p></div>
+          <p>Chưa nguồn nào ghi mỗi ${unit} ra bao nhiêu. Đo bằng AquaScan rồi nhập số ml vào ô "Mỗi cái nung được". Cần tổng cộng ${num(v.coal * 2)} ml.</p>${nightmare}`;
+        const r = fruits({coal: v.coal, each: f.each}), more = Math.max(0, r.count - v.have), wet = r.starch * WET, spare = r.coal - v.coal;
+        const node = (pic, name, sub) => `<li>${pic}<b>${name}</b><small>${sub}</small></li>`;
+        return `<div class="need">${img(f.id)}<p class="big"><strong>${num(r.count)} ${unit}</strong><br>${f.name}${f.size ? ` cỡ ${f.size.toLowerCase()}` : ""}${v.have ? `, ${more ? `xay thêm <b>${num(more)}</b>` : "đã đủ"}` : ""}</p></div>
+          <ol class="run">${node(img("blender"), "Xay", `${num(r.starch)} ml`)}${f.id === "dream-cap" ? node(img("heating-plate"), "Đun bã", "từ 50 °C") : ""}${node(img("evaporator"), "Làm khô", f.cap ? "nếu còn nước" : `${num(up(wet / DRY))} đêm`)}${node(img("heating-plate"), "Nung", "140 °C")}${node('<span class="noimg">chưa có hình</span>', "Than", `${num(r.coal)} ml`)}</ol>
+          <dl class="sums"><div><dt>Than dư</dt><dd>${num(Math.max(0, spare))} ml</dd></div>${f.cap ? "" : `<div><dt>Bình phải chứa</dt><dd>${num(up(r.starch * FULL))} ml</dd></div>`}<div><dt>Giá gốc</dt><dd>${num(r.count * f.price)} cr</dd></div></dl>
+          ${nightmare}<p class="dim">${why}</p>`;
       },
     },
     {
       title: "Bước 3. Làm khô: mấy đêm",
       next: v => ({starch: v.starch, ...keep(v)}),
       fields: [
-        ["water", "Nước", "ml, đọc trên máy đo", 0, 50000, 589.2],
+        ["water", "Nước", "ml, đọc trên máy đo", 0, 50000, 589.1],
         ["starch", "Tinh bột, đường, Plant Matter", "ml, cộng lại", 0, 50000, 135],
         ["protein", "Protein", "ml, mỗi quả Nutrifruit có 5. Không muốn bỏ thì để 0", 0, 50000, 0],
       ],
       out(v) {
         const n = up(v.water / DRY);
-        return `<p class="big"><strong>${n ? `${num(n)} đêm` : "Không cần"}</strong> Evaporator</p>
+        if (!v.water) return "<p>Nhập số ml nước để tính. Máy đo không có dòng Nước thì bỏ qua bước này.</p>";
+        return `<p class="big"><strong>${num(n)} đêm</strong> Evaporator</p>
           <ul>${v.protein ? `<li><b>Bỏ Protein trước:</b> thêm từ từ ${num(v.protein)} ml Acidic Solution, hết Protein thì dừng, rồi rót qua Water Filter.</li>` : ""}
           <li><b>Làm bay:</b> ${num(v.water)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
           <li><b>Còn nước thì không ra than.</b> Đo lại trước khi nung.</li></ul>`;
@@ -378,14 +421,14 @@
       },
     },
   ]};
-  const WHOLE = ["tries", "parts", "small", "mid", "large", "mods", "beans", "caps"];  // ô chỉ nhận số nguyên
-  const form = (t, v) => `<h2>${t.title}</h2><div class="box"><div>${t.fields.map(([k, name, sub, min, max]) =>
+  const WHOLE = ["have", "parts", "small", "mid", "large", "mods", "beans", "caps"];  // ô chỉ nhận số nguyên
+  const form = (t, v) => `<h2>${t.title}</h2><div class="box">${t.top ? `<div class="top">${t.top(v)}</div>` : ""}<div>${t.fields.map(([k, name, sub, min, max]) =>
     `<label><span>${name}<small>${sub}</small></span><input type="number" inputmode="decimal" min="${min}" max="${max}" value="${v[k]}" data-k="${k}"></label>`).join("")}</div>
     <div class="answer res" aria-live="polite"></div></div>`;
   const html = () => '<section id="tool"></section>';
   function mount(main, id, decorate) {
     const root = main.querySelector("#tool"), {steps, start} = TOOLS[id];
-    const vals = steps.map(t => Object.fromEntries(t.fields.map(f => [f[0], f[5]]))), edited = steps.map(() => new Set());
+    const vals = steps.map(t => Object.fromEntries([...t.fields.map(f => [f[0], f[5]]), ...Object.entries(structuredClone(t.state || {}))])), edited = steps.map(() => new Set());
     let cur = start;
     const draw = () => {
       const res = root.querySelector(".res");
@@ -402,7 +445,16 @@
       if (!f) return;
       vals[cur][k] = Math.max(f[3], Math.min(f[4], +e.target.value || 0)); edited[cur].add(k);
       if (WHOLE.includes(k)) vals[cur][k] = Math.floor(vals[cur][k]);
+      if (steps[cur].edit) { steps[cur].edit(vals[cur], k); root.querySelector(".top").innerHTML = steps[cur].top(vals[cur]); }
       carry(cur); draw();
+    });
+    // Nút chọn bằng hình ở đầu form, data-set="tên:giá trị".
+    root.addEventListener("click", e => {
+      const b = e.target.closest("[data-set]");
+      if (!b) return;
+      const [k, x] = b.dataset.set.split(":"), t = steps[cur];
+      t.choose(vals[cur], k, x); t.sync(vals[cur]); carry(cur);
+      root.innerHTML = form(t, vals[cur]); draw(); root.querySelector(`[data-set="${b.dataset.set}"]`).focus({preventScroll: true});
     });
     // Các ô có số thứ tự trong sơ đồ, form mở ngay dưới ô được bấm (hoặc dưới cả hàng nếu các ô xếp cạnh nhau).
     const cards = [...main.querySelectorAll(".flow .lane")].filter(c => /^\d+\. /.test(c.querySelector("h3").textContent));

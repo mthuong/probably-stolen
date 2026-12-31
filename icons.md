@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 261 hình vật phẩm và 144 chân dung.
+Hiện có 265 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -152,6 +152,7 @@ Hiện có 261 hình vật phẩm và 144 chân dung.
 | high-capacity-10mm-magazine | High Capacity 10mm Magazine |  |
 | high-capacity-22-magazine | High Capacity .22 Magazine |  |
 | hivemind-ar-reflex-sight | HIVEMIND AR Reflex Sight |  |
+| huge-nutrifruit | Huge Nutrifruit |  |
 | hydratech-micro-water-purifier | HydraTech Micro Water Purifier |  |
 | hydroponic-nutrient-tablet | Hydroponic Nutrient Tablet |  |
 | hydroponic-nutrient-tablet-bottle | Hydroponic Nutrient Tablet Bottle |  |
@@ -172,6 +173,7 @@ Hiện có 261 hình vật phẩm và 144 chân dung.
 | kotton-fabric | Kotton Fabric | Vải Sợi Kotton |
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
+| large-nutrifruit | Large Nutrifruit |  |
 | laser-sight | Laser Sight |  |
 | liberator-3d-printed-pistol | Liberator 3D Printed Pistol |  |
 | livestock-feed-dispenser | Livestock Feed Dispenser | Máy trộn thức ăn |
@@ -237,6 +239,7 @@ Hiện có 261 hình vật phẩm và 144 chân dung.
 | sentinel-mk-iii | Sentinel Mk. III |  |
 | small-eel-fillet | Small Eel Fillet |  |
 | small-morsel | Small Morsel |  |
+| small-nutrifruit | Small Nutrifruit |  |
 | smugglers-bay | Smuggler's Bay |  |
 | soda | Soda |  |
 | stinger-smg | Stinger SMG |  |

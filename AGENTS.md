@@ -58,7 +58,7 @@ Tra được điều mới, hoặc người dùng xác nhận trong game, thì s
 
 `wiki/wine.js` là máy tính pha rượu (`#/pha-ruou`). Phần tính nằm ở đầu file và chạy được bằng node. Tab "Công thức theo hạng" tự sinh từ `recipes()`, không viết tay. Hình quả soi kính ở `icons/nho/`, không nằm trong `icons.md`.
 
-`wiki/tools.js` là form tính theo từng bước, gắn vào bài có cùng tên file (`ca-phe`, `nomore`, `phan-dong-vat`, `thuoc-sung`). Mỗi hàng có số thứ tự trong sơ đồ (`1. Xay`) ứng với một form, đúng thứ tự. Thêm hay bớt hàng có số thì sửa `TOOLS` cho khớp, không thì trang báo lỗi. Phần tính ở đầu file, chạy được bằng node.
+`wiki/tools.js` là form tính theo từng bước, gắn vào bài có cùng tên file (`ca-phe`, `nomore`, `phan-dong-vat`, `thuoc-sung`). Mỗi hàng có số thứ tự trong sơ đồ (`1. Xay`) ứng với một form, đúng thứ tự. Thêm hay bớt hàng có số thì sửa `TOOLS` cho khớp, không thì trang báo lỗi. Bước xay của `thuoc-sung` chọn nguyên liệu bằng hình, số ml mỗi loại nằm ở `FUEL`; đo được số mới trong game thì sửa ở đó. Phần tính ở đầu file, chạy được bằng node.
 
 `wiki/bay.js` là trang xếp thử khoang đặt máy (`#/xep-khoang`): kéo thả PowerBloc, pin, máy và cộng số kJ sạc mỗi đêm. Thêm máy thì thêm vào `TYPES` (cỡ ô, kJ mỗi đêm), cách xếp mẫu nằm ở `PRESETS`. `filler()` thêm PowerBloc, Recharger và pin cho kín chỗ trống, `optimizer()` chỉ xếp lại món đang có, `tile()` xếp pin quanh cục sạc. Phần tính ở đầu file, chạy được bằng node.
 
