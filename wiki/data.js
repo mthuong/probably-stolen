@@ -1062,6 +1062,43 @@ window.WIKI = {
    "html": "<p><strong>Để những món phải cầm lên tay thường xuyên</strong>, vì phím 1–9 cầm nhanh món trong hộp. Đây là gợi ý riêng, không phải xếp hạng của wiki.</p>\n<div class=\"table\"><table><thead><tr><th>Ô</th><th>Món</th><th>Để làm gì</th></tr></thead><tbody><tr><td>1</td><td>Rìu</td><td>Dọn cây, mổ thịt, làm vũ khí</td></tr><tr><td>2</td><td>Máy cắt Plasma</td><td>Phá máy hỏng lấy 4 Sắt Vụn</td></tr><tr><td>3</td><td>Tua vít</td><td>Lấy ốc, tháo súng, rã module</td></tr><tr><td>4</td><td>Kìm cắt dây</td><td>Cắt dây máy hỏng, dọn đống rác</td></tr><tr><td>5</td><td>Xà beng</td><td>Cạy đống rác lấy 3 linh kiện</td></tr><tr><td>6</td><td>AquaScan</td><td>Đo nước</td></tr><tr><td>7</td><td>Kính lúp</td><td>Xem chất lượng quả BloomBerry</td></tr><tr><td>8</td><td>Advanced Turbo Booster</td><td>Làm xong ngay một chu kỳ máy</td></tr><tr><td>9</td><td>Đèn pin</td><td>Giảm nửa nguy cơ bị thương khi bới rác</td></tr></tbody></table></div>\n<p><strong>Không nên chiếm ô:</strong> Máy dán nhãn (cất vào Hồ sơ được) và Turbo Booster dùng 1 lần.</p>\n<p><strong>Khi đi bới rác:</strong> đồ trong hộp vẫn tính là mang theo, miễn là hộp nằm trong ba lô.</p>\n<p><strong>Chưa rõ:</strong> AquaScan là đồ gia dụng, có thể không bỏ vào được.</p>"
   },
   {
+   "id": "huyet-thanh-eternal",
+   "q": "Huyết Thanh Tái Sinh Vĩnh Cửu Eternal là gì, có nên mua đồ gian không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-31",
+   "icons": [
+    "eternal-rejuvenation-serum",
+    "npc/thief",
+    "smugglers-bay",
+    "npc/upper-level-visitor",
+    "npc/merchant",
+    "npc/security-inspector"
+   ],
+   "dia": [
+    "huyet-thanh-eternal"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/items/eternal-rejuvenation-serum",
+     "label": "wikily.gg: eternal rejuvenation serum"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/thief",
+     "label": "wikily.gg: thief"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/customers/upper-level-visitor",
+     "label": "wikily.gg: upper level visitor"
+    },
+    {
+     "url": "https://gamewith.ai/probably-stolen/en/specializations/fence",
+     "label": "gamewith.ai: fence"
+    }
+   ],
+   "html": "<p><strong>Là kem dưỡng da xa xỉ, chỉ để bán lấy lời.</strong> Nên mua nếu có chỗ giấu khoảng 6 đêm.</p>\n<div class=\"table\"><table><thead><tr><th>Dòng trên tooltip</th><th>Nghĩa</th></tr></thead><tbody><tr><td>Đồ gian (100% Phạm Pháp)</td><td>Hàng ăn cắp, đang ở mức dễ bị phát hiện nhất</td></tr><tr><td>Mẹo chôm đồ bằng năm ngón IV</td><td>Mức giảm giá Five Finger Discount, từ I tới IV</td></tr><tr><td>Giá ước tính 375, Giá gốc 500</td><td>Rẻ hơn 25% <span class=\"tag tag-1\">tự tính</span></td></tr></tbody></table></div>\n<ol><li>Mua của Thief, cất vào Smuggler's Bay. An ninh không lục chỗ này.</li><li>Chờ khoảng 6 đêm cho mức phạm pháp về 0, nhãn \"Đồ gian\" tự mất.</li><li>Bày bán như hàng thường, lời khoảng 125 cr nếu bán đúng giá gốc <span class=\"tag tag-1\">tự tính</span>.</li></ol>\n<ul><li><strong>Giữ lại 1 hũ cũng được:</strong> Upper Level Representative có thể đăng yêu cầu, trả 1,5–2 lần giá, tức 750–1.000 cr.</li><li><strong>Đừng bày khi còn nhãn:</strong> Security Inspector có thể tới tịch thu, mất tới 25 danh tiếng An Ninh. Bán lúc này còn làm tăng mức tội.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi % giảm của từng mức I–IV.</p>"
+  },
+  {
    "id": "john-smith",
    "q": "John Smith: đã báo an ninh 1 lần, có nên báo nữa không?",
    "group": "Nhân vật và quest",
@@ -5645,6 +5682,89 @@ window.WIKI = {
     }
    ]
   },
+  "huyet-thanh-eternal": {
+   "title": "Mua được, nhưng giấu 6 đêm rồi mới bán",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Mua của Thief, cất, rồi bán",
+     "nodes": [
+      {
+       "id": "npc/thief",
+       "sub": "bán rẻ 25%",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "eternal-rejuvenation-serum",
+       "sub": "375 cr, đồ gian 100%",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "smugglers-bay",
+       "sub": "giấu khoảng 6 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "eternal-rejuvenation-serum",
+       "sub": "hết nhãn, giá gốc 500 cr",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Bán cho ai",
+     "nodes": [
+      {
+       "id": "? Upper Level Representative",
+       "sub": "nếu có yêu cầu, 750–1.000 cr",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/upper-level-visitor",
+       "sub": "ngân sách gốc 250–1.000 cr",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "npc/merchant",
+       "sub": "ngân sách gốc 200–300 cr",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng bày khi còn nhãn đồ gian",
+     "nodes": [
+      {
+       "id": "eternal-rejuvenation-serum",
+       "sub": "bày trong tủ kính",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "npc/security-inspector",
+       "sub": "tới kiểm tra, tịch thu",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    }
+   ]
+  },
   "john": {
    "title": "John Smith: nên báo tiếp, được thêm khoảng 250 cr",
    "lanes": [
@@ -9505,7 +9625,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.</li></ul></li><li><strong>Lõi Lọc Cây Thủy Sậy</strong> (Hydroreed Filter): độ bền 250/250, giá gốc 20 <span class=\"tag tag-0\">thấy trong game</span>. Wiki ghi độ bền 200.</li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.</li></ul></li><li><strong>Lõi Lọc Cây Thủy Sậy</strong> (Hydroreed Filter): độ bền 250/250, giá gốc 20 <span class=\"tag tag-0\">thấy trong game</span>. Wiki ghi độ bền 200.</li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>ETERNAL Rejuvenation Serum</strong> (Huyết Thanh Tái Sinh Vĩnh Cửu Eternal, 500 cr, 2×2, hàng xa xỉ, không cấm): chỉ để bán. Thief bán 375 cr, đồ gian 100% <span class=\"tag tag-0\">thấy trong game</span>. Upper Level Representative có thể đăng yêu cầu, trả 1,5–2 lần giá. Upper Level Visitor và Merchant mua.</li><li><strong>Đồ gian (Stolen):</strong> mức % giảm dần mỗi đêm, về 0 thì mất nhãn và bán như hàng thường. Món không cấm ở mức 100 mất 6 đêm, trong Smuggler's Bay cũng giảm. Bán khi còn % làm tăng mức tội. Bày trong tủ kính thì Security Inspector có thể tới; bị tìm thấy thì mất tới 25 danh tiếng An Ninh. \"Mẹo chôm đồ bằng năm ngón\" (Five Finger Discount I–IV) là mức giảm giá, % càng cao càng rẻ; mức IV giảm 25% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
@@ -10992,6 +11112,26 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/energy-drink",
     "label": "wikily.gg: energy drink"
+   }
+  },
+  "eternal-rejuvenation-serum": {
+   "name": "ETERNAL Rejuvenation Serum",
+   "note": "Huyết Thanh Tái Sinh Vĩnh Cửu Eternal",
+   "group": "Hóa chất và thuốc",
+   "price": "500",
+   "size": "2x2",
+   "use": "Kem dưỡng da tế bào gốc, hàng xa xỉ. Chỉ để bán. Mua của Thief thì dính nhãn đồ ăn cắp",
+   "sell": "Thief",
+   "illegal": "không",
+   "alias": [
+    "Huyết Thanh Tái Sinh Vĩnh Cửu Eternal",
+    "Huyết thanh Eternal",
+    "huyết thanh Eternal"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Thief thỉnh thoảng bán tại quầy (5%). Security Department Evidence Locker 4%.</li><li><strong>Dùng để:</strong> bán cho Upper Level Visitor hoặc Merchant. Upper Level Representative có thể đăng yêu cầu 1 hũ, trả 1,5–2 lần giá.</li><li><strong>Lưu ý:</strong> không phải hàng cấm, nhưng hàng của Thief là đồ ăn cắp mức 100%. Giấu khoảng 6 đêm cho hết nhãn rồi hãy bán.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/eternal-rejuvenation-serum",
+    "label": "wikily.gg: eternal rejuvenation serum"
    }
   },
   "evaporator": {

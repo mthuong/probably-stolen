@@ -4,13 +4,14 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 266 hình vật phẩm và 144 chân dung.
+Hiện có 267 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
 - Recycler: link icon trên wikily báo Not Found, gamewith không có hình.
 - Immunivax, Security Access Card: wikily chưa có trang riêng.
 - Alexandra (người gửi yêu cầu của Phe Cách Mạng): chưa có chân dung.
+- Upper Level Representative: cả wikily lẫn gamewith không có trang riêng.
 
 ## Vật phẩm, máy, module
 
@@ -122,6 +123,7 @@ Hiện có 266 hình vật phẩm và 144 chân dung.
 | energy-cell | Energy Cell | Pin |
 | energy-cell-mk-ii | Energy Cell (Mk. II) |  |
 | energy-drink | Energy Drink | Nước tăng lực |
+| eternal-rejuvenation-serum | ETERNAL Rejuvenation Serum | Huyết Thanh Tái Sinh Vĩnh Cửu Eternal |
 | evaporator | Evaporator | Máy Bay Hơi |
 | evaporator-solvent-recovery-module | Evaporator Solvent Recovery Module | vài module khác dùng chung hình |
 | express-foregrip | Express Foregrip |  |

@@ -111,6 +111,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | energy-cell | Điện và tăng tốc | - | 110 | 1x2 | Pin 100 kJ, sạc lại được | Supplier, Supply Runner, Dr. Jackson | không |
 | energy-cell-mk-ii | Điện và tăng tốc | - | 280 | 1x2 | Pin 250 kJ, sạc lại được | Dr. Jackson | không |
 | energy-drink | Trồng trọt và chăn nuôi | Nước tăng lực, nước tăng lực | 18 | 1x2 | Đồ uống, tính là 1 món giúp tỉnh táo và 350 ml nước | Petty Thief, Lower Level Trader, Scavenger | không |
+| eternal-rejuvenation-serum | Hóa chất và thuốc | Huyết Thanh Tái Sinh Vĩnh Cửu Eternal, Huyết thanh Eternal, huyết thanh Eternal | 500 | 2x2 | Kem dưỡng da tế bào gốc, hàng xa xỉ. Chỉ để bán. Mua của Thief thì dính nhãn đồ ăn cắp | Thief | không |
 | evaporator | Máy | Máy Bay Hơi, Máy bay hơi, máy bay hơi | 300 | 3x3 | Làm bay hơi 300 ml mỗi đêm | Retired Chemist, Retired Water Merchant | không |
 | evaporator-solvent-recovery-module | Module và nâng cấp máy | - | 275 | 1x4 | Evaporator thu lại cồn. Quality +50%, điện +25% | Retired Chemist | không |
 | express-foregrip | Súng | - | 40 | 2x2 | Tay cầm dưới nòng, kiểm soát giật +10%, dễ cầm +20%. Cho Peacemaker, Rampart, Double Barrel, Stinger, Decker | Security Requisition Officer | không |

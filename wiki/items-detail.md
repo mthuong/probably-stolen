@@ -387,6 +387,11 @@ src: w:storylines/lou
 - **Dùng để:** xay bằng Blender lấy Organic Waste làm Saltpeter, loại này cho nhiều nhất. Không bán được.
 - **Lưu ý:** nên dọn. Phân và xác phủ từ 1/4 lồng thì chuột dễ bệnh hơn. Cleaner Robot dọn tự động.
 
+## eternal-rejuvenation-serum
+- **Cách lấy:** Thief thỉnh thoảng bán tại quầy (5%). Security Department Evidence Locker 4%.
+- **Dùng để:** bán cho Upper Level Visitor hoặc Merchant. Upper Level Representative có thể đăng yêu cầu 1 hũ, trả 1,5–2 lần giá.
+- **Lưu ý:** không phải hàng cấm, nhưng hàng của Thief là đồ ăn cắp mức 100%. Giấu khoảng 6 đêm cho hết nhãn rồi hãy bán.
+
 ## evaporator
 - **Dùng để:** làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder `[đoán]`.
 - **Nâng cấp:** gắn Evaporator Solvent Recovery Module thì thu lại được cồn.
