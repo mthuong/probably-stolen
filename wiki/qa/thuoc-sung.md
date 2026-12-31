@@ -27,6 +27,7 @@ src: w:chemistry, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-man
 6. **Ép.** Bỏ bình vào Chem Finisher, chọn Gunpowder. Mỗi lần dùng 50 ml, nên ép được 4 lần, mỗi lần ra 10–60 lần dùng tùy độ tinh khiết. Dưới 45% thì máy từ chối.
 
 **Hay hỏng ở đâu**
+- **Máy báo "Quá nhiều tạp chất (dưới 45%)":** thường là bình chưa có Than và Lưu huỳnh. Bình 98,73% Saltpeter vẫn bị báo lỗi này `[game]`, vì máy tính độ tinh khiết theo hỗn hợp ba chất chứ không theo riêng Saltpeter `[đoán]`. Với 298 ml Saltpeter thì thêm 59,6 ml Than và 39,8 ml Lưu huỳnh, được khoảng 401 ml, ép 8 lần `[tự tính]`.
 - **Bình còn nước:** nung không ra than.
 - **Quá 150 °C:** than cháy, chỉ còn một phần tư thành Mineral. Heating Plate gắn 1 module sẽ lên thẳng 160 °C, không gắn thì chỉ tới 99 °C, nên cần đúng 2 module.
 - **Dùng Nutrifruit:** muốn bỏ Protein thì thêm Acidic Solution bằng lượng Protein rồi lọc bằng Water Filter. Bước này không bắt buộc, làm **trước khi** trộn.

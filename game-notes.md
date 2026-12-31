@@ -193,6 +193,7 @@ Chip in 3D dùng mãi không mất. Đủ 55 chip nằm ở `wiki/qa/chip-may-in
 - **Chưa rõ:** hai lần tra cho kết quả trái nhau về việc máy có nạp đạn và rửa vỏ trong cùng một đêm được không. Cũng chưa rõ súng của người chơi bắn có rơi vỏ không.
 
 **Thuốc súng (Gunpowder)** (90 cr, 60 lần dùng): 15 Saltpeter : 3 Than : 2 Lưu huỳnh, trộn nguội, không lọc. Chem Finisher ép 50 ml ra 10–60 lần dùng tùy độ tinh khiết, từ chối nếu dưới 45%.
+- Bỏ bình chỉ có Saltpeter (98,73%) vào Chem Finisher, chọn Thuốc Súng thì máy báo "Quá nhiều tạp chất (dưới 45%)" `[game]`: thiếu Than và Lưu huỳnh, không phải do lọc chưa sạch `[đoán]`. 298,13 ml Saltpeter cần 59,6 ml Than và 39,8 ml Lưu huỳnh, ra khoảng 401 ml, tinh khiết khoảng 99% `[tự tính]`.
 - 1 gói Chemical Supplies (Restricted) có 150 ml Saltpeter, pha được 200 ml, ép 4 lần, tối đa 240 lần dùng `[tự tính]`.
 - **Than:** Plant Matter, Starch hoặc Sugar trong bình khô, 130–150 °C, còn nửa thể tích; trên 150 °C thì cháy. Heating Plate cần 2 Chemical Equipment Module để chỉnh nhiệt. Meal Cap xay ra thẳng Plant Matter; Nutrifruit ra nước, tinh bột, ít Protein (lọc bằng Acidic Solution và Water Filter, không bắt buộc). Wiki không ghi ml mỗi quả và thời gian nung.
 - Cần nâng cấp Retired Chemist (1.000 cr) hoặc chọn nghề Chemist.

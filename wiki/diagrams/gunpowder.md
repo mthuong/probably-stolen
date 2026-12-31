@@ -45,6 +45,12 @@ hoặc
 - gunpowder | 10–60 lần dùng
 > 200 ml ép được 4 lần. Càng tinh khiết càng nhiều lần dùng, dưới 45% thì máy từ chối.
 
+## đỏ: Máy báo quá nhiều tạp chất (dưới 45%)
+- bottle-of-saltpeter | chỉ có món này
+->
+- chem-finisher | từ chối
+> Bình 98,73% Saltpeter vẫn bị từ chối `[game]`. Thêm Than và Lưu huỳnh cho đủ 15 : 3 : 2.
+
 ## xanh: 7. Dùng
 - gunpowder
 ->
