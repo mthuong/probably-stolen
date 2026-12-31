@@ -1192,6 +1192,53 @@ window.WIKI = {
    "html": "<p><strong>Đừng để Lou bị bắt.</strong> Đổi lại bạn mất khoản 750 cr của Operative. Kit thêm 2 tab cho Storage Bay thường, 1 tab cho bản Extended, tối đa 5 tab.</p>\n<p><strong>Cách A: không bỏ máy phát vào hộp</strong></p>\n<ol><li>Báo An ninh lần đầu, vẫn được 1.500 cr và Security +5.</li><li>Cất máy phát đi, không dùng tới.</li><li>Lou gửi Box of Toys, rồi quay lại lấy. Bạn vẫn chọn được 1 quà.</li><li><strong>Khoảng 1 tuần sau</strong> Lou giả làm thanh tra, đòi vũ khí, đạn, thuốc trị giá 500, 750, 1.000 hoặc 1.500 cr tùy độ khó. Đưa đủ, hoặc ít nhất một nửa rồi bấm \"That's All I Have\".</li><li><strong>2 ngày sau</strong> có thư cảm ơn kèm kit. Đưa dưới một nửa thì bom nổ, thua game.</li></ol>\n<p><strong>Cách B:</strong> để máy phát lộ trên quầy khi Lou ghé, rồi đưa đồ trị giá 500 cr.</p>\n<p><strong>Có bị trừ Security không?</strong> Cách A không, theo các nguồn đã đọc. Mức −12 chỉ xảy ra ở cách B khi bạn từ chối đưa đồ. Wikily có ghi Operative có thể đến hỏi chuyện sau đó, nhưng không nói hậu quả.</p>\n<p><strong>Có đáng không:</strong> kit có giá gốc 1.063 cr, Dr. Jackson chỉ có 15% cơ hội bán. Độ khó thấp và đang thiếu chỗ chứa thì đáng. Chỉ tính tiền mặt thì cho bắt Lou lời hơn.</p>"
   },
   {
+   "id": "may-hong-ruined-machine",
+   "q": "Ruined Machine (Small) không cắt bằng Máy cắt Plasma thì có sao không?",
+   "group": "Kho và trao đổi",
+   "date": "2026-12-31",
+   "icons": [
+    "ruined-machine-small",
+    "plasma-cutter",
+    "screwdriver",
+    "wire-cutter",
+    "electronic-parts-common",
+    "junk",
+    "scrap-metal",
+    "wire"
+   ],
+   "dia": [
+    "may-hong-ruined-machine"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/ruined-machines",
+     "label": "wikily.gg: ruined machines"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/ruined-machines/parts",
+     "label": "wikily.gg: parts"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/ruined-machines/loot",
+     "label": "wikily.gg: loot"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/ruined-machine-small",
+     "label": "wikily.gg: ruined machine small"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/plasma-cutter",
+     "label": "wikily.gg: plasma cutter"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/wire",
+     "label": "wikily.gg: wire"
+    }
+   ],
+   "html": "<p><strong>Không sao.</strong> Wiki không ghi hình phạt hay hạn dùng, máy chỉ chiếm 3×2 ô. Cắt được thêm khoảng 32 cr đồ vụn <span class=\"tag tag-1\">tự tính</span>, nhưng món nào còn bên trong là <strong>mất hết</strong>.</p>\n<ol><li>Nhấp đúp để mở, dùng Tua vít và Kìm cắt dây lấy hết đồ.</li><li>Máy cắt Plasma cũng cắt từng tấm Structural Panel bên trong, mỗi tấm ra 1 Sắt Vụn. Tấm này che món xịn, máy nhỏ có 50%.</li><li>Hết đồ thì cắt luôn cả xác máy.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Cách làm</th><th>Được gì</th></tr></thead><tbody><tr><td>Để nguyên, chưa tháo</td><td>Giá gốc 165 cr. Người mua ghi trên wiki chỉ có Merchant</td></tr><tr><td>Tháo đồ, bỏ xác</td><td>Đồ bên trong. Giá máy về 0 ngay khi tháo món đầu tiên</td></tr><tr><td><strong>Tháo đồ rồi cắt xác</strong></td><td>Đồ bên trong, thêm 2 Junk, 1 Sắt Vụn, 1 Wire</td></tr><tr><td>Cắt ngay khi chưa mở</td><td>Chỉ 2 Junk, 1 Sắt Vụn, 1 Wire</td></tr></tbody></table></div>\n<p><strong>Thiết bị chống phá:</strong> máy nhỏ có 1 cái. Tháo sai một món trên mạch còn điện thì thiết bị và mọi món trên mạch đó hỏng. Ngắt điện của nó trước.</p>\n<p><strong>Chưa rõ:</strong> wiki không nói xác đã lấy hết đồ có ra đủ đồ vụn như trên không, <span class=\"tag tag-2\">đoán</span> là có.</p>"
+  },
+  {
    "id": "may-nap-dan-khong-chay",
    "q": "Máy Nạp Đạn lắp đủ đồ rồi sao không chạy? Cleaning Input để gì vào?",
    "group": "Đạn và súng",
@@ -5512,6 +5559,106 @@ window.WIKI = {
     }
    ]
   },
+  "may-hong-ruined-machine": {
+   "title": "Không cắt cũng không sao. Muốn cắt thì lấy hết đồ trước",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "1. Mở ra, lấy hết đồ",
+     "nodes": [
+      {
+       "id": "ruined-machine-small",
+       "sub": "nhấp đúp để mở",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "screwdriver",
+       "sub": "gỡ ốc và thiết bị chống phá",
+       "label": "Tua vít"
+      },
+      "+",
+      {
+       "id": "wire-cutter",
+       "sub": "cắt dây",
+       "label": "Kìm cắt dây"
+      },
+      "->",
+      {
+       "id": "electronic-parts-common",
+       "sub": "đồ hay gặp",
+       "label": ""
+      },
+      {
+       "id": "disposable-turbo-booster",
+       "sub": "20%",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "2. Cắt xác máy, thêm khoảng 32 cr",
+     "nodes": [
+      {
+       "id": "ruined-machine-small",
+       "sub": "giá bán đã về 0",
+       "label": "Xác máy"
+      },
+      "+",
+      {
+       "id": "plasma-cutter",
+       "sub": "cắt cả máy",
+       "label": "Máy cắt Plasma"
+      },
+      "->",
+      {
+       "id": "junk",
+       "sub": "2 cái, 3 cr mỗi cái",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "scrap-metal",
+       "sub": "1 miếng, 10 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "wire",
+       "sub": "1 cuộn, 16 cr",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Tổng 32 cr theo giá gốc <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng cắt lúc chưa mở hoặc còn đồ",
+     "nodes": [
+      {
+       "id": "ruined-machine-small",
+       "sub": "nguyên vẹn giá 165 cr",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "plasma-cutter",
+       "sub": "cắt cả máy",
+       "label": "Máy cắt Plasma"
+      }
+     ],
+     "grid": [],
+     "say": "<p>Vẫn chỉ ra chừng đó đồ vụn, mọi thứ bên trong mất hết.</p>"
+    }
+   ]
+  },
   "mo-thit-chuot": {
    "title": "Máy Mổ Thịt Tự Động: để từ 400 g",
    "lanes": [
@@ -8439,7 +8586,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn.</li></ul></li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
@@ -11134,7 +11281,7 @@ window.WIKI = {
    "alias": [
     "Máy cắt Plasma"
    ],
-   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, thùng hàng Engineering Foundry 50%.</li><li><strong>Dùng để:</strong> máy hỏng tháo ra 4 Scrap Metal; cắt tấm vỏ và tháo rời Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.</li></ul>",
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, thùng hàng Engineering Foundry 50%.</li><li><strong>Dùng để:</strong> máy hỏng thường (không phải Ruined Machine) tháo ra 4 Scrap Metal; cắt tấm vỏ bên trong hoặc phá cả Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.</li></ul>",
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/plasma-cutter",
     "label": "wikily.gg: plasma cutter"
@@ -11315,6 +11462,25 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/rubbing-alcohol",
     "label": "wikily.gg: rubbing alcohol"
+   }
+  },
+  "ruined-machine-small": {
+   "name": "Ruined Machine (Small)",
+   "note": "Máy hỏng cỡ nhỏ",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "165",
+   "size": "3x2",
+   "use": "Mở ra tháo lấy linh kiện. Cắt cả máy ra 2 Junk, 1 Sắt Vụn, 1 Wire nhưng mất đồ bên trong",
+   "sell": "Scavenger, Scrapper",
+   "illegal": "không",
+   "alias": [
+    "Xác máy",
+    "xác máy"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> bãi phế liệu 2% mỗi lần lục trúng, cần nâng cấp Ruined Machine Scrapping I hoặc nghề Junker. Scavenger chỉ mang tới khi có Junker Neon Sign.</li><li><strong>Dùng để:</strong> nhấp đúp mở ra, tháo lấy linh kiện và module. Lấy hết rồi mới cắt cả máy bằng Plasma Cutter, ra 2 Junk, 1 Scrap Metal và 1 Wire.</li><li><strong>Lưu ý:</strong> tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá, tháo sai thì hỏng mọi món trên cùng mạch.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/ruined-machine-small",
+    "label": "wikily.gg: ruined machine small"
    }
   },
   "scrap-metal": {
@@ -11958,6 +12124,22 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/wire-cutter",
     "label": "wikily.gg: wire cutter"
+   }
+  },
+  "wire": {
+   "name": "Wire",
+   "note": "Dây điện",
+   "group": "Kim loại, phế liệu, đồ in 3D",
+   "price": "16",
+   "size": "2x2",
+   "use": "Cuộn dây điện, chủ yếu để bán",
+   "sell": "Junker, Scav, Salvage Ship Pilot, Lower Level Trader, Eleanor, Scavenger",
+   "illegal": "không",
+   "alias": [],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cắt dây trong Ruined Machine, 35% mỗi dây. Cắt cả máy được 1 đến 3 cuộn tùy cỡ. Bãi phế liệu 1,9% mỗi lần lục trúng, mang theo Wire Cutter thì 10%. Dọn đống rác bằng Wire Cutter ra 3 cuộn.</li><li><strong>Dùng để:</strong> bán. Wiki không ghi công thức nào cần món này.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/wire",
+    "label": "wikily.gg: wire"
    }
   },
   "yeast": {

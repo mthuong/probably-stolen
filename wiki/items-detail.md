@@ -134,7 +134,7 @@ src: w:machines/cryptographic-desequencer
 
 ## plasma-cutter
 - **Cách lấy khác:** gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker, bãi phế liệu 0,3%, thùng hàng Engineering Foundry 50%.
-- **Dùng để:** máy hỏng tháo ra 4 Scrap Metal; cắt tấm vỏ và tháo rời Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.
+- **Dùng để:** máy hỏng thường (không phải Ruined Machine) tháo ra 4 Scrap Metal; cắt tấm vỏ bên trong hoặc phá cả Ruined Machine. Mang theo ra bãi phế liệu thì mỗi lần lục có 10% được thêm 1 Scrap Metal.
 
 ## screwdriver
 - **Cách lấy khác:** gói khởi đầu của nâng cấp Ruined Machine Scrapping I, nghề Junker hoặc Gunsmith, bãi phế liệu 0,3%, đổi đồ với Scav Addict 5%.
@@ -658,3 +658,12 @@ src: w:wine
 - **Cách lấy:** tự có trên quầy vào buổi sáng khi đủ 20 danh tiếng Phe Cách Mạng và đã mua nâng cấp Marketplace Requests.
 - **Dùng để:** tra mật danh trong yêu cầu của Phe Cách Mạng.
 src: w:items/codeword-list, w:mentors-notes
+
+## ruined-machine-small
+- **Cách lấy khác:** bãi phế liệu 2% mỗi lần lục trúng, cần nâng cấp Ruined Machine Scrapping I hoặc nghề Junker. Scavenger chỉ mang tới khi có Junker Neon Sign.
+- **Dùng để:** nhấp đúp mở ra, tháo lấy linh kiện và module. Lấy hết rồi mới cắt cả máy bằng Plasma Cutter, ra 2 Junk, 1 Scrap Metal và 1 Wire.
+- **Lưu ý:** tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá, tháo sai thì hỏng mọi món trên cùng mạch.
+
+## wire
+- **Cách lấy khác:** cắt dây trong Ruined Machine, 35% mỗi dây. Cắt cả máy được 1 đến 3 cuộn tùy cỡ. Bãi phế liệu 1,9% mỗi lần lục trúng, mang theo Wire Cutter thì 10%. Dọn đống rác bằng Wire Cutter ra 3 cuộn.
+- **Dùng để:** bán. Wiki không ghi công thức nào cần món này.

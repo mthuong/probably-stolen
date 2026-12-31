@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 253 hình vật phẩm và 144 chân dung.
+Hiện có 255 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -220,6 +220,7 @@ Hiện có 253 hình vật phẩm và 144 chân dung.
 | refinement-module | Refinement Module |  |
 | republic-transmitter | Republic Transmitter | Máy phát trong cốt truyện Lou |
 | rubbing-alcohol | Rubbing Alcohol | Cồn Xoa Bóp Sát Trùng |
+| ruined-machine-small | Ruined Machine (Small) | Máy hỏng cỡ nhỏ |
 | scrap-metal | Scrap Metal | Sắt Vụn |
 | screwdriver | Screwdriver | Tua vít |
 | sealed-water-ration-small | Sealed Water Ration (Small) |  |
@@ -266,6 +267,7 @@ Hiện có 253 hình vật phẩm và 144 chân dung.
 | wine-reserve | Reserve | Rượu vang Thượng hạng, chai đã ủ xong |
 | wine-undrinkable | Undrinkable | Không uống nổi, chai đã ủ xong |
 | wire-cutter | Wire Cutter | Kìm cắt dây |
+| wire | Wire | Dây điện |
 | yeast | Yeast | Men |
 | yeast-bioreactor | Yeast Bioreactor | Máy nuôi Men |
 | zerochew-tab | ZeroChew Tab | thuốc giảm thèm ăn |

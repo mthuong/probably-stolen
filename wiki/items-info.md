@@ -209,6 +209,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
 | republic-transmitter | Giấy tờ, quest, đồ đặc biệt | - | - | 1x1 | Máy phát để giấu vào hộp đồ chơi của Lou. Để lộ trên quầy khi Lou ghé là bị phát hiện | - | - |
 | rubbing-alcohol | Hóa chất và thuốc | Cồn Xoa Bóp Sát Trùng | 35 | 1x2 | Đồ y tế, chỉ để bán. Không nguồn nào ghi công thức dùng tới | Thief, Petty Thief, Scavenger | không |
+| ruined-machine-small | Kim loại, phế liệu, đồ in 3D | Xác máy, xác máy | 165 | 3x2 | Mở ra tháo lấy linh kiện. Cắt cả máy ra 2 Junk, 1 Sắt Vụn, 1 Wire nhưng mất đồ bên trong | Scavenger, Scrapper | không |
 | scrap-metal | Kim loại, phế liệu, đồ in 3D | Sắt Vụn | 10 | 3x2 | Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi | Junker, Scav, Scavenger | không |
 | screwdriver | Dụng cụ | Tua vít | 25 | 1x3 | Tháo ốc từ máy hỏng | Retired Gunsmith, Scavenger, Retired Junker | không |
 | sealed-water-ration-small | Nước | - | 15 | 1x2 | 375 ml nước Basewater | Water Trader, Scavenger | không |
@@ -255,6 +256,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | wine-reserve | Rượu | Rượu vang Thượng hạng | 150 | 1x4 | 5 điểm, giá +50% | - | không |
 | wine-undrinkable | Rượu | - | 0 | 1x4 | Từ 0 điểm trở xuống, không bán được tiền | - | không |
 | wire-cutter | Dụng cụ | Kìm cắt dây | 40 | 1x3 | Cắt dây từ máy hỏng, 35% ra dây mỗi lần | Retired Rat Rancher, Scavenger, Retired Junker | không |
+| wire | Kim loại, phế liệu, đồ in 3D | - | 16 | 2x2 | Cuộn dây điện, chủ yếu để bán | Junker, Scav, Salvage Ship Pilot, Lower Level Trader, Eleanor, Scavenger | không |
 | yeast | Rượu | - | 10 | 1x2 | Rượu BloomBerry ủ 2 đêm thay vì 4 | Retired Winemaker, Supplier, Supply Runner | không |
 | yeast-bioreactor | Máy | - | 250 | 2x2 | Men dùng mãi, ủ 2 đêm | Retired Winemaker, Dr. Jackson | không |
 | zerochew-tab | Hóa chất và thuốc | ZeroChew | 8 | 1x1 | Viên giảm thèm ăn, tính là 1 món giúp tỉnh táo | Petty Thief, Lower Level Trader, Scavenger | không |
