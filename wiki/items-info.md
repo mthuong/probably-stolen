@@ -83,6 +83,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | current-converter | Điện và tăng tốc | Bộ chuyển đổi điện | 300 | 1x2 | Thay pin, lấy điện lưới 1,5 cr/kJ | Dr. Jackson | không |
 | decker-heavy-smg | Súng | - | 200 | 7x3 | Súng 10mm, sát thương 60, chính xác 45, tin cậy 40, 8 khe mod | Lower Level Gunsmith, Upper Level Citizen | có |
 | decker-heavy-smg-frame | Súng | - | 130 | 4x2 | Khung súng, gắn 1 Gun Parts thành Decker Heavy SMG | - | có |
+| deconstructor | Máy | - | 1200 | 3x4 | Tự tháo Ruined Machine qua đêm, 16 linh kiện mỗi đêm, 12 kJ | Retired Junker, Dr. Jackson | không |
 | disposable-keycard-blank | Dụng cụ | thẻ trắng | 15 | - | Thẻ trắng, bỏ vào Cryptographic Desequencer để làm thẻ có quyền | Dr. Jackson | - |
 | disposable-keycard-command | Dụng cụ | - | 125 | - | Mở được mọi ổ khóa thẻ, dùng 1 lần là mất | Thief | có |
 | disposable-keycard-engineering | Dụng cụ | - | 75 | - | Mở Engineering Foundry Supply Crate, dùng 1 lần là mất | Thief | có |
@@ -174,6 +175,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | metallurgy-manual | Kim loại, phế liệu, đồ in 3D | - | 25 | 2x3 | Hướng dẫn dùng lò luyện kim | Dr. Jackson | không |
 | mind-reprogrammer | Giấy tờ, quest, đồ đặc biệt | - | 5000 | 3x2 | Đổi perk, tốn điểm sạc | Hypertech Smuggler | không |
 | mini-alcohol-bottle | Hóa chất và thuốc | chai cồn nhỏ, Chai cồn nhỏ | 3 | - | Chai 250 ml gồm 175 ml cồn và 75 ml nước, tức 70% cồn. Dùng để đun Coffee Bean Mush thành Caffeine | - | - |
+| mirage-projector | Máy | - | 400 | 3x3 | Chạy qua đêm thì hôm sau phố trước tiệm hút khách hơn, 16 kJ | Dr. Jackson | không |
 | module-bay-expansion-kit | Module và nâng cấp máy | - | 150 | 2x2 | Mở rộng khay module của 1 máy, dùng 1 lần, trừ máy hóa chất | Revolution Raider, Dr. Jackson | không |
 | module-programmer | Máy | - | 500 | 3x3 | Đổi ngẫu nhiên 1 trait của module, tốn 1 điểm. Mỗi đêm nạp 1 điểm, 24 kJ | Rare Merchant, Dr. Jackson, Thief | không |
 | moisture-farm | Máy | - | 350 | 3x3 | 850 ml nước Ghostwater mỗi đêm, 6 kJ | Retired Water Merchant, Dr. Jackson | không |
@@ -205,7 +207,8 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | raw-meat-small | Trồng trọt và chăn nuôi | - | 65 | - | Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
 | recharger | Điện và tăng tốc | Máy sạc pin | 150 | 4x2 | Chứa 4 pin, sạc mỗi pin 3 kJ mỗi đêm khi có điện | Dr. Jackson | không |
-| recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
+| recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 4x3 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
+| recycler | Máy | Máy tái chế | 225 | 3x3 | Mỗi đêm rã 4 món thành Sắt Vụn, nhựa in và thủy tinh vụn, 6 kJ | Retired Junker, Dr. Jackson | không |
 | red-imp-beer | Trồng trọt và chăn nuôi | - | 18 | 1x4 | Bia, đồ uống có cồn. Uống xong để lại 1 Empty Beer Bottle | Petty Thief, Lower Level Trader, Scavenger | không |
 | red-dot-sight | Súng | - | 60 | 1x1 | Kính ngắm chấm đỏ, bắt mục tiêu nhanh | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |
 | refinement-module | Module và nâng cấp máy | Refinement | 100 | 2x2 | Quality +25%, tốc độ −8%, điện +15% | Thief, Dr. Jackson, Revolution Raider | không |
@@ -218,6 +221,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | sealed-water-ration-standard | Nước | Sealed Water Ration | 30 | 2x2 | 750 ml nước Basewater | Retired Winemaker, Water Trader, Scav | không |
 | security-department-evidence-locker | Kho chứa | Evidence Locker, tủ tang vật | 200 | 6x4 | Mở bằng thẻ Security hoặc Command, 6% có túi máu xanh | Thief, Georgio, Lower Level Citizen | có |
 | security-wanted-list | Giấy tờ, quest, đồ đặc biệt | - | - | 2x3 | Danh sách truy nã, báo cáo đúng người thì có thưởng | Officer Lun | - |
+| self-charging-energy-cell | Điện và tăng tốc | Pin tự sạc | 500 | 1x2 | Pin 100 kJ, mỗi đêm tự thêm 4 kJ | Rare Merchant, Upper Level Citizen, Revolution Raider, Dr. Jackson | không |
 | sentinel-mk-iii | Súng | - | 200 | 4x3 | Súng 10mm, sát thương 30, chính xác 45, tin cậy 42 | Revolution Raider, Security Requisition Officer, Officer Lun, Upper Level Citizen, Lower Level Citizen | có |
 | small-eel-fillet | Trồng trọt và chăn nuôi | - | 68 | - | Phi lê lươn nhỏ, 250 kcal, hàng xa xỉ | - | - |
 | small-morsel | Trồng trọt và chăn nuôi | - | 15 | 1x1 | Miếng thịt vụn nhỏ từ 50 g chuột, 140 kcal. Cá ăn thịt như Eel ăn được | - | - |

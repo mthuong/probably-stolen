@@ -1,33 +1,33 @@
 ---
-hoi: Khoang 6×8 ô, có 4 cục sạc PowerBloc thì xếp pin thế nào để sạc nhiều và nhanh nhất?
+hoi: Xếp PowerBloc, pin và máy trong khoang đặt máy thế nào để sạc nhiều và nhanh nhất?
 nhom: Máy và module
 ngay: 2026-12-31
-hinh: powerbloc, energy-cell, energy-cell-mk-ii, recharger, npc/dr-jackson
+hinh: powerbloc, energy-cell, energy-cell-mk-ii, recharger, hydroponic-system, 3d-printer, npc/dr-jackson
 sodo: xep-sac-pin
-src: w:machines/powerbloc, w:items/powerbloc, w:machines/recharger, w:energy-cells
+src: w:machines/powerbloc, w:machines/recharger, w:energy-cells, w:storage-bays, w:machines
 ---
-**Xếp 4 PowerBloc cách nhau đúng một khe pin: vừa 16 pin, tổng 48 kJ mỗi đêm, kín cả 48 ô** `[tự tính]`. Đã thử hết mọi cách đặt 4 cục trong khoang 6×8, không cách nào hơn 48 kJ nếu chỉ tính kề cạnh.
+**Có máy chạy mỗi đêm thì chèn PowerBloc giữa các máy và lấp pin vào khe, đừng gom vào một khoang chỉ có pin.** Mỗi PowerBloc sạc tối đa 16 kJ mỗi đêm, và xếp đúng cách thì khoang có máy cũng đạt mức đó `[tự tính]`. Thử cách xếp của bạn ở [trang Xếp khoang](#/xep-khoang), trang tự cộng số điện.
 
-Mỗi PowerBloc cho **mỗi** pin kề nó 2 kJ, không chia ra, và nhiều cục cộng dồn. Nên pin chạm 2 cục được 4 kJ.
+Mỗi PowerBloc cho **từng** pin và **từng** máy kề nó 2 kJ, không chia ra, nhiều cục cộng dồn. Nó cỡ 2×2 nên có 8 chỗ kề cạnh, chạm đủ 8 món là hết sức.
 
-`S` là cục sạc, `4` và `2` là số kJ pin nhận mỗi đêm. Chỉ 4 pin ở cột 1–2 và 4–5 của hàng 1 và 8 nằm ngang, các pin khác dựng đứng.
+| Cách xếp | Số PowerBloc | Vào pin | Vào máy | Tổng mỗi đêm |
+|---|---|---|---|---|
+| Khoang 6×8, chỉ pin | 4 | 48 kJ | 0 | 48 kJ |
+| Khoang mở rộng 11×14, chỉ pin | 4 | 64 kJ | 0 | 64 kJ |
+| Hai khoang có máy, xếp chưa khéo | 2 + 2 | 30 kJ | 24 kJ | 54 kJ |
+| Hai khoang có máy, đã đổi chỗ | 2 + 2 | 32 kJ | 32 kJ | **64 kJ** |
 
-| Hàng | Cột 1 | Cột 2 | Cột 3 | Cột 4 | Cột 5 | Cột 6 |
-|---|---|---|---|---|---|---|
-| 1 | 2 | 2 | **4** | 2 | 2 | 2 |
-| 2 | S | S | **4** | S | S | 2 |
-| 3 | S | S | **4** | S | S | 2 |
-| 4 | **4** | **4** | **4** | **4** | **4** | 2 |
-| 5 | **4** | **4** | **4** | **4** | **4** | 2 |
-| 6 | S | S | **4** | S | S | 2 |
-| 7 | S | S | **4** | S | S | 2 |
-| 8 | 2 | 2 | **4** | 2 | 2 | 2 |
+**Cách xếp khoang có máy:**
 
-- **8 chỗ 4 kJ:** để pin cần dùng trước. Energy Cell cạn đầy sau 25 đêm, Energy Cell (Mk. II) sau 63 đêm `[tự tính]`.
-- **8 chỗ 2 kJ:** để pin dự trữ. Pin đầy thì đổi ra ngay, đừng để chiếm chỗ.
-- **Điều kiện:** trả tiền điện mỗi đêm và không bị mất điện.
-- **Tăng gấp đôi:** nâng cấp mạng Commercial Grade Power Supply Unit, cách xếp này thành 96 kJ mỗi đêm.
+1. Chừa một dải cao 2 ô giữa hai hàng máy.
+2. Mỗi hàng xếp máy rộng 4, 4 rồi 3 ô. Máy 3×4 như Hydroponic System thì xoay ngang.
+3. Đặt PowerBloc đúng chỗ giáp nhau của hai máy, ở cột 4–5 và 8–9. Mỗi cục chạm 4 máy.
+4. Ba khe còn lại, mỗi khe 2 pin nằm ngang. Pin ở khe giữa chạm 2 cục nên được 4 kJ.
 
-**Muốn hơn nữa thì dùng Recharger:** 4 pin bên trong, mỗi pin 3 kJ. Khoang này vừa 6 máy, tức 24 pin và 72 kJ mỗi đêm, tốn 900 cr `[tự tính]`. PowerBloc không sạc được pin nằm trong Recharger.
+**Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 
-**Chưa rõ:** wiki chỉ ghi "kề", không nói chạm chéo góc có tính không. Cách xếp trên không dựa vào chạm chéo.
+**Khoang 6×8 chỉ có pin:** 16 pin là kín, xem mẫu trong trang Xếp khoang. Đã thử hết mọi cách đặt 4 cục, không cách nào hơn 48 kJ nếu chỉ tính kề cạnh `[tự tính]`. Muốn hơn thì thay bằng 6 Recharger: 24 pin, 72 kJ mỗi đêm, tốn 900 cr. PowerBloc không sạc pin nằm trong Recharger.
+
+**Điều kiện:** trả tiền điện mỗi đêm và không bị mất điện. Nâng cấp mạng Commercial Grade Power Supply Unit làm mọi số trên gấp đôi.
+
+**Chưa rõ:** wiki chỉ ghi "kề", không nói chạm chéo góc có tính không. Wiki cũng không nói máy đang đầy pin hoặc gắn Current Converter thì sao.

@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 257 hình vật phẩm và 144 chân dung.
+Hiện có 261 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -94,6 +94,7 @@ Hiện có 257 hình vật phẩm và 144 chân dung.
 | current-converter | Current Converter | Bộ chuyển đổi điện |
 | decker-heavy-smg | Decker Heavy SMG |  |
 | decker-heavy-smg-frame | Decker Heavy SMG Frame |  |
+| deconstructor | Deconstructor | Máy tháo Ruined Machine |
 | disposable-keycard-blank | Disposable Keycard (Blank) | Thẻ trắng |
 | disposable-keycard-command | Disposable Keycard (Command) |  |
 | disposable-keycard-engineering | Disposable Keycard (Engineering) |  |
@@ -185,6 +186,7 @@ Hiện có 257 hình vật phẩm và 144 chân dung.
 | metallurgy-manual | Metallurgy Manual |  |
 | mind-reprogrammer | Mind Reprogrammer |  |
 | mini-alcohol-bottle | Mini Alcohol Bottle |  |
+| mirage-projector | Mirage Projector |  |
 | module-bay-expansion-kit | Module Bay Expansion Kit |  |
 | module-programmer | Module Programmer |  |
 | moisture-farm | Moisture Farm |  |
@@ -217,6 +219,7 @@ Hiện có 257 hình vật phẩm và 144 chân dung.
 | raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
 | recharger | Recharger | Máy sạc pin |
 | recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
+| recycler | Recycler | Máy tái chế |
 | red-imp-beer | Red Imp Beer |  |
 | red-dot-sight | Red Dot Sight |  |
 | refinement-module | Refinement Module |  |
@@ -229,6 +232,7 @@ Hiện có 257 hình vật phẩm và 144 chân dung.
 | sealed-water-ration-standard | Sealed Water Ration (Standard) |  |
 | security-department-evidence-locker | Security Department Evidence Locker | Tủ tang vật, có khóa |
 | security-wanted-list | Security Wanted List |  |
+| self-charging-energy-cell | Self Charging Energy Cell | Pin tự sạc |
 | sentinel-mk-iii | Sentinel Mk. III |  |
 | small-eel-fillet | Small Eel Fillet |  |
 | small-morsel | Small Morsel |  |

@@ -679,3 +679,19 @@ src: w:machines/powerbloc
 - **Dùng để:** sạc 3 kJ mỗi đêm cho từng pin bỏ bên trong. Có Commercial Grade Power Supply Unit thì 6 kJ.
 - **Lưu ý:** phải trả tiền điện. Không nhận Disposable Battery và Hypertech Power Cell.
 src: w:machines/recharger
+
+## recycler
+- **Cách lấy khác:** cửa hàng Dr. Jackson luôn có khi bạn chưa có cái nào, sau đó 25% mỗi lần ghé.
+- **Dùng để:** rã Junk, Glass Shard, chai rỗng, đạn và đồ in 3D thành nguyên liệu cơ bản. Mỗi Junk có 26% ra Scrap Metal, 18% ra 3D Printing Filament, 8% ra Glass Cullet.
+
+## deconstructor
+- **Cách lấy khác:** quầy Dr. Jackson khi có Jackson Investment hoặc Ruined Machine Scrapping I.
+- **Dùng để:** tháo Ruined Machine qua đêm. Tự gỡ thiết bị chống phá, mở khóa thẻ không cần thẻ và lấy được module bị kẹt.
+
+## mirage-projector
+- **Cách lấy khác:** cửa hàng Dr. Jackson từ ngày 10 khi bạn chưa có, khả năng có hàng (%) bằng số ngày.
+- **Dùng để:** hôm sau phố trước tiệm được +100 độ hấp dẫn.
+
+## self-charging-energy-cell
+- **Cách lấy khác:** cửa hàng Dr. Jackson 8% mỗi lần ghé, thùng hàng Engineering Foundry 12%.
+- **Dùng để:** cấp điện như Energy Cell. Tự hồi 4 kJ mỗi đêm tới tối đa 100 kJ, không cần PowerBloc hay Recharger.
