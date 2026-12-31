@@ -2453,6 +2453,42 @@ window.WIKI = {
    "html": "<p><strong>In bằng Máy in 3D với chip x14 10mm Brass Casings (200 cr) là rẻ nhất.</strong></p>\n<ol><li><strong>In:</strong> 4 Sắt Vụn, khoảng 40 cr, ra vỏ đủ 14 lần ép sau 1 đêm. Không cần module.</li><li><strong>Rửa vỏ đã bắn:</strong> mua của Mercenary hoặc Upper Level Citizen, 22 cr mỗi nắm 10 vỏ. Ra 10–15 vỏ sạch, tốn 80 công, tức 2 đêm.</li><li><strong>Mua sẵn:</strong> Retired Gunsmith bán 110 cr, đắt nhất.</li></ol>\n<p>Chip và vỏ mua sẵn đều cần nâng cấp Ammo Reloading và Giấy phép vũ khí II.</p>\n<p><strong>Chưa rõ:</strong> tự bắn súng có rơi ra vỏ dùng lại được không.</p>"
   },
   {
+   "id": "xep-sac-pin",
+   "q": "Khoang 6×8 ô, có 4 cục sạc PowerBloc thì xếp pin thế nào để sạc nhiều và nhanh nhất?",
+   "group": "Máy và module",
+   "date": "2026-12-31",
+   "icons": [
+    "powerbloc",
+    "energy-cell",
+    "energy-cell-mk-ii",
+    "recharger",
+    "npc/dr-jackson"
+   ],
+   "dia": [
+    "xep-sac-pin"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/powerbloc",
+     "label": "wikily.gg: powerbloc"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/powerbloc",
+     "label": "wikily.gg: powerbloc"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/recharger",
+     "label": "wikily.gg: recharger"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/energy-cells",
+     "label": "wikily.gg: energy cells"
+    }
+   ],
+   "html": "<p><strong>Xếp 4 PowerBloc cách nhau đúng một khe pin: vừa 16 pin, tổng 48 kJ mỗi đêm, kín cả 48 ô</strong> <span class=\"tag tag-1\">tự tính</span>. Đã thử hết mọi cách đặt 4 cục trong khoang 6×8, không cách nào hơn 48 kJ nếu chỉ tính kề cạnh.</p>\n<p>Mỗi PowerBloc cho <strong>mỗi</strong> pin kề nó 2 kJ, không chia ra, và nhiều cục cộng dồn. Nên pin chạm 2 cục được 4 kJ.</p>\n<p><code>S</code> là cục sạc, <code>4</code> và <code>2</code> là số kJ pin nhận mỗi đêm. Chỉ 4 pin ở cột 1–2 và 4–5 của hàng 1 và 8 nằm ngang, các pin khác dựng đứng.</p>\n<div class=\"table\"><table><thead><tr><th>Hàng</th><th>Cột 1</th><th>Cột 2</th><th>Cột 3</th><th>Cột 4</th><th>Cột 5</th><th>Cột 6</th></tr></thead><tbody><tr><td>1</td><td>2</td><td>2</td><td><strong>4</strong></td><td>2</td><td>2</td><td>2</td></tr><tr><td>2</td><td>S</td><td>S</td><td><strong>4</strong></td><td>S</td><td>S</td><td>2</td></tr><tr><td>3</td><td>S</td><td>S</td><td><strong>4</strong></td><td>S</td><td>S</td><td>2</td></tr><tr><td>4</td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td>2</td></tr><tr><td>5</td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td><strong>4</strong></td><td>2</td></tr><tr><td>6</td><td>S</td><td>S</td><td><strong>4</strong></td><td>S</td><td>S</td><td>2</td></tr><tr><td>7</td><td>S</td><td>S</td><td><strong>4</strong></td><td>S</td><td>S</td><td>2</td></tr><tr><td>8</td><td>2</td><td>2</td><td><strong>4</strong></td><td>2</td><td>2</td><td>2</td></tr></tbody></table></div>\n<ul><li><strong>8 chỗ 4 kJ:</strong> để pin cần dùng trước. Energy Cell cạn đầy sau 25 đêm, Energy Cell (Mk. II) sau 63 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>8 chỗ 2 kJ:</strong> để pin dự trữ. Pin đầy thì đổi ra ngay, đừng để chiếm chỗ.</li><li><strong>Điều kiện:</strong> trả tiền điện mỗi đêm và không bị mất điện.</li><li><strong>Tăng gấp đôi:</strong> nâng cấp mạng Commercial Grade Power Supply Unit, cách xếp này thành 96 kJ mỗi đêm.</li></ul>\n<p><strong>Muốn hơn nữa thì dùng Recharger:</strong> 4 pin bên trong, mỗi pin 3 kJ. Khoang này vừa 6 máy, tức 24 pin và 72 kJ mỗi đêm, tốn 900 cr <span class=\"tag tag-1\">tự tính</span>. PowerBloc không sạc được pin nằm trong Recharger.</p>\n<p><strong>Chưa rõ:</strong> wiki chỉ ghi \"kề\", không nói chạm chéo góc có tính không. Cách xếp trên không dựa vào chạm chéo.</p>"
+  },
+  {
    "id": "yeu-cau-cach-mang",
    "q": "\"Đồ giải khát\" trong yêu cầu của Phe Cách Mạng là món gì?",
    "group": "Nhân vật và quest",
@@ -8486,6 +8522,77 @@ window.WIKI = {
     }
    ]
   },
+  "xep-sac-pin": {
+   "title": "4 PowerBloc + 16 pin: 48 kJ mỗi đêm",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "8 pin chạm 2 cục sạc",
+     "nodes": [
+      {
+       "id": "powerbloc",
+       "sub": "2 kJ",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "powerbloc",
+       "sub": "2 kJ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "energy-cell-mk-ii",
+       "sub": "4 kJ mỗi đêm",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Để pin cần dùng trước ở khe giữa các cục sạc.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "8 pin chạm 1 cục sạc",
+     "nodes": [
+      {
+       "id": "powerbloc",
+       "sub": "2 kJ",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "energy-cell",
+       "sub": "2 kJ mỗi đêm",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Các chỗ sát mép khoang, để pin dự trữ.</p>"
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Thay bằng Recharger",
+     "nodes": [
+      {
+       "id": "recharger",
+       "sub": "6 máy kín khoang, 900 cr",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "energy-cell",
+       "sub": "24 pin, mỗi pin 3 kJ",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Tổng 72 kJ mỗi đêm <span class=\"tag tag-1\">tự tính</span>. PowerBloc không sạc pin nằm trong Recharger.</p>"
+    }
+   ]
+  },
   "yeu-cau-cach-mang": {
    "title": "Đồ giải khát = 3 Ống Tiêm Oxymore",
    "lanes": [
@@ -8652,7 +8759,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Sạc pin:</strong> PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được <span class=\"tag tag-0\">thấy trong game</span>. Khoang 6×8 với 4 PowerBloc: tối đa 16 pin, 48 kJ mỗi đêm; 6 Recharger: 24 pin, 72 kJ <span class=\"tag tag-1\">tự tính</span>. Chưa rõ chạm chéo góc có tính không.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
@@ -11394,6 +11501,25 @@ window.WIKI = {
     "label": "wikily.gg: plasma cutter"
    }
   },
+  "powerbloc": {
+   "name": "PowerBloc",
+   "note": "Cục sạc pin",
+   "group": "Điện và tăng tốc",
+   "price": "200",
+   "size": "2x2",
+   "use": "Sạc 2 kJ mỗi đêm cho mỗi pin và máy đặt kề, nhiều cục cộng dồn",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Cục sạc pin",
+    "cục sạc pin"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 75% mỗi lần ghé.</li><li><strong>Dùng để:</strong> đầu mỗi đêm thêm 2 kJ cho từng pin và pin trong từng máy đặt kề. Có Commercial Grade Power Supply Unit thì 4 kJ.</li><li><strong>Lưu ý:</strong> phải trả tiền điện và đêm đó không mất điện. Không sạc pin nằm trong Recharger.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/machines/powerbloc",
+    "label": "wikily.gg: powerbloc"
+   }
+  },
   "primers": {
    "name": "Primers",
    "note": "Hạt nổ",
@@ -11491,6 +11617,24 @@ window.WIKI = {
    "sell": "Lower Level Citizen, Thief",
    "illegal": "không",
    "alias": []
+  },
+  "recharger": {
+   "name": "Recharger",
+   "note": "Máy sạc pin",
+   "group": "Điện và tăng tốc",
+   "price": "150",
+   "size": "4x2",
+   "use": "Chứa 4 pin, sạc mỗi pin 3 kJ mỗi đêm khi có điện",
+   "sell": "Dr. Jackson",
+   "illegal": "không",
+   "alias": [
+    "Máy sạc pin"
+   ],
+   "detail": "<ul><li><strong>Cách lấy khác:</strong> cửa hàng Dr. Jackson 66% mỗi lần ghé khi chưa có, 25% khi đã có một cái.</li><li><strong>Dùng để:</strong> sạc 3 kJ mỗi đêm cho từng pin bỏ bên trong. Có Commercial Grade Power Supply Unit thì 6 kJ.</li><li><strong>Lưu ý:</strong> phải trả tiền điện. Không nhận Disposable Battery và Hypertech Power Cell.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/machines/recharger",
+    "label": "wikily.gg: recharger"
+   }
   },
   "recirculating-aquaculture-system": {
    "name": "Recirculating Aquaculture System",

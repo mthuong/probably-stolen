@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 255 hình vật phẩm và 144 chân dung.
+Hiện có 257 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -207,6 +207,7 @@ Hiện có 255 hình vật phẩm và 144 chân dung.
 | performance-module | Performance Module |  |
 | pilk | Pilk |  |
 | plasma-cutter | Plasma Cutter | Máy cắt Plasma |
+| powerbloc | PowerBloc | Cục sạc pin |
 | primers | Primers | Hạt nổ |
 | programmable-3d-printer-chip | Programmable 3D Printer Chip |  |
 | quality-module | Quality Module |  |
@@ -214,6 +215,7 @@ Hiện có 255 hình vật phẩm và 144 chân dung.
 | rat | Rat | Chuột |
 | raw-meat-small | Raw Meat (Small) | Thịt sống miếng nhỏ |
 | raw-meat-standard | Raw Meat (Standard) | Thịt sống miếng thường |
+| recharger | Recharger | Máy sạc pin |
 | recirculating-aquaculture-system | Recirculating Aquaculture System | Bể cá |
 | red-imp-beer | Red Imp Beer |  |
 | red-dot-sight | Red Dot Sight |  |

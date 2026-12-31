@@ -43,6 +43,7 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 - Máy chạy **qua đêm**. Trong ngày khay ra trống là bình thường.
 - Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi "(Chưa sở hữu)" bị bỏ qua.
 - **Current Converter** gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện "Current Converter" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện "Sẵn sàng" dù chưa trả điện.
+- **Sạc pin:** PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được `[game]`. Khoang 6×8 với 4 PowerBloc: tối đa 16 pin, 48 kJ mỗi đêm; 6 Recharger: 24 pin, 72 kJ `[tự tính]`. Chưa rõ chạm chéo góc có tính không.
 - **Module chuẩn 2×2 ô** `[game]`. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit `[tự tính]`.
 - **Refinement Module:** +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.
 - **Module Programmer** (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).

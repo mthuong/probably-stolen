@@ -196,6 +196,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | performance-module | Module và nâng cấp máy | - | 70 | 2x2 | Tốc độ +16% | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
 | pilk | Trồng trọt và chăn nuôi | - | 16 | 2x3 | Hộp sữa, 600 kcal, rẻ nhất tính theo kcal | Food Thief, Lower Level Laborer, Petty Thief, Lower Level Trader, Scavenger | - |
 | plasma-cutter | Dụng cụ | Máy cắt Plasma | 80 | 1x4 | Tháo máy hỏng ra 4 Sắt Vụn | Scavenger, Retired Junker | không |
+| powerbloc | Điện và tăng tốc | Cục sạc pin, cục sạc pin | 200 | 2x2 | Sạc 2 kJ mỗi đêm cho mỗi pin và máy đặt kề, nhiều cục cộng dồn | Dr. Jackson | không |
 | primers | Đạn và nguyên liệu làm đạn | Hạt nổ, hạt nổ | 50 | 3x2 | 1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1 | Retired Gunsmith, Lower Level Citizen, Mercenary | không |
 | programmable-3d-printer-chip | Kim loại, phế liệu, đồ in 3D | - | 400 | 1x1 | Chép công thức của các chip bạn có vào một chip, chip gốc vẫn còn | Dr. Jackson | không |
 | quality-module | Module và nâng cấp máy | - | 70 | 2x2 | Quality +8%, không tốn tốc độ hay điện | Thief, Dr. Jackson, Revolution Raider, Rare Merchant, Upper Level Citizen, Scavenger | không |
@@ -203,6 +204,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | rat | Trồng trọt và chăn nuôi | Chuột Cống, Chuột | - | 2x1 | Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm | Retired Rat Rancher | - |
 | raw-meat-small | Trồng trọt và chăn nuôi | - | 65 | - | Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được | - | - |
 | raw-meat-standard | Trồng trọt và chăn nuôi | - | 159 | 3x2 | Thịt sống, 1.200 kcal | Lower Level Citizen, Thief | không |
+| recharger | Điện và tăng tốc | Máy sạc pin | 150 | 4x2 | Chứa 4 pin, sạc mỗi pin 3 kJ mỗi đêm khi có điện | Dr. Jackson | không |
 | recirculating-aquaculture-system | Máy | Bể cá, bể cá | 300 | 8x4 | Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher | Dr. Jackson | - |
 | red-imp-beer | Trồng trọt và chăn nuôi | - | 18 | 1x4 | Bia, đồ uống có cồn. Uống xong để lại 1 Empty Beer Bottle | Petty Thief, Lower Level Trader, Scavenger | không |
 | red-dot-sight | Súng | - | 60 | 1x1 | Kính ngắm chấm đỏ, bắt mục tiêu nhanh | Security Requisition Officer, Mercenary, Upper Level Citizen, Lower Level Citizen | không |

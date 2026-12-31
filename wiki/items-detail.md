@@ -667,3 +667,15 @@ src: w:items/codeword-list, w:mentors-notes
 ## wire
 - **Cách lấy khác:** cắt dây trong Ruined Machine, 35% mỗi dây. Cắt cả máy được 1 đến 3 cuộn tùy cỡ. Bãi phế liệu 1,9% mỗi lần lục trúng, mang theo Wire Cutter thì 10%. Dọn đống rác bằng Wire Cutter ra 3 cuộn.
 - **Dùng để:** bán. Wiki không ghi công thức nào cần món này.
+
+## powerbloc
+- **Cách lấy khác:** cửa hàng Dr. Jackson 75% mỗi lần ghé.
+- **Dùng để:** đầu mỗi đêm thêm 2 kJ cho từng pin và pin trong từng máy đặt kề. Có Commercial Grade Power Supply Unit thì 4 kJ.
+- **Lưu ý:** phải trả tiền điện và đêm đó không mất điện. Không sạc pin nằm trong Recharger.
+src: w:machines/powerbloc
+
+## recharger
+- **Cách lấy khác:** cửa hàng Dr. Jackson 66% mỗi lần ghé khi chưa có, 25% khi đã có một cái.
+- **Dùng để:** sạc 3 kJ mỗi đêm cho từng pin bỏ bên trong. Có Commercial Grade Power Supply Unit thì 6 kJ.
+- **Lưu ý:** phải trả tiền điện. Không nhận Disposable Battery và Hypertech Power Cell.
+src: w:machines/recharger
