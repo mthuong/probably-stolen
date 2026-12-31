@@ -13,7 +13,7 @@ hoặc
 - nutrifruit | ra nước và tinh bột
 ->
 - blender | gắn 1 bình chứa
-> Xay tới khi có hơn 60 ml Plant Matter hoặc Starch, không tính nước. Không gắn module thì hao 35%.
+> Số quả = ml Saltpeter × 0,4 ÷ ml tinh bột và đường mỗi quả, làm tròn lên `[tự tính]`. Xay thử 1 quả để biết mỗi quả ra bao nhiêu.
 
 ## lam: 3. Làm khô
 - evaporator | bỏ bình vào, qua 1 đêm
@@ -51,7 +51,7 @@ hoặc
 - chem-finisher | từ chối
 > Bình 98,73% Saltpeter vẫn bị từ chối `[game]`. Thêm Than và Lưu huỳnh cho đủ 15 : 3 : 2.
 
-## xanh: 7. Dùng
+## xanh: Dùng
 - gunpowder
 ->
 - ammo-reloading-press

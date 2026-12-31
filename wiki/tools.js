@@ -38,6 +38,16 @@
     const total = salt * 20 / 15;
     return {coal: salt * 3 / 15, plant: salt * 6 / 15, sulfur: salt * 2 / 15, total, presses: Math.floor(total / 50 + 1e-9)};
   }
+  // Số quả cần xay để đủ than. Không nguồn nào ghi ml mỗi quả, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
+  function fruits({coal, tries = 1, starch, water = 0}) {
+    const each = starch / tries, count = up(coal * 2 / each);
+    return {each, count, more: Math.max(0, count - tries), starch: count * each, water: count * water / tries, coal: count * each / 2};
+  }
+  // Trộn 15 : 3 : 2 theo chất nào thiếu nhất, phần dư để lại.
+  function blend({salt, coal, sulfur}) {
+    const part = Math.min(salt / 15, coal / 3, sulfur / 2);
+    return {salt: part * 15, coal: part * 3, sulfur: part * 2, total: part * 20};
+  }
   // Cà phê vừa xay: 10% mỗi thứ Caffeine, Protein, chất béo, cặn và 4% nước. Đun thì 75% bã thành Caffeine. Lipobond bằng 1/8 chất béo.
   const coffee = ({ml, mush = 56}) => ({mush: ml * mush / 100, part: ml / 10, water: ml * 0.04, lipobond: ml / 80, caff: ml / 10 + ml * mush / 100 * 0.75});
   // Mỗi Dream Cap có 29,3 ml bã trước khi trừ phần Blender làm hao.
@@ -49,7 +59,7 @@
     const count = Math.floor(total / dose + 1e-9), each = price * (100 + bonus) / 100;
     return {count, left: total - count * dose, purity, bonus, each, money: count * each};
   }
-  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder, coffee, caps, press}; return; }
+  if (typeof module !== "undefined") { module.exports = {alcohol, nomore, saltpeter, grind, dry, powder, fruits, blend, coffee, caps, press}; return; }
 
   const num = n => n.toLocaleString("vi", {maximumFractionDigits: 1});
   const STRENGTH = ["strength", "Độ cồn", "%, Mini Alcohol Bottle là 70", 1, 100, 70];
@@ -271,7 +281,101 @@
       },
     },
   ]};
-  const WHOLE = ["parts", "small", "mid", "large", "mods", "beans", "caps"];  // ô chỉ nhận số nguyên
+  // Mang số Saltpeter từ bước 1 tới bước trộn. Chưa nhập thì bỏ qua để giữ số mặc định.
+  const keep = v => v.salt ? {salt: v.salt} : {};
+  TOOLS["thuoc-sung"] = {start: 1, steps: [
+    {
+      title: "Bước 1. Mua đồ: cần bao nhiêu than và lưu huỳnh",
+      next: v => ({coal: powder(v).coal, ...keep(v)}),
+      fields: [["salt", "Diêm Tiêu (Saltpeter) đang có", "ml, đọc trên máy đo", 0, 50000, 298.1]],
+      out(v) {
+        if (!v.salt) return "<p>Nhập số ml Saltpeter để tính.</p>";
+        const r = powder(v);
+        return `<p class="big"><strong>${num(r.coal)} ml than + ${num(r.sulfur)} ml lưu huỳnh</strong></p>
+          <ul><li><b>Than:</b> nung từ ${num(r.plant)} ml tinh bột, đường hoặc Plant Matter đã khô.</li>
+          <li><b>Bottle of Sulfur:</b> ${num(up(r.sulfur / BOTTLE))} chai 250 ml.</li>
+          <li><b>Pha được:</b> ${num(r.total)} ml, chưa tính tạp chất có sẵn trong chai. Mỗi lần ép dùng 50 ml.</li></ul>`;
+      },
+    },
+    {
+      title: "Bước 2. Xay: cần mấy quả Nutrifruit",
+      next(v) { if (!v.starch) return keep(v); const r = fruits(v); return {water: r.water, starch: r.starch, ...keep(v)}; },
+      fields: [
+        ["coal", "Than cần có", "ml, lấy từ bước 1", 0, 50000, 59.6],
+        ["tries", "Số quả đã xay thử", "quả, xay vào bình rỗng", 1, 9999, 1],
+        ["starch", "Tinh bột và đường đo được", "ml, cộng cả hai, đọc trên máy đo. Xay Meal Cap thì nhập Plant Matter", 0, 50000, 0],
+        ["water", "Nước đo được", "ml, để tính số đêm làm khô", 0, 50000, 0],
+      ],
+      out(v) {
+        if (!v.coal) return "<p>Nhập số ml than cần có để tính.</p>";
+        if (!v.starch) return `<p class="big">Cần <strong>${num(v.coal * 2)} ml</strong> tinh bột và đường</p>
+          <p>Xay thử 1 quả Nutrifruit vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái. Wiki không ghi mỗi quả ra bao nhiêu.</p>`;
+        const r = fruits(v);
+        return `<p class="big"><strong>${num(r.count)} quả</strong>${r.more ? `, xay thêm ${num(r.more)} quả nữa` : ", đã đủ"}</p>
+          <ul><li><b>Mỗi quả:</b> ${num(r.each)} ml nung được.</li>
+          <li><b>Xay đủ được:</b> ${num(r.starch)} ml, cần ${num(v.coal * 2)} ml. Nung ra ${num(r.coal)} ml than${r.coal - v.coal > 0.05 ? `, dư ${num(r.coal - v.coal)} ml` : ""}.</li>
+          <li><b>Bình phải chứa:</b> ít nhất ${num(r.starch + r.water)} ml.</li></ul>
+          <p class="dim">Gắn thêm hoặc tháo Chemical Equipment Module trên Blender thì xay thử lại, vì phần hao đổi theo.</p>`;
+      },
+    },
+    {
+      title: "Bước 3. Làm khô: mấy đêm",
+      next: v => ({starch: v.starch, ...keep(v)}),
+      fields: [
+        ["water", "Nước", "ml, đọc trên máy đo", 0, 50000, 0],
+        ["starch", "Tinh bột, đường, Plant Matter", "ml, cộng lại", 0, 50000, 119.2],
+        ["protein", "Protein", "ml, không muốn bỏ thì để 0", 0, 50000, 0],
+      ],
+      out(v) {
+        const n = up(v.water / DRY);
+        return `<p class="big"><strong>${n ? `${num(n)} đêm` : "Không cần"}</strong> Evaporator</p>
+          <ul>${v.protein ? `<li><b>Bỏ Protein trước:</b> thêm từ từ ${num(v.protein)} ml Acidic Solution, hết Protein thì dừng, rồi rót qua Water Filter.</li>` : ""}
+          <li><b>Làm bay:</b> ${num(v.water)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
+          <li><b>Còn nước thì không ra than.</b> Đo lại trước khi nung.</li></ul>`;
+      },
+    },
+    {
+      title: "Bước 4. Nung: ra bao nhiêu than",
+      next: v => ({coal: v.starch / 2, ...keep(v)}),
+      fields: [["starch", "Tinh bột, đường, Plant Matter đã khô", "ml, cộng lại", 0, 50000, 119.2]],
+      out: v => v.starch ? `<p class="big"><strong>${num(v.starch / 2)} ml</strong> than</p>
+        <ul><li><b>Thiết lập Heating Plate:</b> gắn 2 Chemical Equipment Module, đặt 140 °C.</li>
+        <li><b>Đủ cho:</b> ${num(v.starch / 2 * 5)} ml Saltpeter.</li></ul>` : "<p>Nhập số ml đã khô để tính.</p>",
+    },
+    {
+      title: "Bước 5. Trộn: đổ mỗi thứ bao nhiêu",
+      next: v => ({total: blend(v).total}),
+      fields: [
+        ["salt", "Diêm Tiêu (Saltpeter)", "ml đang có", 0, 50000, 298.1],
+        ["coal", "Than", "ml đang có", 0, 50000, 59.6],
+        ["sulfur", "Lưu huỳnh", "ml đang có, 1 chai là 250", 0, 50000, 250],
+      ],
+      out(v) {
+        const r = blend(v);
+        if (!r.total) return "<p>Nhập đủ cả ba chất để tính. Thiếu một chất thì máy từ chối.</p>";
+        const left = [["Saltpeter", v.salt - r.salt], ["than", v.coal - r.coal], ["lưu huỳnh", v.sulfur - r.sulfur]].filter(x => x[1] > 0.1);
+        return `<p class="big"><strong>${num(r.salt)} ml Saltpeter + ${num(r.coal)} ml than + ${num(r.sulfur)} ml lưu huỳnh</strong></p>
+          <ul><li><b>Được:</b> ${num(r.total)} ml.</li>
+          ${left.length ? `<li><b>Để lại, đừng đổ hết:</b> ${left.map(x => `${num(x[1])} ml ${x[0]}`).join(", ")}.</li>` : ""}</ul>`;
+      },
+    },
+    {
+      title: "Bước 6. Ép: được mấy lần",
+      fields: [
+        ["total", "Hỗn hợp ba chất", "ml, không tính tạp chất", 0, 50000, 397.3],
+        ["other", "Tạp chất còn lẫn", "ml, cộng mọi chất khác", 0, 50000, 3.8],
+      ],
+      out(v) {
+        if (!v.total) return "<p>Nhập số ml hỗn hợp để tính.</p>";
+        const all = v.total + v.other, n = Math.floor(all / 50 + 1e-9), pure = v.total / all * 100;
+        return `<p class="big"><strong>${num(n)} lần ép</strong>, mỗi lần 50 ml</p>
+          <ul><li><b>Độ tinh khiết trước khi ép:</b> khoảng ${Math.floor(pure)}%.</li>
+          <li><b>Được:</b> ${num(n * 10)}–${num(n * 60)} lần dùng, càng tinh khiết càng nhiều.</li></ul>
+          ${pure < 45 ? '<p class="bad">Dưới 45%, máy sẽ từ chối.</p>' : ""}`;
+      },
+    },
+  ]};
+  const WHOLE = ["tries", "parts", "small", "mid", "large", "mods", "beans", "caps"];  // ô chỉ nhận số nguyên
   const form = (t, v) => `<h2>${t.title}</h2><div class="box"><div>${t.fields.map(([k, name, sub, min, max]) =>
     `<label><span>${name}<small>${sub}</small></span><input type="number" inputmode="decimal" min="${min}" max="${max}" value="${v[k]}" data-k="${k}"></label>`).join("")}</div>
     <div class="answer res" aria-live="polite"></div></div>`;

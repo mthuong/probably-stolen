@@ -18,7 +18,8 @@ src: w:chemistry, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-man
 
 **Các bước**
 1. **Mua đồ.** Cần nâng cấp Retired Chemist (1.000 cr) hoặc nghề Chemist mới mua bán được hóa chất.
-2. **Xay.** Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Xay tới khi có hơn 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.
+2. **Xay.** Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.
+   - **Cần mấy quả:** số quả = ml Saltpeter × 0,4 ÷ ml tinh bột và đường mỗi quả, làm tròn lên `[tự tính]`. Xay thử 1 quả vào bình rỗng rồi đo, form ở bước 2 tính tiếp cho bạn.
    - Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.
    - Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.
 3. **Làm khô.** Chuyển bình sang Evaporator có gắn pin, để qua 1 đêm. Máy bay tối đa 300 ml mỗi đêm. Kiểm tra bình đã hết nước, còn thì chạy thêm đêm nữa.
@@ -35,7 +36,7 @@ src: w:chemistry, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-man
 **Có lời không:** một mẻ ra tối đa 240 lần dùng, bằng 360 cr mua sẵn, tốn khoảng 150 cr hóa chất. 2 Chemical Equipment Module tốn thêm 500 cr, nên khoảng 3 mẻ mới hoàn vốn riêng phần module `[tự tính]`.
 
 **Chưa rõ**
-- Wiki không ghi mỗi Meal Cap hay Nutrifruit xay ra bao nhiêu ml. Cứ xay từng ít một rồi xem số ml trong bình.
+- Wiki không ghi mỗi Meal Cap hay Nutrifruit xay ra bao nhiêu ml. Phải xay thử 1 quả rồi đo.
 - Wiki không ghi nung mất bao lâu, chỉ ghi chất lỏng phản ứng thêm 6 phút khi qua đêm.
 - Trang Chem Finisher không liệt kê Gunpowder, nhưng trang Gunpowder và Chemistry đều ghi máy này làm được.
 
