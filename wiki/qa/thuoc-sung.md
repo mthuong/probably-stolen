@@ -21,7 +21,7 @@ src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:plants/nutrifruit, w:pl
 2. **Xay.** Gắn bình chứa vào Blender, bỏ Meal Cap vào rồi bấm Start. Cần 60 ml Plant Matter. Nutrifruit cũng được, nhưng ra nhiều nước và lẫn chút Protein.
    - Dream Cap cũng được: bã nấm thành Plant Matter từ 50 °C, nên đun trước rồi mới làm khô. Wiki không ghi được bao nhiêu phần và có cần cồn không.
    - **Cần mấy cái:** số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Form ở bước 2 tính sẵn cho bạn.
-   - **Mỗi Nutrifruit** ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất `[game]`. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả `[tự tính]`. Số này là của quả cỡ thường và có thể đổi theo số module gắn trên Blender.
+   - **Mỗi Nutrifruit** ra khoảng 250 ml: 196,37 nước, 43,32 tinh bột, 1,67 đường, 5 Protein, 1,67 khoáng chất `[game]`. Nung được 45 ml, nên 150 ml Saltpeter cần 2 quả, 298 ml cần 3 quả `[tự tính]`. Xay 3 quả ra đúng gấp ba, 134,99 ml nung được `[game]`. Số này là của quả cỡ thường và có thể đổi theo số module gắn trên Blender.
    - **Nutrifruit có 4 cỡ:** nhỏ 27 ml, thường 45 ml, lớn 72 ml, khổng lồ 144 ml nung được. Ba cỡ kia là suy theo kcal `[đoán]`.
    - Nutrifruit mua được ở Retired Rat Rancher, Hydroponic Farmer, 12 cr.
    - Meal Cap thì trồng Bào Tử Nấm Mộng Ảo với module Neutralizer.
