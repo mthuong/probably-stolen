@@ -38,7 +38,7 @@
     const total = salt * 20 / 15;
     return {coal: salt * 3 / 15, plant: salt * 6 / 15, sulfur: salt * 2 / 15, total, presses: Math.floor(total / 50 + 1e-9)};
   }
-  // Số quả cần xay để đủ than. Không nguồn nào ghi ml mỗi quả, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
+  // Số quả hoặc cây nấm cần xay để đủ than. Không nguồn nào ghi ml mỗi quả, nên lấy từ lần xay thử: tries quả ra starch ml nung được và water ml nước.
   function fruits({coal, tries = 1, starch, water = 0}) {
     const each = starch / tries, count = up(coal * 2 / each);
     return {each, count, more: Math.max(0, count - tries), starch: count * each, water: count * water / tries, coal: count * each / 2};
@@ -298,21 +298,22 @@
       },
     },
     {
-      title: "Bước 2. Xay: cần mấy quả Nutrifruit",
+      title: "Bước 2. Xay: cần mấy quả Nutrifruit hoặc mấy cây nấm",
       next(v) { if (!v.starch) return keep(v); const r = fruits(v); return {water: r.water, starch: r.starch, ...keep(v)}; },
       fields: [
         ["coal", "Than cần có", "ml, lấy từ bước 1", 0, 50000, 59.6],
-        ["tries", "Số quả đã xay thử", "quả, xay vào bình rỗng", 1, 9999, 1],
-        ["starch", "Tinh bột và đường đo được", "ml, cộng cả hai, đọc trên máy đo. Xay Meal Cap thì nhập Plant Matter", 0, 50000, 0],
+        ["tries", "Số quả hoặc cây nấm đã xay thử", "chỉ một loại, xay vào bình rỗng", 1, 9999, 1],
+        ["starch", "Phần nung được, đọc trên máy đo", "ml. Nutrifruit: tinh bột + đường. Meal Cap: Plant Matter. Dream Cap: Plant Matter sau khi đun", 0, 50000, 0],
         ["water", "Nước đo được", "ml, để tính số đêm làm khô", 0, 50000, 0],
       ],
       out(v) {
         if (!v.coal) return "<p>Nhập số ml than cần có để tính.</p>";
-        if (!v.starch) return `<p class="big">Cần <strong>${num(v.coal * 2)} ml</strong> tinh bột và đường</p>
-          <p>Xay thử 1 quả Nutrifruit vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái. Wiki không ghi mỗi quả ra bao nhiêu.</p>`;
+        if (!v.starch) return `<p class="big">Cần <strong>${num(v.coal * 2)} ml</strong> Plant Matter, hoặc tinh bột và đường</p>
+          <ul><li><b>Nutrifruit, Meal Cap:</b> xay thử 1 cái vào bình rỗng, đo bằng AquaScan rồi nhập số ml vào ô bên trái. Wiki không ghi mỗi cái ra bao nhiêu.</li>
+          <li><b>Dream Cap:</b> ước tính ${num(up(v.coal * 2 / caps({caps: 1})))} cây khi Blender không có module, nếu bã thành Plant Matter hết.</li></ul>`;
         const r = fruits(v);
-        return `<p class="big"><strong>${num(r.count)} quả</strong>${r.more ? `, xay thêm ${num(r.more)} quả nữa` : ", đã đủ"}</p>
-          <ul><li><b>Mỗi quả:</b> ${num(r.each)} ml nung được.</li>
+        return `<p class="big"><strong>${num(r.count)} quả hoặc cây</strong>${r.more ? `, xay thêm ${num(r.more)} nữa` : ", đã đủ"}</p>
+          <ul><li><b>Mỗi quả hoặc cây:</b> ${num(r.each)} ml nung được.</li>
           <li><b>Xay đủ được:</b> ${num(r.starch)} ml, cần ${num(v.coal * 2)} ml. Nung ra ${num(r.coal)} ml than${r.coal - v.coal > 0.05 ? `, dư ${num(r.coal - v.coal)} ml` : ""}.</li>
           <li><b>Bình phải chứa:</b> ít nhất ${num(r.starch + r.water)} ml.</li></ul>
           <p class="dim">Gắn thêm hoặc tháo Chemical Equipment Module trên Blender thì xay thử lại, vì phần hao đổi theo.</p>`;

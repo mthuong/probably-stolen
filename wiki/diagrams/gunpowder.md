@@ -11,9 +11,11 @@
 - meal-cap | ra thẳng Plant Matter
 hoặc
 - nutrifruit | ra nước và tinh bột
+hoặc
+- dream-cap | ra bã, phải đun từ 50 °C
 ->
 - blender | gắn 1 bình chứa
-> Số quả = ml Saltpeter × 0,4 ÷ ml tinh bột và đường mỗi quả, làm tròn lên `[tự tính]`. Xay thử 1 quả để biết mỗi quả ra bao nhiêu.
+> Số quả hoặc cây = ml Saltpeter × 0,4 ÷ ml nung được mỗi cái, làm tròn lên `[tự tính]`. Xay thử 1 cái rồi đo.
 
 ## lam: 3. Làm khô
 - evaporator | bỏ bình vào, qua 1 đêm

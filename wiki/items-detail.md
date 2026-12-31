@@ -221,7 +221,7 @@ src: w:water-grades-and-purification
 
 ## meal-cap
 - **Cách lấy:** trồng Dream Cap Spores trong Hydroponic System có gắn Dream Cap Neutralizer Hydroponic Module.
-- **Dùng để:** ăn hoặc bán cho khách mua đồ ăn.
+- **Dùng để:** ăn, bán cho khách mua đồ ăn, hoặc xay ra Plant Matter rồi nung thành than làm Gunpowder.
 - **Lưu ý:** hợp pháp, không chế thành Dream Dust được.
 
 ## nutrifruit-seed
