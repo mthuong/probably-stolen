@@ -2,7 +2,7 @@
 hoi: Làm thuốc súng (Gunpowder) thế nào?
 nhom: Đạn và súng
 ngay: 2026-12-24
-hinh: gunpowder, bottle-of-saltpeter, bottle-of-sulfur, meal-cap, nutrifruit, small-nutrifruit, large-nutrifruit, huge-nutrifruit, nightmare-cap, blender, dream-cap, evaporator, energy-cell, aquascan, heating-plate, chemical-equipment-module, chem-finisher, chemical-supplies-common, chemical-supplies-restricted, advanced-chemistry-manual, ammo-reloading-press, npc/retired-chemist, npc/dr-jackson, npc/retired-gunsmith
+hinh: gunpowder, charcoal, bottle-of-saltpeter, bottle-of-sulfur, meal-cap, nutrifruit, small-nutrifruit, large-nutrifruit, huge-nutrifruit, nightmare-cap, blender, dream-cap, evaporator, energy-cell, aquascan, heating-plate, chemical-equipment-module, chem-finisher, chemical-supplies-common, chemical-supplies-restricted, advanced-chemistry-manual, ammo-reloading-press, npc/retired-chemist, npc/dr-jackson, npc/retired-gunsmith
 sodo: gunpowder, than
 src: w:chemistry, w:items/meal-cap, w:items/dream-cap, w:plants/nutrifruit, w:plants/dream-cap, w:items/gunpowder, w:manuals-and-guides/advanced-chemistry-manual, w:machines/blender, w:machines/evaporator, w:machines/heating-plate, w:machines/chem-finisher, w:items/bottle-of-saltpeter, w:items/bottle-of-sulfur
 ---

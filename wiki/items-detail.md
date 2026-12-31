@@ -714,3 +714,9 @@ src: w:plants/nutrifruit
 - **Dùng để:** ăn, cho chuột ăn, hoặc xay lấy tinh bột và đường nấu than làm Gunpowder.
 - **Lưu ý:** wiki không ghi xay ra bao nhiêu ml. Con số 144 ml là suy theo kcal từ quả cỡ thường đã đo `[đoán]`.
 src: w:plants/nutrifruit
+
+## charcoal
+- **Cách lấy:** nung Plant Matter, tinh bột hoặc đường trong bình khô ở 130–150 °C. Heating Plate phải gắn đúng 2 Chemical Equipment Module. Quá 150 °C thì than cháy.
+- **Dùng để:** làm Gunpowder, chiếm 3 trong 20 phần.
+- **Lưu ý:** đây là chất nằm trong bình, wiki không có icon riêng. Hình ở đây tự vẽ từ chai nước.
+src: w:chemistry

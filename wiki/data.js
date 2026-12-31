@@ -2286,6 +2286,7 @@ window.WIKI = {
    "date": "2026-12-24",
    "icons": [
     "gunpowder",
+    "charcoal",
     "bottle-of-saltpeter",
     "bottle-of-sulfur",
     "meal-cap",
@@ -5184,9 +5185,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "? Than (Charcoal)",
+       "id": "charcoal",
        "sub": "60 ml ra 30 ml",
-       "label": ""
+       "label": "Than (Charcoal)"
       }
      ],
      "grid": [],
@@ -5204,9 +5205,9 @@ window.WIKI = {
       },
       "+",
       {
-       "id": "? Than (Charcoal)",
+       "id": "charcoal",
        "sub": "30 ml",
-       "label": ""
+       "label": "Than (Charcoal)"
       },
       "+",
       {
@@ -7878,9 +7879,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "? Than (Charcoal)",
+       "id": "charcoal",
        "sub": "bằng nửa thể tích",
-       "label": ""
+       "label": "Than (Charcoal)"
       }
      ],
      "grid": [],
@@ -7916,9 +7917,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "? Than (Charcoal)",
+       "id": "charcoal",
        "sub": "bằng nửa tinh bột và đường",
-       "label": ""
+       "label": "Than (Charcoal)"
       }
      ],
      "grid": [],
@@ -7960,9 +7961,9 @@ window.WIKI = {
       },
       "->",
       {
-       "id": "? Than (Charcoal)",
+       "id": "charcoal",
        "sub": "bằng nửa Plant Matter",
-       "label": ""
+       "label": "Than (Charcoal)"
       }
      ],
      "grid": [],
@@ -10272,6 +10273,23 @@ window.WIKI = {
    "alias": [
     "viên caffeine"
    ]
+  },
+  "charcoal": {
+   "name": "Charcoal",
+   "note": "Than, tự vẽ từ chai nước",
+   "group": "Hóa chất và thuốc",
+   "use": "Chất trong bình, nguyên liệu làm Gunpowder. Nung Plant Matter, tinh bột hoặc đường đã khô ở 130–150 °C, được một nửa thể tích. Hình tự vẽ",
+   "illegal": "không",
+   "alias": [
+    "Than",
+    "than",
+    "Than (Charcoal)"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> nung Plant Matter, tinh bột hoặc đường trong bình khô ở 130–150 °C. Heating Plate phải gắn đúng 2 Chemical Equipment Module. Quá 150 °C thì than cháy.</li><li><strong>Dùng để:</strong> làm Gunpowder, chiếm 3 trong 20 phần.</li><li><strong>Lưu ý:</strong> đây là chất nằm trong bình, wiki không có icon riêng. Hình ở đây tự vẽ từ chai nước.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/chemistry",
+    "label": "wikily.gg: chemistry"
+   }
   },
   "chem-finisher": {
    "name": "Chem Finisher",

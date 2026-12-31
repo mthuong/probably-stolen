@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 265 hình vật phẩm và 144 chân dung.
+Hiện có 266 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -78,6 +78,7 @@ Hiện có 265 hình vật phẩm và 144 chân dung.
 | box-cutter | Box Cutter |  |
 | brass-casings | Brass Casings | hộp vỏ đạn, chung hình cho .22 SR và 10mm |
 | caffeine-pill | Caffeine Pill |  |
+| charcoal | Charcoal | Than, tự vẽ từ chai nước |
 | chem-finisher | Chem Finisher |  |
 | chemical-equipment-module | Chemical Equipment Module |  |
 | chemical-supplies-common | Chemical Supplies (Common) |  |

@@ -357,7 +357,7 @@
         const r = fruits({coal: v.coal, each: f.each}), more = Math.max(0, r.count - v.have), wet = r.starch * WET, spare = r.coal - v.coal;
         const node = (pic, name, sub) => `<li>${pic}<b>${name}</b><small>${sub}</small></li>`;
         return `<div class="need">${img(f.id)}<p class="big"><strong>${num(r.count)} ${unit}</strong><br>${f.name}${f.size ? ` cỡ ${f.size.toLowerCase()}` : ""}${v.have ? `, ${more ? `xay thêm <b>${num(more)}</b>` : "đã đủ"}` : ""}</p></div>
-          <ol class="run">${node(img("blender"), "Xay", `${num(r.starch)} ml`)}${f.id === "dream-cap" ? node(img("heating-plate"), "Đun bã", "từ 50 °C") : ""}${node(img("evaporator"), "Làm khô", f.cap ? "nếu còn nước" : `${num(up(wet / DRY))} đêm`)}${node(img("heating-plate"), "Nung", "140 °C")}${node('<span class="noimg">chưa có hình</span>', "Than", `${num(r.coal)} ml`)}</ol>
+          <ol class="run">${node(img("blender"), "Xay", `${num(r.starch)} ml`)}${f.id === "dream-cap" ? node(img("heating-plate"), "Đun bã", "từ 50 °C") : ""}${node(img("evaporator"), "Làm khô", f.cap ? "nếu còn nước" : `${num(up(wet / DRY))} đêm`)}${node(img("heating-plate"), "Nung", "140 °C")}${node(img("charcoal"), "Than", `${num(r.coal)} ml`)}</ol>
           <dl class="sums"><div><dt>Than dư</dt><dd>${num(Math.max(0, spare))} ml</dd></div>${f.cap ? "" : `<div><dt>Bình phải chứa</dt><dd>${num(up(r.starch * FULL))} ml</dd></div>`}<div><dt>Giá gốc</dt><dd>${num(r.count * f.price)} cr</dd></div></dl>
           ${nightmare}<p class="dim">${why}</p>`;
       },

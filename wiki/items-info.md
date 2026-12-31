@@ -67,6 +67,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | box-cutter | Dụng cụ | - | 28 | 4x1 | Dao rọc giấy | Scav Addict, Scavenger, Eleanor | không |
 | brass-casings | Đạn và nguyên liệu làm đạn | - | 80 | 4x3 | Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr | Retired Gunsmith | không |
 | caffeine-pill | Hóa chất và thuốc | viên caffeine | 10 | - | Tính là 1 món giúp tỉnh táo. Ép từ 5 ml bột Caffeine khô bằng Chem Finisher | Petty Thief, Lower Level Vendor | không |
+| charcoal | Hóa chất và thuốc | Than, than, Than (Charcoal) | - | - | Chất trong bình, nguyên liệu làm Gunpowder. Nung Plant Matter, tinh bột hoặc đường đã khô ở 130–150 °C, được một nửa thể tích. Hình tự vẽ | - | không |
 | chem-finisher | Máy | - | 300 | 3x3 | Ép hóa chất thành viên, lọ, ống tiêm hoặc thuốc súng ngay, không cần điện | Retired Chemist | không |
 | chemical-equipment-module | Module và nâng cấp máy | Chem Module | 250 | 2x2 | Module cho máy hóa chất. Heating Plate: 1 cái lên 160 °C, 2 cái chỉnh được nhiệt | Retired Chemist, Dr. Jackson | không |
 | chemical-supplies-common | Hóa chất và thuốc | - | 50 | 3x2 | Gói hóa chất: cồn, Lipobond, axit, bazơ, lưu huỳnh, men xúc tác | Thief, Revolution Raider, Retired Chemist, Scavenger | không |
