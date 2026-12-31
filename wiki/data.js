@@ -1281,6 +1281,34 @@ window.WIKI = {
    "html": "<p><strong>Đừng để Lou bị bắt.</strong> Đổi lại bạn mất khoản 750 cr của Operative. Kit thêm 2 tab cho Storage Bay thường, 1 tab cho bản Extended, tối đa 5 tab.</p>\n<p><strong>Cách A: không bỏ máy phát vào hộp</strong></p>\n<ol><li>Báo An ninh lần đầu, vẫn được 1.500 cr và Security +5.</li><li>Cất máy phát đi, không dùng tới.</li><li>Lou gửi Box of Toys, rồi quay lại lấy. Bạn vẫn chọn được 1 quà.</li><li><strong>Khoảng 1 tuần sau</strong> Lou giả làm thanh tra, đòi vũ khí, đạn, thuốc trị giá 500, 750, 1.000 hoặc 1.500 cr tùy độ khó. Đưa đủ, hoặc ít nhất một nửa rồi bấm \"That's All I Have\".</li><li><strong>2 ngày sau</strong> có thư cảm ơn kèm kit. Đưa dưới một nửa thì bom nổ, thua game.</li></ol>\n<p><strong>Cách B:</strong> để máy phát lộ trên quầy khi Lou ghé, rồi đưa đồ trị giá 500 cr.</p>\n<p><strong>Có bị trừ Security không?</strong> Cách A không, theo các nguồn đã đọc. Mức −12 chỉ xảy ra ở cách B khi bạn từ chối đưa đồ. Wikily có ghi Operative có thể đến hỏi chuyện sau đó, nhưng không nói hậu quả.</p>\n<p><strong>Có đáng không:</strong> kit có giá gốc 1.063 cr, Dr. Jackson chỉ có 15% cơ hội bán. Độ khó thấp và đang thiếu chỗ chứa thì đáng. Chỉ tính tiền mặt thì cho bắt Lou lời hơn.</p>"
   },
   {
+   "id": "may-bay-hoi",
+   "q": "Máy Bay Hơi: để chất lỏng vào ô Bình chứa hay ô Phần ngưng tụ?",
+   "group": "Máy và module",
+   "date": "2026-12-31",
+   "icons": [
+    "evaporator",
+    "bottle-of-water-large",
+    "energy-cell-mk-ii",
+    "refinement-module",
+    "evaporator-solvent-recovery-module"
+   ],
+   "dia": [
+    "may-bay-hoi"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/evaporator",
+     "label": "wikily.gg: evaporator"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/evaporator-solvent-recovery-module",
+     "label": "wikily.gg: evaporator solvent recovery module"
+    }
+   ],
+   "html": "<p><strong>Để vào ô Bình chứa.</strong> Ô Phần ngưng tụ là chỗ hứng phần hơi, và chỉ hứng được khi máy có module tăng Quality.</p>\n<div class=\"table\"><table><thead><tr><th>Ô</th><th>Bỏ gì vào</th></tr></thead><tbody><tr><td>Pin</td><td>Pin còn điện, máy tốn 6 kJ mỗi đêm</td></tr><tr><td>Mô-đun</td><td>Không bắt buộc</td></tr><tr><td>Bình chứa</td><td>Chai có chất lỏng cần làm khô</td></tr><tr><td>Phần ngưng tụ</td><td>Để trống, hoặc chai để hứng nếu có module Quality</td></tr></tbody></table></div>\n<ul><li><strong>Mỗi đêm bay tối đa 300 ml</strong>, gồm nước, cồn và Lipobond Agent, chia theo tỷ lệ trong bình. Các chất khác ở lại Bình chứa.</li><li><strong>Không có module Quality thì phần hơi mất hẳn.</strong> Đừng dùng máy để lấy nước sạch khi chưa gắn module.</li><li><strong>Muốn hứng lại:</strong> Quality bao nhiêu % thì hứng bấy nhiêu %. Mỗi Refinement Module thêm 25%, 4 cái vừa kín lưới 4×4 và hứng được 100% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Chỉ cần lấy lại cồn:</strong> gắn Evaporator Solvent Recovery Module, hứng 50% phần cồn <span class=\"tag tag-1\">tự tính</span>.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi độ sạch của phần hứng được.</p>"
+  },
+  {
    "id": "may-hong-ruined-machine",
    "q": "Ruined Machine (Small) không cắt bằng Máy cắt Plasma thì có sao không?",
    "group": "Kho và trao đổi",
@@ -6011,6 +6039,89 @@ window.WIKI = {
     }
    ]
   },
+  "may-bay-hoi": {
+   "title": "Chất lỏng để ở ô Bình chứa, không phải ô Phần ngưng tụ",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Làm khô dung dịch",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "có chất lỏng, ô Bình chứa",
+       "label": "Chai có chất lỏng"
+      },
+      "+",
+      {
+       "id": "energy-cell-mk-ii",
+       "sub": "6 kJ mỗi đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "evaporator",
+       "sub": "bay 300 ml mỗi đêm",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Không cần module, ô Phần ngưng tụ để trống được. Phần hơi mất hẳn.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Muốn hứng lại phần hơi",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "có chất lỏng, ô Bình chứa",
+       "label": "Chai có chất lỏng"
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "25% mỗi cái",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "evaporator-solvent-recovery-module",
+       "sub": "chỉ hứng cồn, 50%",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "ô Phần ngưng tụ",
+       "label": "Chai rỗng để hứng"
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đặt ngược",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "ô Bình chứa",
+       "label": "Chai rỗng"
+      },
+      "+",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "có chất lỏng, ô Phần ngưng tụ",
+       "label": "Chai có chất lỏng"
+      }
+     ],
+     "grid": [],
+     "say": "<p>Máy không lấy chất lỏng từ ô Phần ngưng tụ, nên không có gì để bay.</p>"
+    }
+   ]
+  },
   "may-hong-ruined-machine": {
    "title": "Không cắt cũng không sao. Muốn cắt thì lấy hết đồ trước",
    "lanes": [
@@ -9354,7 +9465,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Sạc pin:</strong> PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được <span class=\"tag tag-0\">thấy trong game</span>. Mỗi PowerBloc có 8 chỗ kề nên tối đa 16 kJ. Khoang đặt máy 6×8 (300 cr), Khoang đặt máy (Mở rộng) 11×14 (1.200 cr) <span class=\"tag tag-0\">thấy trong game</span>. 4 PowerBloc trong 6×8: 16 pin, 48 kJ, tối đa là 6 PowerBloc và 12 pin, 54 kJ; trong 11×14: 24 pin, 64 kJ; 6 Recharger trong 6×8: 24 pin, 72 kJ <span class=\"tag tag-1\">tự tính</span>. Lươn điện trong bể sạc bể và mọi pin, máy cạnh bể: 1/2/3 kJ mỗi con (non/choai/trưởng thành và già), mất điện vẫn sạc, đói thì không; 2 con trưởng thành là 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Không chia ra, giống PowerBloc: sau một đêm cả 4 pin rời cạnh bể đều tăng đúng 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Bể 4×3 có 14 chỗ kề nên tối đa 84 kJ cho pin quanh bể, bằng hơn 5 PowerBloc <span class=\"tag tag-1\">tự tính</span>. PowerBloc sạc trước khi máy chạy. Chưa rõ chạm chéo góc có tính không.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Sạc pin:</strong> PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được <span class=\"tag tag-0\">thấy trong game</span>. Mỗi PowerBloc có 8 chỗ kề nên tối đa 16 kJ. Khoang đặt máy 6×8 (300 cr), Khoang đặt máy (Mở rộng) 11×14 (1.200 cr) <span class=\"tag tag-0\">thấy trong game</span>. 4 PowerBloc trong 6×8: 16 pin, 48 kJ, tối đa là 6 PowerBloc và 12 pin, 54 kJ; trong 11×14: 24 pin, 64 kJ; 6 Recharger trong 6×8: 24 pin, 72 kJ <span class=\"tag tag-1\">tự tính</span>. Lươn điện trong bể sạc bể và mọi pin, máy cạnh bể: 1/2/3 kJ mỗi con (non/choai/trưởng thành và già), mất điện vẫn sạc, đói thì không; 2 con trưởng thành là 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Không chia ra, giống PowerBloc: sau một đêm cả 4 pin rời cạnh bể đều tăng đúng 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Bể 4×3 có 14 chỗ kề nên tối đa 84 kJ cho pin quanh bể, bằng hơn 5 PowerBloc <span class=\"tag tag-1\">tự tính</span>. PowerBloc sạc trước khi máy chạy. Chưa rõ chạm chéo góc có tính không.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Máy Bay Hơi = Evaporator</strong> (wikily): chất lỏng để ở ô Bình chứa <span class=\"tag tag-0\">thấy trong game</span> tên ô, mỗi đêm bay tối đa 300 ml nước, cồn, Lipobond theo tỷ lệ, tốn 6 kJ; chất khác ở lại. Ô Phần ngưng tụ <span class=\"tag tag-0\">thấy trong game</span> tên ô chỉ hứng hơi khi có module Quality, hứng đúng % Quality; không có thì hơi mất hẳn. Lưới module 4×4, vừa 4 Refinement = 100% <span class=\"tag tag-1\">tự tính</span>. Solvent Recovery chỉ hứng cồn. Wiki không ghi độ sạch của phần hứng.</li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
@@ -10897,7 +11008,7 @@ window.WIKI = {
     "Máy bay hơi",
     "máy bay hơi"
    ],
-   "detail": "<ul><li><strong>Dùng để:</strong> làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Nâng cấp:</strong> gắn Evaporator Solvent Recovery Module thì thu lại được cồn.</li></ul>"
+   "detail": "<ul><li><strong>Dùng để:</strong> làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder <span class=\"tag tag-2\">đoán</span>.</li><li><strong>Nâng cấp:</strong> gắn Evaporator Solvent Recovery Module thì thu lại được cồn.</li><li><strong>Lưu ý:</strong> chất lỏng để ở ô Bình chứa. Ô Phần ngưng tụ chỉ hứng hơi khi có module tăng Quality, không có thì phần hơi mất hẳn.</li></ul>"
   },
   "evaporator-solvent-recovery-module": {
    "name": "Evaporator Solvent Recovery Module",

@@ -390,6 +390,7 @@ src: w:storylines/lou
 ## evaporator
 - **Dùng để:** làm khô hoặc cô đặc dung dịch khi pha hóa chất, 300 ml mỗi đêm. Dùng được để làm khô nguyên liệu nấu than cho Gunpowder `[đoán]`.
 - **Nâng cấp:** gắn Evaporator Solvent Recovery Module thì thu lại được cồn.
+- **Lưu ý:** chất lỏng để ở ô Bình chứa. Ô Phần ngưng tụ chỉ hứng hơi khi có module tăng Quality, không có thì phần hơi mất hẳn.
 src: -
 
 ## dream-cap-neutralizer-hydroponic-module
