@@ -36,6 +36,16 @@ Mỗi PowerBloc cho **từng** pin và **từng** máy kề nó 2 kJ, không chi
 
 Cục sạc chiếm chỗ của pin nên quá số in đậm là không lợi thêm. Hai cục đầu được 12 tới 16 kJ mỗi cục, mấy cục cuối chỉ thêm 2 tới 4 kJ mà vẫn tốn 200 cr.
 
+**Chèn giữa máy hay gom vào khoang riêng?** Ví dụ có 6 PowerBloc `[tự tính]`:
+
+| Cách đặt | Tổng mỗi đêm | Cần thêm |
+|---|---|---|
+| Chèn giữa máy ở hai khoang mẫu (4 + 2) | **80 kJ**, trong đó 32 kJ vào thẳng máy | không tốn khoang |
+| Khoang riêng 6×8 | 54 kJ | 12 pin, tự thay pin |
+| Khoang riêng 11×14 | 96 kJ | 34 pin, 1.200 cr tiền khoang, tự thay pin |
+
+Chỉ nên gom riêng khi phần lớn máy nghỉ nhiều đêm: pin trong máy đầy rồi thì điện sạc vào máy có thể bị phí `[đoán]`.
+
 **Nên cho kề PowerBloc:** máy chạy hằng đêm, vì điện vào thẳng máy và bạn đỡ phải thay pin. Fridge chỉ tốn 2 kJ, kề 1 cục là đủ dùng mãi `[tự tính]`. Animal Cage không dùng điện nên đặt kề là phí chỗ.
 
 **Khoang 6×8 chỉ có pin:** xem mẫu trong trang Xếp khoang. 4 PowerBloc được tối đa 48 kJ, 6 PowerBloc với 12 pin được 54 kJ `[tự tính]`. Muốn hơn thì thay bằng 6 Recharger: 24 pin, 72 kJ mỗi đêm, tốn 900 cr. PowerBloc không sạc pin nằm trong Recharger.
