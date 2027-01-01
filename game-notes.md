@@ -71,6 +71,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
 - **Tạp chất hóa học và kim loại nặng:** Máy Lọc Nước bỏ sau cùng, 100 Quality còn tối đa 0,09%, đủ 200 Quality mới lên 100%. 200 = 2 Neural Core (Uncapped), hoặc 1 cái + 4 Refinement + 1 Module Bay Expansion Kit `[tự tính]`. Pure từ 99,9% tới 100% cùng giá. Viên lọc nước chỉ đưa hóa chất xuống 0,7%; Gutter Tilapia xuống 0,16% hóa chất, 0,25% kim loại nặng. Water Filter không có trong danh sách lọc hai chất này.
 - Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.
 - **Mô-đun trên Máy Thủy Canh** `[game]`: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.
+- **Sậy Nước và module:** cây cần 18 công `[game]`, máy làm 8 công mỗi đêm nên 3 đêm một vụ. Tổng Hiệu năng từ 25% là 2 đêm, 250% mới được 1 đêm `[tự tính]`. Sản lượng gốc 0 `[game]` nên Chất lượng không có tác dụng `[tự tính]`. Hạt Thanh Lọc Nước VI: bỏ 38% mỗi đêm, tối đa 99,24% `[game]`.
 - **Tăng tốc:** module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.
 - **Overclock Module** (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.
 - **Advanced Turbo Booster** (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ `[đoán]`.
@@ -251,7 +252,7 @@ Muốn lấy **Storage Bay Expansion Kit** thì không bỏ Transmitter vào h�
 
 - **Giao Dịch Ngầm:** bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.
   - Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.
-- **Lõi Lọc Cây Thủy Sậy** (Hydroreed Filter): độ bền 250/250, giá gốc 20 `[game]`. Wiki ghi độ bền 200.
+- **Lõi Lọc Cây Thủy Sậy** (Hydroreed Filter): độ bền 250/250, giá gốc 20 `[game]`. Wiki ghi độ bền 200. Có thể do đặc tính Đặc Thịt I của hạt: độ bền thu hoạch +25% `[đoán]`.
 - **ZeroChew Tab** (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.
 - **Energy Drink** (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.
 - **Hidden Stash:** hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.

@@ -2314,6 +2314,48 @@ window.WIKI = {
    "html": "<p><strong>Cho mọi máy lọc chạy ngay từ đêm đầu và đừng để máy nào trống.</strong> Không cần chờ cây lọc xong.</p>\n<ol><li>Rút 5 L từ bồn cho mỗi máy lọc (từ 100 Quality).</li><li>Máy nào ra 99,91% thì lấy nước đi, rút 5 L khác cho vào.</li><li>Rút bao nhiêu thì đổ bù bấy nhiêu nước bẩn vào bồn.</li></ol>\n<div class=\"table\"><table><thead><tr><th></th><th>Mẻ đầu xong</th><th>Sau đó, trung bình mỗi đêm</th></tr></thead><tbody><tr><td>3 máy</td><td>đêm 8</td><td>4 L</td></tr><tr><td>4 máy</td><td>đêm 8</td><td>5 L</td></tr><tr><td>3 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>5 L</td></tr><tr><td>4 máy, mỗi máy thêm 1 Overclock</td><td>đêm 6</td><td>6 L</td></tr><tr><td><strong>4 máy, mỗi máy 1 Neural Core (Uncapped)</strong></td><td><strong>đêm 3</strong></td><td><strong>10 L (800 cr)</strong></td></tr></tbody></table></div>\n<p>Số đêm là <span class=\"tag tag-1\">tự tính</span>, với nước đổ vào khoảng 85%.</p>\n<p><strong>Module nên gắn vào máy lọc</strong></p>\n<ul><li>Neural Core (Uncapped) nhanh nhất: một cái đã đủ 100 Quality và chạy nhanh gấp 3. Là hàng cấm, giá 1.500 cr. Hai cái Neural Core (Capped) cho chỉ số tương đương.</li><li>Không muốn dùng hàng cấm: Refinement để đủ 100 Quality, còn chỗ thì thêm Overclock.</li></ul>"
   },
   {
+   "id": "say-nuoc-toc-do",
+   "q": "Trồng Sậy Nước nên gắn module tốc độ hay chất lượng?",
+   "group": "Nước",
+   "date": "2027-01-02",
+   "icons": [
+    "hydroreed-seed",
+    "hydroponic-system",
+    "performance-module",
+    "overclock-module",
+    "quality-module",
+    "hydroreed-filter-hydroponic-module",
+    "hydroreed-filter"
+   ],
+   "dia": [
+    "say-nuoc-toc-do"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/hydroreed",
+     "label": "wikily.gg: hydroreed"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants",
+     "label": "wikily.gg: plants"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system",
+     "label": "wikily.gg: hydroponic system"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hydroreed-filter-hydroponic-module",
+     "label": "wikily.gg: hydroreed filter hydroponic module"
+    }
+   ],
+   "html": "<p><strong>Chỉ cần nước sạch thì không cần cả hai.</strong> Sậy Nước lọc theo đêm, nên lớn nhanh không làm nước sạch nhanh hơn. Quality Module tăng sản lượng, mà sản lượng gốc của cây là 0 <span class=\"tag tag-0\">thấy trong game</span>.</p>\n<p><strong>Muốn thêm Hydroreed Filter và hạt thì tăng tốc vừa đủ 25%.</strong> Cây cần 18 công, máy làm 8 công mỗi đêm, Hiệu năng chỉ tính một nửa:</p>\n<div class=\"table\"><table><thead><tr><th>Tổng Hiệu năng</th><th>Công mỗi đêm</th><th>Một vụ</th></tr></thead><tbody><tr><td>0%</td><td>8</td><td>3 đêm</td></tr><tr><td><strong>25%</strong></td><td>9</td><td><strong>2 đêm</strong></td></tr><tr><td>125%</td><td>13</td><td>2 đêm</td></tr><tr><td>250%</td><td>18</td><td>1 đêm</td></tr></tbody></table></div>\n<p>Số đêm từ 25% trở lên là <span class=\"tag tag-1\">tự tính</span>.</p>\n<ol><li>Gắn 2 Performance Module 4 ô (32%) là đủ 2 đêm một vụ.</li><li>Bỏ Overclock Module: tốn thêm điện mà vẫn 2 đêm.</li><li>Chỗ trống thì thêm Hydroreed Filter Hydroponic Module, mỗi cái thêm 1 lõi mỗi vụ, điện +15%.</li><li>Thu hoạch xong trồng lại ngay. Cây chín để nguyên có lọc tiếp không thì chưa rõ.</li></ol>\n<p><strong>Muốn nước sạch hơn thì nâng gen, không phải module:</strong> Thanh Lọc Nước IV bỏ 28% mỗi đêm, tối đa 98,85%; bậc VI bỏ 38%, tối đa 99,24% <span class=\"tag tag-0\">thấy trong game</span>. Nước 85% lên mức tối đa của bậc VI mất khoảng 7 đêm <span class=\"tag tag-1\">tự tính</span>.</p>"
+  },
+  {
    "id": "serpico",
    "q": "Serpico: trao tài liệu cho ai để có kết tốt?",
    "group": "Nhân vật và quest",
@@ -8178,6 +8220,102 @@ window.WIKI = {
     }
    ]
   },
+  "say-nuoc-toc-do": {
+   "title": "Sậy Nước lọc theo đêm, lớn nhanh không lọc nhanh hơn",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Chỉ cần nước sạch: không cần nhanh, không cần chất lượng",
+     "nodes": [
+      {
+       "id": "hydroreed-seed",
+       "sub": "Thanh Lọc Nước VI",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "water-tank",
+       "sub": "nước bẩn",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "bỏ 38% chất bẩn mỗi đêm",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Muốn thêm lõi và hạt: chỉ cần Hiệu năng từ 25%",
+     "nodes": [
+      {
+       "id": "performance-module",
+       "sub": "16%",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "performance-module",
+       "sub": "16%",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "hydroreed-filter-hydroponic-module",
+       "sub": "mỗi cái 1 lõi",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroreed-filter",
+       "sub": "2 đêm một vụ",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Không tăng tốc thì 3 đêm một vụ. Muốn 1 đêm phải có 250% Hiệu năng <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Không đáng gắn",
+     "nodes": [
+      {
+       "id": "overclock-module",
+       "sub": "điện +44%",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Đã đủ 25% thì thêm nữa vẫn 2 đêm một vụ, chỉ tốn điện <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng gắn cho Sậy Nước",
+     "nodes": [
+      {
+       "id": "quality-module",
+       "sub": "",
+       "label": ""
+      },
+      {
+       "id": "refinement-module",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Chất lượng tăng sản lượng, mà sản lượng gốc của Sậy Nước là 0.</p>"
+    }
+   ]
+  },
   "serpico-endings": {
    "title": "Serpico: trao tài liệu cho Sĩ Quan An Ninh",
    "lanes": [
@@ -10025,7 +10163,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Neural Core Module:</strong> Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. 62,5% là 15, từ 37,5% trở xuống là 20; giữa hai mức thì trượt dần. Performance +100% cộng 1 vào hệ số, Quality không đổi tốc độ. Bồn 50 L lên 99,91% với 4 Refinement: nước 80% mất 69 đêm, 98% 21 đêm, 98,85% 12 đêm; Neural Core (Uncapped) là 27, 5 và 3 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Tạp chất hóa học và kim loại nặng:</strong> Máy Lọc Nước bỏ sau cùng, 100 Quality còn tối đa 0,09%, đủ 200 Quality mới lên 100%. 200 = 2 Neural Core (Uncapped), hoặc 1 cái + 4 Refinement + 1 Module Bay Expansion Kit <span class=\"tag tag-1\">tự tính</span>. Pure từ 99,9% tới 100% cùng giá. Viên lọc nước chỉ đưa hóa chất xuống 0,7%; Gutter Tilapia xuống 0,16% hóa chất, 0,25% kim loại nặng. Water Filter không có trong danh sách lọc hai chất này.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Neural Core Module:</strong> Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. 62,5% là 15, từ 37,5% trở xuống là 20; giữa hai mức thì trượt dần. Performance +100% cộng 1 vào hệ số, Quality không đổi tốc độ. Bồn 50 L lên 99,91% với 4 Refinement: nước 80% mất 69 đêm, 98% 21 đêm, 98,85% 12 đêm; Neural Core (Uncapped) là 27, 5 và 3 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Tạp chất hóa học và kim loại nặng:</strong> Máy Lọc Nước bỏ sau cùng, 100 Quality còn tối đa 0,09%, đủ 200 Quality mới lên 100%. 200 = 2 Neural Core (Uncapped), hoặc 1 cái + 4 Refinement + 1 Module Bay Expansion Kit <span class=\"tag tag-1\">tự tính</span>. Pure từ 99,9% tới 100% cùng giá. Viên lọc nước chỉ đưa hóa chất xuống 0,7%; Gutter Tilapia xuống 0,16% hóa chất, 0,25% kim loại nặng. Water Filter không có trong danh sách lọc hai chất này.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Sậy Nước và module:</strong> cây cần 18 công <span class=\"tag tag-0\">thấy trong game</span>, máy làm 8 công mỗi đêm nên 3 đêm một vụ. Tổng Hiệu năng từ 25% là 2 đêm, 250% mới được 1 đêm <span class=\"tag tag-1\">tự tính</span>. Sản lượng gốc 0 <span class=\"tag tag-0\">thấy trong game</span> nên Chất lượng không có tác dụng <span class=\"tag tag-1\">tự tính</span>. Hạt Thanh Lọc Nước VI: bỏ 38% mỗi đêm, tối đa 99,24% <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",
@@ -10061,7 +10199,7 @@ window.WIKI = {
   },
   {
    "title": "Khác",
-   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.</li></ul></li><li><strong>Lõi Lọc Cây Thủy Sậy</strong> (Hydroreed Filter): độ bền 250/250, giá gốc 20 <span class=\"tag tag-0\">thấy trong game</span>. Wiki ghi độ bền 200.</li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>ETERNAL Rejuvenation Serum</strong> (Huyết Thanh Tái Sinh Vĩnh Cửu Eternal, 500 cr, 2×2, hàng xa xỉ, không cấm): chỉ để bán. Thief bán 375 cr, đồ gian 100% <span class=\"tag tag-0\">thấy trong game</span>. Upper Level Representative có thể đăng yêu cầu, trả 1,5–2 lần giá. Upper Level Visitor và Merchant mua.</li><li><strong>Đồ gian (Stolen):</strong> mức % giảm dần mỗi đêm, về 0 thì mất nhãn và bán như hàng thường. Món không cấm ở mức 100 mất 6 đêm, trong Smuggler's Bay cũng giảm. Bán khi còn % làm tăng mức tội. Bày trong tủ kính thì Security Inspector có thể tới; bị tìm thấy thì mất tới 25 danh tiếng An Ninh. \"Mẹo chôm đồ bằng năm ngón\" (Five Finger Discount I–IV) là mức giảm giá, % càng cao càng rẻ; mức IV giảm 25% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
+   "html": "<ul><li><strong>Giao Dịch Ngầm:</strong> bỏ đồ vào Thùng Rác trước khi ngủ. Mỗi dòng đổi được 1 lần mỗi đêm, nhiều dòng chạy cùng đêm. Phải trả Dịch vụ Vệ sinh và chừa chỗ trống cho đồ thưởng. Đồ thừa trong thùng bị dọn mất. Ưu đãi tuần đổi mới vào thứ Hai.<ul><li>Vĩnh viễn: 2 module → 1 module ngẫu nhiên; 2 nắm đạn → ít nhất 2 món ăn; 3 Water Filter (mòn cỡ nào cũng được) → 1 Water Filter mới. Không có dòng nào ghi Hydroreed Filter; có nhận thay Water Filter không thì chưa rõ.</li></ul></li><li><strong>Lõi Lọc Cây Thủy Sậy</strong> (Hydroreed Filter): độ bền 250/250, giá gốc 20 <span class=\"tag tag-0\">thấy trong game</span>. Wiki ghi độ bền 200. Có thể do đặc tính Đặc Thịt I của hạt: độ bền thu hoạch +25% <span class=\"tag tag-2\">đoán</span>.</li><li><strong>ZeroChew Tab</strong> (8 cr, viên giảm thèm ăn): Scavenger, Petty Thief, Lower Level Trader bán tại quầy, không phải lúc nào cũng có. Bãi phế liệu 0,4%.</li><li><strong>Energy Drink</strong> (nước tăng lực, 18 cr, 1×2, không cấm): Petty Thief, Lower Level Trader, Scavenger bán tại quầy. Bãi phế liệu 0,4%. Service Department Supply Crate có thể ra 2 lon. Dr. Jackson có thể đăng yêu cầu 4 lon; tính là món giúp tỉnh táo cho Lower Level Worker. Fridge (100 cr, 3×3, 2 kJ, Dr. Jackson) ướp 1 đêm thêm 20% giá. Soda (15 cr) cùng người bán.</li><li><strong>Hidden Stash:</strong> hòm 8×8 cố định ở bãi phế liệu, không mất khi về. Sửa bằng 4 Sắt Vụn. Đồ khác nằm dưới đất ở bãi sẽ mất; chỉ ba lô và 2 túi áo được mang về.</li><li><strong>Ruined Machine (Small)</strong> (máy hỏng, 165 cr, 3×2, không cấm): không cắt cũng không sao. Cắt cả máy bằng Máy cắt Plasma ra 2 Junk, 1 Sắt Vụn, 1 Wire (cỡ vừa ×2, lớn ×3), khoảng 32 cr <span class=\"tag tag-1\">tự tính</span>; mọi thứ còn bên trong bị hủy <span class=\"tag tag-0\">thấy trong game</span>. Lấy hết đồ rồi mới cắt. Tháo món đầu tiên là giá máy về 0. Có 1 thiết bị chống phá: tháo món trên mạch còn điện thì hỏng cả mạch. Xác rỗng có ra đủ đồ vụn không thì wiki không nói.</li><li><strong>Bới rác, nguy cơ bị thương:</strong> lượt 1 nhẹ 5%, nặng 1%; mỗi lượt sau +1% và +0,25%. Có 5 lượt mỗi đêm, bị thương là hết bới. Đèn pin giảm một nửa, để trong Hộp đồ nghề trong ba lô vẫn tính; 2 cái không cộng dồn <span class=\"tag tag-2\">đoán</span>, nguồn không nói. Bảng bới rác hiện sẵn %. Georgio 50 cr cho 3 đêm: 0% và +5 lượt. Fresh Dump (thứ Tư) nguy cơ cao hơn 25%. Perk Careful Scavenger: không bị thương nhưng bớt 2 lượt.</li><li><strong>Smuggler's Bay:</strong> 5×5, Loan Shark không tịch thu được, Security không thấy.</li><li><strong>Storage Bay Expansion Kit:</strong> +2 tab cho Storage Bay thường, +1 cho bản Extended, tối đa 5 tab.</li><li><strong>Hộp đồ nghề:</strong> phím 1–9 để cầm nhanh. Gợi ý: Rìu, Máy cắt Plasma, Tua vít, Kìm cắt dây, Xà beng, AquaScan, Kính lúp, Advanced Turbo Booster, Đèn pin. Chưa rõ AquaScan có bỏ vào được không.</li><li><strong>Bag of \"Blue Blood\"</strong> (túi máu xanh, 250 cr, 2×3, không cấm): không có công thức chế. Medical Bay Supply Crate 25%, Security Department Evidence Locker 6%, Revolution Raider 22,5% mỗi thứ Sáu (perk Raid Loot), Upper Level Citizen thỉnh thoảng, quà Secret Admirer 1%. Bãi phế liệu không có. Khác Blood Bag màu đỏ (33 cr, Pale Scav).</li><li><strong>ETERNAL Rejuvenation Serum</strong> (Huyết Thanh Tái Sinh Vĩnh Cửu Eternal, 500 cr, 2×2, hàng xa xỉ, không cấm): chỉ để bán. Thief bán 375 cr, đồ gian 100% <span class=\"tag tag-0\">thấy trong game</span>. Upper Level Representative có thể đăng yêu cầu, trả 1,5–2 lần giá. Upper Level Visitor và Merchant mua.</li><li><strong>Đồ gian (Stolen):</strong> mức % giảm dần mỗi đêm, về 0 thì mất nhãn và bán như hàng thường. Món không cấm ở mức 100 mất 6 đêm, trong Smuggler's Bay cũng giảm. Bán khi còn % làm tăng mức tội. Bày trong tủ kính thì Security Inspector có thể tới; bị tìm thấy thì mất tới 25 danh tiếng An Ninh. \"Mẹo chôm đồ bằng năm ngón\" (Five Finger Discount I–IV) là mức giảm giá, % càng cao càng rẻ; mức IV giảm 25% <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Medical Bay Supply Crate</strong> (200 cr): Thief bán, chiếm 20% số thùng tiếp tế Thief mang; hoặc đổi 4 Disposable Keycard (Medical) qua Underground Exchange.</li></ul>"
   }
  ],
  "items": {
