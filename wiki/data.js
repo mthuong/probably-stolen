@@ -1225,7 +1225,7 @@ window.WIKI = {
    "id": "loc-het-tap-chat",
    "q": "Nước tinh khiết còn tạp chất hóa học và kim loại nặng, làm sao loại bỏ hết?",
    "group": "Nước",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "icons": [
     "water-purifier",
     "refinement-module",
@@ -1235,7 +1235,8 @@ window.WIKI = {
     "water-filter",
     "uv-lamp",
     "water-purification-tablet",
-    "gutter-tilapia"
+    "gutter-tilapia",
+    "overclock-module"
    ],
    "dia": [
     "loc-het-tap-chat"
@@ -1251,6 +1252,10 @@ window.WIKI = {
      "label": "wikily.gg: quality"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/machines/water-purifier/nights-to-clean",
+     "label": "wikily.gg: nights to clean"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/water-grades-and-purification",
      "label": "wikily.gg: water grades and purification"
     },
@@ -1263,7 +1268,7 @@ window.WIKI = {
      "label": "wikily.gg: modules"
     }
    ],
-   "html": "<p><strong>Muốn hết hẳn thì Máy Lọc Nước phải đủ 200 Quality.</strong> Nhưng nước đã lên hạng Pure thì không cần: giá vẫn 80 cr/L, và cây không bị hại khi mỗi chất từ 0,1% trở xuống.</p>\n<p><strong>Vì sao còn sót:</strong> máy bỏ tạp chất hóa học và kim loại nặng sau cùng, rồi dừng khi chạm giới hạn độ sạch.</p>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Dừng ở</th><th>Hai chất này còn tối đa</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>0,99%</td></tr><tr><td>50</td><td>99,65%</td><td>0,35%</td></tr><tr><td>100</td><td>99,91%, Pure</td><td>0,09%</td></tr><tr><td>200</td><td>100%</td><td>0 <span class=\"tag tag-1\">tự tính</span></td></tr></tbody></table></div>\n<p><strong>Cách đủ 200 Quality</strong> <span class=\"tag tag-1\">tự tính</span>:</p>\n<ul><li>2 Neural Core (Uncapped): 3.000 cr.</li><li>1 Neural Core (Uncapped), 4 Refinement Module và 1 Module Bay Expansion Kit: 2.050 cr.</li></ul>\n<p>Neural Core là hàng cấm. Chỉ dùng Refinement 2×2 thì tối đa 6 cái, được 150, máy vẫn dừng ở 99,91%. Từ 99,91% lên 100% chỉ mất thêm 1 đêm <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Không bỏ hết được:</strong> Water Purification Tablet chỉ đưa tạp chất hóa học xuống 0,7%. Gutter Tilapia đưa hóa chất xuống 0,16%, kim loại nặng xuống 0,25%. UV Lamp chỉ diệt vi sinh. Water Filter không có trong danh sách lọc hai chất này.</p>"
+   "html": "<p><strong>Muốn hết hẳn thì Máy Lọc Nước phải đủ 200 Quality.</strong> Nhưng nước đã lên hạng Pure thì không cần: giá vẫn 80 cr/L, và cây không bị hại khi mỗi chất từ 0,1% trở xuống.</p>\n<p><strong>Vì sao còn sót:</strong> máy bỏ tạp chất hóa học và kim loại nặng sau cùng, rồi dừng khi chạm giới hạn độ sạch.</p>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Dừng ở</th><th>Hai chất này còn tối đa</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>0,99%</td></tr><tr><td>50</td><td>99,65%</td><td>0,35%</td></tr><tr><td>100</td><td>99,91%, Pure</td><td>0,09%</td></tr><tr><td>200</td><td>100%</td><td>0 <span class=\"tag tag-1\">tự tính</span></td></tr></tbody></table></div>\n<p><strong>Hiệu năng (Performance) cao không thay được Quality.</strong> Hiệu năng 310% chỉ làm máy lọc nhanh khoảng 4 lần khi nước đã từ 98% <span class=\"tag tag-1\">tự tính</span>, vẫn dừng ở mức trong bảng. Muốn biết hết sạch được không thì nhìn dòng Chất lượng của máy.</p>\n<p><strong>Cách đủ 200 Quality</strong> <span class=\"tag tag-1\">tự tính</span>:</p>\n<ul><li>2 Neural Core (Uncapped): 3.000 cr.</li><li>1 Neural Core (Uncapped), 4 Refinement Module và 1 Module Bay Expansion Kit: 2.050 cr.</li></ul>\n<p>Neural Core là hàng cấm. Chỉ dùng Refinement 2×2 thì tối đa 6 cái, được 150, máy vẫn dừng ở 99,91%. Từ 99,91% lên 100% chỉ mất thêm 1 đêm <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Không bỏ hết được:</strong> Water Purification Tablet chỉ đưa tạp chất hóa học xuống 0,7%. Gutter Tilapia đưa hóa chất xuống 0,16%, kim loại nặng xuống 0,25%. UV Lamp chỉ diệt vi sinh. Water Filter không có trong danh sách lọc hai chất này.</p>"
   },
   {
    "id": "lou-bom-gia",
@@ -6168,6 +6173,32 @@ window.WIKI = {
      "say": "<p>Tổng 2.050 cr <span class=\"tag tag-1\">tự tính</span>.</p>"
     },
     {
+     "color": "vàng",
+     "step": false,
+     "name": "Hiệu năng cao chỉ lọc nhanh hơn",
+     "nodes": [
+      {
+       "id": "overclock-module",
+       "sub": "chỉ tăng tốc",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "performance-module",
+       "sub": "chỉ tăng tốc",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "water-purifier",
+       "sub": "vẫn dừng theo Quality",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Hiệu năng 310% lọc nhanh khoảng 4 lần khi nước đã từ 98% <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
      "color": "đỏ",
      "step": false,
      "name": "Không bỏ hết được hai chất này",
@@ -10163,7 +10194,7 @@ window.WIKI = {
   },
   {
    "title": "Nước",
-   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Neural Core Module:</strong> Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. 62,5% là 15, từ 37,5% trở xuống là 20; giữa hai mức thì trượt dần. Performance +100% cộng 1 vào hệ số, Quality không đổi tốc độ. Bồn 50 L lên 99,91% với 4 Refinement: nước 80% mất 69 đêm, 98% 21 đêm, 98,85% 12 đêm; Neural Core (Uncapped) là 27, 5 và 3 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Tạp chất hóa học và kim loại nặng:</strong> Máy Lọc Nước bỏ sau cùng, 100 Quality còn tối đa 0,09%, đủ 200 Quality mới lên 100%. 200 = 2 Neural Core (Uncapped), hoặc 1 cái + 4 Refinement + 1 Module Bay Expansion Kit <span class=\"tag tag-1\">tự tính</span>. Pure từ 99,9% tới 100% cùng giá. Viên lọc nước chỉ đưa hóa chất xuống 0,7%; Gutter Tilapia xuống 0,16% hóa chất, 0,25% kim loại nặng. Water Filter không có trong danh sách lọc hai chất này.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Sậy Nước và module:</strong> cây cần 18 công <span class=\"tag tag-0\">thấy trong game</span>, máy làm 8 công mỗi đêm nên 3 đêm một vụ. Tổng Hiệu năng từ 25% là 2 đêm, 250% mới được 1 đêm <span class=\"tag tag-1\">tự tính</span>. Sản lượng gốc 0 <span class=\"tag tag-0\">thấy trong game</span> nên Chất lượng không có tác dụng <span class=\"tag tag-1\">tự tính</span>. Hạt Thanh Lọc Nước VI: bỏ 38% mỗi đêm, tối đa 99,24% <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
+   "html": "<p>Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L) → Pure (từ 99,9%, 80 cr/L).</p>\n<div class=\"table\"><table><thead><tr><th></th><th>Máy Lọc Nước</th><th>Sậy Nước</th></tr></thead><tbody><tr><td>Tốc độ</td><td>Lượng cố định mỗi đêm, tính tối đa 10 L</td><td>28% chất bẩn còn lại mỗi đêm (gen Thanh Lọc Nước IV) <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Giới hạn</td><td>99,01%; đủ 100 Quality thì 99,91% (Pure)</td><td>98,85% với hạt của người dùng <span class=\"tag tag-0\">thấy trong game</span>, chuẩn wiki 99%</td></tr><tr><td>Khoáng chất</td><td>Lọc được</td><td>Không lọc</td></tr><tr><td>Hợp với</td><td>Bình nhỏ, bước cuối</td><td>Bồn lớn, nước cống</td></tr></tbody></table></div>\n<ul><li><strong>Cách tốt nhất:</strong> Sậy Nước trong bồn 50 L, mỗi Máy Lọc Nước (từ 100 Quality) một bình 5 L. Chạy hết máy ngay đêm đầu, máy xong là rút bình mới và bù nước bẩn vào bồn. Trung bình mỗi đêm ra Pure: 3 máy 4 L, 4 máy 5 L; mỗi máy thêm 1 Overclock thì 5 L và 6 L; 4 máy gắn Neural Core (Uncapped) thì 10 L <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Neural Core Module:</strong> Uncapped (1.500 cr) Performance +200%, Quality +100%; Capped (250 cr) bằng một nửa. Cả hai Efficiency −100% và là hàng cấm.</li><li><strong>Máy Lọc Nước</strong> mỗi đêm bỏ (0,3% lượng nước, tính tối đa 10 L, + 25 ml) × hệ số bẩn × 1,25. Hệ số: từ 98% là 1, 94% là 2, 88,5% là 5, 80% là 10. 62,5% là 15, từ 37,5% trở xuống là 20; giữa hai mức thì trượt dần. Performance +100% cộng 1 vào hệ số, Quality không đổi tốc độ. Bồn 50 L lên 99,91% với 4 Refinement: nước 80% mất 69 đêm, 98% 21 đêm, 98,85% 12 đêm; Neural Core (Uncapped) là 27, 5 và 3 đêm <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Tạp chất hóa học và kim loại nặng:</strong> Máy Lọc Nước bỏ sau cùng, 100 Quality còn tối đa 0,09%, đủ 200 Quality mới lên 100%. Hiệu năng cao (ví dụ 310%) chỉ lọc nhanh hơn, không nâng giới hạn <span class=\"tag tag-1\">tự tính</span>. 200 = 2 Neural Core (Uncapped), hoặc 1 cái + 4 Refinement + 1 Module Bay Expansion Kit <span class=\"tag tag-1\">tự tính</span>. Pure từ 99,9% tới 100% cùng giá. Viên lọc nước chỉ đưa hóa chất xuống 0,7%; Gutter Tilapia xuống 0,16% hóa chất, 0,25% kim loại nặng. Water Filter không có trong danh sách lọc hai chất này.</li><li>Sậy Nước miễn nhiễm ô nhiễm nên trồng được bằng nước cống. Hạt 20 cr, thu hoạch trả lại 1 hạt, 50% thêm hạt thứ hai.</li><li><strong>Mô-đun trên Máy Thủy Canh</strong> <span class=\"tag tag-0\">thấy trong game</span>: Tiết kiệm giảm điện, Hiệu năng (tỷ lệ 0,5) tăng tốc độ sinh trưởng, Chất lượng (tỷ lệ 0,5) tăng sản lượng tối đa. Tooltip không nhắc tới khả năng lọc nước.</li><li><strong>Sậy Nước và module:</strong> cây cần 18 công <span class=\"tag tag-0\">thấy trong game</span>, máy làm 8 công mỗi đêm nên 3 đêm một vụ. Tổng Hiệu năng từ 25% là 2 đêm, 250% mới được 1 đêm <span class=\"tag tag-1\">tự tính</span>. Sản lượng gốc 0 <span class=\"tag tag-0\">thấy trong game</span> nên Chất lượng không có tác dụng <span class=\"tag tag-1\">tự tính</span>. Hạt Thanh Lọc Nước VI: bỏ 38% mỗi đêm, tối đa 99,24% <span class=\"tag tag-0\">thấy trong game</span>.</li><li><strong>Tăng tốc:</strong> module trên Máy Thủy Canh không giúp cây lọc nhanh hơn. HydraTech (325 cr) đưa 30 L lên 98% ngay.</li><li><strong>Overclock Module</strong> (100 cr): Performance +36%, điện +44%. Ở Máy Lọc Nước, +100% Performance là +1 hệ số bẩn.</li><li><strong>Advanced Turbo Booster</strong> (300 cr): cứ 3 đêm cho máy chạy thêm 1 chu kỳ. Có kích hoạt khả năng lọc của Sậy Nước không thì chưa rõ <span class=\"tag tag-2\">đoán</span>.</li><li>Máy Lọc Nước tốn 4 kJ mỗi đêm. Gắn 4 Refinement để ra Pure, khi đó khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Moisture Farm:</strong> không module thì khoảng 850 ml Ghostwater mỗi đêm. Muốn ra Pure cần 150 Quality (6 Refinement, 1 kit), nhưng chỉ còn khoảng 442 ml <span class=\"tag tag-1\">tự tính</span>. Để máy trống rồi lọc bằng Water Purifier có lợi hơn.</li><li><strong>Đèn UV:</strong> dùng thẳng lên bình chứa nước, không gắn vào máy. Chỉ diệt vi sinh, không hao mòn. Không vừa Water Pitcher.</li><li><strong>Bồn Nước:</strong> 20 L, 350 cr, 4×4. Không bán sẵn bồn 50 L. Dùng Sắt Vụn lên bồn, +2 L mỗi miếng, tối đa 50 L: 15 miếng, tổng khoảng 500 cr. Noobfeed ghi +8 L mỗi lần, khác wiki.</li><li>AquaScan dùng để đo nước.</li><li><strong>Gutterflow Press</strong> (300 cr, 2×3 ô): dùng lên Máy Lọc Nước để lắp, mỗi máy 1 cái <span class=\"tag tag-0\">thấy trong game</span>. Ép chất thải hữu cơ lọc ra thành Gutterflow Pellet (40 cr, thức ăn cho cá), 200 ml ra 1 bao đầy 4.000 kcal. Hoàn vốn sau 1,5 lít chất thải <span class=\"tag tag-1\">tự tính</span>. Cá ăn quá 25% khẩu phần là viên này thì thịt mất 75% giá.</li></ul>"
   },
   {
    "title": "Rượu",

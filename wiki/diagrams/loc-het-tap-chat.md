@@ -26,6 +26,14 @@
 - water-purifier | 100%, vẫn 80 cr/L
 > Tổng 2.050 cr `[tự tính]`.
 
+## vàng: Hiệu năng cao chỉ lọc nhanh hơn
+- overclock-module | chỉ tăng tốc
++
+- performance-module | chỉ tăng tốc
+->
+- water-purifier | vẫn dừng theo Quality
+> Hiệu năng 310% lọc nhanh khoảng 4 lần khi nước đã từ 98% `[tự tính]`.
+
 ## đỏ: Không bỏ hết được hai chất này
 - water-filter | không có trong danh sách
 - uv-lamp | chỉ diệt vi sinh
