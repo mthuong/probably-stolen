@@ -115,7 +115,7 @@ window.WIKI = {
      "label": "wikily.gg: hydroponic farming manual"
     }
    ],
-   "html": "<p><strong>Do cây mất sức khỏe, và lỗi nằm ở nước.</strong> Mỗi quả BloomBerry được quay chất lượng theo sức khỏe của cây. Cây yếu vẫn ra đủ số quả, chỉ là quả xấu.</p>\n<p>Cây mất sức vì hai thứ:</p>\n<ul><li><strong>Thiếu hoặc thừa khoáng:</strong> cây cần Mineral từ 1,25% đến 2,75%. Nước tinh khiết không có khoáng nên cũng làm cây yếu.</li><li><strong>Nước bẩn:</strong> kim loại nặng, tạp chất hóa học, vi sinh, chất thải hữu cơ, axit, bazơ. Mỗi loại từ 0,1% trở xuống thì không sao.</li></ul>\n<p><strong>Cách làm:</strong></p>\n<ol><li>Đo bình nước của cây bằng AquaScan, xem cây bằng Plant Analyzer.</li><li>Nước bẩn thì thay nước sạch. Lọc trước, thêm khoáng sau, vì Water Purifier lọc luôn khoáng.</li><li>Thả Hydroponic Nutrient Tablet theo bảng, rồi đo lại.</li><li>Plant Analyzer còn ghi 100% thì giữ cây. Chỉ khi điểm thấp và đổi nước rồi vẫn không lên mới dùng Hatchet chặt, trồng hạt mới <span class=\"tag tag-2\">đoán</span>.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Bình nước sạch</th><th>Số viên nên thả <span class=\"tag tag-1\">tự tính</span></th><th>Khoảng chấp nhận được <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>1 L</td><td>1</td><td>1</td></tr><tr><td>2 L</td><td>3</td><td>2–3</td></tr><tr><td>5 L</td><td>7</td><td>5–9</td></tr><tr><td>20 L</td><td>27</td><td>17–37</td></tr></tbody></table></div>\n<p>Mỗi viên 15 ml Mineral. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Cây uống 100 ml mỗi đêm, nên bình 2 L đủ 20 đêm <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Ví dụ một bình làm hư quả</strong> <span class=\"tag tag-0\">thấy trong game</span>: 4,99 L, sạch 95,89%.</p>\n<div class=\"table\"><table><thead><tr><th>Trong bình</th><th>Tỉ lệ</th><th>Mỗi công mất</th></tr></thead><tbody><tr><td>Mineral</td><td>2,46%</td><td>0, đang vừa</td></tr><tr><td>Kim loại nặng</td><td>0,41%</td><td>0,8%</td></tr><tr><td>Tạp chất hóa học</td><td>1,24%</td><td>3,2%</td></tr></tbody></table></div>\n<p>Cộng lại 4% mỗi công, một vụ 12 công mất khoảng 48%, chưa nhân độ nhạy <span class=\"tag tag-1\">tự tính</span>. Cách sửa: cho cây dùng bình nước sạch khác, còn bình này đem lọc.</p>\n<p><strong>Lọc phải đủ 100 Quality</strong> (ví dụ 4 Refinement Module). Water Purifier bỏ kim loại nặng và tạp chất hóa học sau cùng. Không gắn module thì máy dừng ở 99,01%, hai chất này còn khoảng 0,25% và 0,74%, vẫn hại cây <span class=\"tag tag-1\">tự tính</span>. Bình 5 L này lọc khoảng 6 đêm <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Bình 5 L hay 2 L đều được.</strong> Cây tính theo phần trăm tạp chất, không theo số lít. Không nguồn nào ghi bình, máy hay cây tự sinh kim loại nặng, nên nhiều khả năng nó có sẵn trong nước đổ vào <span class=\"tag tag-2\">đoán</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Bình</th><th>Dùng được <span class=\"tag tag-1\">tự tính</span></th><th>Lọc từ 95,9% lên 99,91% <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>2 L</td><td>20 đêm</td><td>khoảng 3 đêm</td></tr><tr><td>5 L</td><td>50 đêm</td><td>khoảng 6 đêm</td></tr></tbody></table></div>\n<p><strong>Thả khoáng xong độ sạch tụt là bình thường.</strong> Nước 99,91% còn khoảng 97,7% <span class=\"tag tag-1\">tự tính</span>, vì máy đo trừ cả Mineral. Với cây thì Mineral không phải tạp chất, nên chỉ nhìn các dòng khác. Nước đã thả khoáng thì đừng đem ủ rượu.</p>\n<p>Nguồn không ghi cây uống nước không hay uống luôn tạp chất và khoáng. Nếu chỉ uống nước thì bình càng cạn càng đậm, nên lâu lâu đo lại.</p>\n<p><strong>Mất bao nhiêu sức khỏe:</strong> tính theo từng công, một vụ sau của BloomBerry là 12 công.</p>\n<div class=\"table\"><table><thead><tr><th>Nước</th><th>Mỗi công</th><th>Mỗi vụ 12 công <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Thiếu khoáng</td><td>1%</td><td>12%</td></tr><tr><td>Thừa khoáng</td><td>0,5%</td><td>6%</td></tr><tr><td>Một tạp chất 0,31–0,4%</td><td>0,6%</td><td>khoảng 7%</td></tr><tr><td>Một tạp chất 1–2%</td><td>3,2%</td><td>khoảng 38%</td></tr><tr><td>Một tạp chất trên 2%</td><td>6,4%</td><td>khoảng 77%</td></tr></tbody></table></div>\n<p>Phần tạp chất còn nhân với độ nhạy của cây. BloomBerry \"hơi nhạy cảm\" <span class=\"tag tag-0\">thấy trong game</span>, nguồn không ghi con số.</p>\n<p><strong>Không phải do để lâu:</strong> chất lượng chốt lúc nhận quả và không đổi nữa. Máy cũng tự thu hoạch khi đủ công.</p>\n<p>Nguồn không ghi tỉ lệ ra quả mốc, chưa chín hay quá chín ở từng mức sức khỏe.</p>"
+   "html": "<p><strong>Do cây mất sức khỏe, và lỗi nằm ở nước.</strong> Mỗi quả BloomBerry được quay chất lượng theo sức khỏe của cây. Cây yếu vẫn ra đủ số quả, chỉ là quả xấu.</p>\n<p>Cây mất sức vì hai thứ:</p>\n<ul><li><strong>Thiếu hoặc thừa khoáng:</strong> cây cần Mineral từ 1,25% đến 2,75%. Nước tinh khiết không có khoáng nên cũng làm cây yếu.</li><li><strong>Nước bẩn:</strong> kim loại nặng, tạp chất hóa học, vi sinh, chất thải hữu cơ, axit, bazơ. Mỗi loại từ 0,1% trở xuống thì không sao.</li></ul>\n<p><strong>Cách làm:</strong></p>\n<ol><li>Đo bình nước của cây bằng AquaScan, xem cây bằng Plant Analyzer.</li><li>Nước bẩn thì thay nước sạch. Lọc trước, thêm khoáng sau, vì Water Purifier lọc luôn khoáng.</li><li>Thả Hydroponic Nutrient Tablet theo bảng, rồi đo lại.</li><li>Plant Analyzer còn ghi 100% thì giữ cây. Chỉ khi điểm thấp và đổi nước rồi vẫn không lên mới dùng Hatchet chặt, trồng hạt mới <span class=\"tag tag-2\">đoán</span>.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Bình nước sạch</th><th>Số viên nên thả <span class=\"tag tag-1\">tự tính</span></th><th>Khoảng chấp nhận được <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>1 L</td><td>1</td><td>1</td></tr><tr><td>2 L</td><td>3</td><td>2–3</td></tr><tr><td>5 L</td><td>7</td><td>5–9</td></tr><tr><td>20 L</td><td>27</td><td>17–37</td></tr></tbody></table></div>\n<p>Mỗi viên 15 ml Mineral. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Cây uống 100 ml mỗi đêm, nên bình 2 L đủ 20 đêm <span class=\"tag tag-1\">tự tính</span>, nhưng nên thay khi còn khoảng 1 L, xem <a href=\"#/hoi/nuoc-trong-cay\">bài nước trồng cây</a>.</p>\n<p><strong>Ví dụ một bình làm hư quả</strong> <span class=\"tag tag-0\">thấy trong game</span>: 4,99 L, sạch 95,89%.</p>\n<div class=\"table\"><table><thead><tr><th>Trong bình</th><th>Tỉ lệ</th><th>Mỗi công mất</th></tr></thead><tbody><tr><td>Mineral</td><td>2,46%</td><td>0, đang vừa</td></tr><tr><td>Kim loại nặng</td><td>0,41%</td><td>0,8%</td></tr><tr><td>Tạp chất hóa học</td><td>1,24%</td><td>3,2%</td></tr></tbody></table></div>\n<p>Cộng lại 4% mỗi công, một vụ 12 công mất khoảng 48%, chưa nhân độ nhạy <span class=\"tag tag-1\">tự tính</span>. Cách sửa: cho cây dùng bình nước sạch khác, còn bình này đem lọc.</p>\n<p><strong>Lọc phải đủ 100 Quality</strong> (ví dụ 4 Refinement Module). Water Purifier bỏ kim loại nặng và tạp chất hóa học sau cùng. Không gắn module thì máy dừng ở 99,01%, hai chất này còn khoảng 0,25% và 0,74%, vẫn hại cây <span class=\"tag tag-1\">tự tính</span>. Bình 5 L này lọc khoảng 6 đêm <span class=\"tag tag-1\">tự tính</span>.</p>\n<p><strong>Bình 5 L hay 2 L đều được.</strong> Cây tính theo phần trăm tạp chất, không theo số lít. Không nguồn nào ghi bình, máy hay cây tự sinh kim loại nặng, nên nhiều khả năng nó có sẵn trong nước đổ vào <span class=\"tag tag-2\">đoán</span>.</p>\n<div class=\"table\"><table><thead><tr><th>Bình</th><th>Dùng được <span class=\"tag tag-1\">tự tính</span></th><th>Lọc từ 95,9% lên 99,91% <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>2 L</td><td>20 đêm</td><td>khoảng 3 đêm</td></tr><tr><td>5 L</td><td>50 đêm</td><td>khoảng 6 đêm</td></tr></tbody></table></div>\n<p><strong>Thả khoáng xong độ sạch tụt là bình thường.</strong> Nước 99,91% còn khoảng 97,7% <span class=\"tag tag-1\">tự tính</span>, vì máy đo trừ cả Mineral. Với cây thì Mineral không phải tạp chất, nên chỉ nhìn các dòng khác. Nước đã thả khoáng thì đừng đem ủ rượu.</p>\n<p>Nguồn không ghi cây uống nước không hay uống luôn tạp chất và khoáng. Nếu chỉ uống nước thì bình càng cạn càng đậm, nên lâu lâu đo lại.</p>\n<p><strong>Mất bao nhiêu sức khỏe:</strong> tính theo từng công, một vụ sau của BloomBerry là 12 công.</p>\n<div class=\"table\"><table><thead><tr><th>Nước</th><th>Mỗi công</th><th>Mỗi vụ 12 công <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Thiếu khoáng</td><td>1%</td><td>12%</td></tr><tr><td>Thừa khoáng</td><td>0,5%</td><td>6%</td></tr><tr><td>Một tạp chất 0,31–0,4%</td><td>0,6%</td><td>khoảng 7%</td></tr><tr><td>Một tạp chất 1–2%</td><td>3,2%</td><td>khoảng 38%</td></tr><tr><td>Một tạp chất trên 2%</td><td>6,4%</td><td>khoảng 77%</td></tr></tbody></table></div>\n<p>Phần tạp chất còn nhân với độ nhạy của cây. BloomBerry \"hơi nhạy cảm\" <span class=\"tag tag-0\">thấy trong game</span>, nguồn không ghi con số.</p>\n<p><strong>Không phải do để lâu:</strong> chất lượng chốt lúc nhận quả và không đổi nữa. Máy cũng tự thu hoạch khi đủ công.</p>\n<p>Nguồn không ghi tỉ lệ ra quả mốc, chưa chín hay quá chín ở từng mức sức khỏe.</p>"
   },
   {
    "id": "bloomberry",
@@ -1950,10 +1950,13 @@ window.WIKI = {
     "dream-cap-spores",
     "kotton-seed",
     "fillerweed",
-    "hydroreed-seed"
+    "hydroreed-seed",
+    "bottle-of-water-large",
+    "jug-of-water"
    ],
    "dia": [
-    "nuoc-trong-cay"
+    "nuoc-trong-cay",
+    "thay-nuoc-cay"
    ],
    "diaNote": "",
    "src": [
@@ -1978,7 +1981,7 @@ window.WIKI = {
      "label": "wikily.gg: kotton"
     }
    ],
-   "html": "<p><strong>Lọc nước sạch trước, rồi thả 3 viên Hydroponic Nutrient Tablet cho mỗi 2 L.</strong> Nước đó có khoảng 2,2% Mineral, hợp với cả 5 loại cây cần khoáng <span class=\"tag tag-1\">tự tính</span>.</p>\n<ol><li>Lọc bằng Water Purifier gắn 4 Refinement Module, tới khi mỗi tạp chất còn 0,1% trở xuống.</li><li>Lấy bình ra rồi mới thả viên khoáng. Thả trước thì máy lọc mất khoáng.</li><li>Đo bằng AquaScan, thấy Mineral khoảng 2–2,5% là được. Độ sạch tụt còn khoảng 97,7% là bình thường.</li><li>Cho bình vào Hydroponic System cùng pin và hạt.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Bình</th><th>Số viên <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>2 L</td><td>3</td></tr><tr><td>5 L</td><td>8</td></tr><tr><td>20 L</td><td>30</td></tr></tbody></table></div>\n<div class=\"table\"><table><thead><tr><th>Cây</th><th>Mineral</th><th>Uống mỗi đêm</th><th>Nước bẩn</th></tr></thead><tbody><tr><td>Nutrifruit</td><td>0,5–2,5%</td><td>100 ml</td><td>chịu khá</td></tr><tr><td>BloomBerry</td><td>1,25–2,75%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Cà phê</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Dream Cap</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Kotton</td><td>2–5%</td><td>250 ml</td><td>nhạy nhất</td></tr><tr><td>Fillerweed</td><td>0–2%</td><td>451 ml</td><td>không sao</td></tr><tr><td>Sậy Nước</td><td>0–2%</td><td>20 ml</td><td>không sao</td></tr></tbody></table></div>\n<ul><li><strong>Fillerweed và Sậy Nước</strong> dùng nước bẩn được và không cần thả khoáng.</li><li><strong>Chưa có máy lọc tốt:</strong> sách trong game cho dùng Ghostwater hoặc Basewater. Cây vẫn lớn nhưng có thể mất sức khỏe, nên trồng Nutrifruit trước.</li><li><strong>Mua khoáng:</strong> lọ 9 viên bán ở Supplier, Supply Runner, Retired Farmer.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi tạp chất có đọng lại khi cây uống không, cũng không ghi cây có chết khi hết nước không. Đêm nào thiếu nước thì máy không chạy.</p>"
+   "html": "<p><strong>Lọc nước sạch trước, rồi thả 3 viên Hydroponic Nutrient Tablet cho mỗi 2 L.</strong> Nước đó có khoảng 2,2% Mineral, hợp với cả 5 loại cây cần khoáng <span class=\"tag tag-1\">tự tính</span>.</p>\n<ol><li>Lọc bằng Water Purifier gắn 4 Refinement Module, tới khi mỗi tạp chất còn 0,1% trở xuống.</li><li>Lấy bình ra rồi mới thả viên khoáng. Thả trước thì máy lọc mất khoáng.</li><li>Đo bằng AquaScan, thấy Mineral khoảng 2–2,5% là được. Độ sạch tụt còn khoảng 97,7% là bình thường.</li><li>Cho bình vào Hydroponic System cùng pin và hạt.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Bình</th><th>Số viên <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>2 L</td><td>3</td></tr><tr><td>5 L</td><td>8</td></tr><tr><td>20 L</td><td>30</td></tr></tbody></table></div>\n<div class=\"table\"><table><thead><tr><th>Cây</th><th>Mineral</th><th>Uống mỗi đêm</th><th>Nước bẩn</th></tr></thead><tbody><tr><td>Nutrifruit</td><td>0,5–2,5%</td><td>100 ml</td><td>chịu khá</td></tr><tr><td>BloomBerry</td><td>1,25–2,75%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Cà phê</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Dream Cap</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Kotton</td><td>2–5%</td><td>250 ml</td><td>nhạy nhất</td></tr><tr><td>Fillerweed</td><td>0–2%</td><td>451 ml</td><td>không sao</td></tr><tr><td>Sậy Nước</td><td>0–2%</td><td>20 ml</td><td>không sao</td></tr></tbody></table></div>\n<ul><li><strong>Fillerweed và Sậy Nước</strong> dùng nước bẩn được và không cần thả khoáng.</li><li><strong>Chưa có máy lọc tốt:</strong> sách trong game cho dùng Ghostwater hoặc Basewater. Cây vẫn lớn nhưng có thể mất sức khỏe, nên trồng Nutrifruit trước.</li><li><strong>Nutrifruit và BloomBerry</strong> chỉ cần 2 viên mỗi 2 L (1,48%), để còn chỗ cho khoáng đậm lên khi nước cạn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Mua khoáng:</strong> lọ 9 viên bán ở Supplier, Supply Runner, Retired Farmer.</li></ul>\n<p><strong>Khi nào thay nước:</strong> nên dùng bình 2 L và thay khi còn khoảng 1 L, đừng đợi cạn. Nếu cây chỉ uống nước và để lại tạp chất <span class=\"tag tag-2\">đoán</span>, nước còn một nửa thì mọi chất đậm gấp đôi, còn 1/10 thì gấp mười. Khoáng cũng đậm lên.</p>\n<div class=\"table\"><table><thead><tr><th>Cây uống 100 ml mỗi đêm</th><th>Tạp chất hóa học, bình 2 L</th><th>Bình 5 L</th></tr></thead><tbody><tr><td>Mới đổ</td><td>0,07%</td><td>0,07%</td></tr><tr><td>Đêm 10</td><td>0,13%</td><td>0,08%</td></tr><tr><td>Đêm 18</td><td>0,6%</td><td>0,1%</td></tr></tbody></table></div>\n<p>Bảng là <span class=\"tag tag-1\">tự tính</span> từ nước 99,91%, chia hóa chất và kim loại nặng theo tỉ lệ 3:1. Bình to bẩn chậm hơn nếu thay cùng lúc; bình 2 L lợi ở chỗ ít vốn và dễ thay. Đừng châm thêm nước vào bình cũ, vì tạp chất cộng dồn. Nước còn lại thì tưới Fillerweed hoặc lọc lại.</p>\n<p><strong>Chưa rõ:</strong> wiki không ghi tạp chất có đọng lại khi cây uống không. Muốn biết thì ghi số ml kim loại nặng trên AquaScan, vài đêm sau đo lại: số ml giữ nguyên là có đọng. Wiki cũng không ghi cây có chết khi hết nước không. Đêm nào thiếu nước thì máy không chạy.</p>"
   },
   {
    "id": "nuoi-luon",
@@ -8558,6 +8561,103 @@ window.WIKI = {
     }
    ]
   },
+  "thay-nuoc-cay": {
+   "title": "Bình 2 L là hợp lý, nhưng thay khi còn nửa bình",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Nên: thay khi còn khoảng 1 L",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "2 L, 99,91%",
+       "label": "Nước sạch"
+      },
+      "+",
+      {
+       "id": "hydroponic-nutrient-tablet",
+       "sub": "2 viên; cà phê, Dream Cap, Kotton 3 viên",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "khoảng 10 đêm",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "hóa chất mới 0,13%",
+       "label": "Còn 1 L thì thay"
+      }
+     ],
+     "grid": [],
+     "say": "<p>Giả định cây chỉ uống nước và để lại tạp chất <span class=\"tag tag-2\">đoán</span>. Số phần trăm là <span class=\"tag tag-1\">tự tính</span>. Kotton uống 250 ml nên chỉ được khoảng 4 đêm.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng: dùng tới cạn",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "hóa chất 0,13%",
+       "label": "Đêm 10"
+      },
+      "->",
+      {
+       "id": "bottle-of-water-large",
+       "sub": "hóa chất 0,6%",
+       "label": "Đêm 18, còn 0,2 L"
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Bình 5 L: cùng số đêm thì bẩn chậm hơn",
+     "nodes": [
+      {
+       "id": "jug-of-water",
+       "sub": "hóa chất 0,08%",
+       "label": "Đêm 10"
+      },
+      "->",
+      {
+       "id": "jug-of-water",
+       "sub": "hóa chất 0,1%",
+       "label": "Đêm 18, còn 3,2 L"
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Nước còn lại đừng đổ",
+     "nodes": [
+      {
+       "id": "fillerweed",
+       "sub": "không sợ nước bẩn",
+       "label": ""
+      },
+      "hoặc",
+      {
+       "id": "water-purifier",
+       "sub": "lọc lại, bỏ luôn cả khoáng",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    }
+   ]
+  },
   "thit-chuot": {
    "title": "Thịt chuột: bán miếng to, thử nuôi Lươn bằng miếng vụn",
    "lanes": [
@@ -9929,7 +10029,7 @@ window.WIKI = {
   },
   {
    "title": "Rượu",
-   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine</strong> (Rượu Vang Quả Mọng Nở <span class=\"tag tag-0\">thấy trong game</span>)<strong>:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%, Reserve +50%, Production Wine +25%, Homebrew ±0 (cả bốn mức và +3 cr mỗi đêm khớp tooltip <span class=\"tag tag-0\">thấy trong game</span>). Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Mỗi hạng rượu có hình chai riêng</strong> <span class=\"tag tag-0\">thấy trong game</span>, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt <span class=\"tag tag-0\">thấy trong game</span>, xem ở dòng Nhãn dán: Master Vintage = Rượu vang Kiệt tác Đỉnh cao, Reserve = Rượu vang Thượng hạng, Production Wine = Rượu vang Đóng chai Tiêu chuẩn, Homebrew = Rượu vang Tự nấu ở nhà. Còn tự dịch <span class=\"tag tag-2\">đoán</span>: Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li><li><strong>Nước trồng cây:</strong> lọc sạch trước, thả khoáng sau. 3 viên Hydroponic Nutrient Tablet mỗi 2 L (khoảng 2,2% Mineral) hợp cả 5 cây cần khoáng; 5 L 8 viên, 20 L 30 viên <span class=\"tag tag-1\">tự tính</span>. Khoảng Mineral và nước mỗi đêm: Nutrifruit 0,5–2,5%, 100 ml; BloomBerry 1,25–2,75%, 100 ml; cà phê và Dream Cap 1,75–3,25%, 100 ml; Kotton 2–5%, 250 ml; Fillerweed 0–2%, 451 ml; Sậy Nước 0–2%, 20 ml. Fillerweed và Sậy Nước miễn nhiễm tạp chất, Nutrifruit chịu tốt (−30%), Kotton sợ nhất (+50%). Đêm thiếu nước hoặc điện thì máy không làm gì; wiki không ghi cây có chết không.</li><li><strong>Quả BloomBerry hư là do sức khỏe cây:</strong> chất lượng quả quay theo sức khỏe, số quả không giảm. Cây bắt đầu 100%, mỗi công mất 1% nếu Mineral dưới 1,25%, 0,5% nếu trên 2,75%, cộng phần của từng tạp chất (tới 0,1% là 0; 0,31–0,4% là 0,6; 1–2% là 3,2; trên 2% là 6,4) nhân độ nhạy. Vụ sau 12 công <span class=\"tag tag-0\">thấy trong game</span>. Nước Pure không có khoáng nên phải thêm Hydroponic Nutrient Tablet: 2 L 3 viên, 5 L 7 viên, 20 L 27 viên <span class=\"tag tag-1\">tự tính</span>. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Bình làm hư quả của người dùng: 95,89%, Mineral 2,46%, kim loại nặng 0,41%, tạp chất hóa học 1,24% <span class=\"tag tag-0\">thấy trong game</span>, mất khoảng 48% mỗi vụ <span class=\"tag tag-1\">tự tính</span>. Máy Lọc Nước bỏ hai chất này sau cùng nên cần đủ 100 Quality. Cỡ bình không ảnh hưởng, chỉ tính phần trăm; wiki không ghi bình, máy hay cây tự sinh tạp chất, cũng không ghi cây uống có bỏ lại tạp chất trong bình không. Máy phân tích cây (Plant Analyzer) ghi \"Điểm tăng trưởng 100%\" lúc 0/12 công ở cây đã qua vụ đầu <span class=\"tag tag-0\">thấy trong game</span>, có lẽ là sức khỏe và đầy lại sau mỗi vụ <span class=\"tag tag-2\">đoán</span>. Nguồn không ghi tỉ lệ từng loại quả. Quả không hư thêm khi cất.</li></ul>"
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine</strong> (Rượu Vang Quả Mọng Nở <span class=\"tag tag-0\">thấy trong game</span>)<strong>:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%, Reserve +50%, Production Wine +25%, Homebrew ±0 (cả bốn mức và +3 cr mỗi đêm khớp tooltip <span class=\"tag tag-0\">thấy trong game</span>). Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Mỗi hạng rượu có hình chai riêng</strong> <span class=\"tag tag-0\">thấy trong game</span>, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt <span class=\"tag tag-0\">thấy trong game</span>, xem ở dòng Nhãn dán: Master Vintage = Rượu vang Kiệt tác Đỉnh cao, Reserve = Rượu vang Thượng hạng, Production Wine = Rượu vang Đóng chai Tiêu chuẩn, Homebrew = Rượu vang Tự nấu ở nhà. Còn tự dịch <span class=\"tag tag-2\">đoán</span>: Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li><li><strong>Nước trồng cây:</strong> lọc sạch trước, thả khoáng sau. 3 viên Hydroponic Nutrient Tablet mỗi 2 L (khoảng 2,2% Mineral) hợp cả 5 cây cần khoáng; 5 L 8 viên, 20 L 30 viên <span class=\"tag tag-1\">tự tính</span>. Khoảng Mineral và nước mỗi đêm: Nutrifruit 0,5–2,5%, 100 ml; BloomBerry 1,25–2,75%, 100 ml; cà phê và Dream Cap 1,75–3,25%, 100 ml; Kotton 2–5%, 250 ml; Fillerweed 0–2%, 451 ml; Sậy Nước 0–2%, 20 ml. Fillerweed và Sậy Nước miễn nhiễm tạp chất, Nutrifruit chịu tốt (−30%), Kotton sợ nhất (+50%). Người chơi cho rằng cây chỉ uống nước, để lại tạp chất; wiki không ghi <span class=\"tag tag-2\">đoán</span>. Nếu đúng thì bình 2 L nên thay khi còn khoảng 1 L (đêm 10: hóa chất 0,13%, đêm 18: 0,6%), bình 5 L bẩn chậm hơn (0,08% và 0,1%) <span class=\"tag tag-1\">tự tính</span>. Đêm thiếu nước hoặc điện thì máy không làm gì; wiki không ghi cây có chết không.</li><li><strong>Quả BloomBerry hư là do sức khỏe cây:</strong> chất lượng quả quay theo sức khỏe, số quả không giảm. Cây bắt đầu 100%, mỗi công mất 1% nếu Mineral dưới 1,25%, 0,5% nếu trên 2,75%, cộng phần của từng tạp chất (tới 0,1% là 0; 0,31–0,4% là 0,6; 1–2% là 3,2; trên 2% là 6,4) nhân độ nhạy. Vụ sau 12 công <span class=\"tag tag-0\">thấy trong game</span>. Nước Pure không có khoáng nên phải thêm Hydroponic Nutrient Tablet: 2 L 3 viên, 5 L 7 viên, 20 L 27 viên <span class=\"tag tag-1\">tự tính</span>. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Bình làm hư quả của người dùng: 95,89%, Mineral 2,46%, kim loại nặng 0,41%, tạp chất hóa học 1,24% <span class=\"tag tag-0\">thấy trong game</span>, mất khoảng 48% mỗi vụ <span class=\"tag tag-1\">tự tính</span>. Máy Lọc Nước bỏ hai chất này sau cùng nên cần đủ 100 Quality. Cỡ bình không ảnh hưởng, chỉ tính phần trăm; wiki không ghi bình, máy hay cây tự sinh tạp chất, cũng không ghi cây uống có bỏ lại tạp chất trong bình không. Máy phân tích cây (Plant Analyzer) ghi \"Điểm tăng trưởng 100%\" lúc 0/12 công ở cây đã qua vụ đầu <span class=\"tag tag-0\">thấy trong game</span>, có lẽ là sức khỏe và đầy lại sau mỗi vụ <span class=\"tag tag-2\">đoán</span>. Nguồn không ghi tỉ lệ từng loại quả. Quả không hư thêm khi cất.</li></ul>"
   },
   {
    "title": "Trồng nấm và chỉnh gen",

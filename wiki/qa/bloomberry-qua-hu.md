@@ -27,7 +27,7 @@ Cây mất sức vì hai thứ:
 | 5 L | 7 | 5–9 |
 | 20 L | 27 | 17–37 |
 
-Mỗi viên 15 ml Mineral. AquaScan tính phần trăm trên cả bình `[game]`. Cây uống 100 ml mỗi đêm, nên bình 2 L đủ 20 đêm `[tự tính]`.
+Mỗi viên 15 ml Mineral. AquaScan tính phần trăm trên cả bình `[game]`. Cây uống 100 ml mỗi đêm, nên bình 2 L đủ 20 đêm `[tự tính]`, nhưng nên thay khi còn khoảng 1 L, xem [bài nước trồng cây](#/hoi/nuoc-trong-cay).
 
 **Ví dụ một bình làm hư quả** `[game]`: 4,99 L, sạch 95,89%.
 

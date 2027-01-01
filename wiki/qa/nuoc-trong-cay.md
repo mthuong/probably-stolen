@@ -2,8 +2,8 @@
 hoi: Làm nước trồng cây thế nào?
 nhom: Nước
 ngay: 2027-01-01
-hinh: hydroponic-system, hydroponic-nutrient-tablet, water-purifier, refinement-module, aquascan, nutrifruit-seed, bloomberry-seed, coffee-beans, dream-cap-spores, kotton-seed, fillerweed, hydroreed-seed
-sodo: nuoc-trong-cay
+hinh: hydroponic-system, hydroponic-nutrient-tablet, water-purifier, refinement-module, aquascan, nutrifruit-seed, bloomberry-seed, coffee-beans, dream-cap-spores, kotton-seed, fillerweed, hydroreed-seed, bottle-of-water-large, jug-of-water
+sodo: nuoc-trong-cay, thay-nuoc-cay
 src: w:plants, w:machines/hydroponic-system, w:manuals-and-guides/hydroponic-farming-manual, w:items/hydroponic-nutrient-tablet, w:plants/kotton
 ---
 **Lọc nước sạch trước, rồi thả 3 viên Hydroponic Nutrient Tablet cho mỗi 2 L.** Nước đó có khoảng 2,2% Mineral, hợp với cả 5 loại cây cần khoáng `[tự tính]`.
@@ -31,6 +31,17 @@ src: w:plants, w:machines/hydroponic-system, w:manuals-and-guides/hydroponic-far
 
 - **Fillerweed và Sậy Nước** dùng nước bẩn được và không cần thả khoáng.
 - **Chưa có máy lọc tốt:** sách trong game cho dùng Ghostwater hoặc Basewater. Cây vẫn lớn nhưng có thể mất sức khỏe, nên trồng Nutrifruit trước.
+- **Nutrifruit và BloomBerry** chỉ cần 2 viên mỗi 2 L (1,48%), để còn chỗ cho khoáng đậm lên khi nước cạn `[tự tính]`.
 - **Mua khoáng:** lọ 9 viên bán ở Supplier, Supply Runner, Retired Farmer.
 
-**Chưa rõ:** wiki không ghi tạp chất có đọng lại khi cây uống không, cũng không ghi cây có chết khi hết nước không. Đêm nào thiếu nước thì máy không chạy.
+**Khi nào thay nước:** nên dùng bình 2 L và thay khi còn khoảng 1 L, đừng đợi cạn. Nếu cây chỉ uống nước và để lại tạp chất `[đoán]`, nước còn một nửa thì mọi chất đậm gấp đôi, còn 1/10 thì gấp mười. Khoáng cũng đậm lên.
+
+| Cây uống 100 ml mỗi đêm | Tạp chất hóa học, bình 2 L | Bình 5 L |
+|---|---|---|
+| Mới đổ | 0,07% | 0,07% |
+| Đêm 10 | 0,13% | 0,08% |
+| Đêm 18 | 0,6% | 0,1% |
+
+Bảng là `[tự tính]` từ nước 99,91%, chia hóa chất và kim loại nặng theo tỉ lệ 3:1. Bình to bẩn chậm hơn nếu thay cùng lúc; bình 2 L lợi ở chỗ ít vốn và dễ thay. Đừng châm thêm nước vào bình cũ, vì tạp chất cộng dồn. Nước còn lại thì tưới Fillerweed hoặc lọc lại.
+
+**Chưa rõ:** wiki không ghi tạp chất có đọng lại khi cây uống không. Muốn biết thì ghi số ml kim loại nặng trên AquaScan, vài đêm sau đo lại: số ml giữ nguyên là có đọng. Wiki cũng không ghi cây có chết khi hết nước không. Đêm nào thiếu nước thì máy không chạy.
