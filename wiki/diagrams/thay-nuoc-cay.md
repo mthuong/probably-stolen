@@ -1,13 +1,13 @@
-# Bình 2 L là hợp lý, nhưng thay khi còn nửa bình
+# Nhãn bình thành nước rỉ sét là thay nước
 
-## xanh: Nên: thay khi còn khoảng 1 L
+## xanh: Nên: thay khi bình thành nước rỉ sét, dưới 96%
 - bottle-of-water-large | 2 L, 99,91% | Nước sạch
 +
 - hydroponic-nutrient-tablet | 2 viên; cà phê, Dream Cap, Kotton 3 viên
 ->
-- hydroponic-system | khoảng 10 đêm
+- hydroponic-system | 2 viên: 14 đêm, 3 viên: 10 đêm
 ->
-- bottle-of-water-large | hóa chất mới 0,13% | Còn 1 L thì thay
+- bottle-of-water-large | còn khoảng 0,6–1 L | Nước rỉ sét thì thay
 > Giả định cây chỉ uống nước và để lại tạp chất `[đoán]`. Số phần trăm là `[tự tính]`. Kotton uống 250 ml nên chỉ được khoảng 4 đêm.
 
 ## đỏ: Đừng: dùng tới cạn

@@ -34,7 +34,17 @@ src: w:plants, w:machines/hydroponic-system, w:manuals-and-guides/hydroponic-far
 - **Nutrifruit và BloomBerry** chỉ cần 2 viên mỗi 2 L (1,48%), để còn chỗ cho khoáng đậm lên khi nước cạn `[tự tính]`.
 - **Mua khoáng:** lọ 9 viên bán ở Supplier, Supply Runner, Retired Farmer.
 
-**Khi nào thay nước:** nên dùng bình 2 L và thay khi còn khoảng 1 L, đừng đợi cạn. Nếu cây chỉ uống nước và để lại tạp chất `[đoán]`, nước còn một nửa thì mọi chất đậm gấp đôi, còn 1/10 thì gấp mười. Khoáng cũng đậm lên.
+**Khi nào thay nước:** thấy nhãn bình đổi thành **nước rỉ sét (Rustwater, dưới 96%)** thì thay, đừng đợi cạn. Với nước lọc 99,91% và bình 2 L, nhãn đổi lúc `[tự tính]`:
+
+| Thả khoáng | Cây | Đổi nhãn | Còn lại |
+|---|---|---|---|
+| 2 viên | Nutrifruit, BloomBerry | đêm 14 | khoảng 0,6 L |
+| 3 viên | Cà phê, Dream Cap | đêm 10 | khoảng 1 L |
+| 3 viên | Kotton | đêm 4 | khoảng 1 L |
+
+Nhãn tính cả khoáng. Vừa thả 6 viên vào 2 L là thành nước rỉ sét ngay dù nước không bẩn `[tự tính]`, đó là thừa khoáng. Ngược lại, nước chưa lọc kỹ có thể đã hại cây trước khi đổi nhãn, nên đo bằng AquaScan. Fillerweed và Sậy Nước thì không cần thay.
+
+**Vì sao nước xấu dần:** Nếu cây chỉ uống nước và để lại tạp chất `[đoán]`, nước còn một nửa thì mọi chất đậm gấp đôi, còn 1/10 thì gấp mười. Khoáng cũng đậm lên.
 
 | Cây uống 100 ml mỗi đêm | Tạp chất hóa học, bình 2 L | Bình 5 L |
 |---|---|---|
