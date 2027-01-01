@@ -1014,6 +1014,75 @@ window.WIKI = {
    "html": "<p><strong>Không mất.</strong> Đây là hòm cố định 8×8, nằm lại bãi phế liệu cùng đồ bên trong.</p>\n<ul><li>Loan Shark không tịch thu được, An ninh kiểm tra không thấy.</li><li>Mỗi lần chơi chỉ tìm được một lần, xác suất 0,5%.</li><li>Hòm bị kẹt, cần <strong>4 Sắt Vụn</strong> để sửa. Lần đầu mở được Energy Cell, Module Programmer, Peat và 1 Sealed Water Ration (Small).</li></ul>\n<p><strong>Trước khi bấm Quay về:</strong> mọi món khác nằm trên đất sẽ <strong>mất hết</strong>. Chỉ đồ trong ba lô và 2 túi áo được mang về.</p>\n<p><strong>Chưa rõ:</strong> hòm còn đang kẹt có được giữ lại không. Đủ 4 Sắt Vụn thì sửa luôn cho chắc. Chưa có hình Hidden Stash.</p>"
   },
   {
+   "id": "hieu-nang-may-nao",
+   "q": "Hiệu năng (Performance) hợp với máy nào?",
+   "group": "Máy và module",
+   "date": "2027-01-02",
+   "icons": [
+    "performance-module",
+    "overclock-module",
+    "moisture-farm",
+    "evaporator",
+    "recycler",
+    "deconstructor",
+    "3d-printer",
+    "cryptographic-desequencer",
+    "hydroponic-system",
+    "dna-manipulator",
+    "water-purifier",
+    "mirage-projector",
+    "furnace",
+    "agewell"
+   ],
+   "dia": [
+    "hieu-nang-may-nao"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/modules",
+     "label": "wikily.gg: modules"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines",
+     "label": "wikily.gg: machines"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/moisture-farm",
+     "label": "wikily.gg: moisture farm"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/evaporator",
+     "label": "wikily.gg: evaporator"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/recycler",
+     "label": "wikily.gg: recycler"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/deconstructor",
+     "label": "wikily.gg: deconstructor"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/3d-printer",
+     "label": "wikily.gg: 3d printer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/cryptographic-desequencer",
+     "label": "wikily.gg: cryptographic desequencer"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/furnace",
+     "label": "wikily.gg: furnace"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/agewell",
+     "label": "wikily.gg: agewell"
+    }
+   ],
+   "html": "<p><strong>Hợp nhất là máy làm theo số lượng mỗi đêm:</strong> Moisture Farm, Evaporator, Recycler, Deconstructor. Thêm bao nhiêu Hiệu năng thì ra thêm bấy nhiêu.</p>\n<div class=\"table\"><table><thead><tr><th>Máy</th><th>Không module</th><th>+100%</th><th>+310% <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>Moisture Farm</td><td>850 ml</td><td>1.700 ml</td><td>3.485 ml</td></tr><tr><td>Evaporator</td><td>300 ml</td><td>600 ml</td><td>1.230 ml</td></tr><tr><td>Recycler</td><td>4 món</td><td>8</td><td>16</td></tr><tr><td>Deconstructor</td><td>16 linh kiện</td><td>32</td><td>65</td></tr><tr><td>3D Printer, món 120 công</td><td>5 đêm</td><td>3 đêm <span class=\"tag tag-1\">tự tính</span></td><td>2 đêm</td></tr><tr><td>Cryptographic Desequencer, 150 công</td><td>5 đêm</td><td>3 đêm <span class=\"tag tag-1\">tự tính</span></td><td>2 đêm</td></tr></tbody></table></div>\n<ul><li><strong>3D Printer và Desequencer:</strong> số đêm = công cần ÷ tốc độ, làm tròn lên. Máy in chỉ ra tối đa 1 món mỗi đêm, nên món 1 đêm thì tăng tốc vô ích.</li><li><strong>Chỉ được một phần:</strong> Hydroponic System và DNA Manipulator tính một nửa, Mirage Projector một phần tư. Water Purifier lợi nhất khi nước đã từ 98%.</li><li><strong>Đừng gắn để tăng tốc:</strong> Furnace luôn nấu 1 mẻ mỗi đêm. AgeWell chỉ được giảm điện.</li><li><strong>Performance Module</strong> không tốn thêm điện. <strong>Overclock Module</strong> nhanh hơn nhưng điện +44%.</li></ul>"
+  },
+  {
    "id": "hop-do-nghe",
    "q": "Hộp đồ nghề có 9 ô, nên để những món nào?",
    "group": "Kho và trao đổi",
@@ -5823,6 +5892,107 @@ window.WIKI = {
     }
    ]
   },
+  "hieu-nang-may-nao": {
+   "title": "Hiệu năng hợp máy làm theo số lượng mỗi đêm",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Đáng nhất: tăng bao nhiêu ra thêm bấy nhiêu",
+     "nodes": [
+      {
+       "id": "moisture-farm",
+       "sub": "+310%: 3.485 ml",
+       "label": ""
+      },
+      {
+       "id": "evaporator",
+       "sub": "+310%: 1.230 ml",
+       "label": ""
+      },
+      {
+       "id": "recycler",
+       "sub": "+310%: 16 món",
+       "label": ""
+      },
+      {
+       "id": "deconstructor",
+       "sub": "+310%: 65 linh kiện",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Đáng khi việc dài từ 2 đêm",
+     "nodes": [
+      {
+       "id": "3d-printer",
+       "sub": "120 công: 5 đêm còn 2",
+       "label": ""
+      },
+      {
+       "id": "cryptographic-desequencer",
+       "sub": "150 công: 5 đêm còn 2",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Số đêm làm tròn lên, tính với +310% <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "vàng",
+     "step": false,
+     "name": "Chỉ được một phần",
+     "nodes": [
+      {
+       "id": "hydroponic-system",
+       "sub": "tính một nửa",
+       "label": ""
+      },
+      {
+       "id": "dna-manipulator",
+       "sub": "tính một nửa",
+       "label": ""
+      },
+      {
+       "id": "water-purifier",
+       "sub": "hợp nước từ 98%",
+       "label": ""
+      },
+      {
+       "id": "mirage-projector",
+       "sub": "tính một phần tư",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng gắn để tăng tốc",
+     "nodes": [
+      {
+       "id": "furnace",
+       "sub": "không có tác dụng",
+       "label": ""
+      },
+      {
+       "id": "agewell",
+       "sub": "chỉ giảm điện",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    }
+   ]
+  },
   "huyet-thanh-eternal": {
    "title": "Mua được, nhưng giấu 6 đêm rồi mới bán",
    "lanes": [
@@ -10190,7 +10360,7 @@ window.WIKI = {
   },
   {
    "title": "Quy tắc chung của máy",
-   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Sạc pin:</strong> PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được <span class=\"tag tag-0\">thấy trong game</span>. Mỗi PowerBloc có 8 chỗ kề nên tối đa 16 kJ. Khoang đặt máy 6×8 (300 cr), Khoang đặt máy (Mở rộng) 11×14 (1.200 cr) <span class=\"tag tag-0\">thấy trong game</span>. 4 PowerBloc trong 6×8: 16 pin, 48 kJ, tối đa là 6 PowerBloc và 12 pin, 54 kJ; trong 11×14: 24 pin, 64 kJ; 6 Recharger trong 6×8: 24 pin, 72 kJ <span class=\"tag tag-1\">tự tính</span>. Lươn điện trong bể sạc bể và mọi pin, máy cạnh bể: 1/2/3 kJ mỗi con (non/choai/trưởng thành và già), mất điện vẫn sạc, đói thì không; 2 con trưởng thành là 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Không chia ra, giống PowerBloc: sau một đêm cả 4 pin rời cạnh bể đều tăng đúng 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Bể 4×3 có 14 chỗ kề nên tối đa 84 kJ cho pin quanh bể, bằng hơn 5 PowerBloc <span class=\"tag tag-1\">tự tính</span>. PowerBloc sạc trước khi máy chạy. Chưa rõ chạm chéo góc có tính không.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Máy Bay Hơi = Evaporator</strong> (wikily): chất lỏng để ở ô Bình chứa <span class=\"tag tag-0\">thấy trong game</span> tên ô, mỗi đêm bay tối đa 300 ml nước, cồn, Lipobond theo tỷ lệ, tốn 6 kJ; chất khác ở lại. Ô Phần ngưng tụ <span class=\"tag tag-0\">thấy trong game</span> tên ô chỉ hứng hơi khi có module Quality, hứng đúng % Quality; không có thì hơi mất hẳn. Lưới module 4×4, vừa 4 Refinement = 100% <span class=\"tag tag-1\">tự tính</span>. Solvent Recovery chỉ hứng cồn. Wiki không ghi độ sạch của phần hứng.</li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
+   "html": "<ul><li>Máy chạy <strong>qua đêm</strong>. Trong ngày khay ra trống là bình thường.</li><li>Máy nạp đạn chỉ lấy đồ người chơi sở hữu. Món ghi \"(Chưa sở hữu)\" bị bỏ qua.</li><li><strong>Current Converter</strong> gắn vào ô pin và lấy điện lưới, 1,5 cr/kJ. Cần trả dịch vụ điện \"Current Converter\" mỗi đêm, bộ đang bật, và đêm đó không mất điện. Máy vẫn hiện \"Sẵn sàng\" dù chưa trả điện.</li><li><strong>Sạc pin:</strong> PowerBloc (2×2, 200 cr) cho mỗi pin và máy kề 2 kJ mỗi đêm, không chia, nhiều cục cộng dồn. Recharger (4×2, 150 cr) cho mỗi pin bên trong 3 kJ, chứa 4 pin. Cả hai cần trả tiền điện, gấp đôi khi có Commercial Grade Power Supply Unit. Pin cỡ 1×2, xoay được <span class=\"tag tag-0\">thấy trong game</span>. Mỗi PowerBloc có 8 chỗ kề nên tối đa 16 kJ. Khoang đặt máy 6×8 (300 cr), Khoang đặt máy (Mở rộng) 11×14 (1.200 cr) <span class=\"tag tag-0\">thấy trong game</span>. 4 PowerBloc trong 6×8: 16 pin, 48 kJ, tối đa là 6 PowerBloc và 12 pin, 54 kJ; trong 11×14: 24 pin, 64 kJ; 6 Recharger trong 6×8: 24 pin, 72 kJ <span class=\"tag tag-1\">tự tính</span>. Lươn điện trong bể sạc bể và mọi pin, máy cạnh bể: 1/2/3 kJ mỗi con (non/choai/trưởng thành và già), mất điện vẫn sạc, đói thì không; 2 con trưởng thành là 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Không chia ra, giống PowerBloc: sau một đêm cả 4 pin rời cạnh bể đều tăng đúng 6 kJ <span class=\"tag tag-0\">thấy trong game</span>. Bể 4×3 có 14 chỗ kề nên tối đa 84 kJ cho pin quanh bể, bằng hơn 5 PowerBloc <span class=\"tag tag-1\">tự tính</span>. PowerBloc sạc trước khi máy chạy. Chưa rõ chạm chéo góc có tính không.</li><li><strong>Module chuẩn 2×2 ô</strong> <span class=\"tag tag-0\">thấy trong game</span>. Lưới module máy chuẩn là 7×5: ban đầu 26 ô, sau 1 Module Bay Expansion Kit là 31 ô, sau 2 kit là 35 ô. Xếp được tối đa 4 module Refinement lúc đầu, 6 sau 1 kit <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Refinement Module:</strong> +25 Quality, 100 cr, chậm 8%, tốn điện thêm 15%.</li><li><strong>Module Programmer</strong> (500 cr, 3×3): đổi trait của module ngẫu nhiên, không chọn được. Mỗi lần tốn 1 charge; mỗi đêm nạp 1 charge tốn 24 kJ, giữ tối đa 6. Nên dùng để bỏ trait Inferior (×0.8) hoặc điền slot NONE. Trait tốt: Premium (×1.2).</li><li><strong>Hiệu năng theo máy:</strong> đủ 100% ở Moisture Farm (850 ml), Evaporator (300 ml), Recycler (4 món), Deconstructor (16 linh kiện), 3D Printer (24 công mỗi đêm, tối đa 1 món mỗi đêm), Desequencer (33 công mỗi đêm). Một nửa ở Hydroponic System và DNA Manipulator, một phần tư ở Mirage Projector. Alarm System: tỉ lệ chặn trộm 51% + Hiệu năng. Furnace không có tác dụng, AgeWell chỉ giảm điện.</li><li><strong>Hình dạng module ngẫu nhiên</strong> (gamewikistation, trích từ file game): Performance, Efficiency, Quality có vuông, L, T (4 ô, chỉ số ×1) và góc (3 ô, ×0,75); Overclock, Eco, Refinement có vuông (4 ô, ×1), chữ P và chữ U (5 ô, ×1,25). Không có 6 ô. Hệ số nhân cả phần âm, bỏ phần thập phân. Learning Algorithm tối đa = 2 × gốc sau khi nhân hệ số: Performance và Efficiency 24/32, Quality 12/16, Overclock 72/90, Eco 64/80, Refinement 50/62 <span class=\"tag tag-1\">tự tính</span>; phần âm có đủ ngay từ đầu.</li><li><strong>9 trait của module</strong> (đổi thì chia đều các trait hợp lệ, tối đa 2 mỗi module): Premium ×1,2; Inferior ×0,8; Receiver +10% mỗi Node kề; Top Mount / Side Mount +20% khi chạm mép trên / trái; Overcharged ×2, 10% hỏng mỗi lần; Degrading ×2, trừ 1 mỗi lần; Learning Algorithm từ 0 +1 mỗi lần tới ×2; Negative Feedback ×1,25, nhận 25% chỉ số âm kề bên. Node chỉ có Support Node.<ul><li>Xếp hạng <span class=\"tag tag-1\">tự tính</span>: đỏ và xanh Premium + Mount; vàng Premium + Negative Feedback, hoặc Learning Algorithm + Mount về lâu dài. Tránh Overcharged, Inferior.</li></ul></li><li><strong>Máy Bay Hơi = Evaporator</strong> (wikily): chất lỏng để ở ô Bình chứa <span class=\"tag tag-0\">thấy trong game</span> tên ô, mỗi đêm bay tối đa 300 ml nước, cồn, Lipobond theo tỷ lệ, tốn 6 kJ; chất khác ở lại. Ô Phần ngưng tụ <span class=\"tag tag-0\">thấy trong game</span> tên ô chỉ hứng hơi khi có module Quality, hứng đúng % Quality; không có thì hơi mất hẳn. Lưới module 4×4, vừa 4 Refinement = 100% <span class=\"tag tag-1\">tự tính</span>. Solvent Recovery chỉ hứng cồn. Wiki không ghi độ sạch của phần hứng.</li><li><strong>Phễu:</strong> 300 cr/cái (trang món wikily ghi 100), 2×2, Dr. Jackson bán từ ngày 21, không tốn điện. Intake hút đồ theo bộ lọc rồi gửi sang Outlet. Đặt chạy sớm thì chuyển trước khi máy làm, không thì chuyển sau.</li></ul>"
   },
   {
    "title": "Nước",
