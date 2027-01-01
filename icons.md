@@ -4,7 +4,7 @@ Hình nằm trong `icons/items/` (vật phẩm, máy, module) và `icons/npc/` (
 
 Tải hình mới thì lưu vào đúng thư mục, đặt tên theo cách này và thêm một dòng vào bảng.
 
-Hiện có 267 hình vật phẩm và 144 chân dung.
+Hiện có 268 hình vật phẩm và 144 chân dung.
 
 ## Còn thiếu
 
@@ -174,6 +174,7 @@ Hiện có 267 hình vật phẩm và 144 chân dung.
 | kitchen-knife | Kitchen Knife |  |
 | kotton-auto-loom-hydroponic-module | Kotton Auto Loom Hydroponic Module |  |
 | kotton-fabric | Kotton Fabric | Vải Sợi Kotton |
+| kotton-seed | Kotton Seed | Hạt Kotton |
 | labeler | Labeler | Máy dán nhãn |
 | lancewell-revolver | Lancewell Revolver |  |
 | large-nutrifruit | Large Nutrifruit |  |

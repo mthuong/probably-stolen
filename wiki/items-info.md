@@ -162,6 +162,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | kitchen-knife | Dụng cụ | - | 45 | 5x1 | Dao bếp | Scavenger, Eleanor | không |
 | kotton-auto-loom-hydroponic-module | Module và nâng cấp máy | Kotton Auto Loom | 200 | 1x4 | Kotton ra vải thay vì sợi. Máy chậm 50%, điện gấp đôi | Retired Farmer, Dr. Jackson | không |
 | kotton-fabric | Hóa chất và thuốc | Vải Sợi Kotton | 65 | 3x1 | Vải lọc thô, gắn vào Water Pitcher để giữ bã, Plant Matter và cặn không tan. Không lọc được nước uống | Shady Farmer, Retired Chemist, Supplier, Supply Runner, Eleanor, Scavenger | không |
+| kotton-seed | Trồng trọt và chăn nuôi | Hạt Kotton | 20 | 1x1 | Trồng trong Máy Thủy Canh 6 đêm ra sợi Kotton, gắn Kotton Auto Loom thì ra vải | Retired Farmer, Supplier, Supply Runner, Scavenger | không |
 | labeler | Dụng cụ | Máy dán nhãn | 50 | 2x3 | Sửa nhãn món dán được, cất trong Hồ sơ được | Dr. Jackson | không |
 | lancewell-revolver | Súng | - | 240 | 4x3 | Súng .45 AFP, sát thương 36, chính xác 52, tin cậy 50, không gắn mod | Lower Level Gunsmith, Mercenary | có |
 | large-nutrifruit | Trồng trọt và chăn nuôi | Nutrifruit lớn | 18 | - | 600 kcal. Quả Nutrifruit cỡ lớn, đoán xay ra khoảng 72 ml tinh bột và đường | - | không |

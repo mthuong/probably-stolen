@@ -467,6 +467,11 @@ src: -
 - **Dùng để:** trứng chưa thụ tinh cầm máu và giảm vết thương 3 bậc.
 - **Lưu ý:** trang nơi mua cá ghi trứng bán ra đã thụ tinh, nên xem tooltip trước khi mua để băng bó.
 
+## kotton-seed
+- **Cách lấy:** Retired Farmer mang 3 hạt mỗi lần ghé. Service Department Supply Crate có thể ra tới 3 hạt. Thu hoạch trả lại 2 hạt nếu cây còn trên 80% sức khỏe, từ 50% trở xuống chỉ 1 hạt.
+- **Dùng để:** trồng lấy sợi, 6 đêm mỗi vụ.
+- **Lưu ý:** cây sợ nước bẩn nhất, cần 2–5% Mineral và uống 250 ml mỗi đêm.
+
 ## hydroponic-nutrient-tablet
 - **Cách lấy:** mua Hydroponic Nutrient Tablet Bottle, mỗi lọ có 9 viên. Service Department Supply Crate có thể ra tới 3 viên.
 - **Dùng để:** hòa vào bình nước, thêm 15 ml Mineral cho cây thủy canh. Cũng là nguồn Mineral để làm Saltpeter.

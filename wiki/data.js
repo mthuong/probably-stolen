@@ -1934,6 +1934,53 @@ window.WIKI = {
    "html": "<p><strong>Cho bình nước vào Máy Lọc Nước có gắn 4 Refinement Module</strong> (tổng 100 Quality). Nước lên 99,91%, bán 80 cr mỗi lít.</p>\n<ol><li>Lấy nước thô, bẩn cỡ nào cũng được: vòi nước, Moisture Farm hoặc Sealed Water Ration.</li><li>Cho bình nước và một Energy Cell đã sạc vào máy. Mỗi đêm lọc tốn 4 kJ, gắn 4 Refinement thì khoảng 6,4 kJ <span class=\"tag tag-1\">tự tính</span>.</li><li>Máy lọc ngay trong bình và tự dừng khi đạt giới hạn.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Quality</th><th>Độ sạch tối đa</th><th>Hạng</th></tr></thead><tbody><tr><td>Không module</td><td>99,01%</td><td>High-Quality, 60 cr/L</td></tr><tr><td>50</td><td>99,65%</td><td>High-Quality</td></tr><tr><td>100</td><td>99,91%</td><td>Pure, 80 cr/L</td></tr><tr><td>200</td><td>100%</td><td>Pure</td></tr></tbody></table></div>\n<p><strong>Cách khác để đủ 100 Quality:</strong> 1 Neural Core (Capped) và 2 Refinement, hoặc 1 Neural Core (Uncapped), giá 1.500 cr, là hàng cấm nặng.</p>\n<p><strong>Mua ở đâu:</strong> Retired Water Merchant luôn mang Máy Lọc Nước. Dr. Jackson bán khi bạn có nâng cấp Water Trading, và tặng một Energy Cell mỗi lần ghé.</p>"
   },
   {
+   "id": "nuoc-trong-cay",
+   "q": "Làm nước trồng cây thế nào?",
+   "group": "Nước",
+   "date": "2027-01-01",
+   "icons": [
+    "hydroponic-system",
+    "hydroponic-nutrient-tablet",
+    "water-purifier",
+    "refinement-module",
+    "aquascan",
+    "nutrifruit-seed",
+    "bloomberry-seed",
+    "coffee-beans",
+    "dream-cap-spores",
+    "kotton-seed",
+    "fillerweed",
+    "hydroreed-seed"
+   ],
+   "dia": [
+    "nuoc-trong-cay"
+   ],
+   "diaNote": "",
+   "src": [
+    {
+     "url": "https://wikily.gg/probably-stolen/plants",
+     "label": "wikily.gg: plants"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/machines/hydroponic-system",
+     "label": "wikily.gg: hydroponic system"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/manuals-and-guides/hydroponic-farming-manual",
+     "label": "wikily.gg: hydroponic farming manual"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/hydroponic-nutrient-tablet",
+     "label": "wikily.gg: hydroponic nutrient tablet"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/plants/kotton",
+     "label": "wikily.gg: kotton"
+    }
+   ],
+   "html": "<p><strong>Lọc nước sạch trước, rồi thả 3 viên Hydroponic Nutrient Tablet cho mỗi 2 L.</strong> Nước đó có khoảng 2,2% Mineral, hợp với cả 5 loại cây cần khoáng <span class=\"tag tag-1\">tự tính</span>.</p>\n<ol><li>Lọc bằng Water Purifier gắn 4 Refinement Module, tới khi mỗi tạp chất còn 0,1% trở xuống.</li><li>Lấy bình ra rồi mới thả viên khoáng. Thả trước thì máy lọc mất khoáng.</li><li>Đo bằng AquaScan, thấy Mineral khoảng 2–2,5% là được. Độ sạch tụt còn khoảng 97,7% là bình thường.</li><li>Cho bình vào Hydroponic System cùng pin và hạt.</li></ol>\n<div class=\"table\"><table><thead><tr><th>Bình</th><th>Số viên <span class=\"tag tag-1\">tự tính</span></th></tr></thead><tbody><tr><td>2 L</td><td>3</td></tr><tr><td>5 L</td><td>8</td></tr><tr><td>20 L</td><td>30</td></tr></tbody></table></div>\n<div class=\"table\"><table><thead><tr><th>Cây</th><th>Mineral</th><th>Uống mỗi đêm</th><th>Nước bẩn</th></tr></thead><tbody><tr><td>Nutrifruit</td><td>0,5–2,5%</td><td>100 ml</td><td>chịu khá</td></tr><tr><td>BloomBerry</td><td>1,25–2,75%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Cà phê</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Dream Cap</td><td>1,75–3,25%</td><td>100 ml</td><td>hơi nhạy</td></tr><tr><td>Kotton</td><td>2–5%</td><td>250 ml</td><td>nhạy nhất</td></tr><tr><td>Fillerweed</td><td>0–2%</td><td>451 ml</td><td>không sao</td></tr><tr><td>Sậy Nước</td><td>0–2%</td><td>20 ml</td><td>không sao</td></tr></tbody></table></div>\n<ul><li><strong>Fillerweed và Sậy Nước</strong> dùng nước bẩn được và không cần thả khoáng.</li><li><strong>Chưa có máy lọc tốt:</strong> sách trong game cho dùng Ghostwater hoặc Basewater. Cây vẫn lớn nhưng có thể mất sức khỏe, nên trồng Nutrifruit trước.</li><li><strong>Mua khoáng:</strong> lọ 9 viên bán ở Supplier, Supply Runner, Retired Farmer.</li></ul>\n<p><strong>Chưa rõ:</strong> wiki không ghi tạp chất có đọng lại khi cây uống không, cũng không ghi cây có chết khi hết nước không. Đêm nào thiếu nước thì máy không chạy.</p>"
+  },
+  {
    "id": "nuoi-luon",
    "q": "Nuôi Lươn thì cho thịt thẳng vào bể hay phải trộn? Peat có được không?",
    "group": "Trồng trọt và gen",
@@ -7411,6 +7458,127 @@ window.WIKI = {
     }
    ]
   },
+  "nuoc-trong-cay": {
+   "title": "Nước trồng cây: lọc sạch rồi thả 3 viên khoáng mỗi 2 L",
+   "lanes": [
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Cây cần khoáng",
+     "nodes": [
+      {
+       "id": "bottle-of-water-large",
+       "sub": "2 L",
+       "label": "Nước bất kỳ"
+      },
+      "->",
+      {
+       "id": "water-purifier",
+       "sub": "lọc sạch trước",
+       "label": ""
+      },
+      "+",
+      {
+       "id": "refinement-module",
+       "sub": "4 cái",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-nutrient-tablet",
+       "sub": "3 viên, thả sau khi lọc",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "aquascan",
+       "sub": "Mineral khoảng 2,2%",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "hydroponic-system",
+       "sub": "",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Bình 5 L thả 8 viên, 20 L thả 30 viên <span class=\"tag tag-1\">tự tính</span>.</p>"
+    },
+    {
+     "color": "xanh",
+     "step": false,
+     "name": "Dùng được cho 5 loại này",
+     "nodes": [
+      {
+       "id": "nutrifruit-seed",
+       "sub": "0,5–2,5%",
+       "label": ""
+      },
+      {
+       "id": "bloomberry-seed",
+       "sub": "1,25–2,75%",
+       "label": ""
+      },
+      {
+       "id": "coffee-beans",
+       "sub": "1,75–3,25%",
+       "label": ""
+      },
+      {
+       "id": "dream-cap-spores",
+       "sub": "1,75–3,25%",
+       "label": ""
+      },
+      {
+       "id": "kotton-seed",
+       "sub": "2–5%, sợ bẩn nhất",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "lam",
+     "step": false,
+     "name": "Nước bẩn cũng được, không cần khoáng",
+     "nodes": [
+      {
+       "id": "fillerweed",
+       "sub": "uống 451 ml mỗi đêm",
+       "label": ""
+      },
+      {
+       "id": "hydroreed-seed",
+       "sub": "tự lọc nước",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng làm",
+     "nodes": [
+      {
+       "id": "hydroponic-nutrient-tablet",
+       "sub": "thả rồi mới lọc là mất khoáng",
+       "label": ""
+      },
+      {
+       "id": "water-tank",
+       "sub": "không khoáng, mỗi công mất 1% sức khỏe",
+       "label": "Nước tinh khiết"
+      }
+     ],
+     "grid": [],
+     "say": ""
+    }
+   ]
+  },
   "nuoi-luon": {
    "title": "Nuôi Lươn: thả thịt sống thẳng vào bể",
    "lanes": [
@@ -9761,7 +9929,7 @@ window.WIKI = {
   },
   {
    "title": "Rượu",
-   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine</strong> (Rượu Vang Quả Mọng Nở <span class=\"tag tag-0\">thấy trong game</span>)<strong>:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%, Reserve +50%, Production Wine +25%, Homebrew ±0 (cả bốn mức và +3 cr mỗi đêm khớp tooltip <span class=\"tag tag-0\">thấy trong game</span>). Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Mỗi hạng rượu có hình chai riêng</strong> <span class=\"tag tag-0\">thấy trong game</span>, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt <span class=\"tag tag-0\">thấy trong game</span>, xem ở dòng Nhãn dán: Master Vintage = Rượu vang Kiệt tác Đỉnh cao, Reserve = Rượu vang Thượng hạng, Production Wine = Rượu vang Đóng chai Tiêu chuẩn, Homebrew = Rượu vang Tự nấu ở nhà. Còn tự dịch <span class=\"tag tag-2\">đoán</span>: Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li><li><strong>Quả BloomBerry hư là do sức khỏe cây:</strong> chất lượng quả quay theo sức khỏe, số quả không giảm. Cây bắt đầu 100%, mỗi công mất 1% nếu Mineral dưới 1,25%, 0,5% nếu trên 2,75%, cộng phần của từng tạp chất (tới 0,1% là 0; 0,31–0,4% là 0,6; 1–2% là 3,2; trên 2% là 6,4) nhân độ nhạy. Vụ sau 12 công <span class=\"tag tag-0\">thấy trong game</span>. Nước Pure không có khoáng nên phải thêm Hydroponic Nutrient Tablet: 2 L 3 viên, 5 L 7 viên, 20 L 27 viên <span class=\"tag tag-1\">tự tính</span>. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Bình làm hư quả của người dùng: 95,89%, Mineral 2,46%, kim loại nặng 0,41%, tạp chất hóa học 1,24% <span class=\"tag tag-0\">thấy trong game</span>, mất khoảng 48% mỗi vụ <span class=\"tag tag-1\">tự tính</span>. Máy Lọc Nước bỏ hai chất này sau cùng nên cần đủ 100 Quality. Cỡ bình không ảnh hưởng, chỉ tính phần trăm; wiki không ghi bình, máy hay cây tự sinh tạp chất, cũng không ghi cây uống có bỏ lại tạp chất trong bình không. Máy phân tích cây (Plant Analyzer) ghi \"Điểm tăng trưởng 100%\" lúc 0/12 công ở cây đã qua vụ đầu <span class=\"tag tag-0\">thấy trong game</span>, có lẽ là sức khỏe và đầy lại sau mỗi vụ <span class=\"tag tag-2\">đoán</span>. Nguồn không ghi tỉ lệ từng loại quả. Quả không hư thêm khi cất.</li></ul>"
+   "html": "<ul><li><strong>Wine Bottle</strong> là bình ủ luôn, không cần máy ủ. Mua khoảng 12 cr, hoặc in bằng chip x3 Wine Bottle (60 cr): 1 Glass Cullet ra 3 chai.</li><li><strong>Glass Cullet:</strong> mua của Scavenger 15 cr. Tái chế Junk chỉ ra khoảng 8%.</li><li><strong>BloomBerry Wine</strong> (Rượu Vang Quả Mọng Nở <span class=\"tag tag-0\">thấy trong game</span>)<strong>:</strong> 1 BloomBerry + 750 ml nước. Gốc 100 cr, +3 cr mỗi đêm ủ, rồi nhân theo hạng; Master Vintage +75%, Reserve +50%, Production Wine +25%, Homebrew ±0 (cả bốn mức và +3 cr mỗi đêm khớp tooltip <span class=\"tag tag-0\">thấy trong game</span>). Ủ 10 đêm hạng cao nhất khoảng 227 cr <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Thời gian ủ:</strong> không men 4 đêm, Yeast 2, Super Yeast 1, Yeast Bioreactor 2 (dùng mãi).</li><li><strong>Lên Master Vintage (6 điểm):</strong> Normal + Small + men + nước từ 99%. Không men thì 2 Normal, hoặc 1 Normal + 2 Small, với nước từ 99%. Hạng chốt lúc bắt đầu ủ. Nước 98,85% được 0 điểm, nước cống trừ 3.</li><li><strong>Điểm quả BloomBerry:</strong> Normal +2, Small +1 theo người chơi chốt ngày 2026-12-26; Underripe và Overripe 0, Moldy −1. Nguồn mâu thuẫn: recreationalsuffering.com (bản 102-Rev2) ghi Small +2, Normal +1, và sách trong game ghi quả ngon nhất thường nhỏ hơn quả thường. Đổi điểm thì sửa <code>BERRIES</code> trong <code>wiki/wine.js</code>.</li><li><strong>Chai rượu có 6 cột:</strong> quả chiếm 2, gói men 1, Yeast Bioreactor 2, nên có men thì tối đa 2 quả. Yeast Bioreactor ủ lần lượt từng chai.</li><li><strong>Mỗi hạng rượu có hình chai riêng</strong> <span class=\"tag tag-0\">thấy trong game</span>, GloomBerry cũng vậy. wikily và gamewith dùng chung hình Wine Bottle; hình đúng lấy từ recreationalsuffering.com. Tên Việt <span class=\"tag tag-0\">thấy trong game</span>, xem ở dòng Nhãn dán: Master Vintage = Rượu vang Kiệt tác Đỉnh cao, Reserve = Rượu vang Thượng hạng, Production Wine = Rượu vang Đóng chai Tiêu chuẩn, Homebrew = Rượu vang Tự nấu ở nhà. Còn tự dịch <span class=\"tag tag-2\">đoán</span>: Bucket Brew = Rượu ủ xô, Undrinkable = Không uống nổi.</li><li><strong>Men Nhân tạo</strong> chỉ làm được rượu GloomBerry: giá cố định 44 cr, ủ lâu không tăng giá, là hàng cấm.</li><li>BloomBerry chỉ có ba công dụng: ủ rượu, bán (14 cr), tự ăn. Hạt 40 cr, ra 6 quả sau 3 đêm, sau đó cứ 2 đêm ra quả.</li><li><strong>Nước trồng cây:</strong> lọc sạch trước, thả khoáng sau. 3 viên Hydroponic Nutrient Tablet mỗi 2 L (khoảng 2,2% Mineral) hợp cả 5 cây cần khoáng; 5 L 8 viên, 20 L 30 viên <span class=\"tag tag-1\">tự tính</span>. Khoảng Mineral và nước mỗi đêm: Nutrifruit 0,5–2,5%, 100 ml; BloomBerry 1,25–2,75%, 100 ml; cà phê và Dream Cap 1,75–3,25%, 100 ml; Kotton 2–5%, 250 ml; Fillerweed 0–2%, 451 ml; Sậy Nước 0–2%, 20 ml. Fillerweed và Sậy Nước miễn nhiễm tạp chất, Nutrifruit chịu tốt (−30%), Kotton sợ nhất (+50%). Đêm thiếu nước hoặc điện thì máy không làm gì; wiki không ghi cây có chết không.</li><li><strong>Quả BloomBerry hư là do sức khỏe cây:</strong> chất lượng quả quay theo sức khỏe, số quả không giảm. Cây bắt đầu 100%, mỗi công mất 1% nếu Mineral dưới 1,25%, 0,5% nếu trên 2,75%, cộng phần của từng tạp chất (tới 0,1% là 0; 0,31–0,4% là 0,6; 1–2% là 3,2; trên 2% là 6,4) nhân độ nhạy. Vụ sau 12 công <span class=\"tag tag-0\">thấy trong game</span>. Nước Pure không có khoáng nên phải thêm Hydroponic Nutrient Tablet: 2 L 3 viên, 5 L 7 viên, 20 L 27 viên <span class=\"tag tag-1\">tự tính</span>. AquaScan tính phần trăm trên cả bình <span class=\"tag tag-0\">thấy trong game</span>. Bình làm hư quả của người dùng: 95,89%, Mineral 2,46%, kim loại nặng 0,41%, tạp chất hóa học 1,24% <span class=\"tag tag-0\">thấy trong game</span>, mất khoảng 48% mỗi vụ <span class=\"tag tag-1\">tự tính</span>. Máy Lọc Nước bỏ hai chất này sau cùng nên cần đủ 100 Quality. Cỡ bình không ảnh hưởng, chỉ tính phần trăm; wiki không ghi bình, máy hay cây tự sinh tạp chất, cũng không ghi cây uống có bỏ lại tạp chất trong bình không. Máy phân tích cây (Plant Analyzer) ghi \"Điểm tăng trưởng 100%\" lúc 0/12 công ở cây đã qua vụ đầu <span class=\"tag tag-0\">thấy trong game</span>, có lẽ là sức khỏe và đầy lại sau mỗi vụ <span class=\"tag tag-2\">đoán</span>. Nguồn không ghi tỉ lệ từng loại quả. Quả không hư thêm khi cất.</li></ul>"
   },
   {
    "title": "Trồng nấm và chỉnh gen",
@@ -12012,6 +12180,24 @@ window.WIKI = {
    "src": {
     "url": "https://wikily.gg/probably-stolen/items/kotton-fabric",
     "label": "wikily.gg: kotton fabric"
+   }
+  },
+  "kotton-seed": {
+   "name": "Kotton Seed",
+   "note": "Hạt Kotton",
+   "group": "Trồng trọt và chăn nuôi",
+   "price": "20",
+   "size": "1x1",
+   "use": "Trồng trong Máy Thủy Canh 6 đêm ra sợi Kotton, gắn Kotton Auto Loom thì ra vải",
+   "sell": "Retired Farmer, Supplier, Supply Runner, Scavenger",
+   "illegal": "không",
+   "alias": [
+    "Hạt Kotton"
+   ],
+   "detail": "<ul><li><strong>Cách lấy:</strong> Retired Farmer mang 3 hạt mỗi lần ghé. Service Department Supply Crate có thể ra tới 3 hạt. Thu hoạch trả lại 2 hạt nếu cây còn trên 80% sức khỏe, từ 50% trở xuống chỉ 1 hạt.</li><li><strong>Dùng để:</strong> trồng lấy sợi, 6 đêm mỗi vụ.</li><li><strong>Lưu ý:</strong> cây sợ nước bẩn nhất, cần 2–5% Mineral và uống 250 ml mỗi đêm.</li></ul>",
+   "src": {
+    "url": "https://wikily.gg/probably-stolen/items/kotton-seed",
+    "label": "wikily.gg: kotton seed"
    }
   },
   "labeler": {
