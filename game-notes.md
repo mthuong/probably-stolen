@@ -29,7 +29,7 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Lõi Lọc Cây Thủy Sậy | Hydroreed Filter |
 | Bào Tử Nấm Mộng Ảo | Dream Cap Spores |
 | Bã Nấm Mộng / Tinh chất Nấm Mộng | Dream Cap Mush / Dream Cap Extract |
-| Nấm ảo mộng cực độc | Nightmare Cap `[đoán]` |
+| Nấm Ác Mộng | Nightmare Cap `[game]` |
 | Men Nhân tạo | Synthetic Yeast `[đoán]` |
 | Sắt Vụn / Thỏi Kim Loại | Scrap Metal / Metal Ingot |
 | Hộp đồ nghề | Toolbox |
@@ -105,7 +105,7 @@ Các mức: Gutterflow (dưới 90%) → … → High-Quality (từ 99%, 60 cr/L
   - Không gắn: Dream Cap (23 cr).
   - Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.
   - Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.
-- **Nightmare Dust** (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).
+- **Nightmare Dust** (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ). Không thay Dream Cap để làm Nomore được: wiki chỉ ghi Nomore làm từ Dream Cap Extract, chưa thấy ai thử Nightmare Extract. Số ml mỗi cây wiki không ghi.
 - **Ống Tiêm Nomore = Nomore Injector** (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) `[game]`: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống `[tự tính]`. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.
 - **DNA Manipulator:** bỏ **hạt giống** vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc `[đoán]`. Có thể thất bại, gen càng phức tạp càng khó.
 - **Sức Sống Dẻo Dai:** nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ `[game]`. Hạt thu hoạch chép lại đủ mọi đặc tính của cây mẹ.

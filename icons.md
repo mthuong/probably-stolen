@@ -201,7 +201,7 @@ Hiện có 268 hình vật phẩm và 144 chân dung.
 | nestfire-compact-frame | Nestfire Compact Frame |  |
 | neural-core-module-capped | Neural Core Module (Capped) |  |
 | neural-core-module-uncapped | Neural Core Module (Uncapped) |  |
-| nightmare-cap | Nightmare Cap | Nấm ảo mộng cực độc |
+| nightmare-cap | Nightmare Cap | Nấm Ác Mộng |
 | node-medium | Node (Medium) |  |
 | nomore-injector | Nomore Injector | Ống Tiêm Nomore |
 | nutrifruit | Nutrifruit |  |

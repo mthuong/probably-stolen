@@ -19,7 +19,13 @@
 - chem-finisher | 4 ml mỗi lọ
 ->
 - vial-of-nightmare-dust | 36 cr
-> Chưa rõ một cây ra bao nhiêu ml, nên chưa biết có lời hơn bán thô không.
+> Lời hơn bán thô khi mỗi cây ra trên 2,9 ml Nightmare Extract `[tự tính]`. Wiki không ghi số ml.
+
+## đỏ: Không làm Nomore được
+- nightmare-cap | ra Nightmare Extract
+- dream-cap | Nomore cần Dream Cap Extract
+->
+- nomore-injector | chỉ từ Dream Cap
 
 ## lam: Có thêm nấm
 - npc/shady-farmer | bán sẵn

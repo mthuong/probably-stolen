@@ -189,7 +189,7 @@ Mỗi vật phẩm trong `icons.md` phải có đúng một dòng ở đây. S�
 | nestfire-compact-frame | - | Súng | - | 70 | 4x3 | Khung súng, gắn 1 Gun Parts thành Nestfire Compact | - | có |
 | neural-core-module-capped | - | Module và nâng cấp máy | Neural Core (Capped) | 250 | 2x2 | Tốc độ +100%, Quality +50%, điện gấp đôi | - | có |
 | neural-core-module-uncapped | - | Module và nâng cấp máy | Neural Core (Uncapped) | 1500 | 2x2 | Tốc độ +200%, Quality +100%, điện gấp đôi | Hypertech Smuggler | có |
-| nightmare-cap | Nấm ảo mộng cực độc | Trồng trọt và chăn nuôi | Nấm ảo mộng cực độc | 26 | 1x2 | Nấm độc, nguyên liệu Nightmare Dust | Shady Farmer | có |
+| nightmare-cap | Nấm Ác Mộng | Trồng trọt và chăn nuôi | Nấm Ác Mộng, Nightmare Extract | 26 | 1x2 | Nấm độc, nguyên liệu Nightmare Dust | Shady Farmer | có |
 | node-medium | - | Module và nâng cấp máy | - | 50 | 1x2 | Khung gắn thêm, tăng chỉ số module kề bên | Dr. Jackson | không |
 | nomore-injector | Ống Tiêm Nomore | Hóa chất và thuốc | Ống Tiêm Nomore | 50 | 4x1 | Thuốc giảm đau không gây nghiện, hoãn cơn nghiện. Ép từ 4 ml Nomore khô bằng Chem Finisher | - | không |
 | nutrifruit | - | Trồng trọt và chăn nuôi | - | 12 | 2x2 | 300 kcal. Xay ra khoảng 250 ml, trong đó 45 ml tinh bột và đường | Hydroponic Farmer, Scavenger, Food Thief, Retired Rat Rancher | không |

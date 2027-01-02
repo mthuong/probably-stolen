@@ -1709,15 +1709,16 @@ window.WIKI = {
   },
   {
    "id": "nam-cuc-doc",
-   "q": "Nấm ảo mộng cực độc dùng làm gì?",
+   "q": "Nightmare Cap (Nấm Ác Mộng) dùng làm gì, có thay Dream Cap để làm Nomore được không?",
    "group": "Trồng trọt và gen",
-   "date": "2026-12-19",
+   "date": "2027-01-02",
    "icons": [
     "nightmare-cap",
     "dream-cap",
     "blender",
     "chem-finisher",
     "vial-of-nightmare-dust",
+    "nomore-injector",
     "smugglers-bay"
    ],
    "dia": [
@@ -1734,11 +1735,19 @@ window.WIKI = {
      "label": "wikily.gg: dream cap"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/items/vial-of-nightmare-dust",
+     "label": "wikily.gg: vial of nightmare dust"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/nomore-injector",
+     "label": "wikily.gg: nomore injector"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/chemistry",
      "label": "wikily.gg: chemistry"
     }
    ],
-   "html": "<p><strong>Để bán, hoặc chế thành chất độc \"Nightmare Dust\".</strong> Nhiều khả năng đây là <strong>Nightmare Cap</strong> <span class=\"tag tag-2\">đoán</span>, bản cực độc của Dream Cap.</p>\n<ul><li><strong>Bán thẳng:</strong> giá gốc 26 cr. Người mua: Lower Level Chemist, Pharmacist, Ashish, Shady Merchant, Odin Haraldsson.</li><li><strong>Chế độc:</strong> xay bằng Blender, ngâm với 5 Alcohol từ 40 °C, rồi qua Chem Finisher. Mỗi 4 ml Extract ra một lọ 36 cr.</li><li>Đây là <strong>hàng cấm cấp cao</strong>. Cất trong Smuggler's Bay hoặc Hidden Stash.</li></ul>\n<p><strong>Có thêm:</strong> mua của Shady Farmer, hoặc trồng Dream Cap với module Nightmare và <strong>không</strong> gắn Neutralizer.</p>\n<p><strong>Chưa rõ:</strong> một cây nấm ra bao nhiêu ml Extract, nên chưa biết chế có lời hơn bán thô không.</p>"
+   "html": "<p><strong>Để bán, hoặc chế thành chất độc \"Nightmare Dust\".</strong> Đây là bản kịch độc của Dream Cap <span class=\"tag tag-0\">thấy trong game</span>, <strong>không thay Dream Cap để làm Nomore được</strong>: wiki chỉ ghi Nomore làm từ Dream Cap Extract, còn nấm này ra Nightmare Extract.</p>\n<ul><li><strong>Bán thẳng:</strong> giá gốc 26 cr. Người mua: Lower Level Chemist, Pharmacist, Ashish, Shady Merchant, Odin Haraldsson.</li><li><strong>Chế độc:</strong> xay bằng Blender, ngâm với 5 Alcohol từ 40 °C, rồi qua Chem Finisher. Mỗi 4 ml Extract ra một lọ 36 cr, bán cho Shady Merchant hoặc Odin Haraldsson.</li><li>Đây là <strong>hàng cấm cấp cao</strong>. Cất trong Smuggler's Bay hoặc Hidden Stash.</li></ul>\n<p><strong>Có thêm:</strong> mua của Shady Farmer, hoặc trồng Dream Cap với module Nightmare và <strong>không</strong> gắn Neutralizer.</p>\n<div class=\"table\"><table><thead><tr><th>6 cây nấm</th><th>Ra</th><th>Tổng giá gốc</th></tr></thead><tbody><tr><td>Nightmare Cap, bán thô</td><td>6 cây</td><td>156 cr</td></tr><tr><td>Nightmare Cap, làm Nightmare Dust</td><td>khoảng 14 lọ <span class=\"tag tag-2\">đoán</span></td><td>khoảng 504 cr</td></tr><tr><td>Dream Cap, làm Nomore Injector</td><td>khoảng 8 ống <span class=\"tag tag-1\">tự tính</span></td><td>khoảng 400 cr, hợp pháp</td></tr></tbody></table></div>\n<p><strong>Chưa rõ:</strong> wiki không ghi một Nightmare Cap ra bao nhiêu ml. Bảng trên giả sử bằng Dream Cap, khoảng 9,5 ml Extract mỗi cây. Chế lời hơn bán thô khi mỗi cây ra trên 2,9 ml <span class=\"tag tag-1\">tự tính</span>.</p>"
   },
   {
    "id": "nhiet-do-canh-bao-hat",
@@ -1795,6 +1804,8 @@ window.WIKI = {
     "chem-finisher",
     "chemical-supplies-restricted",
     "chemical-supplies-common",
+    "nightmare-cap",
+    "vial-of-nightmare-dust",
     "npc/li-bei-wen"
    ],
    "dia": [
@@ -1823,6 +1834,14 @@ window.WIKI = {
      "label": "wikily.gg: kotton fabric"
     },
     {
+     "url": "https://wikily.gg/probably-stolen/items/nightmare-cap",
+     "label": "wikily.gg: nightmare cap"
+    },
+    {
+     "url": "https://wikily.gg/probably-stolen/items/vial-of-nightmare-dust",
+     "label": "wikily.gg: vial of nightmare dust"
+    },
+    {
      "url": "https://wikily.gg/probably-stolen/storylines/li-bei-wen",
      "label": "wikily.gg: li bei wen"
     },
@@ -1835,7 +1854,7 @@ window.WIKI = {
      "label": "allthings.how: probably stolen dream dust"
     }
    ],
-   "html": "<p><strong>Dream Cap Extract (Tinh chất Nấm Mộng), Reducing Agent (Chất Khử) và Lipobond Agent theo tỷ lệ 4 : 4 : 1, giữ 50 °C, ra khoảng 60% là Nomore.</strong> 6 Dream Cap ra khoảng 8 Nomore Injector, mỗi ống 50 cr, hợp pháp.</p>\n<div class=\"table\"><table><thead><tr><th>Bước</th><th>6 Dream Cap, xay không module</th></tr></thead><tbody><tr><td>1. Xay bằng Blender</td><td>khoảng 114 ml Dream Cap Mush (Bã Nấm Mộng) <span class=\"tag tag-1\">tự tính</span></td></tr><tr><td>2. Chiết xuất, 5 cồn : 1 Mush, 40–50 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>đổ 272 ml từ chai cồn, thêm Mush làm 3 lần, mỗi lần 38 ml</td></tr><tr><td>3. Lọc, làm khô hết nước và cồn <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 57 ml Dream Cap Extract, Evaporator 1 đêm</td></tr><tr><td>4. Phản ứng, 45–55 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>57 ml Reducing Agent, 14 ml Lipobond Agent</td></tr><tr><td>5. Lọc lại, làm bay Lipobond, ép <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 34 ml Nomore, 4 ml mỗi ống, được 8 ống</td></tr></tbody></table></div>\n<ul><li><strong>Nhiệt độ là chỗ dễ hỏng nhất:</strong> từ 50 °C Dream Cap Mush hỏng dần, từ 55 °C Lipobond bay hơi, từ 60 °C Dream Cap Extract bị phân hủy. Canh khoảng 45 °C ở bước 2 và 50 °C ở bước 4.</li><li><strong>Thiết lập Chem Finisher:</strong> bấm Configure, chọn Nomore Injector, rồi bấm Output, mỗi lần bấm ra 1 ống.</li><li><strong>Tiết kiệm cồn:</strong> cồn không bị tiêu hao. Đổ cả 114 ml Mush một lần thì cần 815 ml từ chai cồn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lọc:</strong> rót qua Water Pitcher gắn Kotton Fabric để giữ xác bã, rồi gắn Water Filter để giữ cặn bẩn. Còn Protein thì thêm Acidic Solution trước khi lọc.</li><li><strong>Đo lại sau bước 3:</strong> bấm vào bước 4 trong sơ đồ rồi nhập số ml Extract thật, vì hai chất ở bước này tính theo nó.</li><li><strong>Reducing Agent (Chất Khử)</strong> chỉ có trong Chemical Supplies (Restricted), 100 cr, <strong>hàng cấm</strong>. Một chai 250 ml đủ cho khoảng 37 ống <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng thuốc:</strong> bài thử của NoobFeed ra khoảng 85%, giá +40%, tức 70 cr mỗi ống.</li></ul>\n<p><strong>Mâu thuẫn:</strong> wiki ghi mỗi nấm ra 29,3 ml Dream Cap Mush, còn các bài thử chỉ được 14–20 ml. Có lẽ wiki chưa trừ 35% hao khi xay <span class=\"tag tag-2\">đoán</span>, nên bảng trên lấy 19 ml. allthings.how ghi khoảng 60% Dream Cap Extract thành Nomore; bài thử của NoobFeed được 35 ml từ 52,8 ml, tức 66%.</p>"
+   "html": "<p><strong>Dream Cap Extract (Tinh chất Nấm Mộng), Reducing Agent (Chất Khử) và Lipobond Agent theo tỷ lệ 4 : 4 : 1, giữ 50 °C, ra khoảng 60% là Nomore.</strong> 6 Dream Cap ra khoảng 8 Nomore Injector, mỗi ống 50 cr, hợp pháp.</p>\n<div class=\"table\"><table><thead><tr><th>Bước</th><th>6 Dream Cap, xay không module</th></tr></thead><tbody><tr><td>1. Xay bằng Blender</td><td>khoảng 114 ml Dream Cap Mush (Bã Nấm Mộng) <span class=\"tag tag-1\">tự tính</span></td></tr><tr><td>2. Chiết xuất, 5 cồn : 1 Mush, 40–50 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>đổ 272 ml từ chai cồn, thêm Mush làm 3 lần, mỗi lần 38 ml</td></tr><tr><td>3. Lọc, làm khô hết nước và cồn <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 57 ml Dream Cap Extract, Evaporator 1 đêm</td></tr><tr><td>4. Phản ứng, 45–55 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>57 ml Reducing Agent, 14 ml Lipobond Agent</td></tr><tr><td>5. Lọc lại, làm bay Lipobond, ép <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 34 ml Nomore, 4 ml mỗi ống, được 8 ống</td></tr></tbody></table></div>\n<ul><li><strong>Nhiệt độ là chỗ dễ hỏng nhất:</strong> từ 50 °C Dream Cap Mush hỏng dần, từ 55 °C Lipobond bay hơi, từ 60 °C Dream Cap Extract bị phân hủy. Canh khoảng 45 °C ở bước 2 và 50 °C ở bước 4.</li><li><strong>Thiết lập Chem Finisher:</strong> bấm Configure, chọn Nomore Injector, rồi bấm Output, mỗi lần bấm ra 1 ống.</li><li><strong>Tiết kiệm cồn:</strong> cồn không bị tiêu hao. Đổ cả 114 ml Mush một lần thì cần 815 ml từ chai cồn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lọc:</strong> rót qua Water Pitcher gắn Kotton Fabric để giữ xác bã, rồi gắn Water Filter để giữ cặn bẩn. Còn Protein thì thêm Acidic Solution trước khi lọc.</li><li><strong>Đo lại sau bước 3:</strong> bấm vào bước 4 trong sơ đồ rồi nhập số ml Extract thật, vì hai chất ở bước này tính theo nó.</li><li><strong>Reducing Agent (Chất Khử)</strong> chỉ có trong Chemical Supplies (Restricted), 100 cr, <strong>hàng cấm</strong>. Một chai 250 ml đủ cho khoảng 37 ống <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng thuốc:</strong> bài thử của NoobFeed ra khoảng 85%, giá +40%, tức 70 cr mỗi ống.</li><li><strong>Đừng thay bằng Nightmare Cap (Nấm Ác Mộng):</strong> nó ra Nightmare Extract, một chất khác. Công thức Nomore trên wiki chỉ ghi Dream Cap Extract; chưa thấy ai thử thay. Có sẵn Nightmare Cap thì làm Vial of Nightmare Dust, 36 cr mỗi lọ, hàng cấm cấp cao.</li></ul>\n<p><strong>Mâu thuẫn:</strong> wiki ghi mỗi nấm ra 29,3 ml Dream Cap Mush, còn các bài thử chỉ được 14–20 ml. Có lẽ wiki chưa trừ 35% hao khi xay <span class=\"tag tag-2\">đoán</span>, nên bảng trên lấy 19 ml. allthings.how ghi khoảng 60% Dream Cap Extract thành Nomore; bài thử của NoobFeed được 35 ml từ 52,8 ml, tức 66%.</p>"
   },
   {
    "id": "nuoc-cong-say-nuoc",
@@ -7272,7 +7291,32 @@ window.WIKI = {
       }
      ],
      "grid": [],
-     "say": "<p>Chưa rõ một cây ra bao nhiêu ml, nên chưa biết có lời hơn bán thô không.</p>"
+     "say": "<p>Lời hơn bán thô khi mỗi cây ra trên 2,9 ml Nightmare Extract <span class=\"tag tag-1\">tự tính</span>. Wiki không ghi số ml.</p>"
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Không làm Nomore được",
+     "nodes": [
+      {
+       "id": "nightmare-cap",
+       "sub": "ra Nightmare Extract",
+       "label": ""
+      },
+      {
+       "id": "dream-cap",
+       "sub": "Nomore cần Dream Cap Extract",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "nomore-injector",
+       "sub": "chỉ từ Dream Cap",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": ""
     },
     {
      "color": "lam",
@@ -7475,6 +7519,26 @@ window.WIKI = {
      ],
      "grid": [],
      "say": ""
+    },
+    {
+     "color": "đỏ",
+     "step": false,
+     "name": "Đừng thay bằng Nightmare Cap",
+     "nodes": [
+      {
+       "id": "nightmare-cap",
+       "sub": "ra Nightmare Extract, không phải Dream Cap Extract",
+       "label": ""
+      },
+      "->",
+      {
+       "id": "vial-of-nightmare-dust",
+       "sub": "chất độc, 36 cr, hàng cấm cấp cao",
+       "label": ""
+      }
+     ],
+     "grid": [],
+     "say": "<p>Wiki chỉ ghi Nomore làm từ Dream Cap Extract.</p>"
     }
    ]
   },
@@ -10372,7 +10436,7 @@ window.WIKI = {
  "notes": [
   {
    "title": "Tên Việt – Anh",
-   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Lõi Lọc Cây Thủy Sậy</td><td>Hydroreed Filter</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Bã Nấm Mộng / Tinh chất Nấm Mộng</td><td>Dream Cap Mush / Dream Cap Extract</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Lõi Lọc Cây Thủy Sậy</td><td>Hydroreed Filter</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Bã Nấm Mộng / Tinh chất Nấm Mộng</td><td>Dream Cap Mush / Dream Cap Extract</td></tr><tr><td>Nấm Ác Mộng</td><td>Nightmare Cap <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
   },
   {
    "title": "Quy tắc chung của máy",
@@ -10388,7 +10452,7 @@ window.WIKI = {
   },
   {
    "title": "Trồng nấm và chỉnh gen",
-   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ).</li><li><strong>Ống Tiêm Nomore = Nomore Injector</strong> (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) <span class=\"tag tag-0\">thấy trong game</span>: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống <span class=\"tag tag-1\">tự tính</span>. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Hạt thu hoạch chép lại đủ mọi đặc tính của cây mẹ.</li><li><strong>Nhiệt độ cảnh báo (Heat) của hạt:</strong> mỗi lần cài cộng 2 + độ phức tạp của đặc tính, cài hỏng cũng cộng. Chỉ về 0 ở hạt mới thu hoạch, phức tạp thì giữ nguyên. Tỉ lệ cài = 95% − 5% × (phức tạp + nhiệt), thấp nhất 5%; công = 20 + 4 mỗi điểm. Hạt Sậy Nước Thanh Lọc Nước VI: lọc 38%, tối đa 99,24%, phức tạp 6, nhiệt +5 <span class=\"tag tag-0\">thấy trong game</span>, đúng bằng 2 bậc × 3 và 2 + 3 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trích gen ra Đĩa Trắng làm mất hạt</strong>, kể cả khi trích hỏng, trừ khi máy gắn Genetic Stabilizer Module.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 47%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 39 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đổ cồn một lần rồi thêm từng phần cà phê (powerupgaming, prodigygamers): 384 ml chia 4 lần chỉ cần 58 ml <span class=\"tag tag-1\">tự tính</span>. Đổ hết vào một ít cồn thì mất thuốc <span class=\"tag tag-2\">đoán</span> theo bài thử Dream Cap của allthings.how. Lipobond Agent = 1/8 chất béo, trước khi đun; axit = lượng Protein, sau khi đun, không làm hụt Caffeine (allthings.how). Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Qua Evaporator (Máy Bay Hơi) còn 202,30 ml, Caffeine vẫn 199,67 ml = 98,70%, hết dòng nước và cồn là xong <span class=\"tag tag-0\">thấy trong game</span>; ép được 40 viên, khoảng 560 cr, gắn 1 module khoảng 740 cr <span class=\"tag tag-1\">tự tính</span>. 384 ml ra khoảng 550 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Thiết lập máy hóa chất</strong> (wikily, allthings.how): Blender chỉ có Start; Evaporator không có gì để chọn; Heating Plate có OFF/LOW/HIGH, HIGH nhanh gấp 3, đích cố định 99 °C (1 module 160 °C, 2 module chọn được 26–160 °C); Chem Finisher bấm Configure chọn công thức (Caffeine Pill, Nomore Injector...) rồi bấm Output, mỗi lần 1 món. Đun cà phê: LOW, 60–70 °C (prodigygamers).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
+   "html": "<ul><li><strong>Dream Cap Spores</strong> (28 cr) cho 8 nấm, uống 100 ml mỗi ngày <span class=\"tag tag-0\">thấy trong game</span>. Module quyết định sản phẩm:<ul><li>Không gắn: Dream Cap (23 cr).</li><li>Nightmare: Nightmare Cap (26 cr, hàng cấm nặng); máy chậm 33%, điện +50%.</li><li>Neutralizer: Meal Cap (19 cr, hợp pháp); +2 nấm mỗi module, nhanh hơn 15%. Gắn cả hai thì Neutralizer thắng.</li></ul></li><li><strong>Nightmare Dust</strong> (36 cr): Nightmare Cap → Blender → ngâm 5 Alcohol từ 40 °C → Chem Finisher (4 ml mỗi lọ). Không thay Dream Cap để làm Nomore được: wiki chỉ ghi Nomore làm từ Dream Cap Extract, chưa thấy ai thử Nightmare Extract. Số ml mỗi cây wiki không ghi.</li><li><strong>Ống Tiêm Nomore = Nomore Injector</strong> (50 cr, hợp pháp), theo tờ công thức của Lý Bội Văn (Li Bei Wen) <span class=\"tag tag-0\">thấy trong game</span>: Dream Cap → Blender → 5 cồn : 1 bã ở 40–50 °C → lọc Kotton Fabric → Evaporator hết nước, cồn → Chất Khử (Reducing Agent) = tinh chất, Lipobond = 1/4 tinh chất, 45–55 °C, quá 60 °C hỏng → lọc, bay hết Lipobond → Chem Finisher 4 ml mỗi ống. Khoảng 60% tinh chất thành Nomore (allthings.how), bài thử NoobFeed 66%. 6 nấm ra khoảng 8 ống <span class=\"tag tag-1\">tự tính</span>. Reducing Agent có trong Chemical Supplies (Restricted), hàng cấm.</li><li><strong>DNA Manipulator:</strong> bỏ <strong>hạt giống</strong> vào ô Mục Tiêu, đĩa đặc tính vào ô Đĩa Đặc Tính. Đĩa Trắng để trích gen từ hạt ra. Khi cài thì lấy Đĩa Trắng ra cho chắc <span class=\"tag tag-2\">đoán</span>. Có thể thất bại, gen càng phức tạp càng khó.</li><li><strong>Sức Sống Dẻo Dai:</strong> nhạy ô nhiễm −30%, phức tạp +3, xung đột với Mỏng Manh Dễ Vỡ <span class=\"tag tag-0\">thấy trong game</span>. Hạt thu hoạch chép lại đủ mọi đặc tính của cây mẹ.</li><li><strong>Nhiệt độ cảnh báo (Heat) của hạt:</strong> mỗi lần cài cộng 2 + độ phức tạp của đặc tính, cài hỏng cũng cộng. Chỉ về 0 ở hạt mới thu hoạch, phức tạp thì giữ nguyên. Tỉ lệ cài = 95% − 5% × (phức tạp + nhiệt), thấp nhất 5%; công = 20 + 4 mỗi điểm. Hạt Sậy Nước Thanh Lọc Nước VI: lọc 38%, tối đa 99,24%, phức tạp 6, nhiệt +5 <span class=\"tag tag-0\">thấy trong game</span>, đúng bằng 2 bậc × 3 và 2 + 3 <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Trích gen ra Đĩa Trắng làm mất hạt</strong>, kể cả khi trích hỏng, trừ khi máy gắn Genetic Stabilizer Module.</li><li>Gene Scanner dùng cho động vật.</li></ul>\n<p><strong>Hạt cà phê = Coffee Beans</strong> (28 cr, không phải hàng cấm): trồng 3 đêm ra 8 hạt, 100 ml nước mỗi đêm, hạt tự là giống. Không có công thức pha cà phê uống.</p>\n<ul><li><strong>Caffeine Pill</strong> (10 cr): Blender → đun 3 cồn : 4 Coffee Bean Mush ở 50–78 °C (tối đa 75% thành Caffeine) → Evaporator → Chem Finisher (5 ml mỗi viên). Dùng nước ở 80 °C chỉ được 12,5%. Mini Alcohol Bottle 250 ml có 175 ml cồn và 75 ml nước, nên ml đổ từ chai = ml Coffee Bean Mush × 0,75 ÷ 0,7. Wiki không ghi ml mỗi hạt.</li><li><strong>Cà phê vừa xay</strong> <span class=\"tag tag-0\">thấy trong game</span>: 56% Coffee Bean Mush, 10% Caffeine, 10% Protein, 10% chất béo, 10% cặn bẩn (Physical Contaminant), 4% nước. Nên đổ cồn = 0,6 × ml cà phê xay (384 ml cần 231 ml, đo ra 161,7 cồn : 215 bã là đúng). Không lọc thì viên khoảng 47%, mất 45% giá; thêm Lipobond Agent rồi rót qua Water Pitcher gắn Water Filter thì hết cặn, chất béo và Plant Matter, Caffeine và cồn còn nguyên, Protein lọt qua <span class=\"tag tag-0\">thấy trong game</span>; khi đó viên được 73%, 47 viên. Bỏ thêm Protein bằng Acidic Solution (lượng bằng Protein) thì 87%, 39 viên, gắn 1 module thì 93% <span class=\"tag tag-1\">tự tính</span>. Cồn không hao, trước và sau đều 161,70 ml <span class=\"tag tag-0\">thấy trong game</span>, nên đổ cồn một lần rồi thêm từng phần cà phê (powerupgaming, prodigygamers): 384 ml chia 4 lần chỉ cần 58 ml <span class=\"tag tag-1\">tự tính</span>. Đổ hết vào một ít cồn thì mất thuốc <span class=\"tag tag-2\">đoán</span> theo bài thử Dream Cap của allthings.how. Lipobond Agent = 1/8 chất béo, trước khi đun; axit = lượng Protein, sau khi đun, không làm hụt Caffeine (allthings.how). Đun xong đo được 199,67 ml Caffeine và 53,75 ml Plant Matter từ 215 ml bã, đúng 75% <span class=\"tag tag-0\">thấy trong game</span>. Qua Evaporator (Máy Bay Hơi) còn 202,30 ml, Caffeine vẫn 199,67 ml = 98,70%, hết dòng nước và cồn là xong <span class=\"tag tag-0\">thấy trong game</span>; ép được 40 viên, khoảng 560 cr, gắn 1 module khoảng 740 cr <span class=\"tag tag-1\">tự tính</span>. 384 ml ra khoảng 550 cr khi không có module, bằng 20 hạt <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Cồn Xoa Bóp Sát Trùng = Rubbing Alcohol</strong> <span class=\"tag tag-0\">thấy trong game</span> tên Việt: 35 cr, đồ y tế, không cấm. Không nguồn nào ghi công thức dùng tới, tooltip không có dòng ml <span class=\"tag tag-0\">thấy trong game</span>, nên chỉ để bán. Upper Level Hospital Supplier mang nhiều tiền nhất (750–1.000 cr).</li><li><strong>Thiết lập máy hóa chất</strong> (wikily, allthings.how): Blender chỉ có Start; Evaporator không có gì để chọn; Heating Plate có OFF/LOW/HIGH, HIGH nhanh gấp 3, đích cố định 99 °C (1 module 160 °C, 2 module chọn được 26–160 °C); Chem Finisher bấm Configure chọn công thức (Caffeine Pill, Nomore Injector...) rồi bấm Output, mỗi lần 1 món. Đun cà phê: LOW, 60–70 °C (prodigygamers).</li><li><strong>Hạng theo độ tinh khiết:</strong> 99% +135% giá, 90% +85%, 80% +40%, 60% đúng giá, 45% −45%, 30% −75%, thấp hơn −95%. Chem Finisher thêm 12% tạp chất, gắn 1–4 module còn 6/3/1/0%.</li></ul>"
   },
   {
    "title": "Chăn nuôi",
@@ -13089,16 +13153,17 @@ window.WIKI = {
   },
   "nightmare-cap": {
    "name": "Nightmare Cap",
-   "note": "Nấm ảo mộng cực độc",
+   "note": "Nấm Ác Mộng",
    "group": "Trồng trọt và chăn nuôi",
-   "vi": "Nấm ảo mộng cực độc",
+   "vi": "Nấm Ác Mộng",
    "price": "26",
    "size": "1x2",
    "use": "Nấm độc, nguyên liệu Nightmare Dust",
    "sell": "Shady Farmer",
    "illegal": "có",
    "alias": [
-    "Nấm ảo mộng cực độc"
+    "Nấm Ác Mộng",
+    "Nightmare Extract"
    ]
   },
   "node-medium": {

@@ -43,3 +43,9 @@
 ## đỏ: Cần mua
 - chemical-supplies-restricted | 100 cr, hàng cấm, có 1 chai Reducing Agent
 - chemical-supplies-common | 50 cr, có 2 chai cồn và 1 chai Lipobond
+
+## đỏ: Đừng thay bằng Nightmare Cap
+- nightmare-cap | ra Nightmare Extract, không phải Dream Cap Extract
+->
+- vial-of-nightmare-dust | chất độc, 36 cr, hàng cấm cấp cao
+> Wiki chỉ ghi Nomore làm từ Dream Cap Extract.
