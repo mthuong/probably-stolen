@@ -18,7 +18,7 @@
 - disposable-keycard-medical | 75 cr, làm 4 đêm | Medical
 - disposable-keycard-security | 100 cr, làm 4 đêm | Security
 - disposable-keycard-command | 125 cr, làm 5 đêm | Command
-- disposable-keycard-blank | 15 cr, để làm thẻ | Thẻ trắng
+- disposable-keycard-blank | 15 cr, để làm thẻ
 
 ## vàng: Mua ở đâu
 - npc/dr-jackson | thẻ hack, thẻ trắng, máy

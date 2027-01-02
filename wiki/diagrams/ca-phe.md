@@ -22,11 +22,11 @@
 ## xanh: Tiết kiệm cồn: chia cà phê làm 4 lần đun
 - mini-alcohol-bottle | mẻ 384 ml: đổ 58 ml, một lần duy nhất
 +
-- coffee-beans | mỗi lần 96 ml cà phê xay | Một phần cà phê
+- coffee-beans | mỗi lần 96 ml cà phê xay | Coffee Bean Mush; Một phần bã cà phê
 ->
 - heating-plate | đun tới khi hết bã
 ->
-- coffee-beans | lặp lại đủ 4 lần | Đổ phần tiếp
+- coffee-beans | lặp lại đủ 4 lần | Coffee Bean Mush; Đổ phần tiếp
 > Cồn không bị tiêu hao `[game]` nên dùng lại được. Đổ hết cà phê vào một lần thì cần 231 ml.
 
 ## vàng: Lọc cặn và chất béo

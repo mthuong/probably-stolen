@@ -67,6 +67,7 @@ Tra được điều mới, hoặc người dùng xác nhận trong game, thì s
 **Món nào nhắc tới trong bài cũng phải có icon ngay trong câu và tooltip khi rê chuột** (công dụng, giá, cỡ, nơi bán). Trang tự làm việc này dựa vào tên, nên:
 
 - Mỗi món trong `icons.md` phải có một dòng trong `wiki/items-info.md`. `build.py` báo lỗi nếu thiếu.
+- **Tên hiện trên trang: tiếng Anh ở trên, tiếng Việt nhỏ ở dưới** (người dùng đã chọn, vì trong game có món để nguyên tiếng Anh, có món đã dịch). Tên Việt lấy từ cột "Tên Việt", để `-` nếu chưa biết, đừng tự dịch. Trong câu văn thì viết tên Anh, lần nhắc đầu kèm tên Việt trong ngoặc. Áp dụng cho cả các chất, ví dụ Dream Cap Mush (Bã Nấm Mộng).
 - Viết đúng tên tiếng Anh hoặc một tên trong cột "Tên khác". Gọi món bằng tên mới thì thêm tên đó vào cột này.
 - Cột "Nhóm" quyết định món nằm ở mục nào trên trang Vật phẩm. Nhóm phải có trong `ITEM_GROUPS` của `tools/build.py`.
 - Trang của từng món hiện nội dung trong `wiki/items-detail.md` (cách lấy, dùng để, lưu ý), rồi tự gom các đoạn trong bài và ghi chú có nhắc tới món đó. Thêm món mới thì viết luôn một mục ở đây. `build.py` báo lỗi nếu món không có mục và cũng chưa bài nào nhắc tới.
@@ -84,7 +85,7 @@ Trả lời xong một câu mới thì:
 2. Viết sơ đồ `wiki/diagrams/<ten>.md`, **không chép PNG vào trang**. Trang tự vẽ bằng icon thật, rê chuột vào là có tooltip. PNG chỉ để hiện trong chat.
    - `# Tiêu đề`: dòng đầu, nên là kết luận.
    - `## màu: Tên hàng`: một hàng ngang. Màu là `xanh` (nên), `vàng` (cẩn thận), `đỏ` (đừng), `lam` (thông tin). Viết `## lam, bước: 1. Xay` thì các bước liền nhau xếp cạnh nhau.
-   - `- ten-file-icon | chú thích ngắn | tên thay thế`: một món, hai phần sau bỏ được. Nhân vật thêm `npc/`. Món chưa có hình viết `- ? Tên món | chú thích`.
+   - `- ten-file-icon | chú thích ngắn | tên thay thế`: một món, hai phần sau bỏ được. Bỏ tên thay thế thì trang tự hiện tên Anh và tên Việt của món. Cần tên khác (chất lấy từ món đó) thì viết `Tên Anh; Tên Việt`, ví dụ `Dream Cap Mush; Bã Nấm Mộng`. Nhân vật thêm `npc/`. Món chưa có hình viết `- ? Tên món | chú thích`.
    - Bảng số có hình (ví dụ `trait-module`): viết các dòng `| ... |` trong một hàng `##`. Dòng đầu là tên cột, các dòng sau bắt đầu bằng tên file icon. Ô viết `số; chú thích nhỏ; hình`, hình là tên file trong `icons/module/` (hình từng dạng module, không nằm trong `icons.md`), nhiều hình thì cách nhau bằng dấu cách. Thêm `*` phía trước để tô nổi, `-` là không có.
    - `->`, `+`, `hoặc`: đặt riêng một dòng giữa hai món. Hàng không có món nào thì chỉ hiện chữ. `> câu`: lời giải thích của hàng, viết được `[tự tính]`, `[đoán]` như trong bài. Chú thích bắt đầu bằng `[tự chế]` thì hiện nhãn xanh "tự chế được"; trong bài viết `` `[tự chế]` ``.
 3. Chạy `python3 tools/build.py`. Script báo lỗi nếu thiếu hình, thiếu sơ đồ hoặc `icons.md` lệch với file trên đĩa.

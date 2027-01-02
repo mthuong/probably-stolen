@@ -3,7 +3,7 @@
 ## xanh: Được
 - uv-lamp | không hao mòn
 ->
-- water-tank | dùng thẳng lên bình | Bình chứa nước
+- water-tank | dùng thẳng lên bình
 ->
 - water-purifier | lọc chất bẩn khác
 > Diệt hết vi sinh vật trong bình. Chiếu trước, rồi mới bỏ bình vào máy.

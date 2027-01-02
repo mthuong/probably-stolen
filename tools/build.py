@@ -120,13 +120,15 @@ def read_info(items, npcs):
     for l in (ROOT / "wiki/items-info.md").read_text().split("\n"):
         if not l.startswith("| ") or l.startswith("| File"):
             continue
-        f, group, alias, *vals = [c.strip() for c in l.strip().strip("|").split("|")]
+        f, vi, group, alias, *vals = [c.strip() for c in l.strip().strip("|").split("|")]
         if f not in items or f in seen or len(vals) != 5:
             errors.append(f"items-info.md: dòng sai, lạ hoặc trùng: {f}")
             continue
         seen.add(f)
         d = items[f]
         d["group"] = group
+        if vi != "-":
+            d["vi"] = vi
         if group not in ITEM_GROUPS:
             errors.append(f"items-info.md: {f} có nhóm lạ {group}")
         d.update({k: v for k, v in zip(("price", "size", "use", "sell", "illegal"), vals) if v != "-"})
@@ -182,6 +184,8 @@ def read_flow(p, items, npcs):
             if not ic.startswith("? ") and ic.removeprefix("npc/") not in (npcs if ic.startswith("npc/") else items):
                 errors.append(f"diagrams/{p.name}:{n}: không có hình {ic}")
             node = {"id": ic, "sub": sub.removeprefix("[tự chế]").strip(), "label": label}
+            if ";" in label:  # tên Anh; tên Việt
+                node["label"], node["vi"] = [x.strip() for x in label.split(";", 1)]
             if sub.startswith("[tự chế]"):
                 node["craft"] = True
             out["lanes"][-1]["nodes"].append(node)

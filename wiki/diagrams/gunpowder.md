@@ -30,13 +30,13 @@ hoặc
 +
 - chemical-equipment-module | 2 cái để chỉnh nhiệt
 ->
-- charcoal | 60 ml ra 30 ml | Than (Charcoal)
+- charcoal | 60 ml ra 30 ml
 > Than hình thành từ 130 °C và cháy mất khi quá 150 °C. Có than rồi thì tắt bếp.
 
 ## lam: 5. Trộn nguội
 - bottle-of-saltpeter | 150 ml, cả chai
 +
-- charcoal | 30 ml | Than (Charcoal)
+- charcoal | 30 ml
 +
 - bottle-of-sulfur | 20 ml
 > Đổ chung một bình, được 200 ml `[tự tính]`. Không đun, không lọc. Dùng Pipette để đong lượng nhỏ.

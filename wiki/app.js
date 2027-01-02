@@ -7,13 +7,18 @@
 
   const icon = id => {
     const npc = id.startsWith("npc/"), slug = npc ? id.slice(4) : id, d = (npc ? W.npcs : W.items)[slug];
-    return {id, npc, name: d.name, note: d.note, d, src: `icons/${npc ? id : "items/" + id}.webp`, href: `#/${npc ? "nhan-vat" : "vat-pham"}/${slug}`};
+    return {id, npc, name: d.name, vi: d.vi, note: d.note, d, src: `icons/${npc ? id : "items/" + id}.webp`, href: `#/${npc ? "nhan-vat" : "vat-pham"}/${slug}`};
   };
   const pic = i => `<span class="pic"><img src="${i.src}" alt="" loading="lazy"></span>`;
   const all = [...Object.keys(W.items), ...Object.keys(W.npcs).map(k => "npc/" + k)].map(icon);
-  const noteText = i => i.note && i.npc ? "Chung hình với " + i.note : i.note;
+  // Tên Anh ở trên, tên Việt ở dưới. Món chưa có tên Việt thì chỉ hiện tên Anh.
+  const viHtml = s => s ? `<span class="vi" lang="vi">${esc(s)}</span>` : "";
+  const nameHtml = i => esc(i.name) + viHtml(i.vi);
+  // Ghi chú hay bắt đầu bằng tên Việt, bỏ đi để không hiện hai lần.
+  const noteText = i => i.npc ? i.note && "Chung hình với " + i.note
+    : i.vi && i.note.toLowerCase().startsWith(i.vi.toLowerCase()) && /^(, |$)/.test(i.note.slice(i.vi.length)) ? i.note.slice(i.vi.length + 2) : i.note;
 
-  const iconKeys = i => norm(`${i.name} ${i.npc ? "" : i.note + " " + i.d.alias.join(" ")}`);
+  const iconKeys = i => norm(`${i.name} ${i.npc ? "" : `${i.note} ${i.vi || ""} ${i.d.alias.join(" ")}`}`);
   const idx = {
     qa: W.qa.map(x => ({x, t: norm(x.q), k: norm(x.group + " ") + x.icons.map(i => iconKeys(icon(i))).join(" "), b: norm(text(x.html))})),
     notes: W.notes.map((x, n) => ({x, n, t: norm(x.title), b: norm(text(x.html))})),
@@ -21,7 +26,7 @@
   };
 
   const qaCard = x => `<a class="card" href="#/hoi/${x.id}">${x.icons.length ? pic(icon(x.icons[0])) : ""}<span>${esc(x.q)}</span></a>`;
-  const iconCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${esc(i.name)}${i.note ? `<br><span class="dim">${esc(noteText(i))}</span>` : ""}</span></a>`;
+  const iconCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${nameHtml(i)}${noteText(i) ? `<span class="dim block">${esc(noteText(i))}</span>` : ""}</span></a>`;
   const cards = l => `<div class="cards">${l.map(qaCard).join("")}</div>`;
 
   const facts = (i, full) => {
@@ -103,7 +108,7 @@
     if (a === tipFor) return;
     hideTip();
     const i = icon(a.dataset.tip), body = facts(i);
-    tip.innerHTML = `<div class="tip-head">${pic(i)}<b>${esc(i.name)}</b></div>${body}${touch ? '<p class="dim">Chạm lần nữa để mở trang</p>' : ""}`;
+    tip.innerHTML = `<div class="tip-head">${pic(i)}<b>${nameHtml(i)}</b></div>${body}${touch ? '<p class="dim">Chạm lần nữa để mở trang</p>' : ""}`;
     tip.hidden = false; tipFor = a; a.setAttribute("aria-describedby", "tip");
     const r = a.getClientRects()[0], w = tip.offsetWidth, h = tip.offsetHeight, vw = document.documentElement.clientWidth;
     tip.style.left = Math.max(8, Math.min(r.left, vw - w - 8)) + "px";
@@ -125,9 +130,9 @@
     if (n === "->") return '<span class="arrow" aria-hidden="true"></span>';
     if (typeof n === "string") return `<span class="op">${n}</span>`;
     const sub = (n.craft ? '<span class="tag tag-3">tự chế được</span>' : "") + (n.sub ? `<span class="dim">${esc(n.sub)}</span>` : "");
-    if (n.id.startsWith("? ")) return `<span class="node"><span class="pic none">chưa có hình</span><b>${esc(n.id.slice(2))}</b>${sub}</span>`;
+    if (n.id.startsWith("? ")) return `<span class="node"><span class="pic none">chưa có hình</span><b>${esc(n.id.slice(2))}</b>${viHtml(n.vi)}${sub}</span>`;
     const i = icon(n.id);
-    return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${sub}</a>`;
+    return `<a class="node" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(n.label || i.name)}</b>${viHtml(n.label ? n.vi : i.vi)}${sub}</a>`;
   }
   // Bảng có hình: hàng đầu là tên cột, ô "số; chú thích; hình trong icons/module", * phía trước là ô nổi bật, - là không có.
   function gridHtml([head, ...rows]) {
@@ -135,7 +140,7 @@
     const cell = (c, k) => { const best = c.startsWith("*"); return `<div role="cell" class="val${best ? " best" : ""}${c === "-" ? " no" : ""}"><small aria-hidden="true">${esc(head[k + 1].split(";")[0])}</small>${c === "-" ? '<span class="dim">không có</span>' : two(best ? c.slice(1) : c)}</div>`; };
     return `<div class="grid" role="table" style="--n:${head.length - 1}"><div class="head" role="row">${head.map(h => `<div role="columnheader">${two(h)}</div>`).join("")}</div>${rows.map(([id, ...cs]) => {
       const i = icon(id);
-      return `<div class="row" role="row"><div role="rowheader"><a class="name" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${esc(i.name)}</b></a></div>${cs.map(cell).join("")}</div>`;
+      return `<div class="row" role="row"><div role="rowheader"><a class="name" href="${i.href}" data-tip="${i.id}">${pic(i)}<b>${nameHtml(i)}</b></a></div>${cs.map(cell).join("")}</div>`;
     }).join("")}</div>`;
   }
   function flowHtml(f) {
@@ -156,7 +161,7 @@
       if (!x) return null;
       const flows = x.dia.filter(d => W.flows[d]), pngs = x.dia.filter(d => !W.flows[d]);
       return `<p class="dim"><a href="#/">Hỏi đáp</a> · ${x.group} · tra ngày ${x.date.split("-").reverse().join("/")}</p><h1>${esc(x.q)}</h1>
-        ${flows.length ? flows.map(d => flowHtml(W.flows[d])).join("") : `<ul class="strip">${x.icons.map(icon).map(i => `<li><a href="${i.href}" data-tip="${i.id}">${pic(i)}${esc(i.name)}</a></li>`).join("")}</ul>`}
+        ${flows.length ? flows.map(d => flowHtml(W.flows[d])).join("") : `<ul class="strip">${x.icons.map(icon).map(i => `<li><a href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${nameHtml(i)}</span></a></li>`).join("")}</ul>`}
         ${CALC.has(id) ? CALC.html(id) : ""}
         <div class="answer">${x.html}</div>
         ${pngs.length ? "<h2>Sơ đồ</h2>" : ""}${pngs.map(d => `<figure><a href="wiki/diagrams/${d}.png"><img src="wiki/diagrams/${d}.png" alt="Sơ đồ: ${esc(x.q)}"></a></figure>`).join("")}
@@ -173,7 +178,7 @@
     "nhan-vat": s => iconPage("Nhân vật", all.filter(i => i.npc), s && "npc/" + s),
   };
 
-  const itemCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${esc(i.name)}${i.note ? `<br><span class="dim">${esc(i.note)}</span>` : ""}<span class="use">${esc(i.d.use || "")}</span></span></a>`;
+  const itemCard = i => `<a class="card" href="${i.href}" data-tip="${i.id}">${pic(i)}<span>${nameHtml(i)}${noteText(i) ? `<span class="dim block">${esc(noteText(i))}</span>` : ""}<span class="use">${esc(i.d.use || "")}</span></span></a>`;
   function itemList(title, list) {
     const groups = W.itemGroups.map((g, n) => ({g, n, l: list.filter(i => i.d.group === g)}));
     return `<h1>${title}</h1><p class="dim">${list.length} món. Bấm vào món để xem cách lấy, cách dùng và các bài có nhắc tới.</p>
@@ -190,11 +195,11 @@
     const said = mentions(id), first = said.slice(0, 5), rest = said.slice(5), {group, detail, src} = i.d;
     const qa = W.qa.filter(x => x.icons.includes(id) && !said.some(m => m.key === x.id));
     const near = all.filter(x => !x.npc && x.id !== id && refs(x).has(id));
-    return `<p class="dim"><a href="${i.href.split("/").slice(0, 2).join("/")}">${title}</a>${group ? ` · <a href="#/vat-pham/nhom-${W.itemGroups.indexOf(group)}">${esc(group)}</a>` : ""}</p><h1>${esc(i.name)}</h1>
-      <div class="item"><img src="${i.src}" alt="${esc(i.name)}"><div>${i.note && !i.npc ? `<p class="dim">${esc(noteText(i))}</p>` : ""}<div class="facts">${facts(i, true)}</div></div></div>
+    return `<p class="dim"><a href="${i.href.split("/").slice(0, 2).join("/")}">${title}</a>${group ? ` · <a href="#/vat-pham/nhom-${W.itemGroups.indexOf(group)}">${esc(group)}</a>` : ""}</p><h1>${nameHtml(i)}</h1>
+      <div class="item"><img src="${i.src}" alt="${esc(i.name)}"><div>${!i.npc && noteText(i) ? `<p class="dim">${esc(noteText(i))}</p>` : ""}<div class="facts">${facts(i, true)}</div></div></div>
       ${detail ? `<h2>Cách lấy và cách dùng</h2><div class="answer more">${detail}</div>` : ""}
       ${said.length ? `<h2>Trong bài hướng dẫn</h2>${first.map(quoteHtml).join("")}${rest.length ? `<details><summary>Xem thêm ${rest.length} bài</summary>${rest.map(quoteHtml).join("")}</details>` : ""}` : ""}
-      ${near.length ? `<h2>Món liên quan</h2><ul class="strip">${near.map(x => `<li><a href="${x.href}" data-tip="${x.id}">${pic(x)}${esc(x.name)}</a></li>`).join("")}</ul>` : ""}
+      ${near.length ? `<h2>Món liên quan</h2><ul class="strip">${near.map(x => `<li><a href="${x.href}" data-tip="${x.id}">${pic(x)}<span>${nameHtml(x)}</span></a></li>`).join("")}</ul>` : ""}
       ${qa.length ? `<h2>Câu hỏi liên quan</h2>${cards(qa)}` : ""}
       ${src ? `<h2>Nguồn</h2><ul class="src"><li><a href="${esc(src.url)}" rel="noopener">${esc(src.label)}</a></li></ul>` : ""}`;
   }
@@ -227,7 +232,7 @@
     const tab = page === "hoi" ? "" : page;
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
-    document.title = (page && h ? h.textContent + " · " : "") + "Tra cứu Probably Stolen";
+    document.title = (page && h ? h.firstChild.textContent + " · " : "") + "Tra cứu Probably Stolen";
     const sec = arg && (page === "ghi-chu" ? document.getElementById("n" + arg) : page === "vat-pham" && document.getElementById(arg));
     window.scrollTo(0, sec ? sec.offsetTop - document.querySelector("header").offsetHeight : 0);
   }

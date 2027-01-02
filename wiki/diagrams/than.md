@@ -9,7 +9,7 @@
 ->
 - heating-plate | 130–150 °C
 ->
-- charcoal | bằng nửa thể tích | Than (Charcoal)
+- charcoal | bằng nửa thể tích
 > Không phải đun thêm bước nào trước khi nung.
 
 ## lam: Nutrifruit
@@ -21,7 +21,7 @@
 ->
 - heating-plate | 130–150 °C
 ->
-- charcoal | bằng nửa tinh bột và đường | Than (Charcoal)
+- charcoal | bằng nửa tinh bột và đường
 > Mỗi quả ra 45 ml tinh bột và đường, tức 22,5 ml than, cùng 196 ml nước `[game]`. Rẻ, dễ mua, nhưng tốn đêm làm khô.
 
 ## vàng: Dream Cap
@@ -35,7 +35,7 @@
 ->
 - heating-plate | 130–150 °C
 ->
-- charcoal | bằng nửa Plant Matter | Than (Charcoal)
+- charcoal | bằng nửa Plant Matter
 > Wiki không ghi bã thành Plant Matter được bao nhiêu phần, nên thử 1 cây trước.
 
 ## lam: Heating Plate phải chỉnh được nhiệt

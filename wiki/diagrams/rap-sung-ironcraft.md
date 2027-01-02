@@ -3,12 +3,12 @@
 ## lam: 1. Gắn 2 module vào máy in
 - metal-printer-module | 300 cr, điện +50%
 +
-- computer-numerical-control-module | 400 cr, chậm 25%, điện +25% | CNC Module
+- computer-numerical-control-module | 400 cr, chậm 25%, điện +25% | CNC Module; Mô-Đun Điều Khiển Số
 ->
 - 3d-printer | 350 cr
 
 ## lam: 2. In khung súng
-- 3d-printer-chip-gun | 450 cr, dùng mãi | Chip khung Ironcraft 10
+- 3d-printer-chip-gun | 450 cr, dùng mãi | Ironcraft 10 Frame 3D Printer Chip; Chip khung súng Ironcraft 10
 +
 - metal-ingot | 1
 +
@@ -34,7 +34,7 @@ hoặc
 hoặc
 - screwdriver | tháo súng cũ
 hoặc
-- 3d-printer-chip-gun | 300 cr, 1 Metal Ingot ra 2–5 cái | Chip Gun Part
+- 3d-printer-chip-gun | 300 cr, 1 Metal Ingot ra 2–5 cái | Gun Part 3D Printer Chip; Chip linh kiện súng
 
 ## lam: Bốn loại chip khung súng
 - nestfire-compact-frame | chip 350 cr

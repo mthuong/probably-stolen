@@ -28,6 +28,7 @@ Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và
 | Sậy Nước | Hydroreed |
 | Lõi Lọc Cây Thủy Sậy | Hydroreed Filter |
 | Bào Tử Nấm Mộng Ảo | Dream Cap Spores |
+| Bã Nấm Mộng / Tinh chất Nấm Mộng | Dream Cap Mush / Dream Cap Extract |
 | Nấm ảo mộng cực độc | Nightmare Cap `[đoán]` |
 | Men Nhân tạo | Synthetic Yeast `[đoán]` |
 | Sắt Vụn / Thỏi Kim Loại | Scrap Metal / Metal Ingot |

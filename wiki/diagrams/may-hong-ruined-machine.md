@@ -3,17 +3,17 @@
 ## xanh: 1. Mở ra, lấy hết đồ
 - ruined-machine-small | nhấp đúp để mở
 +
-- screwdriver | gỡ ốc và thiết bị chống phá | Tua vít
+- screwdriver | gỡ ốc và thiết bị chống phá
 +
-- wire-cutter | cắt dây | Kìm cắt dây
+- wire-cutter | cắt dây
 ->
 - electronic-parts-common | đồ hay gặp
 - disposable-turbo-booster | 20%
 
 ## xanh: 2. Cắt xác máy, thêm khoảng 32 cr
-- ruined-machine-small | giá bán đã về 0 | Xác máy
+- ruined-machine-small | giá bán đã về 0
 +
-- plasma-cutter | cắt cả máy | Máy cắt Plasma
+- plasma-cutter | cắt cả máy
 ->
 - junk | 2 cái, 3 cr mỗi cái
 +
@@ -25,5 +25,5 @@
 ## đỏ: Đừng cắt lúc chưa mở hoặc còn đồ
 - ruined-machine-small | nguyên vẹn giá 165 cr
 +
-- plasma-cutter | cắt cả máy | Máy cắt Plasma
+- plasma-cutter | cắt cả máy
 > Vẫn chỉ ra chừng đó đồ vụn, mọi thứ bên trong mất hết.

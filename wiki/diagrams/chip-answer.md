@@ -7,7 +7,7 @@
 ->
 - 3d-printer | 1 đêm, không cần module
 ->
-- brass-casings | 15 lần dùng, khoảng 80 cr | Vỏ đạn .22 SR
+- brass-casings | 15 lần dùng, khoảng 80 cr | .22 SR Brass Casings; Vỏ đạn .22 SR
 
 ## lam: Dùng để nạp
 - 22-sr-ammunition | thường

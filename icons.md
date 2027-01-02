@@ -90,7 +90,7 @@ Hiện có 268 hình vật phẩm và 144 chân dung.
 | combat-knife | Combat Knife |  |
 | combat-machete | Combat Machete | Rựa Chiến |
 | compact-scope | Compact Scope |  |
-| computer-numerical-control-module | Computer Numerical Control Module | CNC Module, Mô-Đun Điều Khiển Số - CNC |
+| computer-numerical-control-module | Computer Numerical Control Module | Mô-Đun Điều Khiển Số, CNC Module |
 | crowbar | Crowbar | Xà beng |
 | cryptographic-desequencer | Cryptographic Desequencer | Máy giải mã thẻ |
 | current-converter | Current Converter | Bộ chuyển đổi điện |
@@ -105,7 +105,7 @@ Hiện có 268 hình vật phẩm và 144 chân dung.
 | disposable-keycard-service | Disposable Keycard (Service) |  |
 | disposable-turbo-booster | Disposable Turbo Booster |  |
 | dna-data-disk | DNA Data Disk | Đĩa Dữ Liệu ADN |
-| dna-manipulator | DNA Manipulator | Máy Chỉnh Sửa ADN, Máy Thao Túng ADN |
+| dna-manipulator | DNA Manipulator | Máy Thao Túng ADN, Máy Chỉnh Sửa ADN |
 | double-barrel-pistol-grip | Double Barrel Pistol Grip |  |
 | double-barrel-shotgun | Double Barrel Shotgun |  |
 | double-barrel-stock | Double Barrel Stock |  |

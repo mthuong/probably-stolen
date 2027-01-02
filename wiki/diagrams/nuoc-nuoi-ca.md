@@ -17,7 +17,7 @@
 > Organic Waste từ 3% cá mất máu, từ 8% cá chết. Chỉ Gutter Tilapia chịu được.
 
 ## lam: Giữ nước sạch
-- recirculating-aquaculture-system | 12 L, 5 kJ mỗi đêm | Bể cá
+- recirculating-aquaculture-system | 12 L, 5 kJ mỗi đêm
 - water-filter | 4 ô trong bể
 - npc/retired-aquafarmer | bán lõi lọc
 > Cá thải ra nước mỗi đêm. Mất điện 1 đêm thì cá mất 34% máu và lõi ngừng lọc.

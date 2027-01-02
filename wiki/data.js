@@ -1777,7 +1777,7 @@ window.WIKI = {
   },
   {
    "id": "nomore",
-   "q": "Làm Ống Tiêm Nomore thế nào, cân đo mỗi thứ bao nhiêu?",
+   "q": "Làm Nomore Injector (Ống Tiêm Nomore) thế nào, cân đo mỗi thứ bao nhiêu?",
    "group": "Trồng trọt và gen",
    "date": "2026-12-27",
    "icons": [
@@ -1835,7 +1835,7 @@ window.WIKI = {
      "label": "allthings.how: probably stolen dream dust"
     }
    ],
-   "html": "<p><strong>Tinh chất Dream Cap, Reducing Agent và Lipobond Agent theo tỷ lệ 4 : 4 : 1, giữ 50 °C, ra khoảng 60% là Nomore.</strong> 6 Dream Cap ra khoảng 8 Nomore Injector, mỗi ống 50 cr, hợp pháp.</p>\n<div class=\"table\"><table><thead><tr><th>Bước</th><th>6 Dream Cap, xay không module</th></tr></thead><tbody><tr><td>1. Xay bằng Blender</td><td>khoảng 114 ml bã nấm <span class=\"tag tag-1\">tự tính</span></td></tr><tr><td>2. Chiết xuất, 5 cồn : 1 bã, 40–50 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>đổ 272 ml từ chai cồn, thêm bã làm 3 lần, mỗi lần 38 ml</td></tr><tr><td>3. Lọc, làm khô hết nước và cồn <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 57 ml tinh chất, Evaporator 1 đêm</td></tr><tr><td>4. Phản ứng, 45–55 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>57 ml Reducing Agent, 14 ml Lipobond Agent</td></tr><tr><td>5. Lọc lại, làm bay Lipobond, ép <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 34 ml Nomore, 4 ml mỗi ống, được 8 ống</td></tr></tbody></table></div>\n<ul><li><strong>Nhiệt độ là chỗ dễ hỏng nhất:</strong> từ 50 °C bã nấm hỏng dần, từ 55 °C Lipobond bay hơi, từ 60 °C tinh chất bị phân hủy. Canh khoảng 45 °C ở bước 2 và 50 °C ở bước 4.</li><li><strong>Thiết lập Chem Finisher:</strong> bấm Configure, chọn Nomore Injector, rồi bấm Output, mỗi lần bấm ra 1 ống.</li><li><strong>Tiết kiệm cồn:</strong> cồn không bị tiêu hao. Đổ cả 114 ml bã một lần thì cần 815 ml từ chai cồn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lọc:</strong> rót qua Water Pitcher gắn Kotton Fabric để giữ xác bã, rồi gắn Water Filter để giữ cặn bẩn. Còn Protein thì thêm Acidic Solution trước khi lọc.</li><li><strong>Đo lại sau bước 3:</strong> bấm vào bước 4 trong sơ đồ rồi nhập số ml tinh chất thật, vì hai chất ở bước này tính theo nó.</li><li><strong>Chất Khử</strong> chỉ có trong Chemical Supplies (Restricted), 100 cr, <strong>hàng cấm</strong>. Một chai 250 ml đủ cho khoảng 37 ống <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng thuốc:</strong> bài thử của NoobFeed ra khoảng 85%, giá +40%, tức 70 cr mỗi ống.</li></ul>\n<p><strong>Mâu thuẫn:</strong> wiki ghi mỗi nấm ra 29,3 ml bã, còn các bài thử chỉ được 14–20 ml. Có lẽ wiki chưa trừ 35% hao khi xay <span class=\"tag tag-2\">đoán</span>, nên bảng trên lấy 19 ml. allthings.how ghi khoảng 60% tinh chất thành Nomore; bài thử của NoobFeed được 35 ml từ 52,8 ml, tức 66%.</p>"
+   "html": "<p><strong>Dream Cap Extract (Tinh chất Nấm Mộng), Reducing Agent (Chất Khử) và Lipobond Agent theo tỷ lệ 4 : 4 : 1, giữ 50 °C, ra khoảng 60% là Nomore.</strong> 6 Dream Cap ra khoảng 8 Nomore Injector, mỗi ống 50 cr, hợp pháp.</p>\n<div class=\"table\"><table><thead><tr><th>Bước</th><th>6 Dream Cap, xay không module</th></tr></thead><tbody><tr><td>1. Xay bằng Blender</td><td>khoảng 114 ml Dream Cap Mush (Bã Nấm Mộng) <span class=\"tag tag-1\">tự tính</span></td></tr><tr><td>2. Chiết xuất, 5 cồn : 1 Mush, 40–50 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>đổ 272 ml từ chai cồn, thêm Mush làm 3 lần, mỗi lần 38 ml</td></tr><tr><td>3. Lọc, làm khô hết nước và cồn <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 57 ml Dream Cap Extract, Evaporator 1 đêm</td></tr><tr><td>4. Phản ứng, 45–55 °C <span class=\"tag tag-0\">thấy trong game</span></td><td>57 ml Reducing Agent, 14 ml Lipobond Agent</td></tr><tr><td>5. Lọc lại, làm bay Lipobond, ép <span class=\"tag tag-0\">thấy trong game</span></td><td>khoảng 34 ml Nomore, 4 ml mỗi ống, được 8 ống</td></tr></tbody></table></div>\n<ul><li><strong>Nhiệt độ là chỗ dễ hỏng nhất:</strong> từ 50 °C Dream Cap Mush hỏng dần, từ 55 °C Lipobond bay hơi, từ 60 °C Dream Cap Extract bị phân hủy. Canh khoảng 45 °C ở bước 2 và 50 °C ở bước 4.</li><li><strong>Thiết lập Chem Finisher:</strong> bấm Configure, chọn Nomore Injector, rồi bấm Output, mỗi lần bấm ra 1 ống.</li><li><strong>Tiết kiệm cồn:</strong> cồn không bị tiêu hao. Đổ cả 114 ml Mush một lần thì cần 815 ml từ chai cồn <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Lọc:</strong> rót qua Water Pitcher gắn Kotton Fabric để giữ xác bã, rồi gắn Water Filter để giữ cặn bẩn. Còn Protein thì thêm Acidic Solution trước khi lọc.</li><li><strong>Đo lại sau bước 3:</strong> bấm vào bước 4 trong sơ đồ rồi nhập số ml Extract thật, vì hai chất ở bước này tính theo nó.</li><li><strong>Reducing Agent (Chất Khử)</strong> chỉ có trong Chemical Supplies (Restricted), 100 cr, <strong>hàng cấm</strong>. Một chai 250 ml đủ cho khoảng 37 ống <span class=\"tag tag-1\">tự tính</span>.</li><li><strong>Hạng thuốc:</strong> bài thử của NoobFeed ra khoảng 85%, giá +40%, tức 70 cr mỗi ống.</li></ul>\n<p><strong>Mâu thuẫn:</strong> wiki ghi mỗi nấm ra 29,3 ml Dream Cap Mush, còn các bài thử chỉ được 14–20 ml. Có lẽ wiki chưa trừ 35% hao khi xay <span class=\"tag tag-2\">đoán</span>, nên bảng trên lấy 19 ml. allthings.how ghi khoảng 60% Dream Cap Extract thành Nomore; bài thử của NoobFeed được 35 ml từ 52,8 ml, tức 66%.</p>"
   },
   {
    "id": "nuoc-cong-say-nuoc",
@@ -3547,7 +3547,8 @@ window.WIKI = {
       {
        "id": "coffee-beans",
        "sub": "mỗi lần 96 ml cà phê xay",
-       "label": "Một phần cà phê"
+       "label": "Coffee Bean Mush",
+       "vi": "Một phần bã cà phê"
       },
       "->",
       {
@@ -3559,7 +3560,8 @@ window.WIKI = {
       {
        "id": "coffee-beans",
        "sub": "lặp lại đủ 4 lần",
-       "label": "Đổ phần tiếp"
+       "label": "Coffee Bean Mush",
+       "vi": "Đổ phần tiếp"
       }
      ],
      "grid": [],
@@ -3704,7 +3706,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "14 lần ép",
-       "label": "Vỏ đạn 10mm"
+       "label": "10mm Brass Casings",
+       "vi": "Vỏ đạn 10mm"
       }
      ],
      "grid": [],
@@ -3730,7 +3733,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "10–15 vỏ sạch",
-       "label": "Vỏ đạn 10mm"
+       "label": "10mm Brass Casings",
+       "vi": "Vỏ đạn 10mm"
       }
      ],
      "grid": [],
@@ -3750,7 +3754,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "110 cr",
-       "label": "Vỏ đạn 10mm"
+       "label": "10mm Brass Casings",
+       "vi": "Vỏ đạn 10mm"
       }
      ],
      "grid": [],
@@ -3787,7 +3792,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "15 lần dùng, khoảng 80 cr",
-       "label": "Vỏ đạn .22 SR"
+       "label": ".22 SR Brass Casings",
+       "vi": "Vỏ đạn .22 SR"
       }
      ],
      "grid": [],
@@ -3836,7 +3842,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "ra 15 lần, chip 150 cr",
-       "label": "Brass Casings .22 SR"
+       "label": ".22 SR Brass Casings",
+       "vi": "Vỏ đạn .22 SR"
       },
       {
        "id": "22-sr-projectiles",
@@ -3856,7 +3863,8 @@ window.WIKI = {
       {
        "id": "brass-casings",
        "sub": "ra 14 lần, chip 200 cr",
-       "label": "Brass Casings 10mm"
+       "label": "10mm Brass Casings",
+       "vi": "Vỏ đạn 10mm"
       },
       {
        "id": "10mm-projectiles",
@@ -4506,7 +4514,7 @@ window.WIKI = {
       {
        "id": "flashlight",
        "sub": "còn một nửa: nhẹ 2,5%, nặng 0,5%",
-       "label": "Đèn pin"
+       "label": ""
       }
      ],
      "grid": [],
@@ -4520,13 +4528,13 @@ window.WIKI = {
       {
        "id": "flashlight",
        "sub": "cái đầu giảm một nửa",
-       "label": "Đèn pin"
+       "label": ""
       },
       "+",
       {
        "id": "flashlight",
        "sub": "cái thứ hai chỉ tốn 3 ô ba lô",
-       "label": "Đèn pin"
+       "label": ""
       }
      ],
      "grid": [],
@@ -5118,13 +5126,14 @@ window.WIKI = {
       {
        "id": "tilapia-roe",
        "sub": "nở sau 1 đêm",
-       "label": "Trứng"
+       "label": "Tilapia Roe",
+       "vi": "Trứng cá rô phi"
       },
       "->",
       {
        "id": "tilapia-fry",
        "sub": "2 ngày đầu, 6 con",
-       "label": "Cá con"
+       "label": ""
       },
       "->",
       {
@@ -5462,7 +5471,7 @@ window.WIKI = {
       {
        "id": "charcoal",
        "sub": "60 ml ra 30 ml",
-       "label": "Than (Charcoal)"
+       "label": ""
       }
      ],
      "grid": [],
@@ -5482,7 +5491,7 @@ window.WIKI = {
       {
        "id": "charcoal",
        "sub": "30 ml",
-       "label": "Than (Charcoal)"
+       "label": ""
       },
       "+",
       {
@@ -5865,7 +5874,7 @@ window.WIKI = {
       {
        "id": "disposable-keycard-blank",
        "sub": "15 cr, để làm thẻ",
-       "label": "Thẻ trắng"
+       "label": ""
       }
      ],
      "grid": [],
@@ -6720,13 +6729,13 @@ window.WIKI = {
       {
        "id": "screwdriver",
        "sub": "gỡ ốc và thiết bị chống phá",
-       "label": "Tua vít"
+       "label": ""
       },
       "+",
       {
        "id": "wire-cutter",
        "sub": "cắt dây",
-       "label": "Kìm cắt dây"
+       "label": ""
       },
       "->",
       {
@@ -6751,13 +6760,13 @@ window.WIKI = {
       {
        "id": "ruined-machine-small",
        "sub": "giá bán đã về 0",
-       "label": "Xác máy"
+       "label": ""
       },
       "+",
       {
        "id": "plasma-cutter",
        "sub": "cắt cả máy",
-       "label": "Máy cắt Plasma"
+       "label": ""
       },
       "->",
       {
@@ -6795,7 +6804,7 @@ window.WIKI = {
       {
        "id": "plasma-cutter",
        "sub": "cắt cả máy",
-       "label": "Máy cắt Plasma"
+       "label": ""
       }
      ],
      "grid": [],
@@ -7308,7 +7317,7 @@ window.WIKI = {
    ]
   },
   "nomore": {
-   "title": "6 Dream Cap ra khoảng 8 Ống Tiêm Nomore",
+   "title": "6 Dream Cap ra khoảng 8 Nomore Injector",
    "lanes": [
     {
      "color": "lam",
@@ -7323,7 +7332,7 @@ window.WIKI = {
       "->",
       {
        "id": "blender",
-       "sub": "khoảng 114 ml bã nấm",
+       "sub": "khoảng 114 ml Dream Cap Mush",
        "label": ""
       }
      ],
@@ -7344,7 +7353,8 @@ window.WIKI = {
       {
        "id": "dream-cap",
        "sub": "38 ml mỗi lần, đủ 3 lần",
-       "label": "Bã Nấm Mộng"
+       "label": "Dream Cap Mush",
+       "vi": "Bã Nấm Mộng"
       },
       "->",
       {
@@ -7354,7 +7364,7 @@ window.WIKI = {
       }
      ],
      "grid": [],
-     "say": "<p>5 cồn : 1 bã nấm <span class=\"tag tag-0\">thấy trong game</span>. Một nửa bã thành tinh chất, hết bã mới thêm phần tiếp.</p>"
+     "say": "<p>5 cồn : 1 Dream Cap Mush <span class=\"tag tag-0\">thấy trong game</span>. Một nửa Mush thành Extract, hết Mush mới thêm phần tiếp.</p>"
     },
     {
      "color": "lam",
@@ -7380,7 +7390,7 @@ window.WIKI = {
       }
      ],
      "grid": [],
-     "say": "<p>Lắp từng tấm lọc vào Water Pitcher rồi rót qua. Được khoảng 57 ml tinh chất, đo lại cho chắc.</p>"
+     "say": "<p>Lắp từng tấm lọc vào Water Pitcher rồi rót qua. Được khoảng 57 ml Dream Cap Extract, đo lại cho chắc.</p>"
     },
     {
      "color": "vàng",
@@ -7390,12 +7400,13 @@ window.WIKI = {
       {
        "id": "dream-cap",
        "sub": "57 ml",
-       "label": "Tinh chất Nấm Mộng"
+       "label": "Dream Cap Extract",
+       "vi": "Tinh chất Nấm Mộng"
       },
       "+",
       {
        "id": "bottle-of-reducing-agent",
-       "sub": "57 ml, bằng tinh chất",
+       "sub": "57 ml, bằng Extract",
        "label": ""
       },
       "+",
@@ -7412,7 +7423,7 @@ window.WIKI = {
       }
      ],
      "grid": [],
-     "say": "<p>Quá 60 °C là hỏng hết tinh chất <span class=\"tag tag-0\">thấy trong game</span>.</p>"
+     "say": "<p>Quá 60 °C là hỏng hết Dream Cap Extract <span class=\"tag tag-0\">thấy trong game</span>.</p>"
     },
     {
      "color": "xanh",
@@ -7453,7 +7464,7 @@ window.WIKI = {
      "nodes": [
       {
        "id": "chemical-supplies-restricted",
-       "sub": "100 cr, hàng cấm, có 1 chai Chất Khử",
+       "sub": "100 cr, hàng cấm, có 1 chai Reducing Agent",
        "label": ""
       },
       {
@@ -7581,7 +7592,7 @@ window.WIKI = {
       {
        "id": "recirculating-aquaculture-system",
        "sub": "12 L, 5 kJ mỗi đêm",
-       "label": "Bể cá"
+       "label": ""
       },
       {
        "id": "water-filter",
@@ -8103,7 +8114,8 @@ window.WIKI = {
       {
        "id": "computer-numerical-control-module",
        "sub": "400 cr, chậm 25%, điện +25%",
-       "label": "CNC Module"
+       "label": "CNC Module",
+       "vi": "Mô-Đun Điều Khiển Số"
       },
       "->",
       {
@@ -8123,7 +8135,8 @@ window.WIKI = {
       {
        "id": "3d-printer-chip-gun",
        "sub": "450 cr, dùng mãi",
-       "label": "Chip khung Ironcraft 10"
+       "label": "Ironcraft 10 Frame 3D Printer Chip",
+       "vi": "Chip khung súng Ironcraft 10"
       },
       "+",
       {
@@ -8205,7 +8218,8 @@ window.WIKI = {
       {
        "id": "3d-printer-chip-gun",
        "sub": "300 cr, 1 Metal Ingot ra 2–5 cái",
-       "label": "Chip Gun Part"
+       "label": "Gun Part 3D Printer Chip",
+       "vi": "Chip linh kiện súng"
       }
      ],
      "grid": [],
@@ -8790,7 +8804,7 @@ window.WIKI = {
       {
        "id": "charcoal",
        "sub": "bằng nửa thể tích",
-       "label": "Than (Charcoal)"
+       "label": ""
       }
      ],
      "grid": [],
@@ -8828,7 +8842,7 @@ window.WIKI = {
       {
        "id": "charcoal",
        "sub": "bằng nửa tinh bột và đường",
-       "label": "Than (Charcoal)"
+       "label": ""
       }
      ],
      "grid": [],
@@ -8872,7 +8886,7 @@ window.WIKI = {
       {
        "id": "charcoal",
        "sub": "bằng nửa Plant Matter",
-       "label": "Than (Charcoal)"
+       "label": ""
       }
      ],
      "grid": [],
@@ -9115,13 +9129,14 @@ window.WIKI = {
       {
        "id": "tilapia",
        "sub": "cái, từ ngày 8, no từ 50%",
-       "label": "Cá rô phi cái"
+       "label": "Tilapia",
+       "vi": "Cá rô phi cái"
       },
       "+",
       {
        "id": "recirculating-aquaculture-system",
        "sub": "nuôi sẵn trong bể",
-       "label": "Bể cá"
+       "label": ""
       },
       "->",
       {
@@ -9147,7 +9162,8 @@ window.WIKI = {
       {
        "id": "tilapia",
        "sub": "đực, từ ngày 8, đã cho ăn",
-       "label": "Cá rô phi đực"
+       "label": "Tilapia",
+       "vi": "Cá rô phi đực"
       },
       "->",
       {
@@ -9212,27 +9228,27 @@ window.WIKI = {
       {
        "id": "hatchet",
        "sub": "1. Dọn cây, mổ thịt",
-       "label": "Rìu"
+       "label": ""
       },
       {
        "id": "plasma-cutter",
        "sub": "2. Phá máy hỏng",
-       "label": "Máy cắt Plasma"
+       "label": ""
       },
       {
        "id": "screwdriver",
        "sub": "3. Lấy ốc, tháo súng",
-       "label": "Tua vít"
+       "label": ""
       },
       {
        "id": "wire-cutter",
        "sub": "4. Cắt dây máy hỏng",
-       "label": "Kìm cắt dây"
+       "label": ""
       },
       {
        "id": "crowbar",
        "sub": "5. Cạy đống rác",
-       "label": "Xà beng"
+       "label": ""
       }
      ],
      "grid": [],
@@ -9251,7 +9267,7 @@ window.WIKI = {
       {
        "id": "magnifying-glass",
        "sub": "7. Xem chất lượng quả",
-       "label": "Kính lúp"
+       "label": ""
       },
       {
        "id": "advanced-turbo-booster",
@@ -9261,7 +9277,7 @@ window.WIKI = {
       {
        "id": "flashlight",
        "sub": "9. Giảm nửa nguy cơ bị thương",
-       "label": "Đèn pin"
+       "label": ""
       }
      ],
      "grid": [],
@@ -9649,7 +9665,7 @@ window.WIKI = {
       {
        "id": "water-tank",
        "sub": "dùng thẳng lên bình",
-       "label": "Bình chứa nước"
+       "label": ""
       },
       "->",
       {
@@ -10356,7 +10372,7 @@ window.WIKI = {
  "notes": [
   {
    "title": "Tên Việt – Anh",
-   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Lõi Lọc Cây Thủy Sậy</td><td>Hydroreed Filter</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
+   "html": "<p>Wiki không có tên tiếng Việt, nên phần lớn ghép theo icon, giá và công dụng.</p>\n<div class=\"table\"><table><thead><tr><th>Tiếng Việt</th><th>Tiếng Anh</th></tr></thead><tbody><tr><td>Phễu nạp / phễu xả hàng</td><td>Intake Hopper / Outlet Hopper <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Máy Thủy Canh, Giàn Thủy Canh</td><td>Hydroponic System</td></tr><tr><td>Tiết kiệm / Hiệu năng / Chất lượng (chỉ số mô-đun)</td><td>Efficiency / Performance / Quality <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Máy Lọc Nước</td><td>Water Purifier</td></tr><tr><td>Máy Nạp Đạn, Máy ép đạn</td><td>Ammo Reloading Press</td></tr><tr><td>Máy in 3D</td><td>3D Printer</td></tr><tr><td>Rựa Chiến</td><td>Combat Machete <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Lò Luyện Kim, Lò Nung</td><td>Furnace</td></tr><tr><td>Máy Thao Túng ADN <span class=\"tag tag-0\">thấy trong game</span>, Máy Chỉnh Sửa ADN</td><td>DNA Manipulator</td></tr><tr><td>Nhiệt độ cảnh báo (của hạt giống)</td><td>Heat</td></tr><tr><td>Máy Quét Gen</td><td>Gene Scanner</td></tr><tr><td>Đĩa Dữ Liệu ADN (Sức Sống Dẻo Dai)</td><td>DNA Data Disk (Resilient Vitality)</td></tr><tr><td>Bộ chuyển đổi điện</td><td>Current Converter</td></tr><tr><td>Đèn khử UV</td><td>UV Lamp</td></tr><tr><td>Bồn Nước</td><td>Water Tank</td></tr><tr><td>Sậy Nước</td><td>Hydroreed</td></tr><tr><td>Lõi Lọc Cây Thủy Sậy</td><td>Hydroreed Filter</td></tr><tr><td>Bào Tử Nấm Mộng Ảo</td><td>Dream Cap Spores</td></tr><tr><td>Bã Nấm Mộng / Tinh chất Nấm Mộng</td><td>Dream Cap Mush / Dream Cap Extract</td></tr><tr><td>Nấm ảo mộng cực độc</td><td>Nightmare Cap <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Men Nhân tạo</td><td>Synthetic Yeast <span class=\"tag tag-2\">đoán</span></td></tr><tr><td>Sắt Vụn / Thỏi Kim Loại</td><td>Scrap Metal / Metal Ingot</td></tr><tr><td>Hộp đồ nghề</td><td>Toolbox</td></tr><tr><td>Chỉ Thị Giao Dịch Ngầm</td><td>Underground Exchange Directive</td></tr><tr><td>Dịch vụ Vệ sinh</td><td>Janitorial Service</td></tr><tr><td>Bãi phế liệu</td><td>Dumping Ground</td></tr><tr><td>Nước hoa SYNC</td><td>SYNC Self-Refilling Neuroactive Perfume</td></tr><tr><td>Y tế (nhãn loại vật phẩm)</td><td>Medical <span class=\"tag tag-0\">thấy trong game</span></td></tr><tr><td>Dụng cụ (nhãn loại vật phẩm)</td><td>Tool</td></tr></tbody></table></div>"
   },
   {
    "title": "Quy tắc chung của máy",
@@ -10722,6 +10738,7 @@ window.WIKI = {
    "name": "3D Printer",
    "note": "Máy in 3D",
    "group": "Máy",
+   "vi": "Máy In 3D",
    "price": "350",
    "size": "3x3",
    "use": "In đồ theo chip qua đêm, 8 kJ mỗi đêm. Đồ kim loại cần Metal Printer Module",
@@ -10819,6 +10836,7 @@ window.WIKI = {
    "name": "3D Printing Filament",
    "note": "Nhựa In 3D",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Nhựa In 3D",
    "price": "12",
    "size": "2x2",
    "use": "Nhựa cho máy in 3D",
@@ -10872,6 +10890,7 @@ window.WIKI = {
    "name": "Ammo Reloading Press",
    "note": "Máy Nạp Đạn",
    "group": "Máy",
+   "vi": "Máy Nạp Đạn",
    "price": "150",
    "size": "3x4",
    "use": "Ép đạn qua đêm, 6 kJ. Làm sạch được vỏ đã bắn",
@@ -10887,6 +10906,7 @@ window.WIKI = {
    "name": "Animal Cage",
    "note": "Lồng nuôi",
    "group": "Máy",
+   "vi": "Lồng nuôi",
    "price": "250",
    "size": "4x3",
    "use": "Nuôi chuột trong lưới 10x3, không tốn điện",
@@ -10904,6 +10924,7 @@ window.WIKI = {
    "name": "Animal Feces",
    "note": "Phân Động Vật",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Phân Động Vật",
    "price": "0",
    "size": "1x1",
    "use": "Phân của chuột từ 600 g đến dưới 1 kg. Tan ra 20 ml Organic Waste và 8 ml Microbes. Không bán được",
@@ -10936,6 +10957,7 @@ window.WIKI = {
    "name": "Animal Feces (Small)",
    "note": "Phân Động Vật (Bãi Nhỏ)",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Phân Động Vật (Bãi Nhỏ)",
    "price": "0",
    "size": "1x1",
    "use": "Phân của chuột dưới 600 g. Tan ra 10 ml Organic Waste và 4 ml Microbes. Không bán được",
@@ -10972,6 +10994,7 @@ window.WIKI = {
    "name": "Attachable Extended Barrel",
    "note": "nòng nối dài",
    "group": "Súng",
+   "vi": "Nòng nối dài",
    "price": "60",
    "size": "2x1",
    "use": "Nòng nối dài, tăng tốc độ đạn và độ chính xác. Không hợp Rampart, Double Barrel",
@@ -10984,6 +11007,7 @@ window.WIKI = {
    "name": "Auto Butcher",
    "note": "Máy Mổ Thịt Tự Động",
    "group": "Máy",
+   "vi": "Máy Mổ Thịt Tự Động",
    "price": "400",
    "use": "Tự mổ chuột trong lồng hoặc cá trong bể mỗi đêm. Khay ra 10x10, đầy thì mất thịt. Không tốn điện",
    "sell": "Dr. Jackson, Retired Rat Rancher, Retired Aquafarmer",
@@ -11006,6 +11030,7 @@ window.WIKI = {
    "name": "Bag of \"Blue Blood\"",
    "note": "Túi máu màu xanh",
    "group": "Hóa chất và thuốc",
+   "vi": "Túi máu màu xanh",
    "price": "250",
    "size": "2x3",
    "use": "Gel sinh học tiêm vào để tan cục máu, không phải máu thật. Bán cho khách mua đồ y tế và đồ xa xỉ",
@@ -11036,6 +11061,7 @@ window.WIKI = {
    "name": "Blood Bag",
    "note": "Túi máu màu đỏ",
    "group": "Hóa chất và thuốc",
+   "vi": "Túi máu màu đỏ",
    "price": "33",
    "size": "2x3",
    "use": "Túi máu truyền 500 ml. Bán cho khách mua đồ y tế",
@@ -11066,6 +11092,7 @@ window.WIKI = {
    "name": "Bloomberry Seed",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Hạt BloomBerry",
    "price": "40",
    "size": "1x1",
    "use": "Cây lâu năm, 50% trả lại 1 hạt mỗi lần thu hoạch",
@@ -11084,6 +11111,7 @@ window.WIKI = {
    "name": "Blue Labeler",
    "note": "Máy dán nhãn xanh",
    "group": "Dụng cụ",
+   "vi": "Máy dán nhãn xanh",
    "price": "50",
    "size": "2x3",
    "use": "Đổi tên món bạn sở hữu, cất trong Hồ sơ được",
@@ -11118,6 +11146,7 @@ window.WIKI = {
    "name": "Bottle of Catalytic Culture",
    "note": "Nuôi Cấy Xúc Tác",
    "group": "Hóa chất và thuốc",
+   "vi": "Nuôi Cấy Xúc Tác",
    "price": "3",
    "size": "1x2",
    "use": "Men xúc tác 250 ml để làm Saltpeter, không mất đi. Nhiệt từ 70 °C, chlorine và đèn UV làm chết men",
@@ -11152,6 +11181,7 @@ window.WIKI = {
    "name": "Bottle of Reducing Agent",
    "note": "Chất Khử",
    "group": "Hóa chất và thuốc",
+   "vi": "Chất Khử",
    "price": "3",
    "size": "1x2",
    "use": "Chai 250 ml, nguyên liệu làm Nomore",
@@ -11170,6 +11200,7 @@ window.WIKI = {
    "name": "Bottle of Saltpeter",
    "note": "Diêm Tiêu",
    "group": "Hóa chất và thuốc",
+   "vi": "Diêm Tiêu",
    "price": "1",
    "size": "1x1",
    "use": "Chai 150 ml, nguyên liệu chính của thuốc súng. Lấy từ Chemical Supplies (Restricted)",
@@ -11188,6 +11219,7 @@ window.WIKI = {
    "name": "Bottle of Sulfur",
    "note": "Lưu huỳnh",
    "group": "Hóa chất và thuốc",
+   "vi": "Lưu huỳnh",
    "price": "3",
    "size": "1x2",
    "use": "Chai 250 ml, nguyên liệu thuốc súng. Lấy từ Chemical Supplies (Common)",
@@ -11205,6 +11237,7 @@ window.WIKI = {
    "name": "Bottle of Water (Large)",
    "note": "Chai Nước Ngọt (Lớn)",
    "group": "Nước",
+   "vi": "Chai Nước Ngọt (Lớn)",
    "price": "9",
    "size": "2x4",
    "use": "Chai 2 L",
@@ -11261,6 +11294,7 @@ window.WIKI = {
    "name": "Brass Casings",
    "note": "hộp vỏ đạn, chung hình cho .22 SR và 10mm",
    "group": "Đạn và nguyên liệu làm đạn",
+   "vi": "Vỏ đạn",
    "price": "80",
    "size": "4x3",
    "use": "Vỏ đạn cho máy nạp đạn, 20 lần dùng. Giá là của .22 SR; hộp 10mm 110 cr",
@@ -11284,6 +11318,7 @@ window.WIKI = {
    "name": "Charcoal",
    "note": "Than, tự vẽ từ chai nước",
    "group": "Hóa chất và thuốc",
+   "vi": "Than",
    "use": "Chất trong bình, nguyên liệu làm Gunpowder. Nung Plant Matter, tinh bột hoặc đường đã khô ở 130–150 °C, được một nửa thể tích. Hình tự vẽ",
    "illegal": "không",
    "alias": [
@@ -11380,6 +11415,7 @@ window.WIKI = {
    "name": "Coffee Beans",
    "note": "Hạt cà phê",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Hạt cà phê",
    "price": "28",
    "use": "Bán, trồng lại (1 ra 8 hạt sau 3 đêm) hoặc xay làm Caffeine Pill",
    "sell": "Shady Farmer, Retired Farmer",
@@ -11404,6 +11440,7 @@ window.WIKI = {
    "name": "Combat Machete",
    "note": "Rựa Chiến",
    "group": "Dụng cụ",
+   "vi": "Rựa Chiến",
    "price": "185",
    "size": "9x1",
    "use": "Mã tấu, đáng giá nhất trong các loại dao in được",
@@ -11425,8 +11462,9 @@ window.WIKI = {
   },
   "computer-numerical-control-module": {
    "name": "Computer Numerical Control Module",
-   "note": "CNC Module, Mô-Đun Điều Khiển Số - CNC",
+   "note": "Mô-Đun Điều Khiển Số, CNC Module",
    "group": "Module và nâng cấp máy",
+   "vi": "Mô-Đun Điều Khiển Số",
    "price": "400",
    "size": "1x4",
    "use": "Gắn vào 3D Printer để in khung súng, Gun Parts, đầu đạn AP. In chậm 25%, điện +25%",
@@ -11446,6 +11484,7 @@ window.WIKI = {
    "name": "Crowbar",
    "note": "Xà beng",
    "group": "Dụng cụ",
+   "vi": "Xà beng",
    "price": "75",
    "size": "6x1",
    "use": "Phá đống rác cần dụng cụ, cũng là vũ khí cận chiến",
@@ -11464,6 +11503,7 @@ window.WIKI = {
    "name": "Cryptographic Desequencer",
    "note": "Máy giải mã thẻ",
    "group": "Máy",
+   "vi": "Máy giải mã thẻ",
    "price": "350",
    "size": "3x3",
    "use": "Biến 1 thẻ bất kỳ thành thẻ theo chip đang gắn, chip không mất",
@@ -11481,6 +11521,7 @@ window.WIKI = {
    "name": "Current Converter",
    "note": "Bộ chuyển đổi điện",
    "group": "Điện và tăng tốc",
+   "vi": "Bộ chuyển đổi điện",
    "price": "300",
    "size": "1x2",
    "use": "Thay pin, lấy điện lưới 1,5 cr/kJ",
@@ -11536,6 +11577,7 @@ window.WIKI = {
    "name": "Disposable Keycard (Blank)",
    "note": "Thẻ trắng",
    "group": "Dụng cụ",
+   "vi": "Thẻ trắng",
    "price": "15",
    "use": "Thẻ trắng, bỏ vào Cryptographic Desequencer để làm thẻ có quyền",
    "sell": "Dr. Jackson",
@@ -11642,6 +11684,7 @@ window.WIKI = {
    "name": "DNA Data Disk",
    "note": "Đĩa Dữ Liệu ADN",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Đĩa Dữ Liệu ADN",
    "price": "140",
    "size": "2x1",
    "use": "Đĩa chứa 1 đặc tính của hạt, dùng trong DNA Manipulator để cài sang hạt khác",
@@ -11653,8 +11696,9 @@ window.WIKI = {
   },
   "dna-manipulator": {
    "name": "DNA Manipulator",
-   "note": "Máy Chỉnh Sửa ADN, Máy Thao Túng ADN",
+   "note": "Máy Thao Túng ADN, Máy Chỉnh Sửa ADN",
    "group": "Máy",
+   "vi": "Máy Thao Túng ADN",
    "price": "1000",
    "size": "3x3",
    "use": "Trích đặc tính của hạt ra đĩa, hoặc cài đặc tính trên đĩa vào hạt. Hạt càng phức tạp càng dễ thất bại",
@@ -11704,13 +11748,16 @@ window.WIKI = {
    "name": "Dream Cap",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Cây Nấm Mộng",
    "price": "23",
    "size": "1x2",
    "use": "Nấm, nguyên liệu hóa chất, 97 kcal",
    "sell": "Shady Farmer",
    "illegal": "có",
    "alias": [
-    "Cây Nấm Mộng"
+    "Cây Nấm Mộng",
+    "Dream Cap Mush",
+    "Dream Cap Extract"
    ]
   },
   "dream-cap-neutralizer-hydroponic-module": {
@@ -11747,6 +11794,7 @@ window.WIKI = {
    "name": "Dream Cap Spores",
    "note": "Bào Tử Nấm Mộng Ảo",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Bào Tử Nấm Mộng Ảo",
    "price": "24",
    "size": "1x1",
    "use": "Bào tử trồng Dream Cap",
@@ -11776,6 +11824,7 @@ window.WIKI = {
    "name": "Eel",
    "note": "Lươn",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Lươn",
    "size": "3x2",
    "use": "Nuôi trong bể lấy phi lê hạng sang. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36, không sinh sản. Cần 1.200 ml nước",
    "sell": "Retired Aquafarmer",
@@ -11787,6 +11836,7 @@ window.WIKI = {
    "name": "Eel Fillet",
    "note": "Phi lê lươn",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Phi lê lươn",
    "price": "136",
    "use": "Phi lê lươn, 500 kcal, hàng xa xỉ. Auto Butcher cắt từ Eel",
    "alias": [
@@ -11808,6 +11858,7 @@ window.WIKI = {
    "name": "Electric Eel",
    "note": "Lươn điện",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Lươn điện",
    "price": "100",
    "size": "3x2",
    "use": "Lươn sạc bể, máy và pin cạnh bể, con trưởng thành cho mỗi món 3 kJ mỗi đêm. Chỉ ăn thịt, trưởng thành sau 10 ngày, già từ ngày 36. Cần 1.200 ml nước",
@@ -11847,6 +11898,7 @@ window.WIKI = {
    "name": "Energy Cell",
    "note": "Pin",
    "group": "Điện và tăng tốc",
+   "vi": "Pin",
    "price": "110",
    "size": "1x2",
    "use": "Pin 100 kJ, sạc lại được",
@@ -11874,6 +11926,7 @@ window.WIKI = {
    "name": "Energy Drink",
    "note": "Nước tăng lực",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Nước tăng lực",
    "price": "18",
    "size": "1x2",
    "use": "Đồ uống, tính là 1 món giúp tỉnh táo và 350 ml nước",
@@ -11893,6 +11946,7 @@ window.WIKI = {
    "name": "ETERNAL Rejuvenation Serum",
    "note": "Huyết Thanh Tái Sinh Vĩnh Cửu Eternal",
    "group": "Hóa chất và thuốc",
+   "vi": "Huyết Thanh Tái Sinh Vĩnh Cửu Eternal",
    "price": "500",
    "size": "2x2",
    "use": "Kem dưỡng da tế bào gốc, hàng xa xỉ. Chỉ để bán. Mua của Thief thì dính nhãn đồ ăn cắp",
@@ -11913,6 +11967,7 @@ window.WIKI = {
    "name": "Evaporator",
    "note": "Máy Bay Hơi",
    "group": "Máy",
+   "vi": "Máy Bay Hơi",
    "price": "300",
    "size": "3x3",
    "use": "Làm bay hơi 300 ml mỗi đêm",
@@ -12021,6 +12076,7 @@ window.WIKI = {
    "name": "Flashlight",
    "note": "Đèn pin",
    "group": "Dụng cụ",
+   "vi": "Đèn pin",
    "price": "40",
    "size": "3x1",
    "use": "Mang theo thì giảm nửa khả năng bị thương khi lục bãi phế liệu",
@@ -12066,6 +12122,7 @@ window.WIKI = {
    "name": "Fridge",
    "note": "Tủ lạnh",
    "group": "Máy",
+   "vi": "Tủ lạnh",
    "price": "100",
    "size": "3x3",
    "use": "Ướp lạnh đồ uống qua đêm, bán thêm 20% giá. Tốn 2 kJ mỗi đêm",
@@ -12085,6 +12142,7 @@ window.WIKI = {
    "name": "Furnace",
    "note": "Lò Luyện Kim",
    "group": "Máy",
+   "vi": "Lò Luyện Kim",
    "price": "200",
    "size": "3x3",
    "use": "Mỗi đêm nấu 2 quặng hoặc sắt vụn thành 1 thỏi kim loại",
@@ -12115,6 +12173,7 @@ window.WIKI = {
    "name": "Gene Scanner",
    "note": "Máy Quét Gen",
    "group": "Dụng cụ",
+   "vi": "Máy Quét Gen",
    "price": "500",
    "size": "2x3",
    "use": "Đang bật thì xem được toàn bộ gen của con vật",
@@ -12178,6 +12237,7 @@ window.WIKI = {
    "name": "Gun Parts",
    "note": "linh kiện súng",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Linh kiện súng",
    "price": "25",
    "size": "3x2",
    "use": "Gắn 1 cái vào khung là thành súng, hoặc sửa súng cũ lên một bậc",
@@ -12196,6 +12256,7 @@ window.WIKI = {
    "name": "Gunpowder",
    "note": "Thuốc súng",
    "group": "Đạn và nguyên liệu làm đạn",
+   "vi": "Thuốc súng",
    "price": "90",
    "size": "2x3",
    "use": "60 lần dùng. Mỗi viên .22 SR tốn 2, 10mm tốn 3, 12 gauge tốn 4",
@@ -12271,6 +12332,7 @@ window.WIKI = {
    "name": "Hatchet",
    "note": "Rìu",
    "group": "Dụng cụ",
+   "vi": "Rìu",
    "price": "55",
    "size": "4x2",
    "use": "Dọn cây trong Máy Thủy Canh, mổ thịt, vũ khí cận chiến",
@@ -12333,6 +12395,7 @@ window.WIKI = {
    "name": "Huge Nutrifruit",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Nutrifruit khổng lồ",
    "price": "32",
    "use": "1.200 kcal. Quả Nutrifruit cỡ khổng lồ, đoán xay ra khoảng 144 ml tinh bột và đường",
    "illegal": "không",
@@ -12395,6 +12458,7 @@ window.WIKI = {
    "name": "Hydroponic System",
    "note": "Máy Thủy Canh",
    "group": "Máy",
+   "vi": "Máy Thủy Canh",
    "price": "300",
    "size": "3x4",
    "use": "Trồng 1 hạt trong bình nước, 8 kJ mỗi đêm",
@@ -12410,6 +12474,7 @@ window.WIKI = {
    "name": "Hydroreed Filter",
    "note": "Lõi Lọc Cây Thủy Sậy",
    "group": "Nước",
+   "vi": "Lõi Lọc Cây Thủy Sậy",
    "price": "20",
    "size": "1x2",
    "use": "Lõi lọc nước, độ bền 250",
@@ -12446,6 +12511,7 @@ window.WIKI = {
    "name": "Hydroreed Seed",
    "note": "Hạt Sậy Nước",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Hạt Sậy Nước",
    "price": "20",
    "size": "1x1",
    "use": "Bỏ 28% chất bẩn trong nước mỗi đêm, trừ khoáng chất. Trả lại 1 hạt, 50% thêm hạt thứ hai",
@@ -12500,6 +12566,7 @@ window.WIKI = {
    "name": "Intake Hopper",
    "note": "Phễu nạp",
    "group": "Máy",
+   "vi": "Phễu nạp",
    "size": "2x2",
    "use": "Mỗi đêm hút đồ theo loại đã chọn rồi gửi sang Outlet Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn",
    "sell": "Dr. Jackson",
@@ -12528,6 +12595,7 @@ window.WIKI = {
    "name": "Ironcraft 10 Frame",
    "note": "khung súng Ironcraft 10",
    "group": "Súng",
+   "vi": "Khung Súng Ironcraft 10",
    "price": "100",
    "size": "4x3",
    "use": "Khung súng, gắn 1 Gun Parts thành Ironcraft 10",
@@ -12607,6 +12675,7 @@ window.WIKI = {
    "name": "Kotton Fabric",
    "note": "Vải Sợi Kotton",
    "group": "Hóa chất và thuốc",
+   "vi": "Vải Sợi Kotton",
    "price": "65",
    "size": "3x1",
    "use": "Vải lọc thô, gắn vào Water Pitcher để giữ bã, Plant Matter và cặn không tan. Không lọc được nước uống",
@@ -12625,6 +12694,7 @@ window.WIKI = {
    "name": "Kotton Seed",
    "note": "Hạt Kotton",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Hạt Kotton",
    "price": "20",
    "size": "1x1",
    "use": "Trồng trong Máy Thủy Canh 6 đêm ra sợi Kotton, gắn Kotton Auto Loom thì ra vải",
@@ -12643,6 +12713,7 @@ window.WIKI = {
    "name": "Labeler",
    "note": "Máy dán nhãn",
    "group": "Dụng cụ",
+   "vi": "Máy dán nhãn",
    "price": "50",
    "size": "2x3",
    "use": "Sửa nhãn món dán được, cất trong Hồ sơ được",
@@ -12672,6 +12743,7 @@ window.WIKI = {
    "name": "Large Nutrifruit",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Nutrifruit lớn",
    "price": "18",
    "use": "600 kcal. Quả Nutrifruit cỡ lớn, đoán xay ra khoảng 72 ml tinh bột và đường",
    "illegal": "không",
@@ -12716,6 +12788,7 @@ window.WIKI = {
    "name": "Livestock Feed Dispenser",
    "note": "Máy trộn thức ăn",
    "group": "Máy",
+   "vi": "Máy trộn thức ăn",
    "price": "300",
    "use": "Trộn đồ ăn thành kcal rồi tự cho vật nuôi ăn mỗi đêm. Chứa 40.000 kcal, không tốn điện",
    "sell": "Retired Rat Rancher, Retired Aquafarmer, Dr. Jackson",
@@ -12728,6 +12801,7 @@ window.WIKI = {
    "name": "Magnifying Glass",
    "note": "Kính lúp",
    "group": "Dụng cụ",
+   "vi": "Kính lúp",
    "price": "50",
    "size": "3x3",
    "use": "Kiểm định món chưa sở hữu",
@@ -12783,6 +12857,7 @@ window.WIKI = {
    "name": "Medical Bay Supply Crate",
    "note": "Thùng y tế, có khóa",
    "group": "Kho chứa",
+   "vi": "Thùng y tế",
    "price": "200",
    "size": "6x4",
    "use": "Mở bằng thẻ Medical hoặc Command, 25% có túi máu xanh, 50% có túi máu đỏ",
@@ -12801,6 +12876,7 @@ window.WIKI = {
    "name": "Metal Ingot",
    "note": "Thỏi Kim Loại, mọi độ tinh khiết chung hình",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Thỏi Kim Loại",
    "price": "50",
    "size": "3x2",
    "use": "Nâng cấp Bồn Nước và máy khác. Loại Perfect giá 150 cr",
@@ -12818,6 +12894,7 @@ window.WIKI = {
    "name": "Metal Ore",
    "note": "Quặng Kim loại",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Quặng Kim Loại",
    "price": "15",
    "size": "3x2",
    "use": "2 quặng nấu ra 1 thỏi, tinh khiết hơn dùng Sắt Vụn",
@@ -12832,6 +12909,7 @@ window.WIKI = {
    "name": "Metal Printer Module",
    "note": "Mô-Đun In Kim Loại",
    "group": "Module và nâng cấp máy",
+   "vi": "Mô-Đun In Kim Loại",
    "price": "300",
    "size": "1x4",
    "use": "Gắn vào 3D Printer để in đồ kim loại. Điện +50%",
@@ -12882,6 +12960,7 @@ window.WIKI = {
    "name": "Mini Alcohol Bottle",
    "note": "",
    "group": "Hóa chất và thuốc",
+   "vi": "Chai cồn nhỏ",
    "price": "3",
    "use": "Chai 250 ml gồm 175 ml cồn và 75 ml nước, tức 70% cồn. Dùng để đun Coffee Bean Mush thành Caffeine",
    "alias": [
@@ -13012,6 +13091,7 @@ window.WIKI = {
    "name": "Nightmare Cap",
    "note": "Nấm ảo mộng cực độc",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Nấm ảo mộng cực độc",
    "price": "26",
    "size": "1x2",
    "use": "Nấm độc, nguyên liệu Nightmare Dust",
@@ -13041,6 +13121,7 @@ window.WIKI = {
    "name": "Nomore Injector",
    "note": "Ống Tiêm Nomore",
    "group": "Hóa chất và thuốc",
+   "vi": "Ống Tiêm Nomore",
    "price": "50",
    "size": "4x1",
    "use": "Thuốc giảm đau không gây nghiện, hoãn cơn nghiện. Ép từ 4 ml Nomore khô bằng Chem Finisher",
@@ -13085,6 +13166,7 @@ window.WIKI = {
    "name": "Nutrifruit Seed",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Hạt Nutrifruit",
    "price": "40",
    "size": "1x1",
    "use": "Gen vô sinh nên gần như không trả lại hạt",
@@ -13103,6 +13185,7 @@ window.WIKI = {
    "name": "Outlet Hopper",
    "note": "Phễu xả",
    "group": "Máy",
+   "vi": "Phễu xả",
    "size": "2x2",
    "use": "Nhận đồ từ mọi Intake Hopper đã liên kết. Giá 100 hoặc 300 cr tùy nguồn",
    "sell": "Dr. Jackson",
@@ -13128,6 +13211,7 @@ window.WIKI = {
    "name": "Oxymore Injector",
    "note": "Ống Tiêm Oxymore",
    "group": "Hóa chất và thuốc",
+   "vi": "Ống Tiêm Oxymore",
    "price": "50",
    "size": "4x1",
    "use": "Thuốc giảm đau gây nghiện, hợp pháp. Phe Cách Mạng gọi là \"đồ giải khát\"",
@@ -13163,6 +13247,7 @@ window.WIKI = {
    "name": "Peat",
    "note": "Thịt hộp",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Thịt hộp",
    "price": "25",
    "size": "2x2",
    "use": "Thịt hộp, 800 kcal. Đồ hộp nên thả rời thì vật nuôi không ăn",
@@ -13221,6 +13306,7 @@ window.WIKI = {
    "name": "Plasma Cutter",
    "note": "Máy cắt Plasma",
    "group": "Dụng cụ",
+   "vi": "Máy cắt Plasma",
    "price": "80",
    "size": "1x4",
    "use": "Tháo máy hỏng ra 4 Sắt Vụn",
@@ -13239,6 +13325,7 @@ window.WIKI = {
    "name": "PowerBloc",
    "note": "Cục sạc pin",
    "group": "Điện và tăng tốc",
+   "vi": "Cục sạc pin",
    "price": "200",
    "size": "2x2",
    "use": "Sạc 2 kJ mỗi đêm cho mỗi pin và máy đặt kề, nhiều cục cộng dồn",
@@ -13258,6 +13345,7 @@ window.WIKI = {
    "name": "Primers",
    "note": "Hạt nổ",
    "group": "Đạn và nguyên liệu làm đạn",
+   "vi": "Hạt nổ",
    "price": "50",
    "size": "3x2",
    "use": "1 nắm khoảng 50 lần dùng, mỗi viên đạn tốn 1",
@@ -13320,6 +13408,7 @@ window.WIKI = {
    "name": "Rat",
    "note": "Chuột",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Chuột Cống",
    "size": "2x1",
    "use": "Nuôi trong Animal Cage, sinh sản và thải phân mỗi đêm",
    "sell": "Retired Rat Rancher",
@@ -13337,6 +13426,7 @@ window.WIKI = {
    "name": "Raw Meat (Small)",
    "note": "Thịt sống miếng nhỏ",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Thịt sống miếng nhỏ",
    "price": "65",
    "use": "Thịt sống, 550 kcal. Cá ăn thịt như Eel ăn được",
    "alias": []
@@ -13345,6 +13435,7 @@ window.WIKI = {
    "name": "Raw Meat (Standard)",
    "note": "Thịt sống miếng thường",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Thịt sống miếng thường",
    "price": "159",
    "size": "3x2",
    "use": "Thịt sống, 1.200 kcal",
@@ -13356,6 +13447,7 @@ window.WIKI = {
    "name": "Recharger",
    "note": "Máy sạc pin",
    "group": "Điện và tăng tốc",
+   "vi": "Máy sạc pin",
    "price": "150",
    "size": "4x2",
    "use": "Chứa 4 pin, sạc mỗi pin 3 kJ mỗi đêm khi có điện",
@@ -13374,6 +13466,7 @@ window.WIKI = {
    "name": "Recirculating Aquaculture System",
    "note": "Bể cá",
    "group": "Máy",
+   "vi": "Bể cá",
    "price": "300",
    "size": "4x3",
    "use": "Nuôi cá, 12.000 ml nước, 5 kJ mỗi đêm. Có ô gắn máy lọc, Livestock Feed Dispenser và Auto Butcher",
@@ -13387,6 +13480,7 @@ window.WIKI = {
    "name": "Recycler",
    "note": "Máy tái chế",
    "group": "Máy",
+   "vi": "Máy tái chế",
    "price": "225",
    "size": "3x3",
    "use": "Mỗi đêm rã 4 món thành Sắt Vụn, nhựa in và thủy tinh vụn, 6 kJ",
@@ -13453,6 +13547,7 @@ window.WIKI = {
    "name": "Rubbing Alcohol",
    "note": "Cồn Xoa Bóp Sát Trùng",
    "group": "Hóa chất và thuốc",
+   "vi": "Cồn Xoa Bóp Sát Trùng",
    "price": "35",
    "size": "1x2",
    "use": "Đồ y tế, chỉ để bán. Không nguồn nào ghi công thức dùng tới",
@@ -13471,6 +13566,7 @@ window.WIKI = {
    "name": "Ruined Machine (Small)",
    "note": "Máy hỏng cỡ nhỏ",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Xác máy",
    "price": "165",
    "size": "3x2",
    "use": "Mở ra tháo lấy linh kiện. Cắt cả máy ra 2 Junk, 1 Sắt Vụn, 1 Wire nhưng mất đồ bên trong",
@@ -13490,6 +13586,7 @@ window.WIKI = {
    "name": "Scrap Metal",
    "note": "Sắt Vụn",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Sắt Vụn",
    "price": "10",
    "size": "3x2",
    "use": "Sửa máy, nâng cấp Bồn Nước và Hộp đồ nghề, nấu thành thỏi",
@@ -13503,6 +13600,7 @@ window.WIKI = {
    "name": "Screwdriver",
    "note": "Tua vít",
    "group": "Dụng cụ",
+   "vi": "Tua vít",
    "price": "25",
    "size": "1x3",
    "use": "Tháo ốc từ máy hỏng",
@@ -13545,6 +13643,7 @@ window.WIKI = {
    "name": "Security Department Evidence Locker",
    "note": "Tủ tang vật, có khóa",
    "group": "Kho chứa",
+   "vi": "Tủ tang vật",
    "price": "200",
    "size": "6x4",
    "use": "Mở bằng thẻ Security hoặc Command, 6% có túi máu xanh",
@@ -13578,6 +13677,7 @@ window.WIKI = {
    "name": "Self Charging Energy Cell",
    "note": "Pin tự sạc",
    "group": "Điện và tăng tốc",
+   "vi": "Pin tự sạc",
    "price": "500",
    "size": "1x2",
    "use": "Pin 100 kJ, mỗi đêm tự thêm 4 kJ",
@@ -13634,6 +13734,7 @@ window.WIKI = {
    "name": "Small Nutrifruit",
    "note": "",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Nutrifruit nhỏ",
    "price": "8",
    "use": "225 kcal. Quả Nutrifruit cỡ nhỏ, đoán xay ra khoảng 27 ml tinh bột và đường",
    "illegal": "không",
@@ -13727,6 +13828,7 @@ window.WIKI = {
    "name": "Sturgeon",
    "note": "Cá tầm",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Cá tầm",
    "use": "Cá ăn thịt, cần 3.000 ml nước, trưởng thành sau 18 ngày, già từ ngày 80, không sinh sản",
    "alias": [
     "Cá tầm"
@@ -13736,6 +13838,7 @@ window.WIKI = {
    "name": "Super Yeast",
    "note": "Siêu Men",
    "group": "Rượu",
+   "vi": "Siêu Men",
    "price": "20",
    "size": "1x2",
    "use": "Rượu BloomBerry ủ 1 đêm thay vì 4",
@@ -13749,6 +13852,7 @@ window.WIKI = {
    "name": "Suppressor",
    "note": "giảm thanh",
    "group": "Súng",
+   "vi": "Giảm thanh",
    "price": "55",
    "size": "2x1",
    "use": "Giảm thanh, gắn khe nòng",
@@ -13762,6 +13866,7 @@ window.WIKI = {
    "name": "SYNC Self-Refilling Neuroactive Perfume",
    "note": "Nước hoa SYNC",
    "group": "Giấy tờ, quest, đồ đặc biệt",
+   "vi": "Nước hoa SYNC",
    "price": "1000",
    "size": "2x3",
    "use": "+15% lợi khi mặc cả với khách hiện tại. 5 lần dùng, 3 đêm hồi 1 lần",
@@ -13775,6 +13880,7 @@ window.WIKI = {
    "name": "Synthetic Yeast",
    "note": "Men Nhân tạo",
    "group": "Rượu",
+   "vi": "Men Nhân tạo",
    "price": "8",
    "size": "1x2",
    "use": "Ủ 2 đêm thay vì 4, chỉ ra rượu GloomBerry",
@@ -13788,6 +13894,7 @@ window.WIKI = {
    "name": "Tilapia",
    "note": "Cá rô phi",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Cá rô phi",
    "use": "Cá nuôi trong bể, cần 750 ml nước, trưởng thành sau 8 ngày, già từ ngày 27",
    "alias": []
   },
@@ -13795,6 +13902,7 @@ window.WIKI = {
    "name": "Tilapia Fry",
    "note": "Cá rô phi con",
    "group": "Trồng trọt và chăn nuôi",
+   "vi": "Cá rô phi con",
    "size": "2x2",
    "use": "Đàn 6 cá con nở từ Tilapia Roe đã thụ tinh, tới ngày 3 tách thành 6 Tilapia. Ngoài bể thì mất",
    "alias": [
@@ -13826,6 +13934,7 @@ window.WIKI = {
    "name": "Toolbox",
    "note": "Hộp đồ nghề",
    "group": "Dụng cụ",
+   "vi": "Hộp đồ nghề",
    "price": "150",
    "size": "4x3",
    "use": "3 ô dụng cụ, mỗi Sắt Vụn thêm 1 ô, tối đa 9",
@@ -13850,6 +13959,7 @@ window.WIKI = {
    "name": "Underground Exchange Directive",
    "note": "Chỉ Thị Giao Dịch Ngầm",
    "group": "Giấy tờ, quest, đồ đặc biệt",
+   "vi": "Chỉ Thị Giao Dịch Ngầm",
    "size": "2x3",
    "use": "Danh sách đổi đồ: bỏ đồ vào Thùng Rác, cần Dịch vụ Vệ sinh",
    "alias": [
@@ -13897,6 +14007,7 @@ window.WIKI = {
    "name": "UV Lamp",
    "note": "Đèn khử UV",
    "group": "Nước",
+   "vi": "Đèn khử UV",
    "price": "150",
    "size": "5x1",
    "use": "Biến hết vi sinh trong bình nước thành nước, dùng mãi",
@@ -13951,6 +14062,7 @@ window.WIKI = {
    "name": "Water Filter",
    "note": "Lõi lọc nước",
    "group": "Nước",
+   "vi": "Lõi lọc nước",
    "price": "25",
    "size": "1x2",
    "use": "Lõi lọc, độ bền 400, giữ được 200 ml cặn. Gắn vào bể cá hoặc Water Pitcher để giữ Organic Waste, Microplastic, Physical Contaminant, Mineral và cặn không tan",
@@ -13961,6 +14073,7 @@ window.WIKI = {
    "name": "Water Pitcher",
    "note": "Bình Lọc Nước Có Quai",
    "group": "Nước",
+   "vi": "Bình Lọc Nước Có Quai",
    "price": "25",
    "size": "3x4",
    "use": "Bình 3 L có ô gắn lõi lọc, không gắn được UV Lamp",
@@ -13990,6 +14103,7 @@ window.WIKI = {
    "name": "Water Purifier",
    "note": "Máy Lọc Nước",
    "group": "Máy",
+   "vi": "Máy Lọc Nước",
    "price": "250",
    "size": "3x4",
    "use": "Lọc 1 bình nước mỗi đêm, 4 kJ. Không module tối đa 99,01%, từ 100 Quality lên 99,91%",
@@ -14008,6 +14122,7 @@ window.WIKI = {
    "name": "Water Tank",
    "note": "Bồn Nước",
    "group": "Nước",
+   "vi": "Bồn Nước",
    "price": "350",
    "size": "4x4",
    "use": "Chứa 20 L, nâng tới 50 L. Mỗi Sắt Vụn +2 L",
@@ -14033,6 +14148,7 @@ window.WIKI = {
    "name": "Bucket Brew",
    "note": "Rượu ủ xô, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu ủ xô",
    "price": "85",
    "size": "1x4",
    "use": "1 điểm, giá −15%",
@@ -14048,6 +14164,7 @@ window.WIKI = {
    "name": "GloomBerry Wine",
    "note": "Rượu GloomBerry, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu GloomBerry",
    "price": "44",
    "size": "1x4",
    "use": "Rượu giả ủ bằng Men Nhân tạo, giá cố định",
@@ -14066,6 +14183,7 @@ window.WIKI = {
    "name": "Homebrew",
    "note": "Rượu vang Tự nấu ở nhà, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu vang Tự nấu ở nhà",
    "price": "100",
    "size": "1x4",
    "use": "2 điểm, đúng giá gốc",
@@ -14083,6 +14201,7 @@ window.WIKI = {
    "name": "Master Vintage",
    "note": "Rượu vang Kiệt tác Đỉnh cao, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu vang Kiệt tác Đỉnh cao",
    "price": "175",
    "size": "1x4",
    "use": "Từ 6 điểm, giá +75%",
@@ -14100,6 +14219,7 @@ window.WIKI = {
    "name": "Production Wine",
    "note": "Rượu vang Đóng chai Tiêu chuẩn, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu vang Đóng chai Tiêu chuẩn",
    "price": "125",
    "size": "1x4",
    "use": "3–4 điểm, giá +25%",
@@ -14117,6 +14237,7 @@ window.WIKI = {
    "name": "Reserve",
    "note": "Rượu vang Thượng hạng, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Rượu vang Thượng hạng",
    "price": "150",
    "size": "1x4",
    "use": "5 điểm, giá +50%",
@@ -14134,6 +14255,7 @@ window.WIKI = {
    "name": "Undrinkable",
    "note": "Không uống nổi, chai đã ủ xong",
    "group": "Rượu",
+   "vi": "Không uống nổi",
    "price": "0",
    "size": "1x4",
    "use": "Từ 0 điểm trở xuống, không bán được tiền",
@@ -14149,6 +14271,7 @@ window.WIKI = {
    "name": "Wire Cutter",
    "note": "Kìm cắt dây",
    "group": "Dụng cụ",
+   "vi": "Kìm cắt dây",
    "price": "40",
    "size": "1x3",
    "use": "Cắt dây từ máy hỏng, 35% ra dây mỗi lần",
@@ -14167,6 +14290,7 @@ window.WIKI = {
    "name": "Wire",
    "note": "Dây điện",
    "group": "Kim loại, phế liệu, đồ in 3D",
+   "vi": "Dây điện",
    "price": "16",
    "size": "2x2",
    "use": "Cuộn dây điện, chủ yếu để bán",
@@ -14183,6 +14307,7 @@ window.WIKI = {
    "name": "Yeast",
    "note": "Men",
    "group": "Rượu",
+   "vi": "Men",
    "price": "10",
    "size": "1x2",
    "use": "Rượu BloomBerry ủ 2 đêm thay vì 4",
@@ -14194,6 +14319,7 @@ window.WIKI = {
    "name": "Yeast Bioreactor",
    "note": "Máy nuôi Men",
    "group": "Máy",
+   "vi": "Máy nuôi Men",
    "price": "250",
    "size": "2x2",
    "use": "Men dùng mãi, ủ 2 đêm",

@@ -1,16 +1,16 @@
 # Thả chung bể với cá đực trưởng thành, qua đêm tự thụ tinh
 
 ## xanh: 1. Cá cái đẻ trứng
-- tilapia | cái, từ ngày 8, no từ 50% | Cá rô phi cái
+- tilapia | cái, từ ngày 8, no từ 50% | Tilapia; Cá rô phi cái
 +
-- recirculating-aquaculture-system | nuôi sẵn trong bể | Bể cá
+- recirculating-aquaculture-system | nuôi sẵn trong bể
 ->
 - tilapia-roe | 15% mỗi đêm, chưa thụ tinh
 
 ## xanh: 2. Cá đực thụ tinh qua đêm
 - tilapia-roe | để trong bể
 +
-- tilapia | đực, từ ngày 8, đã cho ăn | Cá rô phi đực
+- tilapia | đực, từ ngày 8, đã cho ăn | Tilapia; Cá rô phi đực
 ->
 - tilapia-roe | đã thụ tinh, đêm sau nở 6 cá con
 

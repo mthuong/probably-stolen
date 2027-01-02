@@ -1,17 +1,17 @@
 # Hộp đồ nghề: để món phải cầm lên tay thường xuyên
 
 ## xanh: Ô 1–5, dùng hằng ngày
-- hatchet | 1. Dọn cây, mổ thịt | Rìu
-- plasma-cutter | 2. Phá máy hỏng | Máy cắt Plasma
-- screwdriver | 3. Lấy ốc, tháo súng | Tua vít
-- wire-cutter | 4. Cắt dây máy hỏng | Kìm cắt dây
-- crowbar | 5. Cạy đống rác | Xà beng
+- hatchet | 1. Dọn cây, mổ thịt
+- plasma-cutter | 2. Phá máy hỏng
+- screwdriver | 3. Lấy ốc, tháo súng
+- wire-cutter | 4. Cắt dây máy hỏng
+- crowbar | 5. Cạy đống rác
 
 ## lam: Ô 6–9, tùy cách chơi
 - aquascan | 6. Đo nước
-- magnifying-glass | 7. Xem chất lượng quả | Kính lúp
+- magnifying-glass | 7. Xem chất lượng quả
 - advanced-turbo-booster | 8. Xong ngay 1 chu kỳ máy
-- flashlight | 9. Giảm nửa nguy cơ bị thương | Đèn pin
+- flashlight | 9. Giảm nửa nguy cơ bị thương
 
 ## đỏ: Không nên chiếm ô
 - labeler | cất vào Hồ sơ được

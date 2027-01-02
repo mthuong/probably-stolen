@@ -1,9 +1,9 @@
 # Cá rô phi 8 ngày, lươn 10 ngày, chuột 5 ngày là trưởng thành
 
 ## lam: Cá rô phi
-- tilapia-roe | nở sau 1 đêm | Trứng
+- tilapia-roe | nở sau 1 đêm | Tilapia Roe; Trứng cá rô phi
 ->
-- tilapia-fry | 2 ngày đầu, 6 con | Cá con
+- tilapia-fry | 2 ngày đầu, 6 con
 ->
 - tilapia | ngày 3, 51 g | Non
 ->

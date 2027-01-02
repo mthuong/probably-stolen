@@ -156,13 +156,13 @@
     ]},
     "nomore": {start: 1, steps: [
       {
-        title: "Bước 1. Xay nấm: được bao nhiêu bã",
+        title: "Bước 1. Xay nấm: được bao nhiêu Dream Cap Mush",
         next: v => ({mush: caps(v)}),
         fields: [["caps", "Dream Cap", "số cây nấm", 0, 9999, 6], BLENDER],
         out(v) {
           if (!v.caps) return "<p>Nhập số cây nấm để tính.</p>";
           const m = caps(v);
-          return `<p class="big">khoảng <strong>${num(m)} ml</strong> bã nấm</p>
+          return `<p class="big">khoảng <strong>${num(m)} ml</strong> Dream Cap Mush (Bã Nấm Mộng)</p>
             <ul><li><b>Blender làm hao:</b> ${LOSS[v.mods]}%.</li>
             <li><b>Cuối cùng được:</b> khoảng ${num(nomore({mush: m}).shots)} ống Nomore Injector.</li></ul>
             <p class="dim">Các bài thử được 14–20 ml mỗi cây khi không gắn module. Đo lại trên máy phân tích rồi sửa ở bước 2.</p>`;
@@ -171,26 +171,26 @@
       {
         title: "Bước 2. Chiết xuất: đổ bao nhiêu cồn",
         next(v) { const r = nomore(v); return {extract: r.extract, liquid: r.pour}; },
-        fields: [["mush", "Bã Nấm Mộng", "ml, đọc trên máy phân tích", 0, 20000, 114], STRENGTH, PARTS("bã nấm", 3)],
+        fields: [["mush", "Dream Cap Mush<span class=\"vi\">Bã Nấm Mộng</span>", "ml, đọc trên máy phân tích", 0, 20000, 114], STRENGTH, PARTS("Dream Cap Mush", 3)],
         out(v) {
-          if (!v.mush) return "<p>Nhập số ml bã nấm để tính.</p>";
+          if (!v.mush) return "<p>Nhập số ml Dream Cap Mush để tính.</p>";
           const r = nomore(v);
           return `<p class="big"><strong>${num(r.pour)} ml</strong> từ chai cồn</p>
-            <ul>${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.mush / v.parts)} ml bã nấm. Hết bã mới đổ phần tiếp.</li>` : ""}
+            <ul>${v.parts > 1 ? `<li>Đổ cồn một lần, rồi mỗi lần thêm ${num(v.mush / v.parts)} ml Dream Cap Mush. Hết Mush mới đổ phần tiếp.</li>` : ""}
             <li>Trong đó có ${num(r.pure)} ml cồn, còn lại là nước.</li><li>${bottles(r)}</li>
-            <li><b>Giữ khoảng 45 °C.</b> Được khoảng ${num(r.extract)} ml tinh chất.</li></ul>${tooBig(v.mush + r.pour)}`;
+            <li><b>Giữ khoảng 45 °C.</b> Được khoảng ${num(r.extract)} ml Dream Cap Extract (Tinh chất Nấm Mộng).</li></ul>${tooBig(v.mush + r.pour)}`;
         },
       },
       {
         title: "Bước 3. Lọc rồi làm khô: mấy đêm",
         next: v => ({extract: v.extract}),
         fields: [
-          ["extract", "Tinh chất trong chai", "ml, đọc trên máy phân tích", 0, 20000, 57],
+          ["extract", "Dream Cap Extract<span class=\"vi\">Tinh chất Nấm Mộng trong chai</span>", "ml, đọc trên máy phân tích", 0, 20000, 57],
           ["liquid", "Cồn và nước", "ml, cộng cả hai", 0, 20000, 272],
           ["protein", "Protein còn lại", "ml, không có thì để 0", 0, 20000, 0],
         ],
         out(v) {
-          if (!v.extract) return "<p>Nhập số ml tinh chất để tính.</p>";
+          if (!v.extract) return "<p>Nhập số ml Dream Cap Extract để tính.</p>";
           const n = up(v.liquid / DRY);
           return `<p class="big"><strong>${n ? `${num(n)} đêm` : "Không cần"}</strong> Evaporator</p>
             <ul><li><b>Lọc trước:</b> rót qua Water Pitcher gắn Kotton Fabric, rồi gắn Water Filter.</li>${acid(v.protein)}
@@ -200,14 +200,14 @@
       {
         title: "Bước 4. Phản ứng: thêm bao nhiêu",
         next: v => ({main: nomore(v).out}),
-        fields: [["extract", "Tinh chất đã khô", "ml, đo lại sau bước 3", 0, 20000, 57]],
+        fields: [["extract", "Dream Cap Extract<span class=\"vi\">Tinh chất Nấm Mộng đã khô</span>", "ml, đo lại sau bước 3", 0, 20000, 57]],
         out(v) {
-          if (!v.extract) return "<p>Nhập số ml tinh chất để tính.</p>";
+          if (!v.extract) return "<p>Nhập số ml Dream Cap Extract để tính.</p>";
           const r = nomore(v);
           return `<p class="big"><strong>${num(r.reducing)} ml Reducing Agent + ${num(r.lipobond)} ml Lipobond Agent</strong></p>
             <ul><li><b>Cần:</b> ${num(up(r.reducing / 250))} chai Reducing Agent 250 ml, ${num(up(r.lipobond / 150))} chai Lipobond Agent 150 ml.</li>
-            <li><b>Giữ khoảng 50 °C.</b> Từ 55 °C Lipobond bay hơi, từ 60 °C tinh chất hỏng.</li>
-            <li><b>Được:</b> khoảng ${num(r.out)} ml Nomore, bằng 60% tinh chất.</li></ul>`;
+            <li><b>Giữ khoảng 50 °C.</b> Từ 55 °C Lipobond bay hơi, từ 60 °C Dream Cap Extract hỏng.</li>
+            <li><b>Được:</b> khoảng ${num(r.out)} ml Nomore, bằng 60% Dream Cap Extract.</li></ul>`;
         },
       },
       {
@@ -226,7 +226,7 @@
     fields: [
       ["waste", "Rác thải hữu cơ", "ml, đọc trên AquaScan. 1,32 L là 1320", 0, 50000, 1323],
       ["mineral", "Khoáng chất đang có", "ml, không có thì để 0", 0, 50000, 15],
-      ["culture", "Nuôi Cấy Xúc Tác (men) đang có", "ml, chưa đổ thì để 0", 0, 50000, 0],
+      ["culture", "Catalytic Culture đang có<span class=\"vi\">Nuôi Cấy Xúc Tác (men)</span>", "ml, chưa đổ thì để 0", 0, 50000, 0],
       ["total", "Tổng đang có trong bình", "ml, dòng Tổng thể tích trên máy đo. Để 0 thì chỉ cộng 3 ô trên", 0, 50000, 0],
       ["cap", "Bình chứa được tối đa", "ml, chai lớn 2000, Water Pitcher 3000", 1, 50000, 2000],
     ],
@@ -267,7 +267,7 @@
       title: "Bước 3. Lọc sạch: làm khô mấy đêm",
       next: v => ({salt: v.salt}),
       fields: [
-        ["salt", "Diêm Tiêu (Saltpeter)", "ml, đọc trên máy đo sau khi ủ", 0, 50000, 331],
+        ["salt", "Saltpeter<span class=\"vi\">Diêm Tiêu</span>", "ml, đọc trên máy đo sau khi ủ", 0, 50000, 331],
         ["water", "Nước", "ml", 0, 50000, 284],
         ["microbes", "Vi khuẩn / Vi sinh vật", "ml, đèn UV biến thành nước. Chiếu rồi thì để 0", 0, 50000, 245],
         ["debris", "Cặn không tan và khoáng chất", "ml, cộng cả hai, để tính số lõi lọc", 0, 50000, 1125],
@@ -282,7 +282,7 @@
           ${r.filters ? `<li><b>Lọc:</b> gắn Kotton Fabric trước để giữ cặn không tan, rồi 1 Water Filter để giữ khoáng chất. Chỉ dùng Water Filter thì cần khoảng <b>${num(r.filters)} lõi</b>, mỗi lõi 400 độ bền giữ ${FILTER} ml.</li>` : ""}
           <li><b>Làm bay:</b> ${num(r.wet)} ml nước, mỗi đêm tối đa ${DRY} ml.</li>
           <li><b>Còn lại:</b> ${num(r.left)} ml, trong đó ${num(r.purity)}% là Saltpeter.</li></ul>
-          <p class="dim">Kim loại nặng và tạp chất hóa học chỉ vài ml thì không cần lọc. Diêm Tiêu lọt qua lõi, không hụt.</p>`;
+          <p class="dim">Kim loại nặng và tạp chất hóa học chỉ vài ml thì không cần lọc. Saltpeter lọt qua lõi, không hụt.</p>`;
       },
     },
     {
@@ -305,7 +305,7 @@
     {
       title: "Bước 1. Mua đồ: cần bao nhiêu than và lưu huỳnh",
       next: v => ({coal: powder(v).coal, ...keep(v)}),
-      fields: [["salt", "Diêm Tiêu (Saltpeter) đang có", "ml, đọc trên máy đo", 0, 50000, 298.1]],
+      fields: [["salt", "Saltpeter đang có<span class=\"vi\">Diêm Tiêu</span>", "ml, đọc trên máy đo", 0, 50000, 298.1]],
       out(v) {
         if (!v.salt) return "<p>Nhập số ml Saltpeter để tính.</p>";
         const r = powder(v);
@@ -338,7 +338,7 @@
       sync(v) { v.each = Math.round(fuel(v).each * 10) / 10; },
       edit(v, k) { if (k === "each") { const {key} = fuel(v); if (v.each) v.mine[key] = v.each; else delete v.mine[key]; } },
       fields: [
-        ["coal", "Than cần có", "ml, lấy từ bước 1", 0, 50000, 59.6],
+        ["coal", "Charcoal cần có<span class=\"vi\">Than</span>", "ml, lấy từ bước 1", 0, 50000, 59.6],
         ["each", "Mỗi cái nung được", "ml tinh bột + đường, nấm thì Plant Matter. Đo được số khác thì sửa ở đây", 0, 50000, 45],
         ["have", "Đã xay sẵn trong bình", "mấy quả hoặc cây cùng loại", 0, 9999, 0],
       ],
@@ -391,9 +391,9 @@
       title: "Bước 5. Trộn: đổ mỗi thứ bao nhiêu",
       next: v => ({total: blend(v).total}),
       fields: [
-        ["salt", "Diêm Tiêu (Saltpeter)", "ml đang có", 0, 50000, 298.1],
-        ["coal", "Than", "ml đang có", 0, 50000, 67.5],
-        ["sulfur", "Lưu huỳnh", "ml đang có, 1 chai là 250", 0, 50000, 250],
+        ["salt", "Saltpeter<span class=\"vi\">Diêm Tiêu</span>", "ml đang có", 0, 50000, 298.1],
+        ["coal", "Charcoal<span class=\"vi\">Than</span>", "ml đang có", 0, 50000, 67.5],
+        ["sulfur", "Sulfur<span class=\"vi\">Lưu huỳnh</span>", "ml đang có, 1 chai là 250", 0, 50000, 250],
       ],
       out(v) {
         const r = blend(v);

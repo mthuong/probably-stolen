@@ -3,11 +3,11 @@
 ## lam: Đạn .22, 10mm, 12 gauge
 - 3d-printer-chip-ammo | cam | Chip
 ->
-- brass-casings | ra 15 lần, chip 150 cr | Brass Casings .22 SR
+- brass-casings | ra 15 lần, chip 150 cr | .22 SR Brass Casings; Vỏ đạn .22 SR
 - 22-sr-projectiles | ra 30 lần, chip 200 cr
 - 22-sr-projectiles-ap | ra 14–45 lần, chip 250 cr
 - 22-sr-projectiles-non-lethal | ra 80 lần, chip 150 cr
-- brass-casings | ra 14 lần, chip 200 cr | Brass Casings 10mm
+- brass-casings | ra 14 lần, chip 200 cr | 10mm Brass Casings; Vỏ đạn 10mm
 - 10mm-projectiles | ra 18 lần, chip 250 cr
 - 10mm-projectiles-ap | ra 10–32 lần, chip 300 cr
 - 10mm-projectiles-non-lethal | ra 40 lần, chip 150 cr

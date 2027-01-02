@@ -255,7 +255,7 @@
   const PALETTE = [["Cục sạc và pin", t => typeof TYPES[t][2] === "string"], ["Máy dùng điện", t => TYPES[t][2] > 0], ["Không dùng điện", t => TYPES[t][2] === 0]];
   const palette = () => PALETTE.map(([title, f]) => `<fieldset><legend>${title}</legend><div class="pal">${Object.keys(TYPES).filter(f).map(t => {
     const [w, h, use] = TYPES[t];
-    return `<button type="button" data-t="${t}" data-tip="${t}" aria-pressed="${arm === t}"><img src="${pic(t)}" alt="" draggable="false"><span>${esc(name(t))}<small>${w}×${h}${use > 0 ? `, ${use} kJ` : ""}</small></span></button>`;
+    return `<button type="button" data-t="${t}" data-tip="${t}" aria-pressed="${arm === t}"><img src="${pic(t)}" alt="" draggable="false"><span>${esc(name(t))}${W.items[t].vi ? `<span class="vi" lang="vi">${esc(W.items[t].vi)}</span>` : ""}<small>${w}×${h}${use > 0 ? `, ${use} kJ` : ""}</small></span></button>`;
   }).join("")}</div></fieldset>`).join("");
   const kj = n => n.toLocaleString("vi") + " kJ";
   function result(c) {
